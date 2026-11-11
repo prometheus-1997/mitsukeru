@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    71:
+HEADER 0  - Pocket Score                      : -0.0517
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    28
+HEADER 3  - Mean alpha-sphere radius          : 4.0212
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5647
+HEADER 5  - Mean B-factor of pocket residues  : 0.1709
+HEADER 6  - Hydrophobicity Score              : 11.8571
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 5.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 500.6835
+HEADER 10 - Pocket volume (convex hull)       : 31.7320
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 9.6364
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.3929
+ATOM   9050   CE MET B 479       8.455 -18.600  43.148  0.00  0.00           C 0
+ATOM   9020    O GLU B 476       6.081 -18.856  48.546  0.00  0.00           O 0
+ATOM   9022   CG GLU B 476       5.572 -15.103  46.239  0.00  0.00           C 0
+ATOM   9049   SD MET B 479       6.762 -18.561  43.700  0.00  0.00           S 0
+ATOM   9059   NZ LYS B 480       8.347 -15.827  50.049  0.66  7.66           N 0
+ATOM   9025  OE2 GLU B 476       5.872 -12.835  45.608  0.00  0.00           O 0
+ATOM   5393  NE2 GLN A 721       8.844 -13.597  37.819  0.64  7.66           N 0
+ATOM   9047   CB MET B 479       7.352 -20.523  45.598  0.00  0.00           C 0
+ATOM     79  CH2 TRP A  11      11.641 -20.354  46.851  0.00  0.00           C 0
+ATOM   9056   CG LYS B 480       8.893 -18.879  50.355  0.00  0.00           C 0
+ATOM     77  CZ2 TRP A  11      12.796 -20.190  47.597  0.00  0.00           C 0
+ATOM   5392  OE1 GLN A 721      10.728 -13.363  39.005  0.65  6.43           O 0
+ATOM   9015  OE1 GLN B 475       0.591 -16.174  41.892  0.00  0.00           O 0
+ATOM   9012   CB GLN B 475       1.545 -17.783  44.057  0.00  0.00           C 0
+ATOM   9023   CD GLU B 476       5.975 -13.671  46.532  0.00  0.00           C 0
+ATOM   9024  OE1 GLU B 476       6.438 -13.392  47.661  0.00  0.00           O 0
+ATOM   8987    O ARG B 472       2.226 -14.849  46.178  0.69  1.07           O 0
+ATOM   9058   CE LYS B 480       9.133 -16.452  51.144  0.00  0.00           C 0
+ATOM   8990   CD ARG B 472       3.136 -10.368  44.502  0.00  0.00           C 0
+ATOM   5390   CG GLN A 721       9.829 -11.397  37.945  0.00  0.00           C 0
+ATOM   9021   CB GLU B 476       5.232 -15.949  47.454  0.00  0.00           C 0
+ATOM   5391   CD GLN A 721       9.849 -12.869  38.288  0.00  0.00           C 0
+ATOM   8989   CG ARG B 472       2.634 -11.813  44.413  0.00  0.00           C 0
+TER
+END

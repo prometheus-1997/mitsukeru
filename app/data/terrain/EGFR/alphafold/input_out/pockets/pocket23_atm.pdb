@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    23:
+HEADER 0  - Pocket Score                      : -0.0586
+HEADER 1  - Drug Score                        : 0.0082
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.1104
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7017
+HEADER 5  - Mean B-factor of pocket residues  : 0.9192
+HEADER 6  - Hydrophobicity Score              : 14.1111
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.4444
+HEADER 9  - Pocket volume (Monte Carlo)       : 395.8919
+HEADER 10 - Pocket volume (convex hull)       : 21.1679
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 10.6667
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.6667
+ATOM   4515  OD2 ASP A 587     -22.978  -4.298 -33.588  0.68  1.07           O 0
+ATOM   2075  CE2 TYR A 270     -23.818  -2.561 -30.568  0.00  0.00           C 0
+ATOM   4577   CG PRO A 596     -23.929  -6.430 -31.426  0.00  0.00           C 0
+ATOM   4548  CG1 VAL A 592     -18.539  -6.152 -34.046  0.00  0.00           C 0
+ATOM   2133   CG MET A 277     -20.525  -0.125 -26.238  0.00  0.00           C 0
+ATOM   2111    O TYR A 275     -22.179   0.037 -31.815  0.58  2.14           O 0
+ATOM   2073  CD2 TYR A 270     -23.989  -2.416 -29.180  0.00  0.00           C 0
+ATOM   4533  CD2 HIS A 590     -19.694  -0.423 -34.148  0.00  0.00           C 0
+ATOM   2134   SD MET A 277     -21.938  -1.251 -26.020  0.00  0.00           S 0
+ATOM   4532   CG HIS A 590     -18.494  -0.887 -34.623  0.00  0.00           C 0
+ATOM   4530   CB HIS A 590     -18.240  -2.239 -35.251  0.00  0.00           C 0
+ATOM   4426   CG PRO A 576     -13.804  -2.490 -34.008  0.00  0.00           C 0
+ATOM   2125   CD GLN A 276     -20.279   5.562 -31.980  0.00  0.00           C 0
+ATOM   4535  CE1 HIS A 590     -18.211   1.171 -33.889  0.00  0.00           C 0
+ATOM   2124   CG GLN A 276     -20.785   4.136 -31.781  0.00  0.00           C 0
+ATOM   2126  NE2 GLN A 276     -19.520   5.801 -33.025  0.58  9.84           N 0
+ATOM   2128    N MET A 277     -21.539   2.203 -27.915  0.00  0.00           N 0
+ATOM   2120   CA GLN A 276     -21.954   2.431 -30.300  0.00  0.00           C 0
+ATOM   4536  NE2 HIS A 590     -19.509   0.889 -33.690  0.00  0.00           N 0
+ATOM   2122   CB GLN A 276     -21.535   3.907 -30.457  0.00  0.00           C 0
+TER
+END

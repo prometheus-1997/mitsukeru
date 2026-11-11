@@ -1,0 +1,89 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    78:
+HEADER 0  - Pocket Score                      : -0.1917
+HEADER 1  - Drug Score                        : 0.1574
+HEADER 2  - Number of V. Vertices             :    67
+HEADER 3  - Mean alpha-sphere radius          : 3.9502
+HEADER 4  - Mean alpha-sphere SA              : 0.4925
+HEADER 5  - Mean B-factor                     : 0.8458
+HEADER 6  - Hydrophobicity Score              : 26.6842
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Volume Score                      : 4.1579
+HEADER 9  - Real volume (approximation)       : 709.1557
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 33.2308
+HEADER 12 - Number of apolar alpha sphere     :    39
+HEADER 13 - Proportion of apolar alpha sphere : 0.5821
+ATOM      1    C STP    78     -16.208  21.697  24.361    0.00     4.09
+ATOM      2    O STP    78     -15.746  22.057  24.572    0.00     4.41
+ATOM      3    O STP    78     -13.315  18.965  26.783    0.00     3.77
+ATOM      4    C STP    78     -13.933  19.652  27.279    0.00     3.46
+ATOM      5    O STP    78     -14.142  21.164  25.778    0.00     4.12
+ATOM      6    O STP    78     -14.268  20.802  26.534    0.00     3.72
+ATOM      7    O STP    78     -12.517  17.963  28.763    0.00     3.67
+ATOM      8    C STP    78     -12.418  17.482  29.041    0.00     3.74
+ATOM      9    C STP    78     -13.676  15.828  26.275    0.00     3.49
+ATOM     10    C STP    78     -12.809  16.254  26.693    0.00     4.08
+ATOM     11    C STP    78     -12.344  17.365  28.921    0.00     3.80
+ATOM     12    C STP    78     -12.566  16.112  28.236    0.00     3.84
+ATOM     13    C STP    78     -12.678  16.274  26.715    0.00     4.17
+ATOM     14    C STP    78     -12.341  17.779  28.348    0.00     3.84
+ATOM     15    O STP    78     -12.447  17.967  26.855    0.00     4.18
+ATOM     16    C STP    78     -12.369  11.696  28.993    0.00     3.55
+ATOM     17    C STP    78     -12.609  11.889  29.171    0.00     3.51
+ATOM     18    C STP    78     -12.771  15.629  26.115    0.00     4.02
+ATOM     19    C STP    78     -12.453  15.696  26.185    0.00     4.24
+ATOM     20    C STP    78     -13.234  15.351  25.616    0.00     3.63
+ATOM     21    C STP    78     -11.904  15.301  25.195    0.00     4.44
+ATOM     22    O STP    78      -9.847  10.220  29.245    0.00     3.49
+ATOM     23    C STP    78      -9.956  11.359  28.229    0.00     4.19
+ATOM     24    O STP    78      -8.992  10.939  28.693    0.00     4.15
+ATOM     25    O STP    78      -9.543  14.702  24.040    0.00     4.48
+ATOM     26    C STP    78     -11.769  16.933  29.769    0.00     3.49
+ATOM     27    C STP    78     -11.555  16.576  30.035    0.00     3.42
+ATOM     28    C STP    78      -8.596  11.495  29.275    0.00     3.86
+ATOM     29    O STP    78      -9.086  11.217  28.438    0.00     4.31
+ATOM     30    C STP    78     -11.886  13.808  29.401    0.00     3.80
+ATOM     31    C STP    78     -12.047  14.903  28.795    0.00     3.72
+ATOM     32    C STP    78      -9.887  11.513  28.101    0.00     4.33
+ATOM     33    C STP    78     -11.579  13.049  28.643    0.00     3.99
+ATOM     34    C STP    78     -11.666  13.924  27.909    0.00     3.87
+ATOM     35    C STP    78     -10.168  11.660  28.043    0.00     4.32
+ATOM     36    C STP    78     -10.744  12.003  27.980    0.00     4.33
+ATOM     37    C STP    78     -10.608  11.947  27.750    0.00     4.39
+ATOM     38    O STP    78     -12.445  17.969  26.852    0.00     4.18
+ATOM     39    C STP    78      -8.178  11.798  29.339    0.00     3.56
+ATOM     40    C STP    78      -7.083  13.396  26.379    0.00     3.88
+ATOM     41    O STP    78      -9.035  11.290  28.082    0.00     4.33
+ATOM     42    O STP    78      -8.629  10.482  28.307    0.00     3.82
+ATOM     43    O STP    78      -8.634  10.488  28.306    0.00     3.83
+ATOM     44    C STP    78      -7.787  12.268  27.507    0.00     3.70
+ATOM     45    C STP    78      -7.199  13.179  26.327    0.00     4.00
+ATOM     46    C STP    78      -6.433  13.149  26.316    0.00     3.67
+ATOM     47    C STP    78      -7.378  13.127  26.231    0.00     4.05
+ATOM     48    O STP    78      -8.129  10.243  30.509    0.00     3.61
+ATOM     49    C STP    78      -7.985  10.534  30.696    0.00     3.55
+ATOM     50    C STP    78      -8.006  10.566  30.806    0.00     3.48
+ATOM     51    C STP    78      -7.864  10.561  30.772    0.00     3.49
+ATOM     52    O STP    78      -9.684  16.629  24.648    0.00     3.57
+ATOM     53    O STP    78     -11.252  16.986  24.664    0.00     4.27
+ATOM     54    O STP    78     -11.336  17.339  24.498    0.00     4.12
+ATOM     55    O STP    78     -11.304  17.131  24.791    0.00     4.22
+ATOM     56    O STP    78      -9.657  11.774  26.764    0.00     4.65
+ATOM     57    O STP    78      -9.318  11.586  27.167    0.00     4.50
+ATOM     58    O STP    78      -8.744  10.387  27.338    0.00     3.61
+ATOM     59    C STP    78      -8.527  12.575  26.059    0.00     4.39
+ATOM     60    O STP    78      -8.199  12.822  25.682    0.00     4.40
+ATOM     61    O STP    78      -7.236  12.459  25.129    0.00     3.72
+ATOM     62    C STP    78      -6.933  13.696  26.586    0.00     3.63
+ATOM     63    C STP    78      -6.930  13.615  26.431    0.00     3.76
+ATOM     64    O STP    78     -14.014  21.559  25.681    0.00     4.10
+ATOM     65    O STP    78     -14.078  21.357  25.583    0.00     4.22
+ATOM     66    O STP    78     -13.999  21.254  25.599    0.00     4.16
+ATOM     67    O STP    78     -14.155  21.600  25.312    0.00     4.31
+TER
+END

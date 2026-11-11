@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     6:
+HEADER 0  - Pocket Score                      : 0.0571
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8010
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6482
+HEADER 5  - Mean B-factor of pocket residues  : 0.1073
+HEADER 6  - Hydrophobicity Score              : -7.1429
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 232.5371
+HEADER 10 - Pocket volume (convex hull)       : 10.1133
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3125
+ATOM   1962  NE2 GLN A1364      45.931  55.648  34.489  0.69  3.28           N 0
+ATOM   1958   CB GLN A1364      47.519  55.737  32.006  0.00  0.00           C 0
+ATOM   1959   CG GLN A1364      47.403  56.876  33.003  0.00  0.00           C 0
+ATOM   2030    O ASP A1372      51.220  51.732  33.923  0.00  0.00           O 0
+ATOM   2050   CB PRO A1374      45.494  51.025  33.307  0.00  0.00           C 0
+ATOM   2120  NH2 ARG A1382      44.949  54.274  37.526  0.56  7.66           N 0
+ATOM   2046    N PRO A1374      47.667  50.340  32.691  0.00  0.00           N 0
+ATOM   2047   CA PRO A1374      46.446  49.828  33.336  0.00  0.00           C 0
+ATOM   2052   CD PRO A1374      47.450  51.650  32.048  0.00  0.00           C 0
+ATOM   2038    O ARG A1373      48.956  48.577  33.245  0.65  3.21           O 0
+ATOM   2037    C ARG A1373      48.826  49.662  32.677  0.00  0.00           C 0
+ATOM   1988   CG GLN A1367      52.434  54.325  31.671  0.00  0.00           C 0
+ATOM   1989   CD GLN A1367      53.278  55.572  31.815  0.00  0.00           C 0
+ATOM   1991  NE2 GLN A1367      52.711  56.711  31.447  0.62  5.47           N 0
+ATOM   1990  OE1 GLN A1367      54.433  55.512  32.249  0.52  9.64           O 0
+ATOM   2083  CG2 ILE A1378      43.045  51.650  36.213  0.00  0.00           C 0
+ATOM   2082  CG1 ILE A1378      43.060  49.275  36.995  0.00  0.00           C 0
+TER
+END

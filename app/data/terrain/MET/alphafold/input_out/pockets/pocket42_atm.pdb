@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    42:
+HEADER 0  - Pocket Score                      : -0.0794
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9539
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5026
+HEADER 5  - Mean B-factor of pocket residues  : 0.9158
+HEADER 6  - Hydrophobicity Score              : -36.8750
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 359.2029
+HEADER 10 - Pocket volume (convex hull)       : 21.2801
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.0952
+ATOM   2911   CA LYS A 368      12.188  21.768 -26.916  0.00  0.00           C 0
+ATOM   2913   CB LYS A 368      11.041  22.730 -27.234  0.00  0.00           C 0
+ATOM   2915   CG LYS A 368      11.386  24.169 -26.843  0.00  0.00           C 0
+ATOM   2026  OD1 ASN A 256      14.473  21.049 -34.058  0.00  0.00           O 0
+ATOM   2697  OD1 ASP A 339       8.583  23.754 -30.781  0.00  0.00           O 0
+ATOM   2025  ND2 ASN A 256      13.915  19.512 -32.619  0.00  0.00           N 0
+ATOM   2687    O ASN A 338       7.564  21.262 -34.458  0.66  6.43           O 0
+ATOM   2692   CA ASP A 339       7.382  21.290 -31.702  0.00  0.00           C 0
+ATOM   2024   CG ASN A 256      14.818  20.127 -33.343  0.00  0.00           C 0
+ATOM   2706  OD2 ASP A 340      10.964  17.131 -33.709  0.79  4.29           O 0
+ATOM   2944  ND2 ASN A 371      16.403  19.665 -28.670  0.79  3.28           N 0
+ATOM   2699    N ASP A 340       8.291  19.001 -31.698  0.53  3.28           N 0
+ATOM   2910    N LYS A 368      11.756  20.415 -27.284  0.00  0.00           N 0
+ATOM   2914    O LYS A 368      13.730  22.295 -25.172  0.00  0.00           O 0
+ATOM   2941   CB ASN A 371      16.727  20.841 -26.564  0.00  0.00           C 0
+ATOM   2952  OD1 ASP A 372      15.032  25.492 -24.466  0.00  0.00           O 0
+ATOM   2022   CB ASN A 256      16.259  19.662 -33.284  0.00  0.00           C 0
+ATOM   2593   NZ LYS A 324       8.048  18.728 -35.594  0.00  0.00           N 0
+ATOM   2689  ND2 ASN A 338       7.865  23.256 -37.563  0.00  0.00           N 0
+TER
+END

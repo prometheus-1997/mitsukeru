@@ -1,0 +1,25 @@
+{
+  "pdb": "7RPZ",
+  "chain": "A",
+  "residue_ca_anchors": [
+    12,
+    61,
+    95,
+    96
+  ],
+  "center": [
+    3.1567499999999997,
+    5.035,
+    -20.682750000000002
+  ],
+  "box_edges_angstrom": [
+    22,
+    22,
+    22
+  ],
+  "retained_cofactors": [
+    "GDP",
+    "MG"
+  ],
+  "smiles": "C#Cc1c(F)ccc2cc(O)cc(-c3ncc4c(N5C[C@H]6CC[C@@H](C5)N6)nc(OC[C@@]56CCCN5C[C@H](F)C6)nc4c3F)c12"
+}

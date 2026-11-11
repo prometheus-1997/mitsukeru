@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    58:
+HEADER 0  - Pocket Score                      : -0.0306
+HEADER 1  - Drug Score                        : 0.0023
+HEADER 2  - Number of alpha spheres           :    30
+HEADER 3  - Mean alpha-sphere radius          : 3.6171
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4391
+HEADER 5  - Mean B-factor of pocket residues  : 0.4580
+HEADER 6  - Hydrophobicity Score              : 23.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 277.5717
+HEADER 10 - Pocket volume (convex hull)       : 26.1275
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 17.0000
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.6000
+ATOM   3692   SD MET A 489     -30.217 -49.673  39.141  0.00  0.00           S 0
+ATOM   4239    O TYR A 584     -33.350 -46.717  34.776  0.60  3.21           O 0
+ATOM   3720   CG GLU A 493     -33.681 -52.657  38.330  0.00  0.00           C 0
+ATOM   4238    C TYR A 584     -34.122 -46.419  35.691  0.00  0.00           C 0
+ATOM   4275   CD LYS A 588     -30.886 -51.179  32.462  0.00  0.00           C 0
+ATOM   3691   CG MET A 489     -29.492 -51.266  38.629  0.00  0.00           C 0
+ATOM   3721   CD GLU A 493     -33.136 -53.809  37.506  0.00  0.00           C 0
+ATOM   4277   NZ LYS A 588     -31.779 -53.377  33.231  0.69  3.28           N 0
+ATOM   4240   CB TYR A 584     -33.206 -46.092  37.980  0.00  0.00           C 0
+ATOM   4274   CG LYS A 588     -32.148 -50.567  31.867  0.00  0.00           C 0
+ATOM   4249   CA CYS A 585     -35.903 -47.977  34.922  0.00  0.00           C 0
+ATOM   4251    O CYS A 585     -35.949 -48.079  32.539  0.42  2.14           O 0
+ATOM   4285  OD2 ASP A 589     -35.747 -50.374  30.563  0.00  0.00           O 0
+ATOM   4252   CB CYS A 585     -37.168 -48.622  35.486  0.00  0.00           C 0
+ATOM   3723  OE2 GLU A 493     -33.684 -54.066  36.409  0.00  0.00           O 0
+ATOM   4253   SG CYS A 585     -36.896 -49.565  37.013  0.00  0.00           S 0
+ATOM   3740  CD2 HIS A 495     -41.400 -53.492  37.148  0.00  0.00           C 0
+ATOM   3719   CB GLU A 493     -35.082 -52.957  38.825  0.00  0.00           C 0
+ATOM   3718    O GLU A 493     -36.956 -54.178  40.382  0.00  0.00           O 0
+ATOM   4248    N CYS A 585     -35.352 -46.979  35.844  0.00  0.00           N 0
+ATOM   3713  CG2 ILE A 492     -33.204 -48.337  41.936  0.00  0.00           C 0
+ATOM   4273   CB LYS A 588     -32.372 -49.115  32.312  0.00  0.00           C 0
+TER
+END

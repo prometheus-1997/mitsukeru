@@ -1,0 +1,306 @@
+[
+  {
+    "target": "EGFR",
+    "structure_id": "2ITY",
+    "source_sha256": "c49febda8422da4d8d072f1c45614abd1a6a64c1ad9420e6dc550babfdab9e6d",
+    "top_pose_rmsd_angstrom": 3.049572122287364,
+    "best_pose_rmsd_angstrom": 1.511399991889596,
+    "valid_near_native_ranks": [
+      4
+    ],
+    "interaction_receptor": "data/docking/2ITY/interactions.pdb",
+    "validation_sha256": "410823f168ad04b695caec9a1bda833c15a357b8e78f49c3656fa1e17eaef309",
+    "files": {
+      "data/docking/2ITY/interactions.pdb": "959193aa4961f96f69d77649010b0b76410680b598def608686097d1419b2e93",
+      "data/docking/2ITY/receptor.pdb": "d327b52fd0fc1c9aac1402d1cb4765ad7244bca5caddeb69d419345bd37a17f5",
+      "data/docking/2ITY/receptor.pdbqt": "df0ec59a5f2c74fe622d447ce35b0f0ceeab78fe2ef0ea1eea8fe946086e1a5f"
+    },
+    "score_definition": "native Vina local optimization log",
+    "template": {
+      "path": "data/docking/2ITY/template-gefitinib.sdf",
+      "name": "Gefitinib (2ITY)",
+      "sha256": "954c24c11f9346cb347712d8b30c2eb8425a4444319a8d00fbbb9630e06970e8",
+      "pocket_id": 1
+    },
+    "prepared_chains": [
+      "A"
+    ]
+  },
+  {
+    "target": "KIT",
+    "structure_id": "1T46",
+    "source_sha256": "af7e14e6eb586366cec728fc22953a624d8b7007ef55029d714be3dfe41ee1c9",
+    "top_pose_rmsd_angstrom": 0.8013077655527462,
+    "best_pose_rmsd_angstrom": 0.8013077655527462,
+    "valid_near_native_ranks": [
+      1
+    ],
+    "interaction_receptor": "data/docking/1T46/receptor.pdb",
+    "validation_sha256": "6629c1d7580dca29e20ac224d908ab684f114aea2720412585608e3ebfca26e1",
+    "files": {
+      "data/docking/1T46/receptor.pdb": "7b1463f584add88c29dc8fef7326eb59ccaeea5816e0d766efa020415361f3c7",
+      "data/docking/1T46/receptor.pdbqt": "c04e53fc3fefbc4b02c4a06646600814c215a718698668fb9f212754f18bd7c2"
+    },
+    "score_definition": "native Vina local optimization log",
+    "prepared_chains": [
+      "A"
+    ]
+  },
+  {
+    "target": "ALK",
+    "structure_id": "2XP2",
+    "source_sha256": "ae10f08162b356ba9006a8ac2c8e707ad144f73aa5e7b17a4a4c75ef4ed07185",
+    "top_pose_rmsd_angstrom": 2.714960478533711,
+    "best_pose_rmsd_angstrom": 0.5021879462246516,
+    "valid_near_native_ranks": [
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "interaction_receptor": "data/docking/2XP2/receptor.pdb",
+    "validation_sha256": "79ccefbac74553d24d883fdca1b1eb743965c484b4c66392c27ab3a9838b0a6a",
+    "files": {
+      "data/docking/2XP2/receptor.pdb": "28656368f0eabe4d26e64cc67e83c81faccfe7b165115bd4f9f10b354dff46dc",
+      "data/docking/2XP2/receptor.pdbqt": "e17f1211eccc72deaf1aaa44b3c80fa702ba69c8870d484293daea8715daceb6"
+    },
+    "score_definition": "native Vina local optimization log",
+    "prepared_chains": [
+      "A"
+    ]
+  },
+  {
+    "target": "ESR1",
+    "structure_id": "3ERT",
+    "source_sha256": "9810b43b6956ef1d85d0e3760a1c24189d58f0ea956820927549b56e7f44b5f3",
+    "top_pose_rmsd_angstrom": 1.1332277215835822,
+    "best_pose_rmsd_angstrom": 1.1332277215835822,
+    "valid_near_native_ranks": [
+      1,
+      2,
+      3
+    ],
+    "interaction_receptor": "data/docking/3ERT/receptor.pdb",
+    "validation_sha256": "5890121463d0312275a57ab6555804ec45bd45afc79df88c31611f8525212a47",
+    "files": {
+      "data/docking/3ERT/receptor.pdb": "a9288cf7c07e49c511d1bbb4f95dd1cc3907ca945c9e0043f7faa306346e71fd",
+      "data/docking/3ERT/receptor.pdbqt": "a55121e64d14d11a837670180091c9199aeb3ab6953e20b36cf68bfcf9d600be"
+    },
+    "score_definition": "native Vina local optimization log",
+    "prepared_chains": [
+      "A"
+    ]
+  },
+  {
+    "target": "BRAF",
+    "structure_id": "1UWH",
+    "source_sha256": "d7a45e99371a0d71a50b3dd4c22a255ad45fcdbd19c67c81a8b2f67d5c1515fa",
+    "top_pose_rmsd_angstrom": 0.9448545357619871,
+    "best_pose_rmsd_angstrom": 0.9053657064965508,
+    "valid_near_native_ranks": [
+      1,
+      2,
+      5,
+      13
+    ],
+    "interaction_receptor": "data/docking/1UWH/receptor.pdb",
+    "validation_sha256": "fe417df1e91deffea898b620e3b3f659a369c6dd09923814eab45c2d146189ce",
+    "files": {
+      "data/docking/1UWH/receptor.pdb": "734ce6e0616d29c9959235d1bf93209894e8331534e5fbdf39971ad8595668f1",
+      "data/docking/1UWH/receptor.pdbqt": "7f17af9318401aa73e80364a00c80676609b37d5f45f9f23936e9e6a47ef03e5"
+    },
+    "score_definition": "native Vina local optimization log",
+    "prepared_chains": [
+      "A"
+    ]
+  },
+  {
+    "target": "AKT1",
+    "structure_id": "4EJN",
+    "source_sha256": "b207385ac12b7d862d5c4cbecc0d9d7f4bb737869ba9eb48e54e145011c93307",
+    "top_pose_rmsd_angstrom": 1.2310743653505485,
+    "best_pose_rmsd_angstrom": 1.2310743653505485,
+    "valid_near_native_ranks": [
+      1,
+      3
+    ],
+    "interaction_receptor": "data/docking/4EJN/receptor.pdb",
+    "files": {
+      "data/docking/4EJN/receptor.pdb": "37ca49b4cda65e88a981b682ae2fd3529c83335a4fb11e5ee187bda79b039e18",
+      "data/docking/4EJN/receptor.pdbqt": "a78e2a9a023511b4b695986d3fc30edaadac0bed75eb68a0ed22bab0c1dee090"
+    },
+    "validation_sha256": "52582f7512a90d746643686a616114f8d30acf61e57347f53cd3d6747bb24a06",
+    "score_definition": "native Vina local optimization log",
+    "prepared_chains": [
+      "A"
+    ]
+  },
+  {
+    "target": "PIK3CA",
+    "structure_id": "4JPS",
+    "source_sha256": "ed55b6619d6c43ce3da1a52eb7c458324d6ab15bec22da717e81024b599b46ff",
+    "top_pose_rmsd_angstrom": 0.7437147078461381,
+    "best_pose_rmsd_angstrom": 0.6688064493309454,
+    "valid_near_native_ranks": [
+      1,
+      2,
+      4
+    ],
+    "interaction_receptor": "data/docking/4JPS/receptor.pdb",
+    "files": {
+      "data/docking/4JPS/receptor.pdb": "22716861332a7493666160b01ca7e270b2d29bcf80a5ec30f6843d9691ce96c2",
+      "data/docking/4JPS/receptor.pdbqt": "83b712961a32715779d1eefb9e7e60edf89b5970e5f507b60c939a175ffab8b8"
+    },
+    "validation_sha256": "3d9aad18cf1ab8c71726839af7d93128446940a5a7d9fef104c7f8c9c37c4d37",
+    "score_definition": "native Vina local optimization log",
+    "prepared_chains": [
+      "A"
+    ]
+  },
+  {
+    "target": "ERBB2",
+    "structure_id": "3PP0",
+    "source_sha256": "221706c699bb2cf2b97a4e1255b410cb2454d89138e57356cc0fd2c369dfd1e9",
+    "prepared_chains": [
+      "A"
+    ],
+    "qualified_pocket_ids": [
+      2
+    ],
+    "top_pose_rmsd_angstrom": 0.6773529360680441,
+    "best_pose_rmsd_angstrom": 0.6773529360680441,
+    "valid_near_native_ranks": [
+      1,
+      2,
+      4
+    ],
+    "validation_sha256": "5d3832f134ef32865293b9e588a2181918ba812a0386cc21c3eebbed13c1c3d8",
+    "interaction_receptor": "data/docking/3PP0/receptor.pdb",
+    "score_definition": "native Vina local optimization log",
+    "files": {
+      "data/docking/3PP0/receptor.pdbqt": "e7249a27f37828a84e21ceacf2f70b3f640382dfb3efa4764fe9b7cd6307693b",
+      "data/docking/3PP0/receptor.pdb": "eeda79afe0a688e911899284372689d5015c7a5184d48b32308480c244164ae6"
+    },
+    "search_boxes": {
+      "2": {
+        "path": "data/docking/3PP0/contracted-pocket2.pqr",
+        "source_pocket_sha256": "8a6f8c4c06a8db9b59697118e65626d092bde27a8ef5299fd316c527894f3233",
+        "files": {
+          "data/docking/3PP0/contracted-pocket2.pqr": "3c67205c3feeee7e58b0d13e974ea3b4e09e2312844385d5378d38ace33b8e01",
+          "data/docking/3PP0/contracted-pocket2.json": "34799d2cd782308baf155dbc144ca83dfd5f624f720911b1eb0558903e6837d9"
+        },
+        "description": "22 angstrom search box at the computed chain-A pocket center"
+      }
+    }
+  },
+  {
+    "target": "KRAS",
+    "structure_id": "7RPZ",
+    "variant": "G12D",
+    "receptor_state": {
+      "variant": "G12D",
+      "nucleotide": "GDP",
+      "cofactors": [
+        "GDP",
+        "Mg"
+      ],
+      "label": "KRAS G12D \u00b7 GDP / Mg"
+    },
+    "source_sha256": "6dae3273f94ab03890b77a28c5440416da6df9065eae8e69cb19b35a17333dff",
+    "search_protocol": "vina-direct",
+    "prepared_chains": [
+      "A"
+    ],
+    "fixed_search_box": {
+      "path": "data/docking/7RPZ/switch-ii.pqr",
+      "files": {
+        "data/docking/7RPZ/switch-ii.pqr": "fca6968e7a5c22bd1cc790ddb8bc20b8e9f4968b90992196d928787c47ac1123",
+        "data/docking/7RPZ/protocol.json": "bdc7492328aed32136970a99cecb50c2e0cb6a340648261d675d9ca06c2bd115"
+      },
+      "definition": "Receptor-only box centered on chain A residues 12, 61, 95 and 96"
+    },
+    "top_pose_rmsd_angstrom": 1.785114637627983,
+    "best_pose_rmsd_angstrom": 1.785114637627983,
+    "valid_near_native_ranks": [
+      1
+    ],
+    "validation_sha256": "46e2189e0ee0c66dcd6a296738b574904b31cea7ba66e550ddd9aefb6ed3c354",
+    "files": {
+      "data/docking/7RPZ/receptor.pdb": "50c9b4a14d14e8a27a095d694924d20aa1564d5236da4dbbdf57a57d6e6354a9",
+      "data/docking/7RPZ/receptor.pdbqt": "7006060e85cc69acaab8f882abf86ec6946803dd113a8fe351d3db01d4900593"
+    },
+    "interaction_receptor": "data/docking/7RPZ/receptor.pdb",
+    "score_definition": "native Vina global search score"
+  },
+  {
+    "target": "MET",
+    "structure_id": "8AU3",
+    "variant": "Y1234E/Y1235E",
+    "receptor_state": {
+      "variant": "Y1234E/Y1235E",
+      "cofactors": [],
+      "label": "MET Y1234E/Y1235E \u00b7 kinase domain"
+    },
+    "source_sha256": "4da5ca1c51ff891d33402d111b0e906d4df8e81bb7bf424adc2d6e123ad79d9e",
+    "search_protocol": "vina-direct",
+    "prepared_chains": [
+      "A"
+    ],
+    "fixed_search_box": {
+      "path": "data/docking/8AU3/kinase-site.pqr",
+      "definition": "Receptor-only kinase site anchored to residues 1157, 1160, 1222 and 1230",
+      "files": {
+        "data/docking/8AU3/kinase-site.pqr": "f1ae00ebc0915f8c4d8b231127399f534bbd70a6e53e2b13bee03022af2b059b",
+        "data/docking/8AU3/protocol.json": "c1ed859828e6b814fca405df499e4d830514424238c5e59c00e0375f6b646027"
+      }
+    },
+    "top_pose_rmsd_angstrom": 1.0968188229532785,
+    "best_pose_rmsd_angstrom": 1.0968188229532785,
+    "valid_near_native_ranks": [
+      1
+    ],
+    "validation_sha256": "fee9d5073b5d76a0a8ae20df85a7ec2757f176aa8c17fd0a60861c90535453fd",
+    "files": {
+      "data/docking/8AU3/receptor.pdb": "7036d02574210c29f3ace35c263523c13553921ffd9483574d21a477e13b38ab",
+      "data/docking/8AU3/receptor.pdbqt": "439d85ca7e4a37cb4a60ad85e9f2ad2b66fac9c404a49399c91803a0353ec69a"
+    },
+    "interaction_receptor": "data/docking/8AU3/receptor.pdb",
+    "score_definition": "native Vina global search score"
+  },
+  {
+    "target": "MET",
+    "structure_id": "6SDE",
+    "variant": "WT",
+    "receptor_state": {
+      "variant": "WT",
+      "cofactors": [],
+      "label": "MET WT \u00b7 kinase domain"
+    },
+    "source_sha256": "e3feeb51658a06abea449db45511a5919dd3c879f163d07edc2cecc1cd34d9ce",
+    "search_protocol": "vina-direct",
+    "prepared_chains": [
+      "A"
+    ],
+    "fixed_search_box": {
+      "path": "data/docking/6SDE/kinase-site.pqr",
+      "definition": "Receptor-only kinase site anchored to residues 1157, 1160, 1222 and 1230",
+      "files": {
+        "data/docking/6SDE/kinase-site.pqr": "db5358770067ed721c9b6cc3e5edbb38b2ed8407e82248bf43ebd5a9a306e021",
+        "data/docking/6SDE/protocol.json": "10e8595c7889bdc11bc27ecc15327b8ee43b8646f09d486731df70f2f36cfb30"
+      }
+    },
+    "top_pose_rmsd_angstrom": 1.376544876306794,
+    "best_pose_rmsd_angstrom": 1.376544876306794,
+    "valid_near_native_ranks": [
+      1
+    ],
+    "validation_sha256": "f0a7f0e4d34280965d447e02db99cca13e20f8f06fa95b7d5efa727f7a01a78d",
+    "files": {
+      "data/docking/6SDE/receptor.pdb": "2aab3b90452879084f3f2a5268a6ce580b89580337825df87b7d639807bdde30",
+      "data/docking/6SDE/receptor.pdbqt": "4e4bd371a5a8fd6b0598b591b698872d2da6c715977eac0724772eea1f6924e8"
+    },
+    "interaction_receptor": "data/docking/6SDE/receptor.pdb",
+    "score_definition": "native Vina global search score"
+  }
+]

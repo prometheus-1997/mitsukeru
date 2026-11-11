@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    38:
+HEADER 0  - Pocket Score                      : 0.0112
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 4.1394
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6087
+HEADER 5  - Mean B-factor of pocket residues  : 0.2846
+HEADER 6  - Hydrophobicity Score              : -8.6250
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.1250
+HEADER 9  - Pocket volume (Monte Carlo)       : 450.7980
+HEADER 10 - Pocket volume (convex hull)       : 26.0197
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3810
+ATOM   2341    O ARG A 309       3.368 -56.342  42.620  0.68  8.57           O 0
+ATOM   2317    O SER A 306       3.694 -52.724  40.768  0.00  0.00           O 0
+ATOM   2344   CD ARG A 309       4.574 -58.173  39.191  0.00  0.00           C 0
+ATOM   2342   CB ARG A 309       3.125 -56.220  39.836  0.00  0.00           C 0
+ATOM   2318   CB SER A 306       6.362 -51.092  39.872  0.00  0.00           C 0
+ATOM   2354   CG ARG A 310       3.435 -52.596  44.354  0.00  0.00           C 0
+ATOM   2337   OG SER A 308       0.724 -53.537  36.941  0.80  2.14           O 0
+ATOM   2302    O MET A 304       4.490 -52.562  34.215  0.00  0.00           O 0
+ATOM   2310    O PRO A 305       2.928 -52.012  37.351  0.76  1.07           O 0
+ATOM   2315   CA SER A 306       5.154 -51.712  39.171  0.00  0.00           C 0
+ATOM    898  OE1 GLU A 110       8.646 -50.666  37.500  0.80  3.21           O 0
+ATOM    870  ND2 ASN A 107      11.210 -52.422  36.305  0.00  0.00           N 0
+ATOM   2314    N SER A 306       4.891 -51.025  37.898  0.00  0.00           N 0
+ATOM   2335    O SER A 308      -0.511 -55.245  39.401  0.66  8.57           O 0
+ATOM   2347  NH1 ARG A 309       3.671 -60.668  38.185  0.00  0.00           N 0
+ATOM   2343   CG ARG A 309       3.230 -57.730  39.736  0.00  0.00           C 0
+ATOM   2303   CB MET A 304       1.862 -54.043  33.387  0.00  0.00           C 0
+ATOM   2304   CG MET A 304       0.636 -54.451  32.571  0.00  0.00           C 0
+TER
+END

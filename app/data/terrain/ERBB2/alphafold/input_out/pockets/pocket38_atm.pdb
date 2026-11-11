@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    38:
+HEADER 0  - Pocket Score                      : -0.0197
+HEADER 1  - Drug Score                        : 0.0014
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8906
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6906
+HEADER 5  - Mean B-factor of pocket residues  : 0.1204
+HEADER 6  - Hydrophobicity Score              : 18.3333
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 301.8577
+HEADER 10 - Pocket volume (convex hull)       : 4.7446
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.5294
+ATOM   7997  CD2 PHE A1030      -7.439 -29.709  14.928  0.00  0.00           C 0
+ATOM   7973   CG GLN A1027      -3.802 -26.689  13.561  0.00  0.00           C 0
+ATOM   7999  CE2 PHE A1030      -7.202 -30.977  14.368  0.00  0.00           C 0
+ATOM   7987   CA GLY A1029     -10.082 -25.836  12.630  0.00  0.00           C 0
+ATOM   7974   CD GLN A1027      -3.885 -27.954  14.420  0.00  0.00           C 0
+ATOM   7975  NE2 GLN A1027      -3.307 -29.047  13.975  0.00  0.00           N 0
+ATOM   7980   CB GLN A1028      -8.322 -21.381  11.307  0.00  0.00           C 0
+ATOM   7965    O PRO A1026      -4.256 -22.151  11.531  0.54  3.21           O 0
+ATOM   7959  CG1 VAL A1025      -2.757 -24.366   8.826  0.00  0.00           C 0
+ATOM   7985  OE1 GLN A1028      -8.365 -19.071   9.651  0.00  0.00           O 0
+ATOM   7971   CB GLN A1027      -4.787 -25.608  14.038  0.00  0.00           C 0
+ATOM   7969   CA GLN A1027      -4.902 -24.380  13.116  0.00  0.00           C 0
+ATOM   7986    N GLY A1029      -9.272 -24.635  12.893  0.00  0.00           N 0
+ATOM   7981    O GLN A1028      -9.286 -23.966  10.760  0.00  0.00           O 0
+ATOM   7977    N GLN A1028      -6.732 -22.903  12.413  0.00  0.00           N 0
+ATOM   7979    C GLN A1028      -8.963 -23.766  11.923  0.00  0.00           C 0
+TER
+END

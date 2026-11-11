@@ -1,0 +1,12 @@
+runtime/
+private/
+state/
+studies/
+.env
+.env.*
+__pycache__/
+*.pyc
+node_modules/
+*.zip
+*.zip.part
+.wrangler/

@@ -1,0 +1,64 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    65:
+HEADER 0  - Pocket Score                      : -0.1264
+HEADER 1  - Drug Score                        : 0.0077
+HEADER 2  - Number of alpha spheres           :    63
+HEADER 3  - Mean alpha-sphere radius          : 4.1249
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5133
+HEADER 5  - Mean B-factor of pocket residues  : 0.8283
+HEADER 6  - Hydrophobicity Score              : 9.5000
+HEADER 7  - Polarity Score                    :     9
+HEADER 8  - Amino Acid based volume Score     : 4.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 669.9402
+HEADER 10 - Pocket volume (convex hull)       : 111.1302
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 32.9412
+HEADER 13 - Number of apolar alpha sphere     :    34
+HEADER 14 - Proportion of apolar alpha sphere : 0.5397
+ATOM  10724   CA GLU A1400       2.190  20.234  16.979  0.00  0.00           C 0
+ATOM  10726   CB GLU A1400       1.258  19.067  17.353  0.00  0.00           C 0
+ATOM  10712    O PRO A1398       5.773  17.320  15.798  0.80  2.14           O 0
+ATOM  10723    N GLU A1400       3.572  19.784  17.107  0.00  0.00           N 0
+ATOM  10085  CZ2 TRP A1320      -0.086  11.569   5.041  0.00  0.00           C 0
+ATOM  10139  CD1 TYR A1327      -3.102  14.736   9.702  0.00  0.00           C 0
+ATOM  10177   CG PRO A1331      -3.579  13.866   4.248  0.00  0.00           C 0
+ATOM  10084  CH2 TRP A1320      -1.151  11.461   5.954  0.00  0.00           C 0
+ATOM  10127  CD1 LEU A1325       4.076  13.427  15.493  0.00  0.00           C 0
+ATOM   9234   NE ARG A1212      -1.123  13.958  15.947  0.00  0.00           N 0
+ATOM  10119    O SER A1324       1.356  12.525  11.908  0.46  3.21           O 0
+ATOM  10124   CB LEU A1325       2.195  11.932  14.802  0.00  0.00           C 0
+ATOM  10143   OH TYR A1327      -1.699  17.434  11.779  0.00  0.00           O 0
+ATOM  10728   CG GLU A1400      -0.232  19.399  17.203  0.00  0.00           C 0
+ATOM  10732    N TYR A1401       1.863  22.645  17.235  0.00  0.00           N 0
+ATOM  10330    N LYS A1352       5.342  14.963   7.376  0.00  0.00           N 0
+ATOM  10141  CE1 TYR A1327      -2.872  16.017  10.245  0.00  0.00           C 0
+ATOM  10144   CZ TYR A1327      -1.896  16.203  11.245  0.00  0.00           C 0
+ATOM  10713   CG PRO A1398       5.890  16.278  12.721  0.00  0.00           C 0
+ATOM  10719    O ILE A1399       4.512  21.298  15.740  0.00  0.00           O 0
+ATOM  10338   NZ LYS A1352       4.323  21.965   9.625  0.00  0.00           N 0
+ATOM  10336   CD LYS A1352       4.854  19.515   9.305  0.00  0.00           C 0
+ATOM  10142  CE2 TYR A1327      -1.158  15.096  11.712  0.00  0.00           C 0
+ATOM  10118   CB SER A1324       1.280  11.144   9.315  0.00  0.00           C 0
+ATOM  10730  OE1 GLU A1400      -1.642  17.544  16.601  0.00  0.00           O 0
+ATOM   9235  NH1 ARG A1212      -2.434  15.573  14.943  0.00  0.00           N 0
+ATOM   7534    O VAL A 992      -2.970  24.388   8.243  0.00  0.00           O 0
+ATOM   7544  OD2 ASP A 993       1.830  25.446   8.582  0.50  6.43           O 0
+ATOM  10333   CB LYS A1352       5.266  17.117   8.562  0.00  0.00           C 0
+ATOM  10334    O LYS A1352       7.165  14.926   9.668  0.00  0.00           O 0
+ATOM  10739  CD2 TYR A1401       4.238  24.862  16.309  0.00  0.00           C 0
+ATOM  10735   CB TYR A1401       1.838  25.113  17.098  0.00  0.00           C 0
+ATOM   9233   CD ARG A1212      -0.506  14.799  16.985  0.00  0.00           C 0
+ATOM  10116   CA SER A1324       2.476  11.200  10.275  0.00  0.00           C 0
+ATOM  10320    O PRO A1350       5.121  13.988   3.779  0.38  9.64           O 0
+ATOM  10324   CA PRO A1351       4.818  12.832   6.259  0.00  0.00           C 0
+ATOM  10140  CD2 TYR A1327      -1.417  13.816  11.188  0.00  0.00           C 0
+ATOM  10711   CB PRO A1398       6.245  17.765  12.769  0.00  0.00           C 0
+ATOM  10138   CG TYR A1327      -2.374  13.627  10.180  0.00  0.00           C 0
+ATOM   7532    C VAL A 992      -2.980  25.533   8.682  0.00  0.00           C 0
+ATOM   7525    O GLU A 991      -2.942  27.444  12.019  0.00  0.00           O 0
+ATOM   7531   CA VAL A 992      -3.924  25.878   9.849  0.00  0.00           C 0
+TER
+END

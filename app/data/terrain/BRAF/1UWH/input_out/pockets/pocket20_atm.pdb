@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    20:
+HEADER 0  - Pocket Score                      : -0.0384
+HEADER 1  - Drug Score                        : 0.0012
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9804
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6653
+HEADER 5  - Mean B-factor of pocket residues  : 0.3205
+HEADER 6  - Hydrophobicity Score              : -24.2857
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 5.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 273.8898
+HEADER 10 - Pocket volume (convex hull)       : 7.9616
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3810
+ATOM   3429  OE1 GLN B 627     110.557  27.803  45.297  0.68  3.21           O 0
+ATOM   4014   CB ARG B 700     104.677  26.427  43.330  0.00  0.00           C 0
+ATOM   4020  NH2 ARG B 700     108.139  29.704  44.177  0.04  5.47           N 0
+ATOM   4028  OD2 ASP B 701     105.392  27.702  38.793  0.00  0.00           O 0
+ATOM   4005   CB LYS B 699     103.853  22.570  39.147  0.00  0.00           C 0
+ATOM   4008   CE LYS B 699     105.400  21.956  36.548  0.00  0.00           C 0
+ATOM   4006   CG LYS B 699     104.875  23.514  38.503  0.00  0.00           C 0
+ATOM   3995    O LYS B 698     104.868  21.090  42.791  0.77  2.14           O 0
+ATOM   3413  NH2 ARG B 625     109.580  21.529  43.823  0.50  9.84           N 0
+ATOM   3383   CB GLU B 622     108.466  24.400  46.250  0.00  0.00           C 0
+ATOM   3412  NH1 ARG B 625     111.671  22.401  44.135  0.55  7.66           N 0
+ATOM   4017   NE ARG B 700     106.049  29.209  43.360  0.58  2.19           N 0
+ATOM   4010    N ARG B 700     103.954  24.426  42.163  0.66  2.19           N 0
+ATOM   3386  OE1 GLU B 622     105.831  23.613  46.217  0.50  1.07           O 0
+ATOM   4002   CA LYS B 699     103.912  22.530  40.681  0.00  0.00           C 0
+ATOM   3994    C LYS B 698     103.895  20.648  42.181  0.00  0.00           C 0
+ATOM   3996   CB LYS B 698     103.991  18.170  41.909  0.00  0.00           C 0
+ATOM   4001    N LYS B 699     103.346  21.285  41.157  0.00  0.00           N 0
+TER
+END

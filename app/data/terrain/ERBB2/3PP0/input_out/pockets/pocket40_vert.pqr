@@ -1,0 +1,96 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    40:
+HEADER 0  - Pocket Score                      : -0.3439
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of V. Vertices             :    74
+HEADER 3  - Mean alpha-sphere radius          : 4.1452
+HEADER 4  - Mean alpha-sphere SA              : 0.5078
+HEADER 5  - Mean B-factor                     : 0.4017
+HEADER 6  - Hydrophobicity Score              : 22.1250
+HEADER 7  - Polarity Score                    :    12
+HEADER 8  - Volume Score                      : 4.3333
+HEADER 9  - Real volume (approximation)       : 1315.0184
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 17.4615
+HEADER 12 - Number of apolar alpha sphere     :    26
+HEADER 13 - Proportion of apolar alpha sphere : 0.3514
+ATOM      1    O STP    40      18.141  44.060  21.628    0.00     4.56
+ATOM      2    O STP    40      21.613  36.984  27.358    0.00     4.55
+ATOM      3    O STP    40      17.579  40.006  24.904    0.00     3.87
+ATOM      4    O STP    40      17.051  42.803  18.787    0.00     4.53
+ATOM      5    O STP    40      18.145  42.804  20.427    0.00     4.20
+ATOM      6    O STP    40      17.011  42.846  18.770    0.00     4.55
+ATOM      7    C STP    40      17.900  39.870  24.802    0.00     4.07
+ATOM      8    O STP    40      18.345  39.085  24.475    0.00     4.50
+ATOM      9    O STP    40      17.550  39.949  24.923    0.00     3.87
+ATOM     10    O STP    40      17.577  39.966  24.920    0.00     3.89
+ATOM     11    C STP    40      21.051  37.990  27.725    0.00     4.63
+ATOM     12    C STP    40      22.216  33.597  26.799    0.00     3.92
+ATOM     13    C STP    40      22.218  33.580  26.783    0.00     3.91
+ATOM     14    C STP    40      21.312  33.859  26.691    0.00     3.65
+ATOM     15    C STP    40      21.538  33.493  26.431    0.00     3.52
+ATOM     16    C STP    40      20.791  34.274  26.669    0.00     3.60
+ATOM     17    O STP    40      21.526  36.486  27.126    0.00     4.33
+ATOM     18    O STP    40      20.022  37.695  26.201    0.00     4.43
+ATOM     19    C STP    40      17.701  44.614  21.502    0.00     4.70
+ATOM     20    C STP    40      22.343  33.458  26.926    0.00     3.89
+ATOM     21    C STP    40      22.741  32.921  27.202    0.00     3.81
+ATOM     22    C STP    40      22.041  36.050  27.144    0.00     4.25
+ATOM     23    O STP    40      22.558  35.605  27.071    0.00     4.18
+ATOM     24    C STP    40      22.299  34.138  26.895    0.00     3.91
+ATOM     25    C STP    40      21.822  37.085  27.478    0.00     4.62
+ATOM     26    O STP    40      30.173  33.617  27.592    0.00     3.71
+ATOM     27    O STP    40      28.958  34.631  29.024    0.00     4.62
+ATOM     28    C STP    40      28.327  34.937  28.716    0.00     4.35
+ATOM     29    O STP    40      30.852  31.825  28.131    0.00     4.61
+ATOM     30    O STP    40      31.755  31.639  27.290    0.00     4.04
+ATOM     31    O STP    40      31.118  31.729  28.173    0.00     4.69
+ATOM     32    O STP    40      18.166  42.705  20.401    0.00     4.19
+ATOM     33    O STP    40      18.961  40.603  20.970    0.00     4.31
+ATOM     34    O STP    40      26.009  32.109  28.274    0.00     3.80
+ATOM     35    O STP    40      26.600  32.119  28.711    0.00     3.99
+ATOM     36    C STP    40      19.904  37.663  26.129    0.00     4.40
+ATOM     37    C STP    40      19.355  38.276  25.186    0.00     4.49
+ATOM     38    C STP    40      19.386  38.160  25.187    0.00     4.42
+ATOM     39    C STP    40      19.636  37.981  25.638    0.00     4.41
+ATOM     40    C STP    40      17.427  38.049  24.876    0.00     3.45
+ATOM     41    C STP    40      18.081  38.462  24.992    0.00     4.01
+ATOM     42    O STP    40      30.558  26.086  25.096    0.00     3.56
+ATOM     43    O STP    40      32.344  26.000  24.905    0.00     4.04
+ATOM     44    O STP    40      33.292  26.843  24.974    0.00     4.35
+ATOM     45    O STP    40      31.892  27.826  25.298    0.00     3.58
+ATOM     46    C STP    40      32.809  30.388  27.196    0.00     4.30
+ATOM     47    O STP    40      31.727  29.575  26.411    0.00     3.61
+ATOM     48    C STP    40      31.974  31.190  27.810    0.00     4.58
+ATOM     49    C STP    40      31.918  31.279  27.897    0.00     4.64
+ATOM     50    O STP    40      31.883  29.831  26.616    0.00     3.74
+ATOM     51    O STP    40      20.098  41.718  23.477    0.00     4.34
+ATOM     52    O STP    40      20.897  39.851  21.839    0.00     4.02
+ATOM     53    O STP    40      21.196  39.762  21.708    0.00     3.85
+ATOM     54    O STP    40      19.574  40.165  23.545    0.00     4.92
+ATOM     55    O STP    40      20.652  41.269  25.344    0.00     4.25
+ATOM     56    O STP    40      23.317  38.637  28.303    0.00     5.66
+ATOM     57    O STP    40      20.440  39.732  25.651    0.00     4.79
+ATOM     58    O STP    40      30.874  30.706  27.542    0.00     4.03
+ATOM     59    O STP    40      30.666  30.014  26.957    0.00     3.59
+ATOM     60    O STP    40      30.539  31.497  27.965    0.00     4.38
+ATOM     61    O STP    40      30.703  31.434  27.990    0.00     4.42
+ATOM     62    O STP    40      28.156  31.405  28.137    0.00     3.54
+ATOM     63    O STP    40      18.416  40.747  19.927    0.00     4.27
+ATOM     64    O STP    40      17.304  42.255  18.845    0.00     4.42
+ATOM     65    O STP    40      18.005  41.622  19.527    0.00     4.24
+ATOM     66    C STP    40      27.868  35.515  28.155    0.00     3.91
+ATOM     67    O STP    40      26.003  36.702  27.657    0.00     4.02
+ATOM     68    C STP    40      26.602  36.050  28.068    0.00     4.01
+ATOM     69    O STP    40      25.010  37.425  26.174    0.00     3.89
+ATOM     70    O STP    40      24.691  31.631  27.507    0.00     3.53
+ATOM     71    O STP    40      23.278  32.601  27.572    0.00     3.77
+ATOM     72    O STP    40      22.852  32.780  27.279    0.00     3.81
+ATOM     73    O STP    40      22.710  32.271  27.838    0.00     3.46
+ATOM     74    C STP    40      22.840  32.771  27.286    0.00     3.80
+TER
+END

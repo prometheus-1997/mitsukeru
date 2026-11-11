@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : -0.0014
+HEADER 1  - Drug Score                        : 0.0063
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.8648
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5142
+HEADER 5  - Mean B-factor of pocket residues  : 0.7149
+HEADER 6  - Hydrophobicity Score              : 32.3333
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.8889
+HEADER 9  - Pocket volume (Monte Carlo)       : 398.5730
+HEADER 10 - Pocket volume (convex hull)       : 46.4412
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.5455
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.4783
+ATOM   2688    N GLN B 523     105.745  38.605  82.406  0.62  6.56           N 0
+ATOM   2411  CG2 THR B 487     110.893  33.506  84.749  0.00  0.00           C 0
+ATOM   2406   CA THR B 487     111.525  34.359  82.447  0.00  0.00           C 0
+ATOM   2408    O THR B 487     112.544  36.483  81.929  0.00  0.00           O 0
+ATOM   2692   CB GLN B 523     105.381  36.191  82.205  0.00  0.00           C 0
+ATOM   2409   CB THR B 487     111.994  34.167  83.919  0.00  0.00           C 0
+ATOM   2422   CG PRO B 489     111.677  38.429  78.578  0.00  0.00           C 0
+ATOM   2689   CA GLN B 523     105.790  37.475  81.481  0.00  0.00           C 0
+ATOM   2401    O VAL B 486     110.868  33.883  79.761  0.76  4.29           O 0
+ATOM   2683    C PRO B 522     104.771  38.775  83.300  0.00  0.00           C 0
+ATOM   2696  NE2 GLN B 523     104.636  33.874  83.357  0.40  7.66           N 0
+ATOM   2685   CB PRO B 522     104.197  39.827  85.520  0.00  0.00           C 0
+ATOM   2684    O PRO B 522     103.810  38.012  83.422  0.45  6.43           O 0
+ATOM   2697    N LEU B 524     105.524  37.603  79.063  0.60  3.28           N 0
+ATOM   2704  CD2 LEU B 524     106.156  40.015  76.233  0.00  0.00           C 0
+ATOM   2673   CB THR B 520     104.321  43.513  77.466  0.00  0.00           C 0
+ATOM   2462  CD1 LEU B 494     109.661  41.341  74.149  0.00  0.00           C 0
+ATOM   2675  CG2 THR B 520     104.168  43.434  75.959  0.00  0.00           C 0
+ATOM   2388  CD1 LEU B 484     108.630  34.736  75.285  0.00  0.00           C 0
+ATOM   2702   CG LEU B 524     106.805  38.651  76.419  0.00  0.00           C 0
+ATOM   2672    O THR B 520     105.265  41.984  79.988  0.00  0.00           O 0
+TER
+END

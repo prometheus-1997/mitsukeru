@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   103:
+HEADER 0  - Pocket Score                      : -0.2093
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    27
+HEADER 3  - Mean alpha-sphere radius          : 3.8594
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5712
+HEADER 5  - Mean B-factor of pocket residues  : 0.4042
+HEADER 6  - Hydrophobicity Score              : 29.3750
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 270.9942
+HEADER 10 - Pocket volume (convex hull)       : 14.9598
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.2593
+ATOM   2371    O GLY A 308      -0.666 -35.316 -45.186  0.51  9.64           O 0
+ATOM   2393   NE ARG A 311       4.339 -36.440 -47.476  0.43  6.56           N 0
+ATOM   2306    O SER A 299       1.935 -35.822 -40.348  0.00  0.00           O 0
+ATOM   2395  NH2 ARG A 311       5.373 -38.269 -46.602  0.00  0.00           N 0
+ATOM   2321    O MET A 301      -1.528 -38.991 -40.699  0.63  6.43           O 0
+ATOM   2331  OD1 ASP A 302       1.713 -42.032 -42.526  0.00  0.00           O 0
+ATOM   2373   CA ALA A 309      -2.132 -36.589 -47.193  0.00  0.00           C 0
+ATOM   2337    O LEU A 303      -4.227 -39.808 -44.711  0.60  2.14           O 0
+ATOM   2370    C GLY A 308      -1.880 -35.435 -45.027  0.00  0.00           C 0
+ATOM   2376    O ALA A 309      -0.843 -35.639 -48.995  0.44  3.21           O 0
+ATOM   2335    C LEU A 303      -4.171 -40.868 -44.092  0.00  0.00           C 0
+ATOM   2341    N LEU A 304      -3.983 -42.056 -44.675  0.67  2.19           N 0
+ATOM   2327    C ASP A 302      -2.294 -41.990 -41.754  0.00  0.00           C 0
+ATOM   2326   CA ASP A 302      -0.859 -41.722 -41.231  0.00  0.00           C 0
+ATOM   2372    N ALA A 309      -2.647 -36.061 -45.929  0.00  0.00           N 0
+ATOM   2375   CB ALA A 309      -3.163 -37.564 -47.779  0.00  0.00           C 0
+ATOM   2342   CA LEU A 304      -3.861 -42.301 -46.124  0.00  0.00           C 0
+ATOM   2345    O LEU A 304      -4.604 -41.188 -48.109  0.59  7.50           O 0
+ATOM   2348  CD2 LEU A 304      -1.744 -44.570 -47.296  0.00  0.00           C 0
+ATOM   2346   CG LEU A 304      -2.652 -44.577 -46.064  0.00  0.00           C 0
+ATOM   2333    N LEU A 303      -3.060 -40.913 -41.931  0.76  1.09           N 0
+TER
+END

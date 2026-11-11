@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    15:
+HEADER 0  - Pocket Score                      : 0.0042
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.1845
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6545
+HEADER 5  - Mean B-factor of pocket residues  : 0.9166
+HEADER 6  - Hydrophobicity Score              : 14.5714
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 281.5625
+HEADER 10 - Pocket volume (convex hull)       : 2.4491
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2353
+ATOM   1195    C GLY A 153      20.383 -10.034 -38.924  0.00  0.00           C 0
+ATOM   1201    O LYS A 154      19.270  -6.798 -38.920  0.56  4.29           O 0
+ATOM   1194   CA GLY A 153      21.756 -10.486 -39.436  0.00  0.00           C 0
+ATOM   1196    O GLY A 153      19.371 -10.415 -39.509  0.00  0.00           O 0
+ATOM   1171   CD LYS A 149      23.035  -5.423 -45.430  0.00  0.00           C 0
+ATOM   1170   CG LYS A 149      22.262  -4.295 -44.735  0.00  0.00           C 0
+ATOM   1166   CA LYS A 149      21.872  -3.050 -42.549  0.00  0.00           C 0
+ATOM   1213    N LEU A 156      16.545  -4.276 -39.832  0.56  5.47           N 0
+ATOM   1161    O LEU A 148      20.365  -1.383 -44.271  0.00  0.00           O 0
+ATOM   1218   CG LEU A 156      18.099  -1.823 -40.803  0.00  0.00           C 0
+ATOM   1216   CB LEU A 156      16.609  -1.892 -40.428  0.00  0.00           C 0
+ATOM   1219  CD1 LEU A 156      18.286  -0.777 -41.894  0.00  0.00           C 0
+ATOM   1174    N GLY A 150      21.269  -4.034 -40.395  0.00  0.00           N 0
+ATOM   1207   CA PRO A 155      16.614  -6.709 -39.691  0.00  0.00           C 0
+ATOM   1168   CB LYS A 149      22.723  -4.104 -43.280  0.00  0.00           C 0
+ATOM   1177    O GLY A 150      23.102  -5.954 -39.548  0.41  9.64           O 0
+TER
+END

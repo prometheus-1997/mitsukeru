@@ -1,0 +1,60 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    21:
+HEADER 0  - Pocket Score                      : -0.3322
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    56
+HEADER 3  - Mean alpha-sphere radius          : 4.0183
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5135
+HEADER 5  - Mean B-factor of pocket residues  : 0.3497
+HEADER 6  - Hydrophobicity Score              : -7.0714
+HEADER 7  - Polarity Score                    :    12
+HEADER 8  - Amino Acid based volume Score     : 4.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 681.5558
+HEADER 10 - Pocket volume (convex hull)       : 156.3423
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 13.2000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.2679
+ATOM   1790  OD2 ASP A 285      44.511  56.667  -0.742  0.44  6.43           O 0
+ATOM   2797   NZ LYS A 419      45.679  54.089   3.199  0.00  0.00           N 0
+ATOM   1781   CE LYS A 284      43.202  60.376  -0.614  0.00  0.00           C 0
+ATOM   1772  OD1 ASP A 283      40.720  55.108   2.497  0.00  0.00           O 0
+ATOM   1779   CG LYS A 284      41.123  58.956  -0.573  0.00  0.00           C 0
+ATOM   1821   NZ LYS A 289      41.004  52.543   7.840  0.42  2.19           N 0
+ATOM   1326  OE2 GLU A 228      41.942  55.670  10.007  0.25  7.50           O 0
+ATOM   1773  OD2 ASP A 283      42.067  53.497   1.847  0.60  6.43           O 0
+ATOM   2888  OE1 GLU A 432      42.112  62.608   4.997  0.00  0.00           O 0
+ATOM   1780   CD LYS A 284      41.687  60.371  -0.553  0.00  0.00           C 0
+ATOM   1330    O TYR A 229      35.455  58.385   6.268  0.54  5.36           O 0
+ATOM   1323   CG GLU A 228      39.718  56.319  10.527  0.00  0.00           C 0
+ATOM   1021  CE1 TYR A 176      38.682  61.411  11.871  0.00  0.00           C 0
+ATOM   1024   OH TYR A 176      40.273  63.184  11.860  0.00  0.00           O 0
+ATOM   1000   CB ARG A 174      38.669  65.788   9.049  0.00  0.00           C 0
+ATOM   2889  OE2 GLU A 432      42.224  64.794   5.192  0.56  7.50           O 0
+ATOM   1023   CZ TYR A 176      38.966  62.769  11.905  0.00  0.00           C 0
+ATOM   2885   CB GLU A 432      40.403  62.686   2.774  0.00  0.00           C 0
+ATOM   1351  ND2 ASN A 231      37.058  59.598   1.068  0.47  5.47           N 0
+ATOM   1004    O TYR A 175      35.855  61.891   8.603  0.52  6.43           O 0
+ATOM   2884    O GLU A 432      37.490  63.374   3.154  0.00  0.00           O 0
+ATOM   2887   CD GLU A 432      41.893  63.762   4.562  0.00  0.00           C 0
+ATOM   1322   CB GLU A 228      38.314  55.894  10.157  0.00  0.00           C 0
+ATOM   1156    O PRO A 208      42.998  50.839   6.973  0.40  2.14           O 0
+ATOM   1820   CE LYS A 289      39.858  52.677   6.899  0.00  0.00           C 0
+ATOM   1154   CA PRO A 208      45.141  50.053   7.644  0.00  0.00           C 0
+ATOM   2796   CE LYS A 419      46.630  52.985   3.538  0.00  0.00           C 0
+ATOM   1157   CB PRO A 208      45.973  50.067   6.358  0.00  0.00           C 0
+ATOM   1324   CD GLU A 228      40.770  55.276  10.169  0.00  0.00           C 0
+ATOM   1319   CA GLU A 228      37.221  56.830  10.681  0.00  0.00           C 0
+ATOM   1019  CD1 TYR A 176      37.366  60.986  11.929  0.00  0.00           C 0
+ATOM   1001    N TYR A 175      35.824  64.705   7.877  0.68  2.19           N 0
+ATOM   1340   CA ALA A 230      35.674  56.248   4.449  0.00  0.00           C 0
+ATOM   1343   CB ALA A 230      36.029  54.853   3.960  0.00  0.00           C 0
+ATOM   1344    N ASN A 231      35.251  57.775   2.614  0.63  1.09           N 0
+ATOM   1329    C TYR A 229      35.090  57.249   6.605  0.00  0.00           C 0
+ATOM   1339    N ALA A 230      35.124  56.189   5.798  0.82  1.09           N 0
+ATOM   1327    N TYR A 229      35.695  57.267   8.902  0.73  2.19           N 0
+TER
+END

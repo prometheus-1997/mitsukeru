@@ -1,0 +1,36 @@
+{
+  "schema": "mitsukeru.host-cpu-qualification.v1",
+  "host_context": {
+    "machine": "ICARUS-YV",
+    "system": "Windows",
+    "version": "10.0.19045",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 78 Stepping 3, GenuineIntel",
+    "usable_cpu_threads": 4,
+    "affinity_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "thread_environment": {
+      "MITSUKERU_DOCK_THREADS": "4",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4"
+    },
+    "gnina_binary_sha256": "3340c1f49cd3c7c84d8699182a1c6af13c7fa2a22448d1204640446106f72172",
+    "runtime_manifest_sha256": "db08dc7a7a28c42bc629d8acd276df43d10ebcc6af95ce39cc1a65970a03b01d"
+  },
+  "qualified": false,
+  "chosen_threads": null,
+  "parity_pass": true,
+  "reverse_order_auto_over_cpu1_time_ratio": 0.8869921492477109,
+  "pose_count_checked": 40,
+  "max_checked_cnn_absolute_error": 7.450000000241985e-08,
+  "evidence_sha256": {
+    "data/validation/compute-policy/worker-benchmark.json": "eeee356d3e4431b473ccb349bea276c30cb10e946fa00ac6eb80327659768042"
+  },
+  "scope": "Actual workbench worker thread environment; matched frozen poses, CPU1 then autodetection. Root offline qualification remains untouched.",
+  "original_qualification_sha256": "141367040ddc936763b3d529b120e208f469942763c32f1b59435603d7e571ae"
+}

@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    40:
+HEADER 0  - Pocket Score                      : -0.0217
+HEADER 1  - Drug Score                        : 0.0011
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.8923
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6354
+HEADER 5  - Mean B-factor of pocket residues  : 0.8801
+HEADER 6  - Hydrophobicity Score              : -0.1667
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 310.5275
+HEADER 10 - Pocket volume (convex hull)       : 15.3078
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3889
+ATOM   4210    N GLY A 549     -43.111  14.252  34.790  0.76  3.28           N 0
+ATOM   4206   CG GLN A 548     -44.907  16.795  35.684  0.00  0.00           C 0
+ATOM   4211   CA GLY A 549     -43.034  13.313  33.667  0.00  0.00           C 0
+ATOM   4208  NE2 GLN A 548     -47.158  17.662  35.279  0.00  0.00           N 0
+ATOM   4217   CB LEU A 550     -43.396   8.629  33.712  0.00  0.00           C 0
+ATOM   4219   CG LEU A 550     -43.877   8.800  35.166  0.00  0.00           C 0
+ATOM   4214    N LEU A 550     -42.737  10.952  33.175  0.70  4.37           N 0
+ATOM   4220  CD1 LEU A 550     -45.082   7.893  35.413  0.00  0.00           C 0
+ATOM   4212    C GLY A 549     -42.540  11.921  34.074  0.00  0.00           C 0
+ATOM   4213    O GLY A 549     -42.030  11.722  35.178  0.52  2.14           O 0
+ATOM   4393  OD1 ASN A 571     -44.673  13.245  41.428  0.68  2.14           O 0
+ATOM   4221  CD2 LEU A 550     -42.798   8.435  36.191  0.00  0.00           C 0
+ATOM   4238  NH2 ARG A 552     -41.737  13.543  40.008  0.25  1.09           N 0
+ATOM   4236   NE ARG A 552     -40.692  12.709  38.177  0.00  0.00           N 0
+ATOM   4373   CB PRO A 569     -41.536   9.423  40.430  0.00  0.00           C 0
+ATOM   4202   CA GLN A 548     -42.487  16.109  36.257  0.00  0.00           C 0
+ATOM   4375   CG PRO A 569     -41.315   7.973  40.004  0.00  0.00           C 0
+TER
+END

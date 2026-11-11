@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : 0.1287
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 3.8651
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5050
+HEADER 5  - Mean B-factor of pocket residues  : 0.2559
+HEADER 6  - Hydrophobicity Score              : 27.7000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.7000
+HEADER 9  - Pocket volume (Monte Carlo)       : 286.3507
+HEADER 10 - Pocket volume (convex hull)       : 15.5250
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 6.8000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.3846
+ATOM    155   CB LEU A  21      31.564 -23.521  42.152  0.00  0.00           C 0
+ATOM    174  OE2 GLU A  23      30.597 -26.910  48.280  0.44  9.64           O 0
+ATOM    245  CG2 THR A  33      33.463 -26.055  44.270  0.00  0.00           C 0
+ATOM    157  CD1 LEU A  21      32.991 -21.736  43.187  0.00  0.00           C 0
+ATOM    171   CG GLU A  23      29.244 -27.768  46.525  0.00  0.00           C 0
+ATOM    154    O LEU A  21      28.763 -24.748  41.774  0.53  5.36           O 0
+ATOM    781   CB GLN A  96      21.544 -26.542  45.838  0.00  0.00           C 0
+ATOM    789    O PRO A  97      26.479 -27.581  43.375  0.64  1.07           O 0
+ATOM    792   CD PRO A  97      23.819 -24.801  43.725  0.00  0.00           C 0
+ATOM   9507  NH2 ARG B 534      25.293 -24.335  49.026  0.54  4.37           N 0
+ATOM    791   CG PRO A  97      25.113 -24.528  43.028  0.00  0.00           C 0
+ATOM   9538  CD1 ILE B 538      24.288 -27.915  51.422  0.00  0.00           C 0
+ATOM    784  OE1 GLN A  96      21.928 -24.879  48.625  0.56  3.21           O 0
+ATOM   9175   CZ PHE B 494      26.058 -30.546  49.158  0.00  0.00           C 0
+ATOM    800  CD2 PHE A  98      22.844 -30.442  46.006  0.00  0.00           C 0
+ATOM   9506  NH1 ARG B 534      26.603 -23.664  50.780  0.00  0.00           N 0
+ATOM   9503   CD ARG B 534      28.330 -25.879  50.414  0.00  0.00           C 0
+ATOM   9530  OE2 GLU B 537      28.922 -22.210  52.449  0.00  0.00           O 0
+ATOM    172   CD GLU A  23      30.575 -27.597  47.234  0.00  0.00           C 0
+ATOM   9504   NE ARG B 534      27.147 -25.575  49.608  0.60  2.19           N 0
+ATOM   9505   CZ ARG B 534      26.348 -24.530  49.806  0.00  0.00           C 0
+ATOM    797   CB PHE A  98      25.240 -30.274  45.262  0.00  0.00           C 0
+ATOM    788    C PRO A  97      25.312 -27.790  43.036  0.00  0.00           C 0
+ATOM   9173  CE1 PHE B 494      24.776 -31.037  49.295  0.00  0.00           C 0
+TER
+END

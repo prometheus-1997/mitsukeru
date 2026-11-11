@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    46:
+HEADER 0  - Pocket Score                      : -0.0404
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.6964
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3871
+HEADER 5  - Mean B-factor of pocket residues  : 0.8347
+HEADER 6  - Hydrophobicity Score              : 4.3750
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 5.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 137.4126
+HEADER 10 - Pocket volume (convex hull)       : 2.9803
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3889
+ATOM   7110   CA LYS A 921      18.471 -34.763 -22.225  0.00  0.00           C 0
+ATOM   7064  OE1 GLU A 914      15.593 -31.981 -17.996  0.73  2.14           O 0
+ATOM   7114   CG LYS A 921      20.315 -35.978 -20.957  0.00  0.00           C 0
+ATOM   7124   CD PRO A 922      17.593 -31.898 -21.776  0.00  0.00           C 0
+ATOM   6224  NH2 ARG A 811      17.838 -37.218 -17.524  0.53  5.47           N 0
+ATOM   6840  CH2 TRP A 888      19.762 -30.031 -18.626  0.00  0.00           C 0
+ATOM   9598  OE1 GLU A1247      23.525 -33.702 -17.971  0.23  3.21           O 0
+ATOM   9599  OE2 GLU A1247      22.981 -32.168 -16.463  0.68  8.57           O 0
+ATOM   7116   CE LYS A 921      22.201 -36.773 -19.501  0.00  0.00           C 0
+ATOM   6223  NH1 ARG A 811      18.078 -37.988 -15.428  0.40  7.66           N 0
+ATOM   7117   NZ LYS A 921      23.471 -36.241 -18.947  0.22  9.84           N 0
+ATOM   6189  CD2 LEU A 807      16.878 -34.600 -14.904  0.00  0.00           C 0
+ATOM   6528   CD ARG A 849      19.124 -30.253 -13.179  0.00  0.00           C 0
+ATOM   6841  CZ2 TRP A 888      18.359 -30.059 -18.546  0.00  0.00           C 0
+TER
+END

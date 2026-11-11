@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    50:
+HEADER 0  - Pocket Score                      : -0.1369
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.1957
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6029
+HEADER 5  - Mean B-factor of pocket residues  : 0.9575
+HEADER 6  - Hydrophobicity Score              : 16.1250
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.8750
+HEADER 9  - Pocket volume (Monte Carlo)       : 562.8147
+HEADER 10 - Pocket volume (convex hull)       : 33.5815
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM   2876    O PHE A 376      32.746 -11.181  -8.636  0.00  0.00           O 0
+ATOM   2982   CG PRO A 389      27.577 -12.714 -13.760  0.00  0.00           C 0
+ATOM   2965    O LEU A 387      27.608 -11.615  -9.502  0.71  5.36           O 0
+ATOM   2875   CB PHE A 376      31.679  -8.991 -10.399  0.00  0.00           C 0
+ATOM   2983   CD PRO A 389      26.912 -13.203 -12.479  0.00  0.00           C 0
+ATOM   2888   CG ARG A 377      36.312  -9.433  -7.831  0.00  0.00           C 0
+ATOM   3170   CD GLU A 412      36.612 -10.213 -18.367  0.00  0.00           C 0
+ATOM   2889   CD ARG A 377      37.706  -8.795  -7.785  0.00  0.00           C 0
+ATOM   3172  OE2 GLU A 412      36.944 -11.416 -18.301  0.00  0.00           O 0
+ATOM   2878  CD1 PHE A 376      29.335  -8.716 -11.312  0.00  0.00           C 0
+ATOM   3169   CG GLU A 412      35.127  -9.862 -18.175  0.00  0.00           C 0
+ATOM   3158   CA PRO A 411      30.266  -9.346 -16.509  0.00  0.00           C 0
+ATOM   3160   CB PRO A 411      28.935 -10.096 -16.383  0.00  0.00           C 0
+ATOM   3176   CB ASN A 413      29.882 -13.916 -20.154  0.00  0.00           C 0
+ATOM   3178   CG ASN A 413      28.951 -13.708 -18.966  0.00  0.00           C 0
+ATOM   3167   CB GLU A 412      34.230 -10.754 -19.045  0.00  0.00           C 0
+ATOM   3173    N ASN A 413      31.135 -11.821 -19.995  0.61  1.09           N 0
+ATOM   3164    N GLU A 412      32.072 -10.107 -18.003  0.57  4.37           N 0
+ATOM   3180  OD1 ASN A 413      28.853 -12.643 -18.380  0.00  0.00           O 0
+ATOM   3147    O TRP A 410      32.103  -7.268 -16.372  0.56  9.64           O 0
+ATOM   2877   CG PHE A 376      30.613  -8.167 -11.094  0.00  0.00           C 0
+TER
+END

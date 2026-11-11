@@ -1,0 +1,28 @@
+{
+  "figure": "03_adaptive_compute",
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "metrics": {
+    "standalone_cpu1_s": 41.48432279999906,
+    "standalone_cpu4_s": 64.42724559999988,
+    "standalone_ratio": 1.5530504357178836,
+    "worker_cpu1_s": 81.70713749999777,
+    "worker_cpu4_s": 72.47358950000125,
+    "worker_policy": "retain adaptive CPU4 on measured host"
+  },
+  "sources": [
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\outputs\\build2-validation-acceleration\\acceleration\\second-frame-reverse\\benchmark.json",
+      "sha256": "eee0f3ddd45a25875732343b4946b5e20540444791ad641c916309a432f4f06d"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\outputs\\build2-validation-acceleration\\acceleration\\workbench-worker-context\\benchmark.json",
+      "sha256": "4511ce96c2f6c2d160f36208ee77028f602382afd6bfc8da8fd2e2ca6df6fa24"
+    }
+  ],
+  "renderer_sha256": "b48dcfe60b507bb5bf4c9c557370e9d641a9f5d79a871193bfd14844835f83ff",
+  "visual_method": "Matplotlib drawing from actual recorded data; neural topology verified against saved tensor shapes.",
+  "template_renderer_sha256": "cf7be4276ad1f126dca5508618c7559fc77ad85eb65f6d1db1df6c0caee7a3b0"
+}

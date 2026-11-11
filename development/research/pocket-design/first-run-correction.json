@@ -1,0 +1,5 @@
+{
+  "failure": "First comparison reached KRAS and rejected deposited uppercase MG before placement because RDKit requires Mg capitalization.",
+  "correction": "Normalize periodic-table element symbols, retaining magnesium as a real clash obstacle. Added MG and CL unit coverage. No gate threshold, seed, molecule or pocket selection changed.",
+  "policy": "Rerun complete fixed comparison with corrected source; original four partial outcomes are not promoted as a completed experiment."
+}

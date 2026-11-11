@@ -1,0 +1,48 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : -0.0488
+HEADER 1  - Drug Score                        : 0.0101
+HEADER 2  - Number of alpha spheres           :    33
+HEADER 3  - Mean alpha-sphere radius          : 3.9484
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5820
+HEADER 5  - Mean B-factor of pocket residues  : 0.5664
+HEADER 6  - Hydrophobicity Score              : 47.5556
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.4444
+HEADER 9  - Pocket volume (Monte Carlo)       : 447.7789
+HEADER 10 - Pocket volume (convex hull)       : 46.1744
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 17.6000
+HEADER 13 - Number of apolar alpha sphere     :    20
+HEADER 14 - Proportion of apolar alpha sphere : 0.6061
+ATOM    167  CD1 PHE A1089      26.855  26.847  47.365  0.00  0.00           C 0
+ATOM    332  CD1 ILE A1115      25.943  28.410  42.652  0.00  0.00           C 0
+ATOM   1171  NH2 ARG A1227      22.009  21.292  46.453  0.50  9.84           N 0
+ATOM    305  CD2 LEU A1112      22.510  28.979  44.995  0.00  0.00           C 0
+ATOM    169  CE1 PHE A1089      27.492  25.612  47.456  0.00  0.00           C 0
+ATOM    166   CG PHE A1089      27.249  27.786  46.416  0.00  0.00           C 0
+ATOM    168  CD2 PHE A1089      28.288  27.457  45.550  0.00  0.00           C 0
+ATOM    171   CZ PHE A1089      28.527  25.310  46.599  0.00  0.00           C 0
+ATOM    170  CE2 PHE A1089      28.923  26.220  45.639  0.00  0.00           C 0
+ATOM   1151    O LEU A1225      19.812  26.889  48.569  0.78  4.29           O 0
+ATOM   1147    O GLY A1224      20.550  22.685  48.939  0.40  1.07           O 0
+ATOM   1149   CA LEU A1225      18.734  24.768  48.202  0.00  0.00           C 0
+ATOM   1170  NH1 ARG A1227      23.579  19.767  47.132  0.00  0.00           N 0
+ATOM   1167   CD ARG A1227      24.202  21.337  49.411  0.00  0.00           C 0
+ATOM   1169   CZ ARG A1227      22.930  20.909  47.328  0.00  0.00           C 0
+ATOM    372  CE1 PHE A1124      18.637  26.382  42.571  0.00  0.00           C 0
+ATOM   1155  CD2 LEU A1225      17.857  24.130  45.233  0.00  0.00           C 0
+ATOM    304  CD1 LEU A1112      20.581  29.300  43.412  0.00  0.00           C 0
+ATOM   1164    O ARG A1227      24.106  25.828  49.675  0.62  4.29           O 0
+ATOM    370  CD1 PHE A1124      18.624  25.208  41.816  0.00  0.00           C 0
+ATOM    578   CD PRO A1153      18.750  30.357  39.807  0.00  0.00           C 0
+ATOM    302   CB LEU A1112      22.629  30.707  43.165  0.00  0.00           C 0
+ATOM    571   OG SER A1152      21.085  32.882  41.103  0.00  0.00           O 0
+ATOM    570   CB SER A1152      21.294  33.259  39.748  0.00  0.00           C 0
+ATOM    301    O LEU A1112      25.148  31.675  42.138  0.71  5.36           O 0
+ATOM   1168   NE ARG A1227      23.209  21.668  48.383  0.00  0.00           N 0
+TER
+END

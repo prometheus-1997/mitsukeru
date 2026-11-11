@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    52:
+HEADER 0  - Pocket Score                      : -0.1050
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.0577
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6141
+HEADER 5  - Mean B-factor of pocket residues  : 0.6175
+HEADER 6  - Hydrophobicity Score              : -14.6000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 227.4658
+HEADER 10 - Pocket volume (convex hull)       : 2.0517
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4375
+ATOM   4871   OG SER A 614     -39.142   2.489 -21.789  0.32  8.57           O 0
+ATOM   4866    N SER A 614     -36.749   1.239 -21.595  0.61  2.19           N 0
+ATOM   4869   CB SER A 614     -38.904   1.452 -22.730  0.00  0.00           C 0
+ATOM   4879  OD2 ASP A 615     -37.182   2.075 -27.163  0.00  0.00           O 0
+ATOM   4860   CB LYS A 613     -33.687   2.320 -21.547  0.00  0.00           C 0
+ATOM   5920  OE2 GLU A 749     -27.514   2.875 -26.137  0.00  0.00           O 0
+ATOM   4874    C ASP A 615     -34.673  -1.558 -25.116  0.00  0.00           C 0
+ATOM   4875   CB ASP A 615     -35.934   0.164 -26.501  0.00  0.00           C 0
+ATOM   4876    O ASP A 615     -34.145  -2.159 -26.050  0.00  0.00           O 0
+ATOM   4883   CB ALA A 616     -32.042  -1.319 -22.605  0.00  0.00           C 0
+ATOM   4881   CA ALA A 616     -32.815  -2.161 -23.626  0.00  0.00           C 0
+ATOM   4863   CD LYS A 613     -31.781   3.873 -22.073  0.00  0.00           C 0
+ATOM   4872    N ASP A 615     -36.458  -0.075 -24.126  0.00  0.00           N 0
+ATOM   4880    N ALA A 616     -34.099  -1.528 -23.909  0.00  0.00           N 0
+TER
+END

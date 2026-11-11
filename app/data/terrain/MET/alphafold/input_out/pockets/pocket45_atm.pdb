@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    45:
+HEADER 0  - Pocket Score                      : -0.0821
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.9763
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4782
+HEADER 5  - Mean B-factor of pocket residues  : 0.8039
+HEADER 6  - Hydrophobicity Score              : 15.7778
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 5.1111
+HEADER 9  - Pocket volume (Monte Carlo)       : 263.6235
+HEADER 10 - Pocket volume (convex hull)       : 6.3994
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2632
+ATOM    305  CD1 TYR A  41     -16.356  -2.308 -35.170  0.00  0.00           C 0
+ATOM    311    N GLN A  42     -14.758  -6.477 -37.519  0.62  6.56           N 0
+ATOM    294    O LYS A  40     -17.249  -6.933 -34.263  0.00  0.00           O 0
+ATOM   4132  NH1 ARG A 521     -23.448  -3.499 -37.907  0.00  0.00           N 0
+ATOM    300   CA TYR A  41     -15.103  -5.434 -35.336  0.00  0.00           C 0
+ATOM    288   SD MET A  39     -20.453  -4.942 -31.786  0.00  0.00           S 0
+ATOM   4130   CD ARG A 521     -22.888  -1.674 -35.726  0.00  0.00           C 0
+ATOM   4134   CZ ARG A 521     -23.351  -2.215 -38.118  0.00  0.00           C 0
+ATOM   4110    O LEU A 518     -15.807   0.682 -37.197  0.00  0.00           O 0
+ATOM   4133  NH2 ARG A 521     -23.474  -1.791 -39.335  0.42  6.56           N 0
+ATOM   4361  OE1 GLU A 550     -22.696   0.772 -39.280  0.00  0.00           O 0
+ATOM   4115   CA GLY A 519     -17.599   2.377 -35.818  0.00  0.00           C 0
+ATOM   4336  NH1 ARG A 547     -17.832   3.735 -39.688  0.32  4.37           N 0
+ATOM   4131   NE ARG A 521     -23.119  -1.351 -37.147  0.00  0.00           N 0
+ATOM   4129   CG ARG A 521     -22.758  -0.420 -34.854  0.00  0.00           C 0
+ATOM    307  CE1 TYR A  41     -17.226  -1.442 -34.482  0.00  0.00           C 0
+TER
+END

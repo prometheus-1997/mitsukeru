@@ -1,0 +1,19 @@
+[
+  {
+    "url": "https://metastability.tech/mitsukeru/",
+    "script": "product-72128543f9712431.js",
+    "hashVerified": true,
+    "galleryMedia": 11
+  },
+  {
+    "url": "https://mitsukeru.metastability.tech/",
+    "script": "product-72128543f9712431.js",
+    "hashVerified": true,
+    "galleryMedia": 11
+  },
+  {
+    "url": "http://127.0.0.1:4382/",
+    "frontendVerified": true,
+    "engineHealth": 200
+  }
+]

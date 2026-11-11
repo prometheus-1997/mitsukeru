@@ -1,0 +1,47 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    37:
+HEADER 0  - Pocket Score                      : -0.1017
+HEADER 1  - Drug Score                        : 0.0076
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 3.9799
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6835
+HEADER 5  - Mean B-factor of pocket residues  : 0.6037
+HEADER 6  - Hydrophobicity Score              : 30.8333
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 384.6672
+HEADER 10 - Pocket volume (convex hull)       : 32.7852
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 12.5714
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.5385
+ATOM   5127  CD2 HIS A 672     -39.200  14.327   8.725  0.00  0.00           C 0
+ATOM   5126   CG HIS A 672     -38.253  14.036   7.780  0.00  0.00           C 0
+ATOM   5093   CG ARG A 669     -40.974   9.976   3.195  0.00  0.00           C 0
+ATOM   5124   CB HIS A 672     -38.426  14.168   6.287  0.00  0.00           C 0
+ATOM   5083   CB MET A 668     -43.585  16.139   3.654  0.00  0.00           C 0
+ATOM   5084    O MET A 668     -40.360  15.194   3.735  0.47  2.14           O 0
+ATOM   5082    C MET A 668     -41.413  14.957   3.143  0.00  0.00           C 0
+ATOM   5088    N ARG A 669     -41.727  13.716   2.743  0.00  0.00           N 0
+ATOM   5087   CE MET A 668     -44.983  18.081   6.127  0.00  0.00           C 0
+ATOM   5128  ND1 HIS A 672     -37.094  13.712   8.452  0.00  0.00           N 0
+ATOM   5130  NE2 HIS A 672     -38.611  14.172   9.981  0.81  7.66           N 0
+ATOM   5165   NZ LYS A 676     -35.386   9.009  11.178  0.33  9.84           N 0
+ATOM   5129  CE1 HIS A 672     -37.335  13.822   9.770  0.00  0.00           C 0
+ATOM   5164   CE LYS A 676     -34.844  10.283  10.629  0.00  0.00           C 0
+ATOM   5089   CA ARG A 669     -40.872  12.542   2.979  0.00  0.00           C 0
+ATOM   5091   CB ARG A 669     -41.648  11.249   2.661  0.00  0.00           C 0
+ATOM   5136  CG1 ILE A 673     -36.708   9.740   3.525  0.00  0.00           C 0
+ATOM    156   CB ALA A  24     -37.717   4.362   4.767  0.00  0.00           C 0
+ATOM   5095   NE ARG A 669     -41.286   7.523   3.554  0.65  3.28           N 0
+ATOM   5138  CD1 ILE A 673     -37.434   8.788   2.564  0.00  0.00           C 0
+ATOM   5092    O ARG A 669     -38.534  12.254   2.799  0.00  0.00           O 0
+ATOM   5125    O HIS A 672     -35.262  13.322   6.224  0.00  0.00           O 0
+ATOM   5123    C HIS A 672     -36.139  13.496   5.374  0.00  0.00           C 0
+ATOM   5131    N ILE A 673     -36.209  12.734   4.274  0.00  0.00           N 0
+ATOM   5163   CD LYS A 676     -34.225  10.118   9.229  0.00  0.00           C 0
+TER
+END

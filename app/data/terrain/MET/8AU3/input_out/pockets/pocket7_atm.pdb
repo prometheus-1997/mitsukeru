@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : 0.0046
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.7289
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5053
+HEADER 5  - Mean B-factor of pocket residues  : 0.3109
+HEADER 6  - Hydrophobicity Score              : 51.2857
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 4.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 154.9746
+HEADER 10 - Pocket volume (convex hull)       : 3.2949
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.8235
+ATOM    220  CE2 PHE A1080      74.409  28.487  19.471  0.00  0.00           C 0
+ATOM    221   CZ PHE A1080      73.384  28.244  18.563  0.00  0.00           C 0
+ATOM    741   CD ARG A1148      73.901  32.260  14.537  0.00  0.00           C 0
+ATOM    744  NH1 ARG A1148      74.741  29.567  15.274  0.90  8.75           N 0
+ATOM    726   SG CYS A1146      69.840  35.929  15.063  0.00  0.00           S 0
+ATOM    784  CD1 LEU A1154      70.358  31.509  15.965  0.00  0.00           C 0
+ATOM    162    O PRO A1073      72.845  37.597  18.939  0.77  7.50           O 0
+ATOM    185  CD2 LEU A1076      68.309  33.979  18.562  0.00  0.00           C 0
+ATOM    740   CG ARG A1148      73.395  33.458  13.747  0.00  0.00           C 0
+ATOM    163   CB PRO A1073      73.433  37.781  15.738  0.00  0.00           C 0
+ATOM    200  CG2 VAL A1078      70.474  31.008  19.883  0.00  0.00           C 0
+ATOM    181    O LEU A1076      71.849  35.851  21.114  0.00  0.00           O 0
+ATOM    194    N VAL A1078      71.429  31.790  22.524  0.55  3.28           N 0
+ATOM    160   CA PRO A1073      72.249  38.078  16.671  0.00  0.00           C 0
+TER
+END

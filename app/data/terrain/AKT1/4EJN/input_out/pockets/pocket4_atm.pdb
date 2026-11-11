@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.0327
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 3.7508
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4647
+HEADER 5  - Mean B-factor of pocket residues  : 0.7396
+HEADER 6  - Hydrophobicity Score              : 8.0000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.5556
+HEADER 9  - Pocket volume (Monte Carlo)       : 257.6526
+HEADER 10 - Pocket volume (convex hull)       : 19.0396
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3077
+ATOM    122    O ILE A  19      16.798  28.619  19.404  0.35  3.21           O 0
+ATOM    157   CB ARG A  23      20.159  25.195  24.246  0.00  0.00           C 0
+ATOM    136   CB THR A  21      16.157  26.985  22.501  0.00  0.00           C 0
+ATOM    137  OG1 THR A  21      15.657  26.754  21.178  0.00  0.00           O 0
+ATOM    138  CG2 THR A  21      15.815  25.773  23.374  0.00  0.00           C 0
+ATOM     95   CA GLY A  16      19.664  30.758  22.290  0.00  0.00           C 0
+ATOM     86   CD LYS A  14      23.548  30.576  24.804  0.00  0.00           C 0
+ATOM     83    O LYS A  14      20.249  29.312  26.201  0.00  0.00           O 0
+ATOM    123   CB ILE A  19      17.333  27.988  16.625  0.00  0.00           C 0
+ATOM    125  CG2 ILE A  19      16.128  27.027  16.566  0.00  0.00           C 0
+ATOM   2027   CB ASP A 323      23.669  28.879  20.007  0.00  0.00           C 0
+ATOM    172   NE ARG A  25      24.240  25.023  23.871  0.70  1.09           N 0
+ATOM    175  NH2 ARG A  25      23.067  24.295  22.036  0.00  0.00           N 0
+ATOM    119    N ILE A  19      17.957  30.389  17.027  0.00  0.00           N 0
+ATOM   2030  OD2 ASP A 323      22.708  30.869  20.878  0.72  2.14           O 0
+ATOM   2009    O LEU A 321      22.134  28.516  16.210  0.00  0.00           O 0
+ATOM   2017    O GLU A 322      23.401  26.175  18.871  0.63  5.36           O 0
+ATOM    126  CD1 ILE A  19      18.598  26.778  14.704  0.00  0.00           C 0
+TER
+END

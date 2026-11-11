@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    39:
+HEADER 0  - Pocket Score                      : 0.0109
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.7088
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5488
+HEADER 5  - Mean B-factor of pocket residues  : 0.1801
+HEADER 6  - Hydrophobicity Score              : 38.4000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 236.4466
+HEADER 10 - Pocket volume (convex hull)       : 18.0679
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM    923  CD1 LEU A 113       7.649 -43.997  29.659  0.00  0.00           C 0
+ATOM    924  CD2 LEU A 113       6.813 -45.983  30.997  0.00  0.00           C 0
+ATOM   5156    O ARG A 693       2.347 -45.990  28.502  0.46  8.57           O 0
+ATOM   2278    O CYS A 301       5.034 -48.884  25.153  0.00  0.00           O 0
+ATOM   2292    N THR A 303       3.912 -50.914  28.776  0.63  2.19           N 0
+ATOM   2297  OG1 THR A 303       6.458 -50.758  30.095  0.64  4.29           O 0
+ATOM   5178    O GLY A 696       4.892 -42.529  23.650  0.40  7.50           O 0
+ATOM   5176   CA GLY A 696       3.447 -44.267  22.882  0.00  0.00           C 0
+ATOM   5150    O CYS A 692       2.962 -42.229  28.348  0.00  0.00           O 0
+ATOM   5175    N GLY A 696       2.372 -43.778  23.735  0.59  2.19           N 0
+ATOM   5203  CD2 LEU A 699       6.150 -40.635  28.276  0.00  0.00           C 0
+ATOM   5177    C GLY A 696       4.544 -43.242  22.703  0.00  0.00           C 0
+ATOM   2275    N CYS A 301       4.928 -49.451  22.321  0.64  1.09           N 0
+ATOM   5179    N MET A 697       5.064 -43.142  21.468  0.00  0.00           N 0
+ATOM   5180   CA MET A 697       6.141 -42.240  21.064  0.00  0.00           C 0
+ATOM   2268   CA ASP A 300       4.399 -48.374  20.221  0.00  0.00           C 0
+ATOM   2273  OD1 ASP A 300       4.560 -45.516  19.963  0.56  4.29           O 0
+ATOM   2265    O MET A 299       6.745 -49.711  19.233  0.48  6.43           O 0
+ATOM   5183   CB MET A 697       6.550 -42.531  19.615  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,348 @@
+{
+  "schema": "mitsukeru.gnina.nvidia-runtime.v1",
+  "source": "Official NVIDIA Linux x86_64 PyPI distributions",
+  "mode": "Wheel shared-library extraction only; no pip/global installation",
+  "packages": [
+    {
+      "package": "nvidia-cublas-cu12",
+      "version": "12.8.4.1",
+      "pypi_metadata_url": "https://pypi.org/pypi/nvidia-cublas-cu12/12.8.4.1/json",
+      "wheel_filename": "nvidia_cublas_cu12-12.8.4.1-py3-none-manylinux_2_27_x86_64.whl",
+      "download_url": "https://files.pythonhosted.org/packages/dc/61/e24b560ab2e2eaeb3c839129175fb330dfcfc29e5203196e5541a4c44682/nvidia_cublas_cu12-12.8.4.1-py3-none-manylinux_2_27_x86_64.whl",
+      "wheel_bytes": 594346921,
+      "wheel_sha256": "8ac4e771d5a348c551b2a426eda6193c19aa630236b418086020df5ba9667142",
+      "sha256_verified": true,
+      "requires_dist": null,
+      "extracted_files": [
+        {
+          "path": "runtime\\nvidia\\cublas\\lib\\libcublas.so.12",
+          "bytes": 116388640,
+          "sha256": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21"
+        },
+        {
+          "path": "runtime\\nvidia\\cublas\\lib\\libcublasLt.so.12",
+          "bytes": 751771728,
+          "sha256": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c"
+        },
+        {
+          "path": "runtime\\nvidia\\cublas\\lib\\libnvblas.so.12",
+          "bytes": 753824,
+          "sha256": "9d244820d32966f0af47afe6c9ee6f34b230fafe87ea0141dc71241a5d2b340c"
+        },
+        {
+          "path": "runtime\\nvidia_cublas_cu12-12.8.4.1.dist-info\\License.txt",
+          "bytes": 59262,
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        },
+        {
+          "path": "runtime\\nvidia_cublas_cu12-12.8.4.1.dist-info\\METADATA",
+          "bytes": 1683,
+          "sha256": "310556f1c2c31ec517d4b049eaf12374081d1c52c8ef4d8eceab2aaf1edff2df"
+        },
+        {
+          "path": "runtime\\nvidia_cublas_cu12-12.8.4.1.dist-info\\WHEEL",
+          "bytes": 109,
+          "sha256": "c304171825c9404505e7d7ca8c19d55733a4ce2efc13aac4ffe42e511e194f8c"
+        },
+        {
+          "path": "runtime\\nvidia_cublas_cu12-12.8.4.1.dist-info\\RECORD",
+          "bytes": 1607,
+          "sha256": "8fc0da696d08e7744afdecee8cbc29810648da0b2019976b45e2e46662c536da"
+        }
+      ],
+      "seconds": 114.60899999999674
+    },
+    {
+      "package": "nvidia-cuda-runtime-cu12",
+      "version": "12.8.90",
+      "pypi_metadata_url": "https://pypi.org/pypi/nvidia-cuda-runtime-cu12/12.8.90/json",
+      "wheel_filename": "nvidia_cuda_runtime_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "download_url": "https://files.pythonhosted.org/packages/0d/9b/a997b638fcd068ad6e4d53b8551a7d30fe8b404d6f1804abf1df69838932/nvidia_cuda_runtime_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "wheel_bytes": 954765,
+      "wheel_sha256": "adade8dcbd0edf427b7204d480d6066d33902cab2a4707dcfc48a2d0fd44ab90",
+      "sha256_verified": true,
+      "requires_dist": null,
+      "extracted_files": [
+        {
+          "path": "runtime\\nvidia\\cuda_runtime\\lib\\libcudart.so.12",
+          "bytes": 728800,
+          "sha256": "c3a75b33af334a3486d197dbd1584a2985183ba4688d237a2be5f2f679329920"
+        },
+        {
+          "path": "runtime\\nvidia_cuda_runtime_cu12-12.8.90.dist-info\\License.txt",
+          "bytes": 59262,
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        },
+        {
+          "path": "runtime\\nvidia_cuda_runtime_cu12-12.8.90.dist-info\\METADATA",
+          "bytes": 1684,
+          "sha256": "00431338ea983d4be2f46f9fd29cec2fd9bfa39553933ca59fd37192e7d0f82f"
+        },
+        {
+          "path": "runtime\\nvidia_cuda_runtime_cu12-12.8.90.dist-info\\WHEEL",
+          "bytes": 144,
+          "sha256": "ca033caa96203afae7e42fbcbdb7f33e2fb48853c40a1ef594b5aa92aad38d8c"
+        },
+        {
+          "path": "runtime\\nvidia_cuda_runtime_cu12-12.8.90.dist-info\\RECORD",
+          "bytes": 11028,
+          "sha256": "72c54ba9d7f4cea35edf4eac02bdc1ac23d494f316c39c812c1ee3ede09049bf"
+        }
+      ],
+      "seconds": 0.7179999999934807
+    },
+    {
+      "package": "nvidia-cudnn-cu12",
+      "version": "9.7.1.26",
+      "pypi_metadata_url": "https://pypi.org/pypi/nvidia-cudnn-cu12/9.7.1.26/json",
+      "wheel_filename": "nvidia_cudnn_cu12-9.7.1.26-py3-none-manylinux_2_27_x86_64.whl",
+      "download_url": "https://files.pythonhosted.org/packages/25/dc/dc825c4b1c83b538e207e34f48f86063c88deaa35d46c651c7c181364ba2/nvidia_cudnn_cu12-9.7.1.26-py3-none-manylinux_2_27_x86_64.whl",
+      "wheel_bytes": 726851421,
+      "wheel_sha256": "6d011159a158f3cfc47bf851aea79e31bcff60d530b70ef70474c84cac484d07",
+      "sha256_verified": true,
+      "requires_dist": [
+        "nvidia-cublas-cu12"
+      ],
+      "extracted_files": [
+        {
+          "path": "runtime\\nvidia\\cudnn\\lib\\libcudnn.so.9",
+          "bytes": 125136,
+          "sha256": "947352ab457779068ab09bb36712cbe61329821171bb3a80f6a6abbc6f4382dc"
+        },
+        {
+          "path": "runtime\\nvidia\\cudnn\\lib\\libcudnn_adv.so.9",
+          "bytes": 329266760,
+          "sha256": "0d645ba2e1e06ee103eea844ac4f0c379d6b5a5c9445b58c4ed5b3dedef85bd0"
+        },
+        {
+          "path": "runtime\\nvidia\\cudnn\\lib\\libcudnn_cnn.so.9",
+          "bytes": 6301312,
+          "sha256": "d23cd4b66b70744d2e14a3aca643a577a47256cb4f98fd20a2d54e3375ca15c3"
+        },
+        {
+          "path": "runtime\\nvidia\\cudnn\\lib\\libcudnn_engines_precompiled.so.9",
+          "bytes": 555760440,
+          "sha256": "7b4177d216a6758ed92a991633ee0d83eb9041b3ab99f323b572cbf2b2b8a787"
+        },
+        {
+          "path": "runtime\\nvidia\\cudnn\\lib\\libcudnn_engines_runtime_compiled.so.9",
+          "bytes": 27276000,
+          "sha256": "fda6c5a884509477a26f95646734cbb7a800f12ab40d5705ec2a25c2023ef863"
+        },
+        {
+          "path": "runtime\\nvidia\\cudnn\\lib\\libcudnn_graph.so.9",
+          "bytes": 4387616,
+          "sha256": "4a2b2ae91c5430e5a2f683eff8824318fd18ac6f481982ae4e75b070df49abe1"
+        },
+        {
+          "path": "runtime\\nvidia\\cudnn\\lib\\libcudnn_heuristic.so.9",
+          "bytes": 62918344,
+          "sha256": "c4e1198912d430455c6090e7da5d8129d91a4b1846e948b8a2cfd52cecfd97a3"
+        },
+        {
+          "path": "runtime\\nvidia\\cudnn\\lib\\libcudnn_ops.so.9",
+          "bytes": 119547400,
+          "sha256": "1cb34d36627569ab3be54e994b4dea9ebb9c4efcefb61a3884e96966b6b2ed69"
+        },
+        {
+          "path": "runtime\\nvidia_cudnn_cu12-9.7.1.26.dist-info\\License.txt",
+          "bytes": 18174,
+          "sha256": "49cf79bdb35734b52fe6203013b3bd759f81e998cd32aa2c65c51db9a88c61d2"
+        },
+        {
+          "path": "runtime\\nvidia_cudnn_cu12-9.7.1.26.dist-info\\METADATA",
+          "bytes": 1771,
+          "sha256": "a9de8685623b400dea03be6c064df033c60639a3f20745dc91e1f4391bd4fe58"
+        },
+        {
+          "path": "runtime\\nvidia_cudnn_cu12-9.7.1.26.dist-info\\WHEEL",
+          "bytes": 109,
+          "sha256": "56d14b11507e557f278904f8910e6971038eaa22af52fa9f65ee55d781e653cf"
+        },
+        {
+          "path": "runtime\\nvidia_cudnn_cu12-9.7.1.26.dist-info\\RECORD",
+          "bytes": 2861,
+          "sha256": "2e052bce122f21559b5aebe728a8bb08e3081a429d1fb6f170505664d19e2881"
+        }
+      ],
+      "seconds": 263.6559999999881
+    },
+    {
+      "package": "nvidia-cufft-cu12",
+      "version": "11.3.3.83",
+      "pypi_metadata_url": "https://pypi.org/pypi/nvidia-cufft-cu12/11.3.3.83/json",
+      "wheel_filename": "nvidia_cufft_cu12-11.3.3.83-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "download_url": "https://files.pythonhosted.org/packages/1f/13/ee4e00f30e676b66ae65b4f08cb5bcbb8392c03f54f2d5413ea99a5d1c80/nvidia_cufft_cu12-11.3.3.83-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "wheel_bytes": 193118695,
+      "wheel_sha256": "4d2dd21ec0b88cf61b62e6b43564355e5222e4a3fb394cac0db101f2dd0d4f74",
+      "sha256_verified": true,
+      "requires_dist": [
+        "nvidia-nvjitlink-cu12"
+      ],
+      "extracted_files": [
+        {
+          "path": "runtime\\nvidia\\cufft\\lib\\libcufft.so.11",
+          "bytes": 278925016,
+          "sha256": "5c912146449614f9d73ebd1a5cb604242da6b819d94ba5b4a99272a0649f3761"
+        },
+        {
+          "path": "runtime\\nvidia\\cufft\\lib\\libcufftw.so.11",
+          "bytes": 2101472,
+          "sha256": "0fe4db0533c317e21ef73aa6529ec5fafc6edea80aafcff103eb58f00512b8ea"
+        },
+        {
+          "path": "runtime\\nvidia_cufft_cu12-11.3.3.83.dist-info\\License.txt",
+          "bytes": 59262,
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        },
+        {
+          "path": "runtime\\nvidia_cufft_cu12-11.3.3.83.dist-info\\METADATA",
+          "bytes": 1741,
+          "sha256": "ed11d2273b98e3897dc87ae88fcd7a0661b8a4c96529b93a5d22799fd4898de5"
+        },
+        {
+          "path": "runtime\\nvidia_cufft_cu12-11.3.3.83.dist-info\\WHEEL",
+          "bytes": 144,
+          "sha256": "0bef49b965fbccf21c1136ead20d9d43cde77b8ff11034083e60be7123168b12"
+        },
+        {
+          "path": "runtime\\nvidia_cufft_cu12-11.3.3.83.dist-info\\RECORD",
+          "bytes": 1314,
+          "sha256": "10a42677d316d62b223c89bd16626339212305c9edc630d346a893d036bac598"
+        }
+      ],
+      "seconds": 35.078999999997905
+    },
+    {
+      "package": "nvidia-cusolver-cu12",
+      "version": "11.7.3.90",
+      "pypi_metadata_url": "https://pypi.org/pypi/nvidia-cusolver-cu12/11.7.3.90/json",
+      "wheel_filename": "nvidia_cusolver_cu12-11.7.3.90-py3-none-manylinux_2_27_x86_64.whl",
+      "download_url": "https://files.pythonhosted.org/packages/85/48/9a13d2975803e8cf2777d5ed57b87a0b6ca2cc795f9a4f59796a910bfb80/nvidia_cusolver_cu12-11.7.3.90-py3-none-manylinux_2_27_x86_64.whl",
+      "wheel_bytes": 267506905,
+      "wheel_sha256": "4376c11ad263152bd50ea295c05370360776f8c3427b30991df774f9fb26c450",
+      "sha256_verified": true,
+      "requires_dist": [
+        "nvidia-cublas-cu12",
+        "nvidia-nvjitlink-cu12",
+        "nvidia-cusparse-cu12"
+      ],
+      "extracted_files": [
+        {
+          "path": "runtime\\nvidia\\cusolver\\lib\\libcusolver.so.11",
+          "bytes": 243303872,
+          "sha256": "b64b838bf3e2f27373a59312aff73a5fb7e452300c4048db353a7f30d009a1d7"
+        },
+        {
+          "path": "runtime\\nvidia\\cusolver\\lib\\libcusolverMg.so.11",
+          "bytes": 161493576,
+          "sha256": "d947654631c536e9099abcc9fe551ece97d0ffeb8fbab142189ea2c85bc55e8e"
+        },
+        {
+          "path": "runtime\\nvidia_cusolver_cu12-11.7.3.90.dist-info\\License.txt",
+          "bytes": 59262,
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        },
+        {
+          "path": "runtime\\nvidia_cusolver_cu12-11.7.3.90.dist-info\\METADATA",
+          "bytes": 1826,
+          "sha256": "1f06a55dc8f2aef9eb20f018044bfa7731124698ba7b435d11c250c62eaf4dc3"
+        },
+        {
+          "path": "runtime\\nvidia_cusolver_cu12-11.7.3.90.dist-info\\WHEEL",
+          "bytes": 109,
+          "sha256": "56d14b11507e557f278904f8910e6971038eaa22af52fa9f65ee55d781e653cf"
+        },
+        {
+          "path": "runtime\\nvidia_cusolver_cu12-11.7.3.90.dist-info\\RECORD",
+          "bytes": 1589,
+          "sha256": "6db8abb03a8ceff726c35b600b6abfdf0915721575c65c6833d42858ab2771d0"
+        }
+      ],
+      "seconds": 64.42200000002049
+    },
+    {
+      "package": "nvidia-cusparse-cu12",
+      "version": "12.5.8.93",
+      "pypi_metadata_url": "https://pypi.org/pypi/nvidia-cusparse-cu12/12.5.8.93/json",
+      "wheel_filename": "nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "download_url": "https://files.pythonhosted.org/packages/c2/f5/e1854cb2f2bcd4280c44736c93550cc300ff4b8c95ebe370d0aa7d2b473d/nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "wheel_bytes": 288216466,
+      "wheel_sha256": "1ec05d76bbbd8b61b06a80e1eaf8cf4959c3d4ce8e711b65ebd0443bb0ebb13b",
+      "sha256_verified": true,
+      "requires_dist": [
+        "nvidia-nvjitlink-cu12"
+      ],
+      "extracted_files": [
+        {
+          "path": "runtime\\nvidia\\cusparse\\lib\\libcusparse.so.12",
+          "bytes": 387990224,
+          "sha256": "437651d1ec5d0e5b1b4d07b8c492f153cb4825222fe2d763232a407f667d9bb2"
+        },
+        {
+          "path": "runtime\\nvidia_cusparse_cu12-12.5.8.93.dist-info\\License.txt",
+          "bytes": 59262,
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        },
+        {
+          "path": "runtime\\nvidia_cusparse_cu12-12.5.8.93.dist-info\\METADATA",
+          "bytes": 1750,
+          "sha256": "e83b3bf81e6a2c1dc4d4ddcd73b283a88e6f7f9d20385d280ec030dbf5384f22"
+        },
+        {
+          "path": "runtime\\nvidia_cusparse_cu12-12.5.8.93.dist-info\\WHEEL",
+          "bytes": 144,
+          "sha256": "5b57fd4db74df15676a64dafaf4fadeb17704427cc78481a5be809aad1f1e95b"
+        },
+        {
+          "path": "runtime\\nvidia_cusparse_cu12-12.5.8.93.dist-info\\RECORD",
+          "bytes": 1089,
+          "sha256": "bbf887b1d645c5deb6624e2167817f4c4dc1dbd6f0f75f1917726ee5f1993b27"
+        }
+      ],
+      "seconds": 93.51499999998487
+    },
+    {
+      "package": "nvidia-nvjitlink-cu12",
+      "version": "12.8.93",
+      "pypi_metadata_url": "https://pypi.org/pypi/nvidia-nvjitlink-cu12/12.8.93/json",
+      "wheel_filename": "nvidia_nvjitlink_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+      "download_url": "https://files.pythonhosted.org/packages/f6/74/86a07f1d0f42998ca31312f998bd3b9a7eff7f52378f4f270c8679c77fb9/nvidia_nvjitlink_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+      "wheel_bytes": 39254836,
+      "wheel_sha256": "81ff63371a7ebd6e6451970684f916be2eab07321b73c9d244dc2b4da7f73b88",
+      "sha256_verified": true,
+      "requires_dist": null,
+      "extracted_files": [
+        {
+          "path": "runtime\\nvidia\\nvjitlink\\lib\\libnvJitLink.so.12",
+          "bytes": 94101392,
+          "sha256": "0369e6867d44b800437de4e146d72c65afc6c75adf677a15c2ecd8e6a7ac135f"
+        },
+        {
+          "path": "runtime\\nvidia_nvjitlink_cu12-12.8.93.dist-info\\License.txt",
+          "bytes": 59262,
+          "sha256": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+        },
+        {
+          "path": "runtime\\nvidia_nvjitlink_cu12-12.8.93.dist-info\\METADATA",
+          "bytes": 1695,
+          "sha256": "776feab012c1f3efce8918975dc08aa01793aa33832d87b377caa0448cad4435"
+        },
+        {
+          "path": "runtime\\nvidia_nvjitlink_cu12-12.8.93.dist-info\\WHEEL",
+          "bytes": 144,
+          "sha256": "e95374cc2497571a9a09f016fb24a9fe0f0dd2b967d22aaddb9a4a3426d5ceb9"
+        },
+        {
+          "path": "runtime\\nvidia_nvjitlink_cu12-12.8.93.dist-info\\RECORD",
+          "bytes": 995,
+          "sha256": "63ed5dea679139e01b9f8e56f0897d5d98e6158cb4624862935cd3bd84620918"
+        }
+      ],
+      "seconds": 8.562000000005355
+    }
+  ],
+  "download_bytes": 2110250009,
+  "extracted_bytes": 3143548834,
+  "wall_seconds": 263.7809999999881
+}

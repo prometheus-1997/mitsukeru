@@ -1,0 +1,71 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    70:
+HEADER 0  - Pocket Score                      : -0.1327
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of V. Vertices             :    49
+HEADER 3  - Mean alpha-sphere radius          : 3.8046
+HEADER 4  - Mean alpha-sphere SA              : 0.4442
+HEADER 5  - Mean B-factor                     : 0.4305
+HEADER 6  - Hydrophobicity Score              : 0.7500
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Volume Score                      : 4.1667
+HEADER 9  - Real volume (approximation)       : 543.2659
+HEADER 10 - Charge Score                      :    -1
+HEADER 11 - Local hydrophobic density Score   : 8.0000
+HEADER 12 - Number of apolar alpha sphere     :    12
+HEADER 13 - Proportion of apolar alpha sphere : 0.2449
+ATOM      1    O STP    70      -3.174  20.958  18.957    0.00     3.76
+ATOM      2    C STP    70      -4.888  24.263  26.515    0.00     3.59
+ATOM      3    C STP    70      -6.886  25.168  25.994    0.00     3.71
+ATOM      4    O STP    70      -6.208  23.303  25.641    0.00     3.75
+ATOM      5    O STP    70      -6.561  23.482  25.556    0.00     3.76
+ATOM      6    C STP    70      -7.389  28.511  28.229    0.00     4.01
+ATOM      7    C STP    70      -6.533  28.056  28.271    0.00     3.47
+ATOM      8    O STP    70      -3.601  20.965  23.237    0.00     4.43
+ATOM      9    O STP    70      -1.436  19.654  25.831    0.00     4.03
+ATOM     10    C STP    70      -2.753  21.329  22.995    0.00     4.13
+ATOM     11    O STP    70      -3.892  20.731  20.227    0.00     4.29
+ATOM     12    O STP    70      -2.587  21.001  19.361    0.00     3.57
+ATOM     13    C STP    70      -4.311  20.835  20.976    0.00     4.50
+ATOM     14    O STP    70      -4.221  20.819  20.916    0.00     4.45
+ATOM     15    C STP    70      -4.185  20.863  21.147    0.00     4.43
+ATOM     16    O STP    70      -4.890  27.100  27.581    0.00     3.44
+ATOM     17    C STP    70      -5.093  27.161  27.124    0.00     3.69
+ATOM     18    O STP    70       0.491  22.100  22.480    0.00     3.44
+ATOM     19    O STP    70       0.768  22.314  23.612    0.00     3.65
+ATOM     20    O STP    70       1.720  23.518  24.297    0.00     3.53
+ATOM     21    O STP    70       1.593  23.345  24.293    0.00     3.57
+ATOM     22    O STP    70       0.395  22.058  22.507    0.00     3.47
+ATOM     23    O STP    70       0.265  22.051  22.511    0.00     3.46
+ATOM     24    C STP    70      -0.109  22.048  22.818    0.00     3.51
+ATOM     25    O STP    70      -0.217  22.059  23.134    0.00     3.59
+ATOM     26    O STP    70      -1.216  20.970  25.066    0.00     3.91
+ATOM     27    O STP    70       0.365  22.004  23.682    0.00     3.67
+ATOM     28    O STP    70       0.341  22.104  23.422    0.00     3.68
+ATOM     29    O STP    70       0.670  22.270  23.620    0.00     3.67
+ATOM     30    C STP    70      -2.701  21.363  23.050    0.00     4.12
+ATOM     31    C STP    70      -0.927  21.886  23.047    0.00     3.57
+ATOM     32    O STP    70       1.593  23.349  24.297    0.00     3.57
+ATOM     33    O STP    70      -3.947  20.979  23.899    0.00     4.66
+ATOM     34    O STP    70      -2.362  20.595  25.162    0.00     4.35
+ATOM     35    O STP    70       1.678  23.614  24.877    0.00     3.49
+ATOM     36    O STP    70       1.688  23.606  24.826    0.00     3.50
+ATOM     37    O STP    70      -2.857  21.276  23.152    0.00     4.20
+ATOM     38    O STP    70      -3.120  20.998  23.641    0.00     4.35
+ATOM     39    O STP    70      -3.362  21.047  23.488    0.00     4.45
+ATOM     40    O STP    70      -4.610  21.824  25.361    0.00     4.32
+ATOM     41    O STP    70      -4.740  24.268  26.561    0.00     3.62
+ATOM     42    O STP    70      -3.528  23.422  27.400    0.00     3.48
+ATOM     43    O STP    70       1.731  23.652  24.433    0.00     3.55
+ATOM     44    O STP    70       1.730  23.658  24.427    0.00     3.55
+ATOM     45    O STP    70       1.726  23.641  24.422    0.00     3.56
+ATOM     46    C STP    70      -4.616  25.099  26.685    0.00     3.53
+ATOM     47    O STP    70      -4.433  25.424  26.872    0.00     3.51
+ATOM     48    O STP    70      -3.866  24.198  27.463    0.00     3.49
+ATOM     49    O STP    70      -3.857  24.633  27.470    0.00     3.44
+TER
+END

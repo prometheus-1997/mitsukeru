@@ -1,0 +1,13 @@
+test_complete_curated_import_closure_loads_without_old_data (test_portable_backend.PortableBackendTests.test_complete_curated_import_closure_loads_without_old_data) ... ok
+test_esr1_inference_uses_pinned_model_and_tiny_provenance (test_portable_backend.PortableBackendTests.test_esr1_inference_uses_pinned_model_and_tiny_provenance) ... ok
+test_extracted_coordinate_reader_is_algorithmically_identical (test_portable_backend.PortableBackendTests.test_extracted_coordinate_reader_is_algorithmically_identical) ... ok
+test_internal_backend_requires_gateway_key (test_portable_backend.PortableBackendTests.test_internal_backend_requires_gateway_key) ... ok
+test_packaged_compute_proof_has_no_old_output_dependency (test_portable_backend.PortableBackendTests.test_packaged_compute_proof_has_no_old_output_dependency) ... ok
+test_release_runtime_never_falls_back_to_historical_sibling (test_portable_backend.PortableBackendTests.test_release_runtime_never_falls_back_to_historical_sibling) ... ok
+test_seed_registers_packaged_baseline_without_training_files (test_portable_backend.PortableBackendTests.test_seed_registers_packaged_baseline_without_training_files) ... ok
+test_workspace_state_and_snapshot_roots_stay_separate (test_portable_backend.PortableBackendTests.test_workspace_state_and_snapshot_roots_stay_separate) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 6.044s
+
+OK

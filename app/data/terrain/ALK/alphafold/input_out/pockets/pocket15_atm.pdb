@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    15:
+HEADER 0  - Pocket Score                      : -0.0480
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.9231
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6405
+HEADER 5  - Mean B-factor of pocket residues  : 0.9467
+HEADER 6  - Hydrophobicity Score              : -13.4000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 406.8297
+HEADER 10 - Pocket volume (convex hull)       : 30.5445
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.2917
+ATOM   8959   CG GLN A1177       7.578 -10.958  19.297  0.00  0.00           C 0
+ATOM   8960   CD GLN A1177       9.091 -10.927  19.451  0.00  0.00           C 0
+ATOM   8957   CB GLN A1177       6.839 -11.734  20.397  0.00  0.00           C 0
+ATOM   8950  CD2 HIS A1176       6.307 -13.746  15.836  0.00  0.00           C 0
+ATOM   8995  NH2 ARG A1181       2.590 -12.393  26.842  0.27  5.47           N 0
+ATOM   8996   CZ ARG A1181       2.436 -13.428  26.073  0.00  0.00           C 0
+ATOM   8994  NH1 ARG A1181       3.030 -14.531  26.438  0.00  0.00           N 0
+ATOM   8955   CA GLN A1177       5.350 -11.953  20.082  0.00  0.00           C 0
+ATOM   9658   NZ LYS A1267       2.511  -9.611  23.136  0.00  0.00           N 0
+ATOM   8954    N GLN A1177       5.216 -12.974  19.034  0.00  0.00           N 0
+ATOM   8945   CA HIS A1176       4.045 -14.712  17.739  0.00  0.00           C 0
+ATOM   8940    O ASN A1175       4.135 -17.518  17.426  0.54  2.14           O 0
+ATOM   8992   CD ARG A1181       1.526 -14.431  23.972  0.00  0.00           C 0
+ATOM   8946    C HIS A1176       4.048 -13.556  18.746  0.00  0.00           C 0
+ATOM   8962  OE1 GLN A1177       9.670 -11.467  20.381  0.00  0.00           O 0
+ATOM   8953  NE2 HIS A1176       7.076 -12.604  15.629  0.74  6.56           N 0
+ATOM   8948    O HIS A1176       2.998 -13.187  19.270  0.00  0.00           O 0
+ATOM   8993   NE ARG A1181       1.718 -13.355  24.965  0.51  1.09           N 0
+ATOM   8961  NE2 GLN A1177       9.772 -10.281  18.533  0.00  0.00           N 0
+ATOM   8943  OD1 ASN A1175       3.269 -18.747  20.810  0.00  0.00           O 0
+ATOM   8942  ND2 ASN A1175       4.447 -20.086  19.544  0.00  0.00           N 0
+TER
+END

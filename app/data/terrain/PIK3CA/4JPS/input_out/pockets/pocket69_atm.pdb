@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    69:
+HEADER 0  - Pocket Score                      : -0.0504
+HEADER 1  - Drug Score                        : 0.0021
+HEADER 2  - Number of alpha spheres           :    32
+HEADER 3  - Mean alpha-sphere radius          : 3.7406
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4516
+HEADER 5  - Mean B-factor of pocket residues  : 0.2493
+HEADER 6  - Hydrophobicity Score              : 33.4444
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.7778
+HEADER 9  - Pocket volume (Monte Carlo)       : 331.0139
+HEADER 10 - Pocket volume (convex hull)       : 38.0026
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.4062
+ATOM   4442    O PRO A 609     -24.352 -42.951  35.596  0.62  4.29           O 0
+ATOM   4508  NH1 ARG A 617     -24.707 -46.735  30.503  0.69  6.56           N 0
+ATOM   4453   CE MET A 610     -25.633 -46.334  37.754  0.00  0.00           C 0
+ATOM   4452   SD MET A 610     -27.117 -46.693  36.809  0.00  0.00           S 0
+ATOM   4473   CA GLY A 613     -23.838 -43.262  32.229  0.00  0.00           C 0
+ATOM   4509  NH2 ARG A 617     -26.918 -46.192  30.248  0.41  2.19           N 0
+ATOM   4450   CB MET A 610     -28.384 -44.264  36.222  0.00  0.00           C 0
+ATOM   4267  CG1 VAL A 587     -30.596 -43.605  32.490  0.00  0.00           C 0
+ATOM   4449    O MET A 610     -27.177 -43.001  33.388  0.60  1.07           O 0
+ATOM   4275   CD LYS A 588     -30.886 -51.179  32.462  0.00  0.00           C 0
+ATOM   3692   SD MET A 489     -30.217 -49.673  39.141  0.00  0.00           S 0
+ATOM   3691   CG MET A 489     -29.492 -51.266  38.629  0.00  0.00           C 0
+ATOM   4507   CZ ARG A 617     -25.776 -46.609  29.721  0.00  0.00           C 0
+ATOM   4239    O TYR A 584     -33.350 -46.717  34.776  0.60  3.21           O 0
+ATOM   4451   CG MET A 610     -28.167 -45.300  37.323  0.00  0.00           C 0
+ATOM   4447   CA MET A 610     -27.076 -43.637  35.683  0.00  0.00           C 0
+ATOM   4273   CB LYS A 588     -32.372 -49.115  32.312  0.00  0.00           C 0
+ATOM   4774  CD1 LEU A 648     -20.902 -45.690  32.688  0.00  0.00           C 0
+ATOM   4269    N LYS A 588     -32.411 -46.711  31.784  0.00  0.00           N 0
+ATOM   4272    O LYS A 588     -31.542 -48.762  29.075  0.50  5.36           O 0
+ATOM   4506   NE ARG A 617     -25.699 -46.888  28.426  0.75  6.56           N 0
+ATOM   4270   CA LYS A 588     -31.905 -48.011  31.325  0.00  0.00           C 0
+TER
+END

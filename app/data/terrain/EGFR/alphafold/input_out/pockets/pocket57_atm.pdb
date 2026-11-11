@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    57:
+HEADER 0  - Pocket Score                      : -0.1545
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.0368
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5941
+HEADER 5  - Mean B-factor of pocket residues  : 0.9375
+HEADER 6  - Hydrophobicity Score              : 11.5000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 145.8767
+HEADER 10 - Pocket volume (convex hull)       : 0.8612
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   3801    O ASN A 493      39.568   2.465 -28.484  0.71  9.64           O 0
+ATOM   3817   CA GLY A 495      39.540   2.749 -32.803  0.00  0.00           C 0
+ATOM   3809    O ARG A 494      37.307   2.428 -31.189  0.50  5.36           O 0
+ATOM   3644  ND2 ASN A 473      34.949   7.748 -32.113  0.00  0.00           N 0
+ATOM   3820    N GLU A 496      37.884   3.749 -34.301  0.75  2.19           N 0
+ATOM   3645  OD1 ASN A 473      33.855   7.610 -30.215  0.53  4.29           O 0
+ATOM   3800   CB ASN A 493      36.490   3.192 -26.817  0.00  0.00           C 0
+ATOM   3803  ND2 ASN A 493      35.560   5.128 -25.694  0.75  1.09           N 0
+ATOM   3779    O ILE A 490      36.814   9.695 -26.947  0.57  8.57           O 0
+ATOM   3797    N ASN A 493      38.806   3.799 -26.307  0.47  1.09           N 0
+ATOM   3784   CA ILE A 491      38.670   8.125 -25.485  0.00  0.00           C 0
+ATOM   3785    C ILE A 491      39.097   6.695 -25.134  0.00  0.00           C 0
+ATOM   3791    N SER A 492      40.204   6.208 -25.700  0.00  0.00           N 0
+TER
+END

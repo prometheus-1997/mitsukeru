@@ -1,0 +1,60 @@
+{
+  "workers": 2,
+  "scoring": "vina",
+  "method": "local refinement ranked by native log score",
+  "rejected_outside": 13,
+  "ranks": [
+    {
+      "original_rank": 24,
+      "vina_score": -6.022
+    },
+    {
+      "original_rank": 23,
+      "vina_score": -3.713
+    },
+    {
+      "original_rank": 15,
+      "vina_score": -3.338
+    },
+    {
+      "original_rank": 25,
+      "vina_score": -2.883
+    },
+    {
+      "original_rank": 19,
+      "vina_score": -2.149
+    },
+    {
+      "original_rank": 10,
+      "vina_score": -0.818
+    },
+    {
+      "original_rank": 3,
+      "vina_score": -0.097
+    },
+    {
+      "original_rank": 9,
+      "vina_score": 0.176
+    },
+    {
+      "original_rank": 13,
+      "vina_score": 3.883
+    },
+    {
+      "original_rank": 17,
+      "vina_score": 4.933
+    },
+    {
+      "original_rank": 6,
+      "vina_score": 21.931
+    },
+    {
+      "original_rank": 12,
+      "vina_score": 37.523
+    },
+    {
+      "original_rank": 7,
+      "vina_score": 80.859
+    }
+  ]
+}

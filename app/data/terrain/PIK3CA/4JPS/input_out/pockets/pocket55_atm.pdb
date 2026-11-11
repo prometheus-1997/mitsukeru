@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    55:
+HEADER 0  - Pocket Score                      : -0.0223
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.0247
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6414
+HEADER 5  - Mean B-factor of pocket residues  : 0.1912
+HEADER 6  - Hydrophobicity Score              : 0.4000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 219.0407
+HEADER 10 - Pocket volume (convex hull)       : 5.2485
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2222
+ATOM   8818   CB GLN B 455     -17.989   5.312  48.213  0.00  0.00           C 0
+ATOM   8817    O GLN B 455     -16.059   3.034  46.972  0.00  0.00           O 0
+ATOM   8815   CA GLN B 455     -17.044   5.210  47.008  0.00  0.00           C 0
+ATOM   8819   CG GLN B 455     -17.852   6.591  49.035  0.00  0.00           C 0
+ATOM   8859   CE LYS B 459     -16.053   0.349  51.132  0.00  0.00           C 0
+ATOM   8821  OE1 GLN B 455     -19.565   5.884  50.580  0.00  0.00           O 0
+ATOM   8860   NZ LYS B 459     -14.953   0.272  52.134  0.13  7.66           N 0
+ATOM   8845    C GLU B 458     -12.543   1.964  45.767  0.00  0.00           C 0
+ATOM   8885  OE1 GLU B 462     -10.168   0.377  50.387  0.54  6.43           O 0
+ATOM   8846    O GLU B 458     -11.440   1.411  45.771  0.76  5.36           O 0
+ATOM   8847   CB GLU B 458     -12.801   4.474  45.872  0.00  0.00           C 0
+ATOM   8856   CB LYS B 459     -14.872   0.156  48.074  0.00  0.00           C 0
+ATOM   9836  CD2 LEU B 573     -18.905   1.713  48.894  0.00  0.00           C 0
+ATOM   8850  OE1 GLU B 458     -12.940   7.066  47.091  0.00  0.00           O 0
+ATOM   8852    N LYS B 459     -13.609   1.487  46.434  0.00  0.00           N 0
+ATOM   8853   CA LYS B 459     -13.598   0.261  47.230  0.00  0.00           C 0
+TER
+END

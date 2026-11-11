@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.0237
+HEADER 1  - Drug Score                        : 0.0040
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.9815
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6408
+HEADER 5  - Mean B-factor of pocket residues  : 0.3484
+HEADER 6  - Hydrophobicity Score              : 4.5714
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 284.0785
+HEADER 10 - Pocket volume (convex hull)       : 8.1613
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.9091
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM   1813   CB ALA A 687      69.881  32.829  93.007  0.00  0.00           C 0
+ATOM   1839   CZ ARG A 690      66.768  35.466  97.700  0.00  0.00           C 0
+ATOM   1841  NH2 ARG A 690      66.035  34.365  97.554  0.83  4.37           N 0
+ATOM   1840  NH1 ARG A 690      67.556  35.604  98.762  0.68  9.84           N 0
+ATOM   1836   CG ARG A 690      67.146  38.541  95.641  0.00  0.00           C 0
+ATOM   2020   OG SER A 712      73.427  36.798  91.301  0.50  6.43           O 0
+ATOM   1843   CA LEU A 691      69.108  39.271  90.904  0.00  0.00           C 0
+ATOM   1868   CG GLU A 694      69.129  42.728  94.034  0.00  0.00           C 0
+ATOM   1812    O ALA A 687      68.907  35.717  91.913  0.55  2.14           O 0
+ATOM   1837   CD ARG A 690      67.492  37.669  96.825  0.00  0.00           C 0
+ATOM   1835   CB ARG A 690      66.984  37.662  94.418  0.00  0.00           C 0
+ATOM   1810   CA ALA A 687      68.626  33.683  93.158  0.00  0.00           C 0
+ATOM   1838   NE ARG A 690      66.720  36.425  96.779  0.87  4.37           N 0
+ATOM   1809    N ALA A 687      67.464  32.835  93.335  0.63  2.19           N 0
+ATOM   1842    N LEU A 691      68.102  38.574  91.692  0.00  0.00           N 0
+ATOM   1833    C ARG A 690      67.265  39.214  92.498  0.00  0.00           C 0
+ATOM   1848  CD1 LEU A 691      71.731  39.898  89.583  0.00  0.00           C 0
+ATOM   1993  NE2 GLN A 708      75.446  42.285  93.764  0.00  0.00           N 0
+ATOM   1957   CG PRO A 704      73.143  44.648  90.749  0.00  0.00           C 0
+ATOM   1867   CB GLU A 694      69.373  43.409  92.702  0.00  0.00           C 0
+TER
+END

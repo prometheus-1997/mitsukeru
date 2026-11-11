@@ -1,0 +1,55 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    77:
+HEADER 0  - Pocket Score                      : -0.1350
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    54
+HEADER 3  - Mean alpha-sphere radius          : 3.9666
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4837
+HEADER 5  - Mean B-factor of pocket residues  : 0.6248
+HEADER 6  - Hydrophobicity Score              : 20.6667
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.0833
+HEADER 9  - Pocket volume (Monte Carlo)       : 501.6087
+HEADER 10 - Pocket volume (convex hull)       : 77.5885
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 8.6000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.1852
+ATOM   4105   OH TYR A 508     -14.111 -17.301 -51.908  0.61  9.64           O 0
+ATOM   4193    O ASP A 520     -15.432 -15.767 -46.395  0.00  0.00           O 0
+ATOM   4186  NH1 ARG A 519     -10.018 -13.447 -50.888  0.00  0.00           N 0
+ATOM   4192   CB ASP A 520     -15.983 -12.837 -45.651  0.00  0.00           C 0
+ATOM   4073    O ALA A 504      -8.814 -10.163 -50.909  0.52  5.36           O 0
+ATOM   4072   CB ALA A 504      -9.600  -7.889 -48.679  0.00  0.00           C 0
+ATOM   4196  OD2 ASP A 520     -15.397 -10.573 -46.064  0.00  0.00           O 0
+ATOM   4177    O ALA A 518      -9.925 -13.596 -42.919  0.51  4.29           O 0
+ATOM   4172  CD2 LEU A 517      -4.166 -11.716 -42.780  0.00  0.00           C 0
+ATOM   4063   CB GLU A 503      -5.393  -8.733 -45.487  0.00  0.00           C 0
+ATOM   4068  OE2 GLU A 503      -5.343  -8.847 -42.618  0.60  2.14           O 0
+ATOM   4168   CB LEU A 517      -4.897 -14.078 -43.387  0.00  0.00           C 0
+ATOM   4195  OD1 ASP A 520     -15.578 -11.228 -43.945  0.40  9.64           O 0
+ATOM   4189    N ASP A 520     -13.846 -13.828 -44.946  0.71  2.19           N 0
+ATOM   4064    O GLU A 503      -6.302 -10.541 -48.199  0.61  3.21           O 0
+ATOM   4070   CA ALA A 504      -8.537  -8.984 -48.816  0.00  0.00           C 0
+ATOM   4041  CG1 VAL A 500      -9.652  -5.108 -44.260  0.00  0.00           C 0
+ATOM   4183   CG ARG A 519     -10.154 -14.702 -47.033  0.00  0.00           C 0
+ATOM   4188   CZ ARG A 519      -9.017 -13.557 -50.060  0.00  0.00           C 0
+ATOM   4069    N ALA A 504      -7.363  -8.581 -48.041  0.71  1.09           N 0
+ATOM   4494  NH2 ARG A 555      -6.851  -8.674 -40.367  0.31  3.28           N 0
+ATOM   4505  NE2 HIS A 556     -10.899  -7.477 -39.680  0.84  3.28           N 0
+ATOM   4040    O VAL A 500      -7.633  -6.180 -46.583  0.59  1.07           O 0
+ATOM   4502  CD2 HIS A 556     -11.661  -8.606 -39.362  0.00  0.00           C 0
+ATOM   4126   CB ALA A 511      -6.137 -15.786 -47.509  0.00  0.00           C 0
+ATOM   4179   CA ARG A 519     -11.578 -14.653 -44.943  0.00  0.00           C 0
+ATOM   4473    O SER A 553      -9.660 -13.621 -38.542  0.61  5.36           O 0
+ATOM   4493  NH1 ARG A 555      -6.798 -10.430 -38.978  0.00  0.00           N 0
+ATOM   4062    C GLU A 503      -6.329  -9.382 -47.770  0.00  0.00           C 0
+ATOM   4181   CB ARG A 519     -11.453 -15.179 -46.382  0.00  0.00           C 0
+ATOM   4103  CE1 TYR A 508     -12.274 -18.192 -50.643  0.00  0.00           C 0
+ATOM   4184   CD ARG A 519     -10.068 -15.179 -48.486  0.00  0.00           C 0
+ATOM   4495   CZ ARG A 555      -7.094  -9.179 -39.196  0.00  0.00           C 0
+TER
+END

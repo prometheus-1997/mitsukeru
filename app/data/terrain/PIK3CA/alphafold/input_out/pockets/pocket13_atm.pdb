@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : 0.0587
+HEADER 1  - Drug Score                        : 0.0039
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 4.0159
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6115
+HEADER 5  - Mean B-factor of pocket residues  : 0.9568
+HEADER 6  - Hydrophobicity Score              : -10.8571
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 328.3930
+HEADER 10 - Pocket volume (convex hull)       : 11.8831
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.7143
+ATOM   7224   CB LYS A 886     -27.096 -18.957  28.769  0.00  0.00           C 0
+ATOM   7230    N GLY A 887     -29.187 -20.553  26.800  0.00  0.00           N 0
+ATOM   7222   CA LYS A 886     -27.122 -19.340  27.278  0.00  0.00           C 0
+ATOM   7226   CG LYS A 886     -25.701 -19.161  29.375  0.00  0.00           C 0
+ATOM   7254   CB TYR A 890     -27.047 -22.225  22.945  0.00  0.00           C 0
+ATOM   7256   CG TYR A 890     -25.999 -23.309  22.804  0.00  0.00           C 0
+ATOM   7233    O GLY A 887     -29.816 -21.260  24.136  0.53  7.50           O 0
+ATOM   7257  CD1 TYR A 890     -26.338 -24.543  22.214  0.00  0.00           C 0
+ATOM   7194   CE LYS A 882     -24.060 -25.881  27.957  0.00  0.00           C 0
+ATOM   7228   CE LYS A 886     -24.200 -19.054  31.326  0.00  0.00           C 0
+ATOM   7227   CD LYS A 886     -25.635 -18.787  30.860  0.00  0.00           C 0
+ATOM   7192   CG LYS A 882     -23.078 -23.774  27.013  0.00  0.00           C 0
+ATOM   7202  OD1 ASP A 883     -20.942 -21.120  31.178  0.79  4.29           O 0
+ATOM   7191    O LYS A 882     -23.416 -20.515  27.495  0.54  1.07           O 0
+ATOM   7163  NE2 GLN A 879     -19.805 -23.846  30.434  0.26  2.19           N 0
+ATOM   7217    O ASN A 885     -25.640 -19.904  24.939  0.00  0.00           O 0
+TER
+END

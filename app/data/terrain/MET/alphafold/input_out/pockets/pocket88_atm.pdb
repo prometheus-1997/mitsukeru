@@ -1,0 +1,63 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    88:
+HEADER 0  - Pocket Score                      : -0.2610
+HEADER 1  - Drug Score                        : 0.0013
+HEADER 2  - Number of alpha spheres           :    63
+HEADER 3  - Mean alpha-sphere radius          : 3.9235
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4984
+HEADER 5  - Mean B-factor of pocket residues  : 0.8255
+HEADER 6  - Hydrophobicity Score              : 29.6667
+HEADER 7  - Polarity Score                    :     9
+HEADER 8  - Amino Acid based volume Score     : 4.4667
+HEADER 9  - Pocket volume (Monte Carlo)       : 609.5596
+HEADER 10 - Pocket volume (convex hull)       : 145.9884
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 11.6250
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.2540
+ATOM    279   CG ASN A  38     -17.050  -8.319 -24.034  0.00  0.00           C 0
+ATOM    277   CB ASN A  38     -17.682  -8.063 -25.393  0.00  0.00           C 0
+ATOM    281  OD1 ASN A  38     -15.867  -8.130 -23.817  0.69  7.50           O 0
+ATOM    297   CE LYS A  40     -15.082 -12.163 -30.381  0.00  0.00           C 0
+ATOM    278    O ASN A  38     -17.516  -8.099 -28.361  0.41  3.21           O 0
+ATOM    303    O TYR A  41     -13.252  -6.843 -35.888  0.74  3.21           O 0
+ATOM    293   CB LYS A  40     -16.097  -9.128 -32.571  0.00  0.00           C 0
+ATOM    319  OE1 GLN A  42     -14.089 -10.328 -39.050  0.00  0.00           O 0
+ATOM    296   CD LYS A  40     -15.563 -11.419 -31.633  0.00  0.00           C 0
+ATOM    295   CG LYS A  40     -15.700  -9.924 -31.319  0.00  0.00           C 0
+ATOM   3818   CB LEU A 480     -10.297  -7.985 -26.780  0.00  0.00           C 0
+ATOM    276    C ASN A  38     -17.365  -7.052 -27.728  0.00  0.00           C 0
+ATOM    271    O VAL A  37     -14.686  -5.245 -25.835  0.43  3.21           O 0
+ATOM    275   CA ASN A  38     -16.865  -7.093 -26.269  0.00  0.00           C 0
+ATOM   3822  CD2 LEU A 480     -10.027 -10.323 -25.925  0.00  0.00           C 0
+ATOM   4044   CD LYS A 509      -3.907 -12.836 -34.640  0.00  0.00           C 0
+ATOM   3827    O LEU A 481      -7.636  -9.725 -31.470  0.00  0.00           O 0
+ATOM    342  OD1 ASN A  45      -6.586 -11.523 -38.770  0.00  0.00           O 0
+ATOM   4046   NZ LYS A 509      -5.584 -14.389 -33.759  0.00  0.00           N 0
+ATOM    298   NZ LYS A  40     -14.735 -13.574 -30.681  0.00  0.00           N 0
+ATOM   3815    N LEU A 480     -10.729  -5.740 -27.584  0.47  2.19           N 0
+ATOM   4061  OG1 THR A 511      -4.954  -7.122 -35.887  0.79  7.50           O 0
+ATOM   3819    O LEU A 480     -10.153  -7.473 -29.788  0.62  7.50           O 0
+ATOM    299    N TYR A  41     -15.182  -6.073 -34.025  0.52  2.19           N 0
+ATOM   3811  CD2 PHE A 479     -10.852  -4.372 -31.121  0.00  0.00           C 0
+ATOM   3813  CE2 PHE A 479      -9.965  -4.193 -32.194  0.00  0.00           C 0
+ATOM   3824   CA LEU A 481      -7.425  -7.492 -30.589  0.00  0.00           C 0
+ATOM   3833    C ASP A 482      -5.791 -11.090 -27.895  0.00  0.00           C 0
+ATOM   3832   CA ASP A 482      -5.991 -10.856 -29.408  0.00  0.00           C 0
+ATOM   3839    N SER A 483      -5.405 -12.294 -27.468  0.71  3.28           N 0
+ATOM   3830  CD2 LEU A 481      -6.723  -5.330 -32.884  0.00  0.00           C 0
+ATOM   4060  CG2 THR A 511      -6.440  -5.480 -36.676  0.00  0.00           C 0
+ATOM    326  CD1 LEU A  43      -9.725  -3.844 -36.082  0.00  0.00           C 0
+ATOM    291   CA LYS A  40     -16.004  -7.613 -32.335  0.00  0.00           C 0
+ATOM    341  ND2 ASN A  45      -8.165 -10.194 -39.498  0.00  0.00           N 0
+ATOM    286    O MET A  39     -15.805  -5.392 -30.631  0.55  1.07           O 0
+ATOM    320    N LEU A  43     -11.665  -6.472 -39.006  0.00  0.00           N 0
+ATOM    338   CB ASN A  45      -6.019  -9.193 -38.929  0.00  0.00           C 0
+ATOM    323   CB LEU A  43      -9.773  -5.114 -38.225  0.00  0.00           C 0
+ATOM    324    O LEU A  43      -9.466  -7.657 -40.127  0.45  1.07           O 0
+ATOM    340   CG ASN A  45      -6.939 -10.393 -39.071  0.00  0.00           C 0
+TER
+END

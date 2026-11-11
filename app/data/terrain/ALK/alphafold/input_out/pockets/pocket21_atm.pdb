@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    21:
+HEADER 0  - Pocket Score                      : -0.0581
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.1233
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5020
+HEADER 5  - Mean B-factor of pocket residues  : 0.8306
+HEADER 6  - Hydrophobicity Score              : 35.7500
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.8750
+HEADER 9  - Pocket volume (Monte Carlo)       : 275.4605
+HEADER 10 - Pocket volume (convex hull)       : 4.6555
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.4444
+ATOM   5477  CE1 TYR A 705       2.597  17.520 -23.026  0.00  0.00           C 0
+ATOM   5333  CD2 LEU A 684       1.209  15.044 -16.386  0.00  0.00           C 0
+ATOM   5475  CD1 TYR A 705       1.431  17.949 -23.693  0.00  0.00           C 0
+ATOM   5350  CG2 THR A 686       3.923  13.887 -19.978  0.00  0.00           C 0
+ATOM   5468    O ALA A 704      -0.959  15.493 -25.288  0.00  0.00           O 0
+ATOM   5351  OG1 THR A 686       4.548  14.076 -22.274  0.70  4.29           O 0
+ATOM   5330    O LEU A 684       2.720  18.252 -19.352  0.60  2.14           O 0
+ATOM   5515   CB LEU A 710       0.736  22.264 -21.902  0.00  0.00           C 0
+ATOM   5503   OG SER A 708      -1.978  20.149 -22.863  0.00  0.00           O 0
+ATOM   5326    N LEU A 684       1.934  19.911 -16.973  0.00  0.00           N 0
+ATOM   5501   CB SER A 708      -3.164  19.713 -22.235  0.00  0.00           C 0
+ATOM   5504    N ASN A 709      -3.902  22.610 -21.559  0.49  2.19           N 0
+ATOM   5306    O HIS A 682      -1.217  22.038 -15.975  0.64  8.57           O 0
+ATOM   5329   CB LEU A 684       1.652  17.498 -16.654  0.00  0.00           C 0
+ATOM   5308  CD2 HIS A 682      -2.377  19.718 -13.984  0.00  0.00           C 0
+ATOM   5311  NE2 HIS A 682      -3.684  19.228 -14.071  0.56  4.37           N 0
+TER
+END

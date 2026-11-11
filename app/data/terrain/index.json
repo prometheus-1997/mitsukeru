@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0",
+  "description": "fpocket geometry computed on deposited input coordinates; not binding or clinical evidence.",
+  "runs": [
+    {
+      "symbol": "EGFR",
+      "accession": "P00533",
+      "structure_id": "alphafold",
+      "source_kind": "alphafold_predicted",
+      "result_path": "data/terrain/EGFR/alphafold/result.json",
+      "status": "success",
+      "pocket_count": 94,
+      "duration_seconds": 20.946,
+      "result_sha256": "4191d0ec6c17ba080af8fb5cf53996e48cc7d0e8048d6f3c6b3abd594d2ea3e0"
+    },
+    {
+      "symbol": "EGFR",
+      "accession": "P00533",
+      "structure_id": "2ITY",
+      "source_kind": "rcsb_experimental",
+      "result_path": "data/terrain/EGFR/2ITY/result.json",
+      "status": "success",
+      "pocket_count": 20,
+      "duration_seconds": 2.208,
+      "result_sha256": "ee94dbb76bc2bcfe655f18065f73ffb5314fde2db508d2da06cd80b6689c7275"
+    },
+    {
+      "symbol": "ERBB2",
+      "accession": "P04626",
+      "structure_id": "alphafold",
+      "source_kind": "alphafold_predicted",
+      "result_path": "data/terrain/ERBB2/alphafold/result.json",
+      "status": "success",
+      "pocket_count": 108,
+      "duration_seconds": 20.393,
+      "result_sha256": "2badf223aa194792cbb9f9319df310256584c675c4b5fc5ff90b301ffc11a610"
+    },
+    {
+      "symbol": "ERBB2",
+      "accession": "P04626",
+      "structure_id": "3PP0",
+      "source_kind": "rcsb_experimental",
+      "result_path": "data/terrain/ERBB2/3PP0/result.json",
+      "status": "success",
+      "pocket_count": 40,
+      "duration_seconds": 7.325,
+      "result_sha256": "ec8d64782245f4a4a789508d4493645630d9544fbc0da183cd4b605bc764d2a6"
+    },
+    {
+      "symbol": "BRAF",
+      "accession": "P15056",
+      "structure_id": "alphafold",
+      "source_kind": "alphafold_predicted",
+      "result_path": "data/terrain/BRAF/alphafold/result.json",
+      "status": "success",
+      "pocket_count": 50,
+      "duration_seconds": 10.99,
+      "result_sha256": "550c75d40682d8a4df808fb831305a191db2783246f9795134bb089efd1efcba"
+    },
+    {
+      "symbol": "BRAF",
+      "accession": "P15056",
+      "structure_id": "1UWH",
+      "source_kind": "rcsb_experimental",
+      "result_path": "data/terrain/BRAF/1UWH/result.json",
+      "status": "success",
+      "pocket_count": 39,
+      "duration_seconds": 3.704,
+      "result_sha256": "2f87d1e43ee8bb93b531f41d24e844e6a2ae1d586d516e3f205c7a44b8a10326"
+    },
+    {
+      "symbol": "ALK",
+      "accession": "Q9UM73",
+      "structure_id": "alphafold",
+      "source_kind": "alphafold_predicted",
+      "result_path": "data/terrain/ALK/alphafold/result.json",
+      "status": "success",
+      "pocket_count": 131,
+      "duration_seconds": 43.543,
+      "result_sha256": "ccc5dc74408a9ce94382acd0ff822cb72e5c8759bd017d3582434b23cb0c2bb8"
+    },
+    {
+      "symbol": "ALK",
+      "accession": "Q9UM73",
+      "structure_id": "2XP2",
+      "source_kind": "rcsb_experimental",
+      "result_path": "data/terrain/ALK/2XP2/result.json",
+      "status": "success",
+      "pocket_count": 20,
+      "duration_seconds": 1.373,
+      "result_sha256": "05d86b64b95367c3b6ac156aa8a6219b2e70a614e07be2e7644733e6bae82fa6"
+    },
+    {
+      "symbol": "MET",
+      "accession": "P08581",
+      "structure_id": "alphafold",
+      "source_kind": "alphafold_predicted",
+      "result_path": "data/terrain/MET/alphafold/result.json",
+      "status": "success",
+      "pocket_count": 95,
+      "duration_seconds": 20.353,
+      "result_sha256": "795786095320e61ff0a12abf87afbf24fd4eada060e921420076766df1ae9102"
+    },
+    {
+      "symbol": "MET",
+      "accession": "P08581",
+      "structure_id": "3DKC",
+      "source_kind": "rcsb_experimental",
+      "result_path": "data/terrain/MET/3DKC/result.json",
+      "status": "success",
+      "pocket_count": 20,
+      "duration_seconds": 1.59,
+      "result_sha256": "060aa3a2e375a6952e40c9f14988260406fe66a45cd327f30421eb04ed34f17e"
+    },
+    {
+      "symbol": "KIT",
+      "accession": "P10721",
+      "structure_id": "alphafold",
+      "source_kind": "alphafold_predicted",
+      "result_path": "data/terrain/KIT/alphafold/result.json",
+      "status": "success",
+      "pocket_count": 67,
+      "duration_seconds": 11.332,
+      "result_sha256": "8ffa6ca8ff0582105b1b4a40a8813124c4bb181da73b07745e34c335e9193d4b"
+    },
+    {
+      "symbol": "KIT",
+      "accession": "P10721",
+      "structure_id": "1T46",
+      "source_kind": "rcsb_experimental",
+      "result_path": "data/terrain/KIT/1T46/result.json",
+      "status": "success",
+      "pocket_count": 20,
+      "duration_seconds": 1.491,
+      "result_sha256": "ea3529fdeae978eb4d3e50e05cceb8b6b30e1353088b790b93a93151f5fa3e6f"
+    },
+    {
+      "symbol": "PIK3CA",
+      "accession": "P42336",
+      "structure_id": "alphafold",
+      "source_kind": "alphafold_predicted",
+      "result_path": "data/terrain/PIK3CA/alphafold/result.json",
+      "status": "success",
+      "pocket_count": 89,
+      "duration_seconds": 13.055,
+      "result_sha256": "756f63fc4d6f4b996a51eb8f2cfd509c5562a84eb2894b2c3358677dc285fc26"
+    },
+    {
+      "symbol": "PIK3CA",
+      "accession": "P42336",
+      "structure_id": "4JPS",
+      "source_kind": "rcsb_experimental",
+      "result_path": "data/terrain/PIK3CA/4JPS/result.json",
+      "status": "success",
+      "pocket_count": 97,
+      "duration_seconds": 13.325,
+      "result_sha256": "d44f8aa54a106f16165bae467b06eb1b05291c90864245cf5c4cfbab17e44031"
+    },
+    {
+      "symbol": "AKT1",
+      "accession": "P31749",
+      "structure_id": "alphafold",
+      "source_kind": "alphafold_predicted",
+      "result_path": "data/terrain/AKT1/alphafold/result.json",
+      "status": "success",
+      "pocket_count": 41,
+      "duration_seconds": 3.263,
+      "result_sha256": "d886d4b5e7b54b5eefaa60daf0320be0bf22b129537a2703a8bea71f0afd2255"
+    },
+    {
+      "symbol": "AKT1",
+      "accession": "P31749",
+      "structure_id": "4EJN",
+      "source_kind": "rcsb_experimental",
+      "result_path": "data/terrain/AKT1/4EJN/result.json",
+      "status": "success",
+      "pocket_count": 21,
+      "duration_seconds": 2.232,
+      "result_sha256": "29ea652899cc51c679b2c16ff283fe60a7fae5c31c5d6fb1548607821aaa0932"
+    },
+    {
+      "symbol": "KRAS",
+      "accession": "P01116",
+      "structure_id": "alphafold",
+      "source_kind": "alphafold_predicted",
+      "result_path": "data/terrain/KRAS/alphafold/result.json",
+      "status": "success",
+      "pocket_count": 10,
+      "duration_seconds": 0.891,
+      "result_sha256": "3df6f418d4c2eda01d3b997ee0068950cd33489ccfb23244d92241cc64f44a47"
+    },
+    {
+      "symbol": "KRAS",
+      "accession": "P01116",
+      "structure_id": "6GJ8",
+      "source_kind": "rcsb_experimental",
+      "result_path": "data/terrain/KRAS/6GJ8/result.json",
+      "status": "success",
+      "pocket_count": 10,
+      "duration_seconds": 0.799,
+      "result_sha256": "cb5241929b52c80b8c83812ec0b1048a900786144e028c4a617e207f5747e184"
+    },
+    {
+      "symbol": "ESR1",
+      "accession": "P03372",
+      "structure_id": "alphafold",
+      "source_kind": "alphafold_predicted",
+      "result_path": "data/terrain/ESR1/alphafold/result.json",
+      "status": "success",
+      "pocket_count": 38,
+      "duration_seconds": 5.041,
+      "result_sha256": "34caa2c2497b92d4138a5655224388c7d7a714ffccfee40c8d9ab4bde4228328"
+    },
+    {
+      "symbol": "ESR1",
+      "accession": "P03372",
+      "structure_id": "3ERT",
+      "source_kind": "rcsb_experimental",
+      "result_path": "data/terrain/ESR1/3ERT/result.json",
+      "status": "success",
+      "pocket_count": 15,
+      "duration_seconds": 1.198,
+      "result_sha256": "381ccabe2d060501e0040d2d3007fc7cc610533adf1321f86acdc67cc10549e5"
+    },
+    {
+      "symbol": "MET",
+      "accession": "P08581",
+      "structure_id": "8AU3",
+      "source_kind": "rcsb_experimental",
+      "result_path": "data/terrain/MET/8AU3/result.json",
+      "result_sha256": "c7f81d262f4cf2887b5bc21b2ed2683c32c843338269287e3ac2f5e59ebd0d46",
+      "status": "success",
+      "pocket_count": 40,
+      "duration_seconds": 0.013366400002269074
+    },
+    {
+      "symbol": "MET",
+      "accession": "P08581",
+      "structure_id": "6SDE",
+      "source_kind": "rcsb_experimental",
+      "result_path": "data/terrain/MET/6SDE/result.json",
+      "result_sha256": "6abf94d55a715e3b17bbfad2003e597f54321997488cc03a5bf27dcde710e42a",
+      "status": "success",
+      "pocket_count": 18,
+      "duration_seconds": 0.00742880001780577
+    },
+    {
+      "symbol": "KRAS",
+      "accession": "P01116",
+      "structure_id": "7RPZ",
+      "source_kind": "rcsb_experimental",
+      "result_path": "data/terrain/KRAS/7RPZ/result.json",
+      "result_sha256": "4857000c960d53b079abc3f24e808db1403e4f606e5fcb6ba8203b03271ffa84",
+      "status": "success",
+      "pocket_count": 8,
+      "duration_seconds": 0.0006463000026997179
+    }
+  ]
+}

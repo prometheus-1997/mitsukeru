@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    27:
+HEADER 0  - Pocket Score                      : 0.0156
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.7683
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4915
+HEADER 5  - Mean B-factor of pocket residues  : 0.8823
+HEADER 6  - Hydrophobicity Score              : 43.6250
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 260.5235
+HEADER 10 - Pocket volume (convex hull)       : 15.4758
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2273
+ATOM    113   CB LEU A  15       9.762  16.616  22.741  0.00  0.00           C 0
+ATOM    115   CG LEU A  15       8.878  15.385  22.473  0.00  0.00           C 0
+ATOM   5890  OE1 GLU A 722      14.012  11.090  21.711  0.36  5.36           O 0
+ATOM   5891  OE2 GLU A 722      13.776  10.566  23.858  0.00  0.00           O 0
+ATOM    116  CD1 LEU A  15       8.485  14.756  23.811  0.00  0.00           C 0
+ATOM     98  CG2 ILE A  13      14.683  18.235  20.588  0.00  0.00           C 0
+ATOM    114    O LEU A  15      12.226  18.336  22.559  0.00  0.00           O 0
+ATOM    100    N HIS A  14      13.105  15.327  18.927  0.51  3.28           N 0
+ATOM     93   CA ILE A  13      15.018  16.809  18.531  0.00  0.00           C 0
+ATOM   5994  CE2 PHE A 734       8.485  10.765  26.709  0.00  0.00           C 0
+ATOM   5899   CE LYS A 723      11.797   8.435  27.274  0.00  0.00           C 0
+ATOM   5900   NZ LYS A 723      12.903   8.967  28.105  0.00  0.00           N 0
+ATOM    110    N LEU A  15      11.121  16.428  20.697  0.60  2.19           N 0
+ATOM    103   CB HIS A  14      11.567  13.475  19.430  0.00  0.00           C 0
+ATOM     91    O GLY A  12      17.433  15.546  17.842  0.52  8.57           O 0
+ATOM    107  ND1 HIS A  14      13.320  11.621  19.079  0.38  4.37           N 0
+ATOM   5995   CZ PHE A 734       8.134  10.359  25.410  0.00  0.00           C 0
+ATOM   5855  CG2 ILE A 718      10.404   9.341  22.968  0.00  0.00           C 0
+ATOM   5856  CD1 ILE A 718       8.875  11.631  21.367  0.00  0.00           C 0
+TER
+END

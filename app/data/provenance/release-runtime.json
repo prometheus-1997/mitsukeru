@@ -1,0 +1,6 @@
+{
+  "schema": "mitsukeru.portable-runtime.v1",
+  "python": "../runtime/python/python.exe",
+  "site_packages": "../runtime/python/Lib/site-packages",
+  "experiment_fallback_allowed": false
+}

@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    24:
+HEADER 0  - Pocket Score                      : -0.0601
+HEADER 1  - Drug Score                        : 0.0098
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 4.0284
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5456
+HEADER 5  - Mean B-factor of pocket residues  : 0.3890
+HEADER 6  - Hydrophobicity Score              : 39.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.8750
+HEADER 9  - Pocket volume (Monte Carlo)       : 276.0524
+HEADER 10 - Pocket volume (convex hull)       : 15.0524
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 19.0000
+HEADER 13 - Number of apolar alpha sphere     :    20
+HEADER 14 - Proportion of apolar alpha sphere : 0.7692
+ATOM    397   CG LYS A 498      84.060  59.476  61.889  0.00  0.00           C 0
+ATOM    393   CA LYS A 498      82.857  57.554  63.155  0.00  0.00           C 0
+ATOM    395    O LYS A 498      83.585  56.369  65.096  0.43  4.29           O 0
+ATOM    396   CB LYS A 498      83.510  58.942  63.210  0.00  0.00           C 0
+ATOM    578  CG2 THR A 520      85.250  55.916  55.520  0.00  0.00           C 0
+ATOM    400   NZ LYS A 498      84.392  61.495  59.739  0.88  6.56           N 0
+ATOM    399   CE LYS A 498      85.425  61.309  60.798  0.00  0.00           C 0
+ATOM    565   OH TYR A 518      89.431  53.336  58.293  0.00  0.00           O 0
+ATOM    562  CE1 TYR A 518      87.272  53.064  57.319  0.00  0.00           C 0
+ATOM    564   CZ TYR A 518      88.189  52.758  58.303  0.00  0.00           C 0
+ATOM    388  CD2 PHE A 497      81.897  56.165  59.052  0.00  0.00           C 0
+ATOM    365  CD1 LEU A 494      81.805  60.807  56.960  0.00  0.00           C 0
+ATOM    423  CG1 VAL A 501      85.001  52.328  62.459  0.00  0.00           C 0
+ATOM    560  CD1 TYR A 518      86.020  52.474  57.356  0.00  0.00           C 0
+ATOM    390  CE2 PHE A 497      82.584  55.199  58.334  0.00  0.00           C 0
+ATOM    453  NH1 ARG A 505      89.745  52.689  63.188  0.00  0.00           N 0
+ATOM    563  CE2 TYR A 518      87.873  51.878  59.310  0.00  0.00           C 0
+ATOM    425    N GLY A 502      84.281  53.608  65.702  0.74  1.09           N 0
+ATOM    426   CA GLY A 502      85.262  53.783  66.756  0.00  0.00           C 0
+ATOM    422   CB VAL A 501      83.632  52.882  62.722  0.00  0.00           C 0
+TER
+END

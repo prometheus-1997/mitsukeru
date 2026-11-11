@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    25:
+HEADER 0  - Pocket Score                      : -0.0601
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.8471
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6026
+HEADER 5  - Mean B-factor of pocket residues  : 0.1623
+HEADER 6  - Hydrophobicity Score              : 16.6667
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 208.9258
+HEADER 10 - Pocket volume (convex hull)       : 2.6630
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM   2142    N HIS A 281     -20.471 -43.381 -22.092  0.00  0.00           N 0
+ATOM   2166  CD1 LEU A 283     -14.114 -45.753 -19.638  0.00  0.00           C 0
+ATOM   2149  ND1 HIS A 281     -20.922 -45.095 -18.578  0.00  0.00           N 0
+ATOM   2143   CA HIS A 281     -20.528 -44.846 -21.963  0.00  0.00           C 0
+ATOM   2163   CB LEU A 283     -14.491 -47.095 -21.745  0.00  0.00           C 0
+ATOM   2160    N LEU A 283     -16.255 -47.235 -23.448  0.00  0.00           N 0
+ATOM   2153   CA ASP A 282     -18.555 -46.841 -24.194  0.00  0.00           C 0
+ATOM   2144    C HIS A 281     -20.465 -45.683 -23.259  0.00  0.00           C 0
+ATOM   2145   CB HIS A 281     -21.669 -45.294 -21.026  0.00  0.00           C 0
+ATOM   2146    O HIS A 281     -21.318 -46.534 -23.485  0.69  4.29           O 0
+ATOM   2156    O ASP A 282     -16.598 -45.651 -24.989  0.00  0.00           O 0
+ATOM   2154    C ASP A 282     -17.048 -46.528 -24.255  0.00  0.00           C 0
+ATOM   2152    N ASP A 282     -19.346 -45.612 -23.988  0.33  3.28           N 0
+ATOM   2165   CG LEU A 283     -13.932 -45.783 -21.157  0.00  0.00           C 0
+ATOM   2158  OD1 ASP A 282     -17.587 -49.417 -24.536  0.00  0.00           O 0
+TER
+END

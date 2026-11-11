@@ -1,0 +1,97 @@
+{
+  "schema": "mitsukeru.queued-pocket-design-handoff.v1",
+  "status": "Stable staged source; real isolated queued worker, cancellation, completed resubmission and study import tested",
+  "API": {
+    "method": "POST",
+    "path": "/api/studies/{study_id}/design",
+    "body": {
+      "revision": 1,
+      "scaffold": "c1ccc([*:1])cc1",
+      "fragments": [
+        "[*:1]C"
+      ]
+    },
+    "response": "202 standard Foundation job. Poll /api/jobs/{job_id}; cancel via POST /api/jobs/{job_id}/cancel with {}.",
+    "result": "job.receipt.result.result contains existing candidates + pocket_design plus saved study/variant/provenance.",
+    "selection": "Uses saved study pocket, source structure and receptor variant; no request-supplied coordinates or filesystem paths.",
+    "legacy": "POST /api/design/fragments without pocket retains fast synchronous 2D schema. The optional synchronous pocket utility remains available; the UI uses the queued route."
+  },
+  "limits": {
+    "fragment_inputs": "Existing 1..200 mapped fragment inputs; duplicates canonicalized. No additional 24-product cap.",
+    "molecule_size": "No new heavy-atom or conformer-radius cap. Supported organic closed-shell chemistry attempts embedding and MMFF/UFF convergence; failures reported per molecule.",
+    "resources": "Adaptive worker threads, live host/cgroup headroom batch sizing, process-group cancellation; no default time or per-job RAM cap.",
+    "scientific_search": "Fixed declared four conformers, 24 proper rigid rotations and up to 12 cavity centers remain the experimental method, not user resource ceilings."
+  },
+  "measured": {
+    "input_fragments": 200,
+    "unique_products": 30,
+    "processed_products": 30,
+    "imported_products": 30,
+    "geometry_counts": {
+      "accepted": 30,
+      "rejected": 0,
+      "unsupported": 0
+    },
+    "enqueue_seconds": 0.5279970999999932,
+    "wall_seconds": 76.35899999999992,
+    "peak_sampled_process_tree_rss_bytes": 277098496,
+    "worker_threads": 4,
+    "cancel_seconds": 0.15650120000009338,
+    "cancel_receipt_published": false,
+    "unit_controls": 13
+  },
+  "archiving": "Immutable snapshot binds canonical products, saved catalog protocol ID/hash, parameter dictionary and exact selected structure/geometry/SIFTS/fpocket/depth dependency hashes. Worker reconstructs verified archive-only data view. Receipt includes exact source modules, package versions and progress asset; parent validates molecule/SDF/coordinates/source/gates before publication.",
+  "scientific_scope": "Heuristic geometry-conditioned enumeration/rigid placement only. No new measured affinity, HIT precision, selectivity, novelty, learned-generator, synthesis or wet-lab claim. Prior 12-product/six-pocket evidence retained with frozen synchronous sources.",
+  "precision_correction": {
+    "file": "mitsukeru/affinity.py",
+    "change": "Same pinned FP32 trained weights evaluated with FP64 neural inference arithmetic; training unchanged. Tight 1e-10 chemistry validator unchanged.",
+    "observed_linux_failure": "Default parent versus worker FP32 specificity pKd/interval delta 1.1920928955078125e-7; thread-limited 1/4 matched. Root supplied exact failed-job diagnostic.",
+    "heldout_rows": 50,
+    "maximum_pKd_drift": 2.429435355111309e-07,
+    "fp32_metrics": {
+      "MAE_pKd": 0.8056880841551235,
+      "RMSE_pKd": 0.9610025003789914
+    },
+    "fp64_metrics": {
+      "MAE_pKd": 0.8056880868421097,
+      "RMSE_pKd": 0.9610024993177021
+    },
+    "classifications_domains_membership_identity_hashes_scaffold_support": "unchanged in all tested rows",
+    "five_wt_panel_thread_default_1_4": "strict parity passed",
+    "material_and_identity_tampering": "12 rejection controls passed",
+    "live_linux_replay": "Root owns deployment and confirmation; local precision regression alone does not establish live cloud repair."
+  },
+  "current_source_sha256": {
+    "mitsukeru/fragment_design.py": "59da67663b4ef78ac3b5ee553c0bf603fae35d34907cd2bfd59b0ba68bc09707",
+    "mitsukeru/pocket_design.py": "45b3f649098a3d50ff7353b61b4aa0d119a26c4c394b823cd293cd244e207f8e",
+    "mitsukeru/pocket_design_jobs.py": "caae0b35d2c64380e18afd969963359140ea43b1a14e8771a8c7934f1ac7f0c8",
+    "mitsukeru/worker.py": "5ca064a7ae21c1d95e1bc656884f506de7b6b830170a988aad5aa99f07148b3f",
+    "mitsukeru/foundation.py": "8ddd62a3b7dd7ac3afd4dd61772b309bb65a3a9a862d4d7521acd02d66c62d2f",
+    "mitsukeru/server.py": "c545b8adf4d403eaca98b57317e4cb20e5d1a918dcc7cf35c5a43885cd0a259c",
+    "mitsukeru/affinity.py": "c3cb04ba0007ce3f3918b7f921e332a2c134336e8d8e51543abda44c6d5b0e79"
+  },
+  "served_closure": {
+    "files": 49,
+    "scripts": 17,
+    "backend_modules": 32,
+    "missing_worker_archive_sources": [],
+    "benchmark_script_dependency": false,
+    "old_outputs_references": false,
+    "syntax_compilation": "pass",
+    "new_async_pocket_design_closure": true,
+    "hosting_activity_included": true,
+    "application_source_mutated_by_inventory": false
+  },
+  "artifacts": [
+    "async-job-test.json",
+    "async-job-evidence/state",
+    "unit-tests-async.json",
+    "comparison.json",
+    "workflow-test.json",
+    "primary-evidence.json",
+    "frozen-sync-v1-sources",
+    "../../tests/results/Linuxparity/fifty-holdout-precision-regression.json",
+    "../../tests/results/Linuxparity/gefitinib-five-wt-precision-regression.json",
+    "../../tests/results/Linuxparity/strict-tamper-regression.json"
+  ]
+}

@@ -1,0 +1,6 @@
+from pathlib import Path
+P=Path('E:/Codex-Projects/Mitsureku v2/release-work');p=P/'tools/assemble_release.py';s=p.read_text();s=s.replace("for p in (B/'web').rglob('*'):","WEB=S/'app/web' if (S/'app/web/index.html').is_file() else B/'web'\nfor p in WEB.rglob('*'):").replace("p.relative_to(B/'web')","p.relative_to(WEB)");p.write_text(s)
+p=P/'app/web/workbench.js';s=p.read_text();s=s.replace("polling=false,loadedRun=null","polling=false,terminalRun=null,loadedRun=null");s=s.replace('loadedRun=null;','loadedRun=null;terminalRun=null;');s=s.replace('if(!runId||polling||!alive)return;','if(!runId||runId===terminalRun||polling||!alive)return;');s=s.replace("if(job.integrity_error)throw Error(","if(!['queued','preparing','running','validating','cancelling'].includes(job.status)||job.integrity_error)terminalRun=id;if(job.integrity_error)throw Error(");p.write_text(s)
+p=P/'app/web/engine-control.js';s=p.read_text().replace('attempts=15','attempts=120');p.write_text(s)
+p=P/'app/web/compare.js';s=p.read_text().replace('Browser inspection + bounded native service · In development','Browser workspace + native Onco engine');p.write_text(s)
+print('Updated staged copy source, terminal polling guard, connection readiness window and product copy')

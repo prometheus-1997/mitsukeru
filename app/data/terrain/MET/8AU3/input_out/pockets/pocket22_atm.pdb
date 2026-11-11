@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    22:
+HEADER 0  - Pocket Score                      : -0.0743
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 3.8644
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5256
+HEADER 5  - Mean B-factor of pocket residues  : 0.2415
+HEADER 6  - Hydrophobicity Score              : 29.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 293.5272
+HEADER 10 - Pocket volume (convex hull)       : 18.4932
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.1923
+ATOM   4147    N GLU B1306      35.353 -29.145  19.297  0.00  0.00           N 0
+ATOM   3922   CA THR B1278      36.107 -24.424  24.064  0.00  0.00           C 0
+ATOM   3924    O THR B1278      38.066 -24.623  25.438  0.36  6.43           O 0
+ATOM   3927  CG2 THR B1278      36.279 -23.557  21.729  0.00  0.00           C 0
+ATOM   4151   CB GLU B1306      36.676 -31.200  19.781  0.00  0.00           C 0
+ATOM   4163  CD2 TYR B1307      35.302 -33.464  23.314  0.00  0.00           C 0
+ATOM   4154  OE1 GLU B1306      38.672 -32.704  21.053  0.00  0.00           O 0
+ATOM   3916    O MET B1277      34.015 -26.337  23.999  0.62  7.50           O 0
+ATOM   4144   CB PRO B1305      34.042 -26.317  20.253  0.00  0.00           C 0
+ATOM   4156    N TYR B1307      33.845 -30.927  21.040  0.50  2.19           N 0
+ATOM   4160   CB TYR B1307      33.112 -32.174  23.033  0.00  0.00           C 0
+ATOM   4141   CA PRO B1305      34.504 -26.905  18.921  0.00  0.00           C 0
+ATOM   3935   NE ARG B1279      35.789 -28.729  28.792  0.00  0.00           N 0
+ATOM   3923    C THR B1278      36.850 -24.400  25.410  0.00  0.00           C 0
+ATOM   3934   CD ARG B1279      36.737 -27.636  29.058  0.00  0.00           C 0
+ATOM   3938  NH2 ARG B1279      33.918 -30.047  29.133  0.53  9.84           N 0
+ATOM   3925   CB THR B1278      36.763 -23.386  23.146  0.00  0.00           C 0
+ATOM   4159    O TYR B1307      31.294 -30.041  23.156  0.94  2.14           O 0
+ATOM   3933   CG ARG B1279      36.161 -26.302  28.627  0.00  0.00           C 0
+ATOM   3224  CG2 VAL B1178      30.536 -31.324  26.634  0.00  0.00           C 0
+ATOM   3248  CD1 LEU B1181      31.922 -26.751  28.648  0.00  0.00           C 0
+TER
+END

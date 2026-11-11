@@ -1,0 +1,9 @@
+{
+  "model": "herg-karim-candidate.json",
+  "sha256": "aca4fdfe6fa0e56df0f31d9f9b56740a78ce7c88337c6d9613755c18e1e90129",
+  "external_balanced_accuracy": 0.7109459087382043,
+  "external_sensitivity": 0.5410628019323671,
+  "external_specificity": 0.8808290155440415,
+  "external_n": 607,
+  "role": "alert-only"
+}

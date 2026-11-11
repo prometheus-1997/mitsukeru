@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    51:
+HEADER 0  - Pocket Score                      : -0.0494
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9074
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5232
+HEADER 5  - Mean B-factor of pocket residues  : 0.9168
+HEADER 6  - Hydrophobicity Score              : 25.7778
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.7778
+HEADER 9  - Pocket volume (Monte Carlo)       : 208.5405
+HEADER 10 - Pocket volume (convex hull)       : 4.5116
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1875
+ATOM   4498   CB CYS A 587     -34.641   3.088  47.341  0.00  0.00           C 0
+ATOM   4510    O HIS A 589     -37.920  -0.310  49.201  0.63  8.57           O 0
+ATOM   4764    O GLU A 620     -36.431   1.858  54.827  0.00  0.00           O 0
+ATOM   4499    O CYS A 587     -37.658   4.132  47.263  0.53  7.50           O 0
+ATOM   4534   CD LYS A 591     -30.609   3.684  50.957  0.00  0.00           C 0
+ATOM   4531   CB LYS A 591     -31.790   1.459  50.721  0.00  0.00           C 0
+ATOM   4500   SG CYS A 587     -32.885   3.417  47.664  0.00  0.00           S 0
+ATOM   4772    O GLY A 621     -34.699  -1.105  52.345  0.52  1.07           O 0
+ATOM   4528    N LYS A 591     -33.141  -0.443  49.998  0.00  0.00           N 0
+ATOM   4491   CA ALA A 586     -35.040   7.901  47.344  0.00  0.00           C 0
+ATOM   4481    O CYS A 584     -30.926   8.800  45.737  0.46  5.36           O 0
+ATOM   4487    O VAL A 585     -33.281   9.968  48.188  0.50  5.36           O 0
+ATOM   4536   NZ LYS A 591     -29.553   5.924  50.640  0.60  9.84           N 0
+ATOM   4518    C TYR A 590     -33.930  -0.593  48.931  0.00  0.00           C 0
+ATOM   4495    N CYS A 587     -35.191   5.467  47.168  0.00  0.00           N 0
+TER
+END

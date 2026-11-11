@@ -1,0 +1,6004 @@
+{
+  "symbol": "BRAF",
+  "accession": "P15056",
+  "structure_id": "alphafold",
+  "source_kind": "alphafold_predicted",
+  "input_path": "data/targets/BRAF/alphafold.pdb",
+  "input_sha256": "73e7fde74dca04df65fb3370fd969cd485d83b2f9dd102975f10a87fdfa78766",
+  "mapping_status": "canonical_sequence_verified",
+  "execution": {
+    "program": "fpocket",
+    "version": "4.2.3",
+    "binary_path": "/mnt/e/Codex-Projects/Mitsureku v2/execution-2026-11-04/cache/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/fpocket-4.2.3-h8d0616a_1/bin/fpocket",
+    "binary_sha256": "b5118c50d151f7ee2f21987b63754a3014deadcd099f10129f6e647861e81919",
+    "command": [
+      "/mnt/e/Codex-Projects/Mitsureku v2/execution-2026-11-04/cache/mamba/pkgs/https/conda.anaconda.org/conda-forge/linux-64/fpocket-4.2.3-h8d0616a_1/bin/fpocket",
+      "-f",
+      "input.pdb"
+    ],
+    "started_utc": "2026-11-04T19:51:11.522681+00:00",
+    "duration_seconds": 10.99,
+    "exit_code": 0,
+    "status": "success",
+    "log_path": "data/terrain/BRAF/alphafold/fpocket.log",
+    "info_path": "data/terrain/BRAF/alphafold/input_out/input_info.txt",
+    "info_sha256": "2e8e2da0020884b49714e40ea512586d17c51807e050a8e2943a5cd5d3f53757",
+    "log_sha256": "20628cc571c36f7819097754697b6f1ad1ce748eb9339e7e096c93d88073ed50"
+  },
+  "pockets": [
+    {
+      "id": 1,
+      "fpocket_score": 0.229,
+      "fpocket_druggability_score": 0.542,
+      "volume": {
+        "value": 415.22,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 11.262,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 73,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket1_vert.pqr",
+      "alpha_spheres_pqr_sha256": "342a615585c14b2d5d548c1c966bd45320e33abd5b32b0372a7ace48252916de",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket1_atm.pdb",
+      "contact_atoms_pdb_sha256": "b53c207a05ef420a156d1fe25d5555d3c76d53b35c8f7b7d26df60eea311c3f9",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "514",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "481",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "583",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "369",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "532",
+          "insertion_code": "",
+          "residue_name": "CYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "530",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "529",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "595",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "594",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "368",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "531",
+          "insertion_code": "",
+          "residue_name": "TRP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "597",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "505",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "527",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "471",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "483",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "516",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 17,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.6470588235294118,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.11764705882352941
+      },
+      "fpocket_reported_properties": {
+        "Score": 0.229,
+        "Druggability Score": 0.542,
+        "Number of Alpha Spheres": 73,
+        "Total SASA": 101.766,
+        "Polar SASA": 17.232,
+        "Apolar SASA": 84.534,
+        "Volume": 415.22,
+        "Mean local hydrophobic density": 30.28,
+        "Mean alpha sphere radius": 3.825,
+        "Mean alp. sph. solvent access": 0.428,
+        "Apolar alpha sphere proportion": 0.685,
+        "Hydrophobicity score": 54.471,
+        "Volume score": 4.588,
+        "Polarity score": 6,
+        "Charge score": 0,
+        "Proportion of polar atoms": 23.684,
+        "Alpha sphere density": 5.191,
+        "Cent. of mass - Alpha Sphere max dist": 11.262,
+        "Flexibility": 0.78
+      }
+    },
+    {
+      "id": 2,
+      "fpocket_score": 0.169,
+      "fpocket_druggability_score": 0.029,
+      "volume": {
+        "value": 868.037,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 16.733,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 134,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket2_vert.pqr",
+      "alpha_spheres_pqr_sha256": "90cafd182a4cd657a2e880a8bef2b4aea9c54c604914703cb957e889000c803a",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket2_atm.pdb",
+      "contact_atoms_pdb_sha256": "0836b350256a726ee4faf7c88fd7003aa723a57fd28de4d0eba3adeb3349b1f6",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "620",
+          "insertion_code": "",
+          "residue_name": "MET"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "575",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "619",
+          "insertion_code": "",
+          "residue_name": "TRP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "624",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "633",
+          "insertion_code": "",
+          "residue_name": "TYR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "637",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "621",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "641",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "577",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "638",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "576",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "616",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "601",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "365",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "578",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "615",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "467",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "598",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "611",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "609",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "605",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "602",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "614",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "468",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "612",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "610",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "366",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "594",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "613",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 29,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.41379310344827586,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.2413793103448276
+      },
+      "fpocket_reported_properties": {
+        "Score": 0.169,
+        "Druggability Score": 0.029,
+        "Number of Alpha Spheres": 134,
+        "Total SASA": 240.413,
+        "Polar SASA": 116.027,
+        "Apolar SASA": 124.386,
+        "Volume": 868.037,
+        "Mean local hydrophobic density": 13.241,
+        "Mean alpha sphere radius": 3.815,
+        "Mean alp. sph. solvent access": 0.426,
+        "Apolar alpha sphere proportion": 0.216,
+        "Hydrophobicity score": 19.207,
+        "Volume score": 3.759,
+        "Polarity score": 18,
+        "Charge score": -1,
+        "Proportion of polar atoms": 47.945,
+        "Alpha sphere density": 7.734,
+        "Cent. of mass - Alpha Sphere max dist": 16.732,
+        "Flexibility": 0.538
+      }
+    },
+    {
+      "id": 3,
+      "fpocket_score": 0.151,
+      "fpocket_druggability_score": 0.001,
+      "volume": {
+        "value": 250.65,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 8.334,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 19,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket3_vert.pqr",
+      "alpha_spheres_pqr_sha256": "9433a46cf3d499cb03db56a69fd72a6c61bbb566413fcfe372d1d7728062f736",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket3_atm.pdb",
+      "contact_atoms_pdb_sha256": "093bd412562e236b4234f32b0ce291b221a567813df034257838ff1aed8406c4",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "497",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "496",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "493",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "500",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "492",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "603",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 6,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.16666666666666666,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.16666666666666666
+      },
+      "fpocket_reported_properties": {
+        "Score": 0.151,
+        "Druggability Score": 0.001,
+        "Number of Alpha Spheres": 19,
+        "Total SASA": 50.721,
+        "Polar SASA": 10.869,
+        "Apolar SASA": 39.852,
+        "Volume": 250.65,
+        "Mean local hydrophobic density": 6.25,
+        "Mean alpha sphere radius": 3.888,
+        "Mean alp. sph. solvent access": 0.735,
+        "Apolar alpha sphere proportion": 0.421,
+        "Hydrophobicity score": -11.167,
+        "Volume score": 3.833,
+        "Polarity score": 4,
+        "Charge score": 1,
+        "Proportion of polar atoms": 42.105,
+        "Alpha sphere density": 3.874,
+        "Cent. of mass - Alpha Sphere max dist": 8.333,
+        "Flexibility": 0.58
+      }
+    },
+    {
+      "id": 4,
+      "fpocket_score": 0.038,
+      "fpocket_druggability_score": 0.001,
+      "volume": {
+        "value": 106.691,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 3.745,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 26,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket4_vert.pqr",
+      "alpha_spheres_pqr_sha256": "ddd41991784ad6ab285f9e2929e699e1627473858e91fb9bca263435e1780c10",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket4_atm.pdb",
+      "contact_atoms_pdb_sha256": "ec5f120489bacf8fd359f173037075929c22fd2ed12af6281bf0f403360555f1",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "466",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "468",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "467",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "366",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "483",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "469",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "471",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "594",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "368",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "367",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 10,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.3,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.2
+      },
+      "fpocket_reported_properties": {
+        "Score": 0.038,
+        "Druggability Score": 0.001,
+        "Number of Alpha Spheres": 26,
+        "Total SASA": 31.627,
+        "Polar SASA": 8.682,
+        "Apolar SASA": 22.945,
+        "Volume": 106.691,
+        "Mean local hydrophobic density": 5,
+        "Mean alpha sphere radius": 3.624,
+        "Mean alp. sph. solvent access": 0.459,
+        "Apolar alpha sphere proportion": 0.231,
+        "Hydrophobicity score": 6,
+        "Volume score": 3.1,
+        "Polarity score": 4,
+        "Charge score": 0,
+        "Proportion of polar atoms": 47.059,
+        "Alpha sphere density": 1.619,
+        "Cent. of mass - Alpha Sphere max dist": 3.746,
+        "Flexibility": 0.466
+      }
+    },
+    {
+      "id": 5,
+      "fpocket_score": 0.031,
+      "fpocket_druggability_score": 0.008,
+      "volume": {
+        "value": 437.564,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 10.964,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 33,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket5_vert.pqr",
+      "alpha_spheres_pqr_sha256": "177c51c935bb24cc93d31446dc61193059edab6a90e547f9f731b3bc55579353",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket5_atm.pdb",
+      "contact_atoms_pdb_sha256": "5ed48f1098849a9afb572a28337c9de9be00d3daf784330f263b21b688204800",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "698",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "699",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "703",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "700",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "697",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "694",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "676",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "678",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "675",
+          "insertion_code": "",
+          "residue_name": "SER"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 9,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.3333333333333333,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.4444444444444444
+      },
+      "fpocket_reported_properties": {
+        "Score": 0.031,
+        "Druggability Score": 0.008,
+        "Number of Alpha Spheres": 33,
+        "Total SASA": 105.209,
+        "Polar SASA": 29.129,
+        "Apolar SASA": 76.081,
+        "Volume": 437.564,
+        "Mean local hydrophobic density": 11.625,
+        "Mean alpha sphere radius": 4.082,
+        "Mean alp. sph. solvent access": 0.605,
+        "Apolar alpha sphere proportion": 0.485,
+        "Hydrophobicity score": 9.333,
+        "Volume score": 4.333,
+        "Polarity score": 5,
+        "Charge score": 2,
+        "Proportion of polar atoms": 38.462,
+        "Alpha sphere density": 4.528,
+        "Cent. of mass - Alpha Sphere max dist": 10.964,
+        "Flexibility": 0.984
+      }
+    },
+    {
+      "id": 6,
+      "fpocket_score": 0.027,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 235.618,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 7.014,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 21,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket6_vert.pqr",
+      "alpha_spheres_pqr_sha256": "5b4166d00d0cf0e607a18a1fd4e8b0739e9087334b81ec30a008abe6b45adfe9",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket6_atm.pdb",
+      "contact_atoms_pdb_sha256": "a676a9536e5f995e55908b121c6225844dbb95673ae32fd9a72683ee48a9a7d3",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "462",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "371",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "463",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "461",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "369",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "370",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "367",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "368",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 8,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.375,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.125
+      },
+      "fpocket_reported_properties": {
+        "Score": 0.027,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 21,
+        "Total SASA": 63.495,
+        "Polar SASA": 44.173,
+        "Apolar SASA": 19.322,
+        "Volume": 235.618,
+        "Mean local hydrophobic density": 1,
+        "Mean alpha sphere radius": 3.868,
+        "Mean alp. sph. solvent access": 0.602,
+        "Apolar alpha sphere proportion": 0.095,
+        "Hydrophobicity score": 23,
+        "Volume score": 4.375,
+        "Polarity score": 4,
+        "Charge score": 2,
+        "Proportion of polar atoms": 52.941,
+        "Alpha sphere density": 3.001,
+        "Cent. of mass - Alpha Sphere max dist": 7.015,
+        "Flexibility": 0.35
+      }
+    },
+    {
+      "id": 7,
+      "fpocket_score": 0.026,
+      "fpocket_druggability_score": 0.007,
+      "volume": {
+        "value": 190.374,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 5.538,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 30,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket7_vert.pqr",
+      "alpha_spheres_pqr_sha256": "72cd73344c48610a62c46b8649652227cc9818b112075f0854650bdddcfb0049",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket7_atm.pdb",
+      "contact_atoms_pdb_sha256": "9c951c972d104179a3ed19e60e0c0e9fbfec58cae3edac668009fb749546cd3b",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "523",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "457",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "459",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "454",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "522",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "484",
+          "insertion_code": "",
+          "residue_name": "MET"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "524",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "526",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "482",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "453",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "520",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "455",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 12,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.4166666666666667,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.16666666666666666
+      },
+      "fpocket_reported_properties": {
+        "Score": 0.026,
+        "Druggability Score": 0.007,
+        "Number of Alpha Spheres": 30,
+        "Total SASA": 60.158,
+        "Polar SASA": 11.852,
+        "Apolar SASA": 48.305,
+        "Volume": 190.374,
+        "Mean local hydrophobic density": 14,
+        "Mean alpha sphere radius": 3.734,
+        "Mean alp. sph. solvent access": 0.439,
+        "Apolar alpha sphere proportion": 0.5,
+        "Hydrophobicity score": 15.083,
+        "Volume score": 3.5,
+        "Polarity score": 4,
+        "Charge score": 0,
+        "Proportion of polar atoms": 38.095,
+        "Alpha sphere density": 2.616,
+        "Cent. of mass - Alpha Sphere max dist": 5.538,
+        "Flexibility": 0.887
+      }
+    },
+    {
+      "id": 8,
+      "fpocket_score": 0.021,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 293.682,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 7.044,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 32,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket8_vert.pqr",
+      "alpha_spheres_pqr_sha256": "9ad3c76d737d269a1f8bdbad225e2563951e24f8f946870038d29e66de03de13",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket8_atm.pdb",
+      "contact_atoms_pdb_sha256": "73fe3e6ce2dbae0d02ec6064581b40f5aa65b86beda245aa1940bd3a9e51fecd",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "701",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "702",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "626",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "700",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "628",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "629",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "623",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "699",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 8,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.875
+      },
+      "fpocket_reported_properties": {
+        "Score": 0.021,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 32,
+        "Total SASA": 75.429,
+        "Polar SASA": 47.653,
+        "Apolar SASA": 27.775,
+        "Volume": 293.682,
+        "Mean local hydrophobic density": 5,
+        "Mean alpha sphere radius": 3.96,
+        "Mean alp. sph. solvent access": 0.528,
+        "Apolar alpha sphere proportion": 0.188,
+        "Hydrophobicity score": -28.125,
+        "Volume score": 5,
+        "Polarity score": 8,
+        "Charge score": 1,
+        "Proportion of polar atoms": 56.522,
+        "Alpha sphere density": 3.14,
+        "Cent. of mass - Alpha Sphere max dist": 7.045,
+        "Flexibility": 0.922
+      }
+    },
+    {
+      "id": 9,
+      "fpocket_score": 0.006,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 822.825,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 13.091,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 76,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket9_vert.pqr",
+      "alpha_spheres_pqr_sha256": "739469c3a60b5c6b023e5196d94c5a0e8c24c795054afe04c8ed318e9606d3d2",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket9_atm.pdb",
+      "contact_atoms_pdb_sha256": "61118805d12c1f8e8935e93c87901fa173938a516b2bcfbf0bd9ad96662b16d3",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "362",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "360",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "59",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "56",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "55",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "359",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "60",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "660",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "63",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "361",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "661",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "662",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "663",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 13,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.15384615384615385,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.5384615384615384
+      },
+      "fpocket_reported_properties": {
+        "Score": 0.006,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 76,
+        "Total SASA": 198.786,
+        "Polar SASA": 94.93,
+        "Apolar SASA": 103.856,
+        "Volume": 822.825,
+        "Mean local hydrophobic density": 9.467,
+        "Mean alpha sphere radius": 3.94,
+        "Mean alp. sph. solvent access": 0.512,
+        "Apolar alpha sphere proportion": 0.197,
+        "Hydrophobicity score": -9.692,
+        "Volume score": 4.462,
+        "Polarity score": 11,
+        "Charge score": 2,
+        "Proportion of polar atoms": 54.167,
+        "Alpha sphere density": 6.097,
+        "Cent. of mass - Alpha Sphere max dist": 13.091,
+        "Flexibility": 0.336
+      }
+    },
+    {
+      "id": 10,
+      "fpocket_score": 0.001,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 167.609,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 7.788,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 15,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket10_vert.pqr",
+      "alpha_spheres_pqr_sha256": "9d53bf686b182daf44ff2e389131c780182cc0995f5e3c04c74cbe5fc4eaab8a",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket10_atm.pdb",
+      "contact_atoms_pdb_sha256": "0cf1aaf827decccdda38bd54f683a4147811852684c5fed73d60c8e4863d72f3",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "524",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "470",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "472",
+          "insertion_code": "",
+          "residue_name": "TYR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "484",
+          "insertion_code": "",
+          "residue_name": "MET"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "486",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "488",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "485",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "487",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 8,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.5,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0
+      },
+      "fpocket_reported_properties": {
+        "Score": 0.001,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 15,
+        "Total SASA": 69.879,
+        "Polar SASA": 40.738,
+        "Apolar SASA": 29.141,
+        "Volume": 167.609,
+        "Mean local hydrophobic density": 0,
+        "Mean alpha sphere radius": 3.627,
+        "Mean alp. sph. solvent access": 0.532,
+        "Apolar alpha sphere proportion": 0.067,
+        "Hydrophobicity score": 37.25,
+        "Volume score": 4.25,
+        "Polarity score": 5,
+        "Charge score": 0,
+        "Proportion of polar atoms": 62.5,
+        "Alpha sphere density": 3.16,
+        "Cent. of mass - Alpha Sphere max dist": 7.789,
+        "Flexibility": 0.731
+      }
+    },
+    {
+      "id": 11,
+      "fpocket_score": -0.001,
+      "fpocket_druggability_score": 0.004,
+      "volume": {
+        "value": 293.545,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 7.897,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 20,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket11_vert.pqr",
+      "alpha_spheres_pqr_sha256": "0790d73a65209d2c7b77cef23df21cc3bb1672d88ff41d11865dfea6912617d5",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket11_atm.pdb",
+      "contact_atoms_pdb_sha256": "b36fe6a872f8f447d730f3def0afa84ebfa605f3e6d6023b969d4bd4d07e3464",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "184",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "167",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "188",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "187",
+          "insertion_code": "",
+          "residue_name": "MET"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "183",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "169",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "180",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "509",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 8,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.375,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.375
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.001,
+        "Druggability Score": 0.004,
+        "Number of Alpha Spheres": 20,
+        "Total SASA": 63.579,
+        "Polar SASA": 23.727,
+        "Apolar SASA": 39.852,
+        "Volume": 293.545,
+        "Mean local hydrophobic density": 13,
+        "Mean alpha sphere radius": 4.223,
+        "Mean alp. sph. solvent access": 0.674,
+        "Apolar alpha sphere proportion": 0.7,
+        "Hydrophobicity score": 18.5,
+        "Volume score": 4.5,
+        "Polarity score": 5,
+        "Charge score": 3,
+        "Proportion of polar atoms": 38.889,
+        "Alpha sphere density": 2.742,
+        "Cent. of mass - Alpha Sphere max dist": 7.897,
+        "Flexibility": 0.774
+      }
+    },
+    {
+      "id": 12,
+      "fpocket_score": -0.013,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 360.533,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 7.473,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 26,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket12_vert.pqr",
+      "alpha_spheres_pqr_sha256": "19cfcf1f3e45b2b38e8a7bddd93b8d09246921a32d1d38f122469439cfcfb498",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket12_atm.pdb",
+      "contact_atoms_pdb_sha256": "f8e39629437943c7b52c0881af19510a820a8614f6437b2b166ea2a86cb55c01",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "451",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "448",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "444",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "521",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "520",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "452",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "453",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "522",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "454",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 9,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.1111111111111111,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.5555555555555556
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.013,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 26,
+        "Total SASA": 93.389,
+        "Polar SASA": 58.368,
+        "Apolar SASA": 35.021,
+        "Volume": 360.533,
+        "Mean local hydrophobic density": 4,
+        "Mean alpha sphere radius": 3.993,
+        "Mean alp. sph. solvent access": 0.605,
+        "Apolar alpha sphere proportion": 0.192,
+        "Hydrophobicity score": -13,
+        "Volume score": 4,
+        "Polarity score": 7,
+        "Charge score": -1,
+        "Proportion of polar atoms": 54.167,
+        "Alpha sphere density": 3.683,
+        "Cent. of mass - Alpha Sphere max dist": 7.473,
+        "Flexibility": 0.777
+      }
+    },
+    {
+      "id": 13,
+      "fpocket_score": -0.024,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 212.897,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 5.006,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 17,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket13_vert.pqr",
+      "alpha_spheres_pqr_sha256": "509af4d5b9592b3393e4d964e1779905529f32127b7ae3371dd5804c6afceecf",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket13_atm.pdb",
+      "contact_atoms_pdb_sha256": "a8caf014095801da07c1330f5f7ec48ab88bef9cc80a78df3c7d9d9a0853ef10",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "239",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "257",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "270",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "258",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "259",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 5,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.2,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.2
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.024,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 17,
+        "Total SASA": 55.288,
+        "Polar SASA": 32.343,
+        "Apolar SASA": 22.945,
+        "Volume": 212.897,
+        "Mean local hydrophobic density": 1,
+        "Mean alpha sphere radius": 3.712,
+        "Mean alp. sph. solvent access": 0.538,
+        "Apolar alpha sphere proportion": 0.118,
+        "Hydrophobicity score": 13.2,
+        "Volume score": 4.4,
+        "Polarity score": 3,
+        "Charge score": 1,
+        "Proportion of polar atoms": 50,
+        "Alpha sphere density": 2.184,
+        "Cent. of mass - Alpha Sphere max dist": 5.007,
+        "Flexibility": 0.911
+      }
+    },
+    {
+      "id": 14,
+      "fpocket_score": -0.024,
+      "fpocket_druggability_score": 0.004,
+      "volume": {
+        "value": 181.924,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 6.111,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 20,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket14_vert.pqr",
+      "alpha_spheres_pqr_sha256": "b0558131f1f3964372262340b1dbd11c40a7b56e1712a5efcd3dba49b811e00e",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket14_atm.pdb",
+      "contact_atoms_pdb_sha256": "969c4e8e64d1bdd2751aced0ff9348e5f0c0b06f6d83a7106cd4b6ceb94ef271",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "450",
+          "insertion_code": "",
+          "residue_name": "TRP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "476",
+          "insertion_code": "",
+          "residue_name": "TRP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "449",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "517",
+          "insertion_code": "",
+          "residue_name": "MET"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "452",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "451",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "453",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 7,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.5714285714285714,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.2857142857142857
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.024,
+        "Druggability Score": 0.004,
+        "Number of Alpha Spheres": 20,
+        "Total SASA": 63.424,
+        "Polar SASA": 23.572,
+        "Apolar SASA": 39.852,
+        "Volume": 181.924,
+        "Mean local hydrophobic density": 13,
+        "Mean alpha sphere radius": 3.732,
+        "Mean alp. sph. solvent access": 0.552,
+        "Apolar alpha sphere proportion": 0.7,
+        "Hydrophobicity score": 33.571,
+        "Volume score": 5.143,
+        "Polarity score": 4,
+        "Charge score": -2,
+        "Proportion of polar atoms": 23.529,
+        "Alpha sphere density": 2.48,
+        "Cent. of mass - Alpha Sphere max dist": 6.111,
+        "Flexibility": 0.858
+      }
+    },
+    {
+      "id": 15,
+      "fpocket_score": -0.043,
+      "fpocket_druggability_score": 0.004,
+      "volume": {
+        "value": 261.117,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 7.197,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 28,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket15_vert.pqr",
+      "alpha_spheres_pqr_sha256": "c2a541e843556244490bb4436afa854c06f3a7e8660531c974736a21b2c371d9",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket15_atm.pdb",
+      "contact_atoms_pdb_sha256": "e0851bd209b2d5b11a8a71db055da0ef07c0f5c785170c69a39f80f367b2cd85",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "473",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "460",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "461",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "475",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "458",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "479",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "474",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "370",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 8,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.375
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.043,
+        "Druggability Score": 0.004,
+        "Number of Alpha Spheres": 28,
+        "Total SASA": 70.339,
+        "Polar SASA": 19.618,
+        "Apolar SASA": 50.72,
+        "Volume": 261.117,
+        "Mean local hydrophobic density": 14,
+        "Mean alpha sphere radius": 3.828,
+        "Mean alp. sph. solvent access": 0.684,
+        "Apolar alpha sphere proportion": 0.536,
+        "Hydrophobicity score": -11.25,
+        "Volume score": 3.5,
+        "Polarity score": 6,
+        "Charge score": 2,
+        "Proportion of polar atoms": 43.478,
+        "Alpha sphere density": 2.352,
+        "Cent. of mass - Alpha Sphere max dist": 7.197,
+        "Flexibility": 0.917
+      }
+    },
+    {
+      "id": 16,
+      "fpocket_score": -0.051,
+      "fpocket_druggability_score": 0.025,
+      "volume": {
+        "value": 172.062,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 7.759,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 25,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket16_vert.pqr",
+      "alpha_spheres_pqr_sha256": "08122055a427a8028348fe46713d3883f0d4a5a8207554eaa451d26ac0448614",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket16_atm.pdb",
+      "contact_atoms_pdb_sha256": "23739c862cb2c0742cbce6df346bc1bf4e013b3df53fa1055b662fd9c0461c6b",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "189",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "279",
+          "insertion_code": "",
+          "residue_name": "MET"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "191",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "277",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "283",
+          "insertion_code": "",
+          "residue_name": "TYR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "281",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "235",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "266",
+          "insertion_code": "",
+          "residue_name": "TYR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "264",
+          "insertion_code": "",
+          "residue_name": "CYS"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 9,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.5555555555555556,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.051,
+        "Druggability Score": 0.025,
+        "Number of Alpha Spheres": 25,
+        "Total SASA": 81.947,
+        "Polar SASA": 20.358,
+        "Apolar SASA": 61.589,
+        "Volume": 172.062,
+        "Mean local hydrophobic density": 16.556,
+        "Mean alpha sphere radius": 3.709,
+        "Mean alp. sph. solvent access": 0.385,
+        "Apolar alpha sphere proportion": 0.72,
+        "Hydrophobicity score": 42.889,
+        "Volume score": 4.333,
+        "Polarity score": 3,
+        "Charge score": 1,
+        "Proportion of polar atoms": 37.5,
+        "Alpha sphere density": 2.9,
+        "Cent. of mass - Alpha Sphere max dist": 7.759,
+        "Flexibility": 0.651
+      }
+    },
+    {
+      "id": 17,
+      "fpocket_score": -0.052,
+      "fpocket_druggability_score": 0.495,
+      "volume": {
+        "value": 773.885,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 17.08,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 76,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket17_vert.pqr",
+      "alpha_spheres_pqr_sha256": "389434429523c0c658193d3494fdb41f933b4fe6a85d72710c76a4e6637c05b9",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket17_atm.pdb",
+      "contact_atoms_pdb_sha256": "cd463896e20825619770b01b1979b4843c396bcf92d2a4398eec140a2b514d03",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "228",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "198",
+          "insertion_code": "",
+          "residue_name": "TYR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "225",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "297",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "293",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "294",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "227",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "196",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "229",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "230",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "289",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "226",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "298",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "290",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "286",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 15,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.6,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.2
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.052,
+        "Druggability Score": 0.495,
+        "Number of Alpha Spheres": 76,
+        "Total SASA": 215.894,
+        "Polar SASA": 72.186,
+        "Apolar SASA": 143.708,
+        "Volume": 773.885,
+        "Mean local hydrophobic density": 38.906,
+        "Mean alpha sphere radius": 3.964,
+        "Mean alp. sph. solvent access": 0.54,
+        "Apolar alpha sphere proportion": 0.697,
+        "Hydrophobicity score": 43.333,
+        "Volume score": 4.6,
+        "Polarity score": 7,
+        "Charge score": 1,
+        "Proportion of polar atoms": 30.612,
+        "Alpha sphere density": 6.612,
+        "Cent. of mass - Alpha Sphere max dist": 17.08,
+        "Flexibility": 0.424
+      }
+    },
+    {
+      "id": 18,
+      "fpocket_score": -0.053,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 92.041,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 2.106,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 15,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket18_vert.pqr",
+      "alpha_spheres_pqr_sha256": "63790f7c11767acba9ec6145264412ef94996b94f656a5218d2ca7b87d538bc9",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket18_atm.pdb",
+      "contact_atoms_pdb_sha256": "dcd159c22a724f764ce12595a87624d8c0d5f5162e9505cfe07da7bee5a44630",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "365",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "366",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "364",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "367",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "465",
+          "insertion_code": "",
+          "residue_name": "SER"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 5,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.2,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.053,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 15,
+        "Total SASA": 32.496,
+        "Polar SASA": 10.759,
+        "Apolar SASA": 21.737,
+        "Volume": 92.041,
+        "Mean local hydrophobic density": 7,
+        "Mean alpha sphere radius": 3.772,
+        "Mean alp. sph. solvent access": 0.611,
+        "Apolar alpha sphere proportion": 0.533,
+        "Hydrophobicity score": -4,
+        "Volume score": 2.2,
+        "Polarity score": 3,
+        "Charge score": 0,
+        "Proportion of polar atoms": 54.545,
+        "Alpha sphere density": 0.936,
+        "Cent. of mass - Alpha Sphere max dist": 2.105,
+        "Flexibility": 0.093
+      }
+    },
+    {
+      "id": 19,
+      "fpocket_score": -0.054,
+      "fpocket_druggability_score": 0.001,
+      "volume": {
+        "value": 336.647,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 8.031,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 20,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket19_vert.pqr",
+      "alpha_spheres_pqr_sha256": "61be3090b0e8dcf4efe96dd66c9ba7cc6315de3a05b863193e4b43aa09de7015",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket19_atm.pdb",
+      "contact_atoms_pdb_sha256": "eb0ebc8d399cb45e6d6d5abe57af13ebbea0b750b112c7ddb74571d5cda59d25",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "161",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "164",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "162",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "163",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "225",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "223",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "224",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "160",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "226",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 9,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.4444444444444444,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.2222222222222222
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.054,
+        "Druggability Score": 0.001,
+        "Number of Alpha Spheres": 20,
+        "Total SASA": 86.661,
+        "Polar SASA": 33.525,
+        "Apolar SASA": 53.136,
+        "Volume": 336.647,
+        "Mean local hydrophobic density": 7,
+        "Mean alpha sphere radius": 4.217,
+        "Mean alp. sph. solvent access": 0.599,
+        "Apolar alpha sphere proportion": 0.4,
+        "Hydrophobicity score": 25.444,
+        "Volume score": 4.333,
+        "Polarity score": 4,
+        "Charge score": 1,
+        "Proportion of polar atoms": 35,
+        "Alpha sphere density": 3.15,
+        "Cent. of mass - Alpha Sphere max dist": 8.031,
+        "Flexibility": 0.781
+      }
+    },
+    {
+      "id": 20,
+      "fpocket_score": -0.057,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 302.315,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 6.906,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 25,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket20_vert.pqr",
+      "alpha_spheres_pqr_sha256": "0cbb0e0211da948301323795f218feb437c4d8967e4e1a2baff474b44fc97fe5",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket20_atm.pdb",
+      "contact_atoms_pdb_sha256": "282fae4017eb40df773f642b28dd26bf3db1dadfca2d6054438e8d0961ccdc01",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "354",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "68",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "355",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "356",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "67",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "66",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "71",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 7,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.14285714285714285,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.5714285714285714
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.057,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 25,
+        "Total SASA": 91.032,
+        "Polar SASA": 64.465,
+        "Apolar SASA": 26.568,
+        "Volume": 302.315,
+        "Mean local hydrophobic density": 8,
+        "Mean alpha sphere radius": 3.942,
+        "Mean alp. sph. solvent access": 0.458,
+        "Apolar alpha sphere proportion": 0.36,
+        "Hydrophobicity score": -8.714,
+        "Volume score": 4.714,
+        "Polarity score": 6,
+        "Charge score": 0,
+        "Proportion of polar atoms": 44.444,
+        "Alpha sphere density": 3.165,
+        "Cent. of mass - Alpha Sphere max dist": 6.906,
+        "Flexibility": 0.415
+      }
+    },
+    {
+      "id": 21,
+      "fpocket_score": -0.06,
+      "fpocket_druggability_score": 0.001,
+      "volume": {
+        "value": 314.485,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 8.059,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 27,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket21_vert.pqr",
+      "alpha_spheres_pqr_sha256": "ba8becc79dc5d044459d2b73b5c1998589fe469b7deacf5948f529f44f3b5f73",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket21_atm.pdb",
+      "contact_atoms_pdb_sha256": "05ed84c3c8c55d8bcc74c7f66fe1507a6e74d0e4acf9ce8f012594b24cdea71e",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "626",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "628",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "667",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "671",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "670",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "625",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "666",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 7,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.42857142857142855,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.2857142857142857
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.06,
+        "Druggability Score": 0.001,
+        "Number of Alpha Spheres": 27,
+        "Total SASA": 87.634,
+        "Polar SASA": 48.99,
+        "Apolar SASA": 38.644,
+        "Volume": 314.485,
+        "Mean local hydrophobic density": 12,
+        "Mean alpha sphere radius": 4.069,
+        "Mean alp. sph. solvent access": 0.646,
+        "Apolar alpha sphere proportion": 0.481,
+        "Hydrophobicity score": 37.143,
+        "Volume score": 5,
+        "Polarity score": 3,
+        "Charge score": 2,
+        "Proportion of polar atoms": 42.857,
+        "Alpha sphere density": 2.932,
+        "Cent. of mass - Alpha Sphere max dist": 8.059,
+        "Flexibility": 0.895
+      }
+    },
+    {
+      "id": 22,
+      "fpocket_score": -0.066,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 235.221,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 6.609,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 16,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket22_vert.pqr",
+      "alpha_spheres_pqr_sha256": "529e546d598315a4f157fb4c96ae09c86d74a8d92240be9f926967c8c7934db8",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket22_atm.pdb",
+      "contact_atoms_pdb_sha256": "d8d3c5499807ea2102771f99008f8955d51db73e6758145757b6cf27182e9454",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "433",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "436",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "435",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "432",
+          "insertion_code": "",
+          "residue_name": "SER"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 4,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.5
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.066,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 16,
+        "Total SASA": 84.916,
+        "Polar SASA": 46.272,
+        "Apolar SASA": 38.644,
+        "Volume": 235.221,
+        "Mean local hydrophobic density": 8,
+        "Mean alpha sphere radius": 3.876,
+        "Mean alp. sph. solvent access": 0.613,
+        "Apolar alpha sphere proportion": 0.562,
+        "Hydrophobicity score": -19.5,
+        "Volume score": 4,
+        "Polarity score": 4,
+        "Charge score": 0,
+        "Proportion of polar atoms": 50,
+        "Alpha sphere density": 3.059,
+        "Cent. of mass - Alpha Sphere max dist": 6.608,
+        "Flexibility": 0.183
+      }
+    },
+    {
+      "id": 23,
+      "fpocket_score": -0.066,
+      "fpocket_druggability_score": 0.003,
+      "volume": {
+        "value": 255.167,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 6.645,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 25,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket23_vert.pqr",
+      "alpha_spheres_pqr_sha256": "b7f8e9bd781c455beefa8f11ae77dcc0e00c5ccffca5fad12e85ffe7a4039222",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket23_atm.pdb",
+      "contact_atoms_pdb_sha256": "7b7b98c5fe0d5db9aed9aa72e82badee07f649b04e6e7cde9b6af40bf6467592",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "243",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "256",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "242",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "254",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "244",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "245",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "255",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 7,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.8571428571428571,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.066,
+        "Druggability Score": 0.003,
+        "Number of Alpha Spheres": 25,
+        "Total SASA": 74.995,
+        "Polar SASA": 18.237,
+        "Apolar SASA": 56.759,
+        "Volume": 255.167,
+        "Mean local hydrophobic density": 11,
+        "Mean alpha sphere radius": 3.922,
+        "Mean alp. sph. solvent access": 0.585,
+        "Apolar alpha sphere proportion": 0.48,
+        "Hydrophobicity score": 86.286,
+        "Volume score": 5.143,
+        "Polarity score": 1,
+        "Charge score": 0,
+        "Proportion of polar atoms": 31.579,
+        "Alpha sphere density": 2.399,
+        "Cent. of mass - Alpha Sphere max dist": 6.644,
+        "Flexibility": 0.864
+      }
+    },
+    {
+      "id": 24,
+      "fpocket_score": -0.07,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 139.728,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 4.094,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 16,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket24_vert.pqr",
+      "alpha_spheres_pqr_sha256": "095d1b2c0c9a76f3e001aa93d7798b78a846b98d678ffd85c784d30edbd309c7",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket24_atm.pdb",
+      "contact_atoms_pdb_sha256": "2961ecbaacfeb126347e88959c621b2c7c7221ae527a1a94b1f05321954d5cf9",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "712",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "715",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "719",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "716",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 4,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.5,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.5
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.07,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 16,
+        "Total SASA": 58.13,
+        "Polar SASA": 19.485,
+        "Apolar SASA": 38.644,
+        "Volume": 139.728,
+        "Mean local hydrophobic density": 5,
+        "Mean alpha sphere radius": 3.74,
+        "Mean alp. sph. solvent access": 0.568,
+        "Apolar alpha sphere proportion": 0.375,
+        "Hydrophobicity score": 23.25,
+        "Volume score": 4.5,
+        "Polarity score": 2,
+        "Charge score": 0,
+        "Proportion of polar atoms": 42.857,
+        "Alpha sphere density": 1.854,
+        "Cent. of mass - Alpha Sphere max dist": 4.094,
+        "Flexibility": 0.92
+      }
+    },
+    {
+      "id": 25,
+      "fpocket_score": -0.072,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 284.118,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 6.273,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 16,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket25_vert.pqr",
+      "alpha_spheres_pqr_sha256": "f5a1751a1c0ad2722bdfeece404edf7cd23aefbea0ab481934eccc0fe2f90543",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket25_atm.pdb",
+      "contact_atoms_pdb_sha256": "9fb4d171a979506c234a3f5ad4d7339a7505043ee87a328b8f01db4dc297a50b",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "677",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "656",
+          "insertion_code": "",
+          "residue_name": "TYR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "658",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "674",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "675",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "647",
+          "insertion_code": "",
+          "residue_name": "TYR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "680",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 7,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.42857142857142855,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.2857142857142857
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.072,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 16,
+        "Total SASA": 92.449,
+        "Polar SASA": 46.56,
+        "Apolar SASA": 45.89,
+        "Volume": 284.118,
+        "Mean local hydrophobic density": 0,
+        "Mean alpha sphere radius": 3.859,
+        "Mean alp. sph. solvent access": 0.474,
+        "Apolar alpha sphere proportion": 0.062,
+        "Hydrophobicity score": 16,
+        "Volume score": 4.714,
+        "Polarity score": 6,
+        "Charge score": 0,
+        "Proportion of polar atoms": 53.333,
+        "Alpha sphere density": 3.324,
+        "Cent. of mass - Alpha Sphere max dist": 6.273,
+        "Flexibility": 0.937
+      }
+    },
+    {
+      "id": 26,
+      "fpocket_score": -0.074,
+      "fpocket_druggability_score": 0.001,
+      "volume": {
+        "value": 303.201,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 8.499,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 17,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket26_vert.pqr",
+      "alpha_spheres_pqr_sha256": "791600682bfc3bf256e22f11369e58e447421b8a50af21cb2b83f07bed415eb1",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket26_atm.pdb",
+      "contact_atoms_pdb_sha256": "4bc0df384fe84890e438eecd0fb8e05820e603795d0dc9d9faef27112c081b45",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "426",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "427",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "425",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "424",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 4,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 1
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.074,
+        "Druggability Score": 0.001,
+        "Number of Alpha Spheres": 17,
+        "Total SASA": 99.158,
+        "Polar SASA": 59.306,
+        "Apolar SASA": 39.852,
+        "Volume": 303.201,
+        "Mean local hydrophobic density": 7,
+        "Mean alpha sphere radius": 3.929,
+        "Mean alp. sph. solvent access": 0.678,
+        "Apolar alpha sphere proportion": 0.471,
+        "Hydrophobicity score": -20.5,
+        "Volume score": 6,
+        "Polarity score": 4,
+        "Charge score": 2,
+        "Proportion of polar atoms": 44.444,
+        "Alpha sphere density": 3.517,
+        "Cent. of mass - Alpha Sphere max dist": 8.499,
+        "Flexibility": 0.148
+      }
+    },
+    {
+      "id": 27,
+      "fpocket_score": -0.074,
+      "fpocket_druggability_score": 0.001,
+      "volume": {
+        "value": 211.266,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 6.742,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 18,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket27_vert.pqr",
+      "alpha_spheres_pqr_sha256": "352ff558b298856da656b29e2b9b7fe3994f2601522e2e175b6cd70323dabe23",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket27_atm.pdb",
+      "contact_atoms_pdb_sha256": "fd8102d8bc46142f7164ba1cdb54ec8912cfdaa553b6d96d6bb609cad4e5288c",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "240",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "262",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "260",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "238",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 4,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.25,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.5
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.074,
+        "Druggability Score": 0.001,
+        "Number of Alpha Spheres": 18,
+        "Total SASA": 73.297,
+        "Polar SASA": 38.276,
+        "Apolar SASA": 35.021,
+        "Volume": 211.266,
+        "Mean local hydrophobic density": 11,
+        "Mean alpha sphere radius": 3.978,
+        "Mean alp. sph. solvent access": 0.492,
+        "Apolar alpha sphere proportion": 0.667,
+        "Hydrophobicity score": 7.25,
+        "Volume score": 5.25,
+        "Polarity score": 3,
+        "Charge score": 2,
+        "Proportion of polar atoms": 46.667,
+        "Alpha sphere density": 2.406,
+        "Cent. of mass - Alpha Sphere max dist": 6.741,
+        "Flexibility": 0.897
+      }
+    },
+    {
+      "id": 28,
+      "fpocket_score": -0.082,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 288.056,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 7.603,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 21,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket28_vert.pqr",
+      "alpha_spheres_pqr_sha256": "eda57da7f30179b86a5dec2df361fe4d22673661307f4a3cb6e94a47d9d699bf",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket28_atm.pdb",
+      "contact_atoms_pdb_sha256": "73346821b30784378a26634eaade0eee35d6ca24095116b7a232026e65bf7e65",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "726",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "724",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "725",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 3,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.3333333333333333,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.3333333333333333
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.082,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 21,
+        "Total SASA": 88.776,
+        "Polar SASA": 59.793,
+        "Apolar SASA": 28.983,
+        "Volume": 288.056,
+        "Mean local hydrophobic density": 1,
+        "Mean alpha sphere radius": 3.862,
+        "Mean alp. sph. solvent access": 0.588,
+        "Apolar alpha sphere proportion": 0.095,
+        "Hydrophobicity score": 31,
+        "Volume score": 5.333,
+        "Polarity score": 2,
+        "Charge score": 2,
+        "Proportion of polar atoms": 50,
+        "Alpha sphere density": 2.897,
+        "Cent. of mass - Alpha Sphere max dist": 7.603,
+        "Flexibility": 0.314
+      }
+    },
+    {
+      "id": 29,
+      "fpocket_score": -0.092,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 288.671,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 7.596,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 16,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket29_vert.pqr",
+      "alpha_spheres_pqr_sha256": "25e6fa9b6304a4231d938f5e409ac857ee87137c6ecb02f46ec13a9b539a1fd3",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket29_atm.pdb",
+      "contact_atoms_pdb_sha256": "70449aef9c6cec247713e95c62afcc77015f50a4997840ebb2e1f2c27f82af7d",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "384",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "385",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "387",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "386",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "383",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 5,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.2,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.4
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.092,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 16,
+        "Total SASA": 87.056,
+        "Polar SASA": 49.619,
+        "Apolar SASA": 37.436,
+        "Volume": 288.671,
+        "Mean local hydrophobic density": 1,
+        "Mean alpha sphere radius": 4.129,
+        "Mean alp. sph. solvent access": 0.673,
+        "Apolar alpha sphere proportion": 0.125,
+        "Hydrophobicity score": 4,
+        "Volume score": 4,
+        "Polarity score": 3,
+        "Charge score": 0,
+        "Proportion of polar atoms": 60,
+        "Alpha sphere density": 2.866,
+        "Cent. of mass - Alpha Sphere max dist": 7.596,
+        "Flexibility": 0.11
+      }
+    },
+    {
+      "id": 30,
+      "fpocket_score": -0.096,
+      "fpocket_druggability_score": 0.005,
+      "volume": {
+        "value": 217.202,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 6.654,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 22,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket30_vert.pqr",
+      "alpha_spheres_pqr_sha256": "12b7b1a3067989069bc4922d101bcc20eaf41f5f6741d13e132c73607ea53f6d",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket30_atm.pdb",
+      "contact_atoms_pdb_sha256": "86689d0c73f1f6cd69b315aed229bde57045562bd0117c203d1b69963a8c5a4d",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "568",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "706",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "635",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "708",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "569",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "707",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "565",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "234",
+          "insertion_code": "",
+          "residue_name": "THR"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 8,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.5,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.125
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.096,
+        "Druggability Score": 0.005,
+        "Number of Alpha Spheres": 22,
+        "Total SASA": 84.565,
+        "Polar SASA": 19.353,
+        "Apolar SASA": 65.212,
+        "Volume": 217.202,
+        "Mean local hydrophobic density": 13,
+        "Mean alpha sphere radius": 3.915,
+        "Mean alp. sph. solvent access": 0.492,
+        "Apolar alpha sphere proportion": 0.636,
+        "Hydrophobicity score": 32.25,
+        "Volume score": 4,
+        "Polarity score": 3,
+        "Charge score": 0,
+        "Proportion of polar atoms": 38.889,
+        "Alpha sphere density": 2.595,
+        "Cent. of mass - Alpha Sphere max dist": 6.654,
+        "Flexibility": 0.951
+      }
+    },
+    {
+      "id": 31,
+      "fpocket_score": -0.098,
+      "fpocket_druggability_score": 0.001,
+      "volume": {
+        "value": 507.758,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 9.766,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 37,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket31_vert.pqr",
+      "alpha_spheres_pqr_sha256": "69467da8408cca5d82821d7649e13db5ef4097aea38dc7642c4578df826b1d2c",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket31_atm.pdb",
+      "contact_atoms_pdb_sha256": "1ee0626e0fce2ceb3fe1bbc09776d428e1508eb58d877d5e0d2fe8b99a3bcf27",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "370",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "533",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "473",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "535",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "534",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "371",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "540",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "539",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "372",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "544",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "369",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "531",
+          "insertion_code": "",
+          "residue_name": "TRP"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 12,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.3333333333333333,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.16666666666666666
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.098,
+        "Druggability Score": 0.001,
+        "Number of Alpha Spheres": 37,
+        "Total SASA": 156.824,
+        "Polar SASA": 74.705,
+        "Apolar SASA": 82.119,
+        "Volume": 507.758,
+        "Mean local hydrophobic density": 4,
+        "Mean alpha sphere radius": 3.904,
+        "Mean alp. sph. solvent access": 0.535,
+        "Apolar alpha sphere proportion": 0.135,
+        "Hydrophobicity score": 25.667,
+        "Volume score": 4.167,
+        "Polarity score": 8,
+        "Charge score": 3,
+        "Proportion of polar atoms": 51.724,
+        "Alpha sphere density": 5.016,
+        "Cent. of mass - Alpha Sphere max dist": 9.766,
+        "Flexibility": 0.492
+      }
+    },
+    {
+      "id": 32,
+      "fpocket_score": -0.114,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 471.059,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 11.101,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 34,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket32_vert.pqr",
+      "alpha_spheres_pqr_sha256": "3d1cfca0a93da591ed98b632faadb17a11001f1b7800c9f8c9c820327ac57ad8",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket32_atm.pdb",
+      "contact_atoms_pdb_sha256": "64769f66b1d0f24f9a9e99d5a597bc252b595ae31e8b545d7ab95b69bf7c228d",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "548",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "682",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "553",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "546",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "547",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "545",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "541",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "652",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "651",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "653",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 10,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.3,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.3
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.114,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 34,
+        "Total SASA": 128.54,
+        "Polar SASA": 85.066,
+        "Apolar SASA": 43.475,
+        "Volume": 471.059,
+        "Mean local hydrophobic density": 0,
+        "Mean alpha sphere radius": 3.915,
+        "Mean alp. sph. solvent access": 0.488,
+        "Apolar alpha sphere proportion": 0.029,
+        "Hydrophobicity score": 24.2,
+        "Volume score": 4.4,
+        "Polarity score": 6,
+        "Charge score": 1,
+        "Proportion of polar atoms": 44.444,
+        "Alpha sphere density": 3.826,
+        "Cent. of mass - Alpha Sphere max dist": 11.101,
+        "Flexibility": 0.923
+      }
+    },
+    {
+      "id": 33,
+      "fpocket_score": -0.117,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 203.643,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 5.019,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 15,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket33_vert.pqr",
+      "alpha_spheres_pqr_sha256": "4849ae3b166e2db27af0ef8caf7d24254332d29c085592a3f3b32393cae9d65d",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket33_atm.pdb",
+      "contact_atoms_pdb_sha256": "fad50ea9007f1f4a62b8461ee6a43313b961f686fe3cc645c863592031f5da54",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "209",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "207",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "208",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "212",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "199",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "216",
+          "insertion_code": "",
+          "residue_name": "TRP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "217",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 7,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.42857142857142855,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.14285714285714285
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.117,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 15,
+        "Total SASA": 72.556,
+        "Polar SASA": 41.158,
+        "Apolar SASA": 31.398,
+        "Volume": 203.643,
+        "Mean local hydrophobic density": 6,
+        "Mean alpha sphere radius": 4.007,
+        "Mean alp. sph. solvent access": 0.61,
+        "Apolar alpha sphere proportion": 0.467,
+        "Hydrophobicity score": 35.143,
+        "Volume score": 4.571,
+        "Polarity score": 3,
+        "Charge score": 1,
+        "Proportion of polar atoms": 38.462,
+        "Alpha sphere density": 1.985,
+        "Cent. of mass - Alpha Sphere max dist": 5.018,
+        "Flexibility": 0.886
+      }
+    },
+    {
+      "id": 34,
+      "fpocket_score": -0.123,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 544.573,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 10.517,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 37,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket34_vert.pqr",
+      "alpha_spheres_pqr_sha256": "d8a4e25fc717cb242b09e82ce298f25ba55a49650c27e5ed2665e3bbe9ccd08e",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket34_atm.pdb",
+      "contact_atoms_pdb_sha256": "2f49fafacf9820bde660f0bb0e723dd2d52554aa597b20e57e6551a07811f4f6",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "60",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "88",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "85",
+          "insertion_code": "",
+          "residue_name": "TYR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "361",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "56",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "362",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "53",
+          "insertion_code": "",
+          "residue_name": "MET"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "663",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "662",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "363",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "360",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "358",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "359",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "57",
+          "insertion_code": "",
+          "residue_name": "THR"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 14,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.21428571428571427,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.42857142857142855
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.123,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 37,
+        "Total SASA": 146.713,
+        "Polar SASA": 69.999,
+        "Apolar SASA": 76.714,
+        "Volume": 544.573,
+        "Mean local hydrophobic density": 11,
+        "Mean alpha sphere radius": 4.146,
+        "Mean alp. sph. solvent access": 0.575,
+        "Apolar alpha sphere proportion": 0.324,
+        "Hydrophobicity score": 4.643,
+        "Volume score": 4.571,
+        "Polarity score": 11,
+        "Charge score": 3,
+        "Proportion of polar atoms": 48.387,
+        "Alpha sphere density": 4.45,
+        "Cent. of mass - Alpha Sphere max dist": 10.518,
+        "Flexibility": 0.513
+      }
+    },
+    {
+      "id": 35,
+      "fpocket_score": -0.126,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 561.385,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 11.508,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 30,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket35_vert.pqr",
+      "alpha_spheres_pqr_sha256": "b517c027ac363d5beff66afc8b1c5b76cfbb6c620701a43d20166c229a5084b5",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket35_atm.pdb",
+      "contact_atoms_pdb_sha256": "643f9982246aa8dd071fcbefdf9c266e0fd483bf6de18129e05605c0afe731ed",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "730",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "731",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "733",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "734",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "732",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "735",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "729",
+          "insertion_code": "",
+          "residue_name": "SER"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 7,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.14285714285714285,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.2857142857142857
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.126,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 30,
+        "Total SASA": 142.891,
+        "Polar SASA": 76.472,
+        "Apolar SASA": 66.42,
+        "Volume": 561.385,
+        "Mean local hydrophobic density": 0.667,
+        "Mean alpha sphere radius": 4.039,
+        "Mean alp. sph. solvent access": 0.635,
+        "Apolar alpha sphere proportion": 0.1,
+        "Hydrophobicity score": -4.571,
+        "Volume score": 3.714,
+        "Polarity score": 5,
+        "Charge score": 0,
+        "Proportion of polar atoms": 46.154,
+        "Alpha sphere density": 4.4,
+        "Cent. of mass - Alpha Sphere max dist": 11.508,
+        "Flexibility": 0.324
+      }
+    },
+    {
+      "id": 36,
+      "fpocket_score": -0.127,
+      "fpocket_druggability_score": 0.004,
+      "volume": {
+        "value": 191.101,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 5.237,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 15,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket36_vert.pqr",
+      "alpha_spheres_pqr_sha256": "ceff809ce69aa555caf5c575d7c8ea0f61acdd2b875c4a73534919625a69c091",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket36_atm.pdb",
+      "contact_atoms_pdb_sha256": "c6c77523630029f72b2aaf9f5ea3e122a57277a4241b5f74132d4fa1bfdf1114",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "283",
+          "insertion_code": "",
+          "residue_name": "TYR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "193",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "287",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "286",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "191",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "290",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 6,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.6666666666666666,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.3333333333333333
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.127,
+        "Druggability Score": 0.004,
+        "Number of Alpha Spheres": 15,
+        "Total SASA": 70.824,
+        "Polar SASA": 12.858,
+        "Apolar SASA": 57.966,
+        "Volume": 191.101,
+        "Mean local hydrophobic density": 14,
+        "Mean alpha sphere radius": 3.843,
+        "Mean alp. sph. solvent access": 0.425,
+        "Apolar alpha sphere proportion": 1,
+        "Hydrophobicity score": 45.5,
+        "Volume score": 5,
+        "Polarity score": 3,
+        "Charge score": -2,
+        "Proportion of polar atoms": 9.091,
+        "Alpha sphere density": 1.823,
+        "Cent. of mass - Alpha Sphere max dist": 5.236,
+        "Flexibility": 0.52
+      }
+    },
+    {
+      "id": 37,
+      "fpocket_score": -0.128,
+      "fpocket_druggability_score": 0.005,
+      "volume": {
+        "value": 616.486,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 17.606,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 50,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket37_vert.pqr",
+      "alpha_spheres_pqr_sha256": "34fefe7e59cd852731d8d6322e3fc0518140bdabcb08c72dbc940b6a7a66b324",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket37_atm.pdb",
+      "contact_atoms_pdb_sha256": "6369543845e194128f1fdfe1fa91a3f365b8e8fc2f9efc22dcb6b5e46b9e87e7",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "691",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "713",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "716",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "688",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "709",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "692",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "704",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "702",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "703",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "705",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "695",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "717",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "720",
+          "insertion_code": "",
+          "residue_name": "SER"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 13,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.3076923076923077,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.38461538461538464
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.128,
+        "Druggability Score": 0.005,
+        "Number of Alpha Spheres": 50,
+        "Total SASA": 192.951,
+        "Polar SASA": 93.925,
+        "Apolar SASA": 99.026,
+        "Volume": 616.486,
+        "Mean local hydrophobic density": 10,
+        "Mean alpha sphere radius": 3.888,
+        "Mean alp. sph. solvent access": 0.499,
+        "Apolar alpha sphere proportion": 0.28,
+        "Hydrophobicity score": 9.308,
+        "Volume score": 4.077,
+        "Polarity score": 8,
+        "Charge score": -1,
+        "Proportion of polar atoms": 44.118,
+        "Alpha sphere density": 5.963,
+        "Cent. of mass - Alpha Sphere max dist": 17.607,
+        "Flexibility": 0.977
+      }
+    },
+    {
+      "id": 38,
+      "fpocket_score": -0.13,
+      "fpocket_druggability_score": 0.001,
+      "volume": {
+        "value": 219.605,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 4.091,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 16,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket38_vert.pqr",
+      "alpha_spheres_pqr_sha256": "e1cfed63fd02f55590252859569ea77670d2dda9dd4a925bdb5c21c73caf9f86",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket38_atm.pdb",
+      "contact_atoms_pdb_sha256": "1e8cb1e11dcb4d23c222493ab2c6a77d69c2a05f1695aab9e7272c26d7159f2e",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "290",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "193",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "210",
+          "insertion_code": "",
+          "residue_name": "TRP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "178",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "195",
+          "insertion_code": "",
+          "residue_name": "CYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "192",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "294",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "227",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 8,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.5,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.25
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.13,
+        "Druggability Score": 0.001,
+        "Number of Alpha Spheres": 16,
+        "Total SASA": 75.696,
+        "Polar SASA": 24.975,
+        "Apolar SASA": 50.72,
+        "Volume": 219.605,
+        "Mean local hydrophobic density": 7,
+        "Mean alpha sphere radius": 4.046,
+        "Mean alp. sph. solvent access": 0.495,
+        "Apolar alpha sphere proportion": 0.5,
+        "Hydrophobicity score": 44,
+        "Volume score": 5.25,
+        "Polarity score": 3,
+        "Charge score": 0,
+        "Proportion of polar atoms": 46.154,
+        "Alpha sphere density": 1.98,
+        "Cent. of mass - Alpha Sphere max dist": 4.091,
+        "Flexibility": 0.697
+      }
+    },
+    {
+      "id": 39,
+      "fpocket_score": -0.13,
+      "fpocket_druggability_score": 0.004,
+      "volume": {
+        "value": 290.825,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 7.476,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 22,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket39_vert.pqr",
+      "alpha_spheres_pqr_sha256": "3afdf9e36227a15a2b2384da10e64b48b64939a4eae104e9023bbab0aac157f9",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket39_atm.pdb",
+      "contact_atoms_pdb_sha256": "02ef83793620c44a94b03051daa360d3a82af092a1f186be9ed80587fa561a35",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "745",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "744",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "742",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "743",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 4,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.5,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.25
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.13,
+        "Druggability Score": 0.004,
+        "Number of Alpha Spheres": 22,
+        "Total SASA": 87.419,
+        "Polar SASA": 35.491,
+        "Apolar SASA": 51.928,
+        "Volume": 290.825,
+        "Mean local hydrophobic density": 14,
+        "Mean alpha sphere radius": 3.911,
+        "Mean alp. sph. solvent access": 0.6,
+        "Apolar alpha sphere proportion": 0.682,
+        "Hydrophobicity score": 34.25,
+        "Volume score": 4,
+        "Polarity score": 2,
+        "Charge score": -1,
+        "Proportion of polar atoms": 29.412,
+        "Alpha sphere density": 2.337,
+        "Cent. of mass - Alpha Sphere max dist": 7.475,
+        "Flexibility": 0.196
+      }
+    },
+    {
+      "id": 40,
+      "fpocket_score": -0.141,
+      "fpocket_druggability_score": 0.008,
+      "volume": {
+        "value": 359.777,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 7.663,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 24,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket40_vert.pqr",
+      "alpha_spheres_pqr_sha256": "d5b079cf7d8015ec081d517b5c4ee05ad9ca0353b075932f09d929740645bb25",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket40_atm.pdb",
+      "contact_atoms_pdb_sha256": "5d77d1762de6674c47a3ed1d60c57eda1b3f5a08714303da16bc962239394e39",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "722",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "724",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "551",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "550",
+          "insertion_code": "",
+          "residue_name": "MET"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "549",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "721",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 6,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.6666666666666666,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.16666666666666666
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.141,
+        "Druggability Score": 0.008,
+        "Number of Alpha Spheres": 24,
+        "Total SASA": 119.608,
+        "Polar SASA": 19.375,
+        "Apolar SASA": 100.233,
+        "Volume": 359.777,
+        "Mean local hydrophobic density": 15,
+        "Mean alpha sphere radius": 4.057,
+        "Mean alp. sph. solvent access": 0.565,
+        "Apolar alpha sphere proportion": 0.667,
+        "Hydrophobicity score": 48.667,
+        "Volume score": 4.5,
+        "Polarity score": 1,
+        "Charge score": -1,
+        "Proportion of polar atoms": 26.316,
+        "Alpha sphere density": 3.518,
+        "Cent. of mass - Alpha Sphere max dist": 7.663,
+        "Flexibility": 0.737
+      }
+    },
+    {
+      "id": 41,
+      "fpocket_score": -0.151,
+      "fpocket_druggability_score": 0.066,
+      "volume": {
+        "value": 743.026,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 21.917,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 83,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket41_vert.pqr",
+      "alpha_spheres_pqr_sha256": "b6beb45290fd49c27e99d028d40518b5fe013cb9ac933d7d328cfbe9e3b647aa",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket41_atm.pdb",
+      "contact_atoms_pdb_sha256": "2fa393fe6e6e29623edcf2a68daf71cbcca29bc9c0d7022d9f1f03e5447b0ab9",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "504",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "572",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "599",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "571",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "575",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "573",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "596",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "603",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "611",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "631",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "630",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "602",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "507",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "501",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "500",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "505",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "570",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "497",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 18,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.2777777777777778,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.3888888888888889
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.151,
+        "Druggability Score": 0.066,
+        "Number of Alpha Spheres": 83,
+        "Total SASA": 254.861,
+        "Polar SASA": 112.361,
+        "Apolar SASA": 142.5,
+        "Volume": 743.026,
+        "Mean local hydrophobic density": 24.412,
+        "Mean alpha sphere radius": 3.909,
+        "Mean alp. sph. solvent access": 0.528,
+        "Apolar alpha sphere proportion": 0.41,
+        "Hydrophobicity score": 11.111,
+        "Volume score": 4.167,
+        "Polarity score": 12,
+        "Charge score": 3,
+        "Proportion of polar atoms": 43.137,
+        "Alpha sphere density": 6.873,
+        "Cent. of mass - Alpha Sphere max dist": 21.917,
+        "Flexibility": 0.609
+      }
+    },
+    {
+      "id": 42,
+      "fpocket_score": -0.156,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 460.674,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 9.584,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 28,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket42_vert.pqr",
+      "alpha_spheres_pqr_sha256": "cf520b3a097292029c39aa14b4046cf83b02ef7479e3850cc393feae7d0623e4",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket42_atm.pdb",
+      "contact_atoms_pdb_sha256": "4e5d941b94c65e4c2abeb3399fa32b104bcc5265f0ef7a2efd54588a1d2cf5bd",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "381",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "382",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "380",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "384",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "383",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "379",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 6,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.5,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.5
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.156,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 28,
+        "Total SASA": 128.706,
+        "Polar SASA": 92.477,
+        "Apolar SASA": 36.229,
+        "Volume": 460.674,
+        "Mean local hydrophobic density": 3,
+        "Mean alpha sphere radius": 3.937,
+        "Mean alp. sph. solvent access": 0.496,
+        "Apolar alpha sphere proportion": 0.143,
+        "Hydrophobicity score": 28.5,
+        "Volume score": 4.667,
+        "Polarity score": 3,
+        "Charge score": -1,
+        "Proportion of polar atoms": 59.091,
+        "Alpha sphere density": 3.538,
+        "Cent. of mass - Alpha Sphere max dist": 9.584,
+        "Flexibility": 0.079
+      }
+    },
+    {
+      "id": 43,
+      "fpocket_score": -0.166,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 609.369,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 11.223,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 46,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket43_vert.pqr",
+      "alpha_spheres_pqr_sha256": "3505ebea5ed72bc5eb1ff5ffecf10414c62040e3efc6e60ffc1fb33e538d739c",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket43_atm.pdb",
+      "contact_atoms_pdb_sha256": "72f67874738f407edefe3f38dbcd2f5a49b1dee8151a0814e26436e9c413e49d",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "739",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "737",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "738",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "735",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "736",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "734",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "733",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 7,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.42857142857142855,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.14285714285714285
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.166,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 46,
+        "Total SASA": 168.573,
+        "Polar SASA": 94.908,
+        "Apolar SASA": 73.665,
+        "Volume": 609.369,
+        "Mean local hydrophobic density": 13,
+        "Mean alpha sphere radius": 4.114,
+        "Mean alp. sph. solvent access": 0.578,
+        "Apolar alpha sphere proportion": 0.304,
+        "Hydrophobicity score": 26.571,
+        "Volume score": 4,
+        "Polarity score": 3,
+        "Charge score": 1,
+        "Proportion of polar atoms": 46.875,
+        "Alpha sphere density": 4.621,
+        "Cent. of mass - Alpha Sphere max dist": 11.223,
+        "Flexibility": 0.203
+      }
+    },
+    {
+      "id": 44,
+      "fpocket_score": -0.174,
+      "fpocket_druggability_score": 0.001,
+      "volume": {
+        "value": 211.354,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 5.635,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 25,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket44_vert.pqr",
+      "alpha_spheres_pqr_sha256": "8038596085462a75a1c2556cabe3aa03482d4fc191717dbf1872e18ee1339c20",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket44_atm.pdb",
+      "contact_atoms_pdb_sha256": "d698de72e8e2eab7a5b38b3106270f350cfae9bc17c1744e63b427f8cb6994fa",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "609",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "610",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "612",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 3,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.3333333333333333,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.174,
+        "Druggability Score": 0.001,
+        "Number of Alpha Spheres": 25,
+        "Total SASA": 85.336,
+        "Polar SASA": 35.823,
+        "Apolar SASA": 49.513,
+        "Volume": 211.354,
+        "Mean local hydrophobic density": 10,
+        "Mean alpha sphere radius": 4.051,
+        "Mean alp. sph. solvent access": 0.614,
+        "Apolar alpha sphere proportion": 0.44,
+        "Hydrophobicity score": 26.667,
+        "Volume score": 4.667,
+        "Polarity score": 2,
+        "Charge score": 0,
+        "Proportion of polar atoms": 40,
+        "Alpha sphere density": 1.672,
+        "Cent. of mass - Alpha Sphere max dist": 5.635,
+        "Flexibility": 0.174
+      }
+    },
+    {
+      "id": 45,
+      "fpocket_score": -0.183,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 1027.979,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 16.363,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 57,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket45_vert.pqr",
+      "alpha_spheres_pqr_sha256": "cd4dfb899fa83b6345291e0823e191fa71eac89d334bede7eab2b4ec61e8d530",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket45_atm.pdb",
+      "contact_atoms_pdb_sha256": "b6eb30676497c424f37e4d645ecbe6d5917d03b82a19b76f67c30b8bc36e5f94",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "449",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "183",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "503",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "447",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "506",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "445",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "446",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "507",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "274",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "187",
+          "insertion_code": "",
+          "residue_name": "MET"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "450",
+          "insertion_code": "",
+          "residue_name": "TRP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "500",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "275",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "499",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "496",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 15,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.13333333333333333,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.4666666666666667
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.183,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 57,
+        "Total SASA": 252.925,
+        "Polar SASA": 114.305,
+        "Apolar SASA": 138.62,
+        "Volume": 1027.979,
+        "Mean local hydrophobic density": 3.714,
+        "Mean alpha sphere radius": 4.117,
+        "Mean alp. sph. solvent access": 0.526,
+        "Apolar alpha sphere proportion": 0.123,
+        "Hydrophobicity score": -5.867,
+        "Volume score": 4.2,
+        "Polarity score": 13,
+        "Charge score": 1,
+        "Proportion of polar atoms": 51.22,
+        "Alpha sphere density": 6.975,
+        "Cent. of mass - Alpha Sphere max dist": 16.363,
+        "Flexibility": 0.675
+      }
+    },
+    {
+      "id": 46,
+      "fpocket_score": -0.186,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 342.741,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 7.593,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 23,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket46_vert.pqr",
+      "alpha_spheres_pqr_sha256": "4297b5bc17039bb7edfb9b1df0ebaaf8238d25b18528da3027cc32b1ae1cb390",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket46_atm.pdb",
+      "contact_atoms_pdb_sha256": "5a3a145b3f061d21483c6c1c193547acc3c9a3d68ffa3438f3c073f839a70aa5",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "586",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "589",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "164",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "585",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "591",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "511",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "163",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 7,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.14285714285714285,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.42857142857142855
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.186,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 23,
+        "Total SASA": 118.734,
+        "Polar SASA": 55.937,
+        "Apolar SASA": 62.797,
+        "Volume": 342.741,
+        "Mean local hydrophobic density": 9,
+        "Mean alpha sphere radius": 4.087,
+        "Mean alp. sph. solvent access": 0.496,
+        "Apolar alpha sphere proportion": 0.435,
+        "Hydrophobicity score": -1.143,
+        "Volume score": 4.286,
+        "Polarity score": 6,
+        "Charge score": 2,
+        "Proportion of polar atoms": 42.105,
+        "Alpha sphere density": 2.994,
+        "Cent. of mass - Alpha Sphere max dist": 7.594,
+        "Flexibility": 0.736
+      }
+    },
+    {
+      "id": 47,
+      "fpocket_score": -0.204,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 267.483,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 4.437,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 21,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket47_vert.pqr",
+      "alpha_spheres_pqr_sha256": "09b3dfefcda420459e5e23d05cd67cc5779c1e5a0e1e1cfff2a18ae310b46f9c",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket47_atm.pdb",
+      "contact_atoms_pdb_sha256": "e327c180f374d30349c9a7b360a6e9cb26d1c4357ab52394266cb73f731eebdd",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "355",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "77",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "356",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "358",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "64",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "81",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "68",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "78",
+          "insertion_code": "",
+          "residue_name": "TYR"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 8,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.625,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.204,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 21,
+        "Total SASA": 95.323,
+        "Polar SASA": 30.111,
+        "Apolar SASA": 65.212,
+        "Volume": 267.483,
+        "Mean local hydrophobic density": 3,
+        "Mean alpha sphere radius": 4.335,
+        "Mean alp. sph. solvent access": 0.43,
+        "Apolar alpha sphere proportion": 0.19,
+        "Hydrophobicity score": 45.25,
+        "Volume score": 4.125,
+        "Polarity score": 3,
+        "Charge score": 0,
+        "Proportion of polar atoms": 46.667,
+        "Alpha sphere density": 1.911,
+        "Cent. of mass - Alpha Sphere max dist": 4.437,
+        "Flexibility": 0.539
+      }
+    },
+    {
+      "id": 48,
+      "fpocket_score": -0.216,
+      "fpocket_druggability_score": 0,
+      "volume": {
+        "value": 249.758,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 5.264,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 22,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket48_vert.pqr",
+      "alpha_spheres_pqr_sha256": "02616a736592a2e0d25584589820b3f9330079acab3e9b2e86b92b83fc0d6763",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket48_atm.pdb",
+      "contact_atoms_pdb_sha256": "562df93d0b0e8993629bdd5edbe12b7f17d0a94b08decfe854e88ea6d75321bd",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "662",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "363",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "361",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "612",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "614",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "613",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 6,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.16666666666666666,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.3333333333333333
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.216,
+        "Druggability Score": 0,
+        "Number of Alpha Spheres": 22,
+        "Total SASA": 106.22,
+        "Polar SASA": 61.538,
+        "Apolar SASA": 44.682,
+        "Volume": 249.758,
+        "Mean local hydrophobic density": 2,
+        "Mean alpha sphere radius": 4.29,
+        "Mean alp. sph. solvent access": 0.609,
+        "Apolar alpha sphere proportion": 0.136,
+        "Hydrophobicity score": 1.333,
+        "Volume score": 3.833,
+        "Polarity score": 5,
+        "Charge score": 0,
+        "Proportion of polar atoms": 56.25,
+        "Alpha sphere density": 2.206,
+        "Cent. of mass - Alpha Sphere max dist": 5.264,
+        "Flexibility": 0.363
+      }
+    },
+    {
+      "id": 49,
+      "fpocket_score": -0.225,
+      "fpocket_druggability_score": 0.015,
+      "volume": {
+        "value": 510.353,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 7.886,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 23,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket49_vert.pqr",
+      "alpha_spheres_pqr_sha256": "04e92f24f58e34ef080693557055a7f4537dc2652d509830baa803f1f50e0e75",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket49_atm.pdb",
+      "contact_atoms_pdb_sha256": "531c4456d6ac7978039e8ff01d38b63ef1a8a27f4c9a09a77e443d9bf20d3d8a",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "355",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "663",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "77",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "667",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "664",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "668",
+          "insertion_code": "",
+          "residue_name": "MET"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "357",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 7,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.5714285714285714,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.14285714285714285
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.225,
+        "Druggability Score": 0.015,
+        "Number of Alpha Spheres": 23,
+        "Total SASA": 128.734,
+        "Polar SASA": 25.848,
+        "Apolar SASA": 102.886,
+        "Volume": 510.353,
+        "Mean local hydrophobic density": 20,
+        "Mean alpha sphere radius": 4.31,
+        "Mean alp. sph. solvent access": 0.596,
+        "Apolar alpha sphere proportion": 0.913,
+        "Hydrophobicity score": 40,
+        "Volume score": 4.571,
+        "Polarity score": 3,
+        "Charge score": -1,
+        "Proportion of polar atoms": 18.182,
+        "Alpha sphere density": 3.084,
+        "Cent. of mass - Alpha Sphere max dist": 7.885,
+        "Flexibility": 0.742
+      }
+    },
+    {
+      "id": 50,
+      "fpocket_score": -0.631,
+      "fpocket_druggability_score": 0.022,
+      "volume": {
+        "value": 2432.818,
+        "unit": "angstrom^3",
+        "method": "fpocket Volume"
+      },
+      "alpha_sphere_center_maximum_pairwise_distance": {
+        "value": 25.902,
+        "unit": "angstrom",
+        "definition": "Maximum Euclidean distance between alpha-sphere centers; not pocket depth or surface diameter."
+      },
+      "alpha_sphere_count": 217,
+      "alpha_spheres_pqr_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket50_vert.pqr",
+      "alpha_spheres_pqr_sha256": "6033e3786589a642eacbb26b49ba2a75a3cb28a7cb790990ea8bc00f2aca699c",
+      "contact_atoms_pdb_path": "data/terrain/BRAF/alphafold/input_out/pockets/pocket50_atm.pdb",
+      "contact_atoms_pdb_sha256": "2d24cc0ab4e2780758bed2288001cb8247545a69b46dfa9302e3497be89ac7fd",
+      "contact_residues": [
+        {
+          "author_chain": "A",
+          "author_residue_number": "276",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "186",
+          "insertion_code": "",
+          "residue_name": "MET"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "278",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "274",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "510",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "562",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "234",
+          "insertion_code": "",
+          "residue_name": "THR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "279",
+          "insertion_code": "",
+          "residue_name": "MET"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "566",
+          "insertion_code": "",
+          "residue_name": "TYR"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "507",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "506",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "509",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "187",
+          "insertion_code": "",
+          "residue_name": "MET"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "189",
+          "insertion_code": "",
+          "residue_name": "GLY"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "191",
+          "insertion_code": "",
+          "residue_name": "ILE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "277",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "273",
+          "insertion_code": "",
+          "residue_name": "SER"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "188",
+          "insertion_code": "",
+          "residue_name": "ARG"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "165",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "530",
+          "insertion_code": "",
+          "residue_name": "GLN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "515",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "232",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "190",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "226",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "237",
+          "insertion_code": "",
+          "residue_name": "PHE"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "235",
+          "insertion_code": "",
+          "residue_name": "HIS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "163",
+          "insertion_code": "",
+          "residue_name": "ASN"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "711",
+          "insertion_code": "",
+          "residue_name": "LEU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "569",
+          "insertion_code": "",
+          "residue_name": "ALA"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "162",
+          "insertion_code": "",
+          "residue_name": "PRO"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "511",
+          "insertion_code": "",
+          "residue_name": "VAL"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "570",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "591",
+          "insertion_code": "",
+          "residue_name": "LYS"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "275",
+          "insertion_code": "",
+          "residue_name": "GLU"
+        },
+        {
+          "author_chain": "A",
+          "author_residue_number": "565",
+          "insertion_code": "",
+          "residue_name": "ASP"
+        }
+      ],
+      "residue_composition": {
+        "denominator": "unique standard amino-acid residues in pocket contact atoms",
+        "known_standard_residue_count": 35,
+        "hydrophobic_residue_names": [
+          "ALA",
+          "ILE",
+          "LEU",
+          "MET",
+          "PHE",
+          "TRP",
+          "TYR",
+          "VAL"
+        ],
+        "hydrophobic_fraction": 0.42857142857142855,
+        "charged_residue_names": [
+          "ARG",
+          "ASP",
+          "GLU",
+          "LYS"
+        ],
+        "charged_fraction": 0.22857142857142856
+      },
+      "fpocket_reported_properties": {
+        "Score": -0.631,
+        "Druggability Score": 0.022,
+        "Number of Alpha Spheres": 217,
+        "Total SASA": 727.167,
+        "Polar SASA": 253.342,
+        "Apolar SASA": 473.825,
+        "Volume": 2432.818,
+        "Mean local hydrophobic density": 26.867,
+        "Mean alpha sphere radius": 3.967,
+        "Mean alp. sph. solvent access": 0.468,
+        "Apolar alpha sphere proportion": 0.415,
+        "Hydrophobicity score": 26.514,
+        "Volume score": 4.457,
+        "Polarity score": 18,
+        "Charge score": 6,
+        "Proportion of polar atoms": 34.646,
+        "Alpha sphere density": 10.612,
+        "Cent. of mass - Alpha Sphere max dist": 25.902,
+        "Flexibility": 0.78
+      }
+    }
+  ]
+}

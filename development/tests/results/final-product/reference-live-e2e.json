@@ -1,0 +1,42 @@
+{
+  "390": {
+    "gap": 35.31360626220703,
+    "width": 390,
+    "ratio": 1.0194412677667049,
+    "source": 736,
+    "heroWidth": 390,
+    "ctaLeft": 18,
+    "cta": 306.8760986328125,
+    "behind": true,
+    "fit": "cover",
+    "overflow": 0
+  },
+  "1366": {
+    "gap": 40.20824432373047,
+    "width": 1366,
+    "ratio": 1.7777777777777777,
+    "source": 736,
+    "heroWidth": 1366,
+    "ctaLeft": 40,
+    "cta": 425.661376953125,
+    "behind": true,
+    "fit": "cover",
+    "overflow": 0
+  },
+  "workflow": {
+    "library": [
+      "Choose a deposited ligand",
+      "Gefitinib · 2ITY",
+      "Erlotinib · 1M17",
+      "Lapatinib · 1XKK",
+      "TAK-285 · 3POZ"
+    ],
+    "screen": "2 predicted hits · 0 binding calls withheld · 2 probabilities withheld · 2 screened",
+    "screenContext": "EGFR · WT · 2ITY · Pocket 1 · Compute 3.0 s",
+    "screenMs": 6850,
+    "screenSeconds": 3.018846597522497,
+    "poseCount": 40,
+    "dockMs": 42894,
+    "dockSeconds": 40.6208332888782
+  }
+}

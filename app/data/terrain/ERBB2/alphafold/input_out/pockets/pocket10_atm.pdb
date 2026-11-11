@@ -1,0 +1,73 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : 0.0532
+HEADER 1  - Drug Score                        : 0.0470
+HEADER 2  - Number of alpha spheres           :    99
+HEADER 3  - Mean alpha-sphere radius          : 3.8184
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4431
+HEADER 5  - Mean B-factor of pocket residues  : 0.5334
+HEADER 6  - Hydrophobicity Score              : 24.6250
+HEADER 7  - Polarity Score                    :    11
+HEADER 8  - Amino Acid based volume Score     : 4.5625
+HEADER 9  - Pocket volume (Monte Carlo)       : 582.7217
+HEADER 10 - Pocket volume (convex hull)       : 180.9802
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 22.9032
+HEADER 13 - Number of apolar alpha sphere     :    31
+HEADER 14 - Proportion of apolar alpha sphere : 0.3131
+ATOM   9386    C TYR A1221       9.978   5.039  -3.099  0.00  0.00           C 0
+ATOM   9429  OD2 ASP A1224      14.790   2.277  -7.630  0.00  0.00           O 0
+ATOM   9385   CA TYR A1221       9.363   5.841  -4.260  0.00  0.00           C 0
+ATOM   9388    O TYR A1221      11.065   5.375  -2.637  0.50  2.14           O 0
+ATOM   9390  CD1 TYR A1221      10.836   7.928  -6.089  0.00  0.00           C 0
+ATOM   9425   CB ASP A1224      15.578   2.789  -5.451  0.00  0.00           C 0
+ATOM   1957  CE1 HIS A 257      14.645   8.213  -5.799  0.00  0.00           C 0
+ATOM   9392  CE1 TYR A1221      10.999   8.563  -7.330  0.00  0.00           C 0
+ATOM   9394   OH TYR A1221      10.081   9.925  -9.064  0.77  7.50           O 0
+ATOM   1357  CE1 HIS A 174      16.333  10.328 -13.007  0.00  0.00           C 0
+ATOM   1356  ND1 HIS A 174      15.261  10.311 -13.821  0.00  0.00           N 0
+ATOM   1947  CD1 LEU A 256      14.976  12.391  -9.488  0.00  0.00           C 0
+ATOM   9379   CB LEU A1220       5.695   4.972  -7.412  0.00  0.00           C 0
+ATOM    815  CG2 THR A 105       4.481   9.496  -8.405  0.00  0.00           C 0
+ATOM   9393  CE2 TYR A1221       8.799   9.606  -7.069  0.00  0.00           C 0
+ATOM   9395   CZ TYR A1221       9.969   9.386  -7.827  0.00  0.00           C 0
+ATOM   1958  NE2 HIS A 257      15.625   9.098  -6.048  0.61  5.47           N 0
+ATOM   1946   CG LEU A 256      15.545  12.037  -8.113  0.00  0.00           C 0
+ATOM   1148  CD2 LEU A 149      12.407  13.205 -11.873  0.00  0.00           C 0
+ATOM    799    O ARG A 103       6.866  11.129 -12.188  0.00  0.00           O 0
+ATOM   1155   CD LYS A 150       7.022   6.006 -14.036  0.00  0.00           C 0
+ATOM   1372    O ASN A 176      13.655   6.178 -16.514  0.73  6.43           O 0
+ATOM   1145    O LEU A 149      10.972   9.858 -15.057  0.00  0.00           O 0
+ATOM   1154   CG LYS A 150       7.230   7.010 -15.186  0.00  0.00           C 0
+ATOM   1389   CG GLN A 178      12.256   3.084 -17.959  0.00  0.00           C 0
+ATOM    811   CA THR A 105       3.340   8.621 -10.514  0.00  0.00           C 0
+ATOM    809    O GLY A 104       4.272   8.617 -13.146  0.00  0.00           O 0
+ATOM   1144   CB LEU A 149      10.333  11.858 -12.474  0.00  0.00           C 0
+ATOM   9422    N ASP A1224      14.082   1.968  -3.649  0.00  0.00           N 0
+ATOM   1384    N GLN A 178      11.719   5.975 -18.747  0.74  1.09           N 0
+ATOM   6718   CG ASP A 873      11.304   2.032 -11.846  0.00  0.00           C 0
+ATOM   6708   CB ILE A 872       9.748  -1.576  -8.250  0.00  0.00           C 0
+ATOM   6713    N ASP A 873      11.557  -1.074 -11.091  0.70  4.37           N 0
+ATOM   1948  CD2 LEU A 256      16.943  11.453  -8.311  0.00  0.00           C 0
+ATOM   9412    O TRP A1223      13.540   0.171  -4.866  0.52  1.07           O 0
+ATOM   9411   CB TRP A1223      10.789   0.198  -4.060  0.00  0.00           C 0
+ATOM   9380    O LEU A1220       8.296   4.213  -6.346  0.62  3.21           O 0
+ATOM   9410    C TRP A1223      13.249   0.983  -4.004  0.00  0.00           C 0
+ATOM   9408    N TRP A1223      11.386   2.099  -2.722  0.00  0.00           N 0
+ATOM   1156   CE LYS A 150       6.681   4.592 -14.533  0.00  0.00           C 0
+ATOM   1152   CB LYS A 150       7.695   8.365 -14.624  0.00  0.00           C 0
+ATOM   1390   CD GLN A 178      11.811   1.828 -17.200  0.00  0.00           C 0
+ATOM   1392  OE1 GLN A 178      10.689   1.367 -17.346  0.34  9.64           O 0
+ATOM   1157   NZ LYS A 150       6.942   3.559 -13.485  0.28  2.19           N 0
+ATOM   1374  ND2 ASN A 176      17.593   6.393 -13.110  0.00  0.00           N 0
+ATOM   1371   CB ASN A 176      15.989   6.771 -14.874  0.00  0.00           C 0
+ATOM   9383  CD2 LEU A1220       5.552   3.761  -9.631  0.00  0.00           C 0
+ATOM   1387   CB GLN A 178      11.177   3.591 -18.942  0.00  0.00           C 0
+ATOM   6719  OD1 ASP A 873      10.073   1.857 -12.054  0.56  4.29           O 0
+ATOM   6720  OD2 ASP A 873      11.758   3.133 -11.465  0.49  7.50           O 0
+ATOM   6711  CG2 ILE A 872       8.398  -1.039  -8.774  0.00  0.00           C 0
+TER
+END

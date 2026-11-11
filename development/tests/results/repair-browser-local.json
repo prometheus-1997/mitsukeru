@@ -1,0 +1,22 @@
+{
+  "desktop": {
+    "source": 1.7777777777777777,
+    "box": 1.7777777777777777,
+    "fit": "contain",
+    "width": 1366,
+    "page": 1366
+  },
+  "docking": {
+    "construct": "Experimental construct · 300 observed protein residues · 300 of 1210 canonical positions mapped",
+    "predicted": "Full-length AlphaFold prediction · 1210 coordinate residues",
+    "poseCount": 40,
+    "job": "38f82b13f11e4e8598454e156c5b7cf2"
+  },
+  "narrow": {
+    "source": 1.7777777777777777,
+    "box": 1.7777777777777777,
+    "fit": "contain",
+    "width": 390,
+    "page": 390
+  }
+}

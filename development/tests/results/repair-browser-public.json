@@ -1,0 +1,15 @@
+{
+  "before": {
+    "status": 202,
+    "state": "stopped",
+    "ready": false,
+    "retry_after_seconds": 3
+  },
+  "docking": {
+    "construct": "Experimental construct · 300 observed protein residues · 300 of 1210 canonical positions mapped",
+    "predicted": "Full-length AlphaFold prediction · 1210 coordinate residues",
+    "poseCount": 40,
+    "job": "0dce262b5de14ed6a516892567ff05ae",
+    "design": 2
+  }
+}

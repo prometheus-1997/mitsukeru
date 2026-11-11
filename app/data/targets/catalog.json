@@ -1,0 +1,2259 @@
+{
+  "schema_version": "1.0",
+  "description": "Reviewed human canonical UniProt sequences and AlphaFold predicted structures. Predicted confidence is not experimental evidence.",
+  "targets": [
+    {
+      "symbol": "EGFR",
+      "accession": "P00533",
+      "name": "Epidermal growth factor receptor",
+      "sequence": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "length": 1210,
+      "uniprot": {
+        "url": "https://rest.uniprot.org/uniprotkb/P00533.json",
+        "path": "data/targets/EGFR/uniprot.json",
+        "sha256": "90c459656751eac791efc2f369f49145d38cc949f5b41bf628180ac0a6874b02",
+        "reviewed": true,
+        "organism": "Homo sapiens",
+        "taxon_id": 9606,
+        "canonical": true,
+        "verified_gene_names": [
+          "EGFR"
+        ]
+      },
+      "structures": [
+        {
+          "kind": "alphafold_predicted",
+          "path": "data/targets/EGFR/alphafold.pdb",
+          "source_url": "https://alphafold.ebi.ac.uk/files/AF-P00533-F1-model_v6.pdb",
+          "sha256": "8b381730ae157a75f2fbc78043aff7b9e605a30420dfe749a56cd61f12125cb9",
+          "metadata_url": "https://alphafold.ebi.ac.uk/api/prediction/P00533",
+          "metadata_path": "data/targets/EGFR/alphafold-metadata.json",
+          "metadata_sha256": "6f0b5ba320021a23fe02e1f93bd92dfd4ce0871cdc91240fac8f5ce508ca8226",
+          "confidence": {
+            "type": "pLDDT",
+            "classification": "predicted",
+            "storage": "PDB B-factor of each atom",
+            "mean_ca_plddt": 75.95,
+            "min_ca_plddt": 23.81,
+            "max_ca_plddt": 98.56
+          },
+          "verified_mapping": {
+            "method": "PDB CA residue numbers and amino acids compared directly to UniProt canonical sequence",
+            "uniprot_accession": "P00533",
+            "start": 1,
+            "end": 1210,
+            "ca_count": 1210,
+            "sequence_identical": true
+          }
+        },
+        {
+          "kind": "rcsb_experimental",
+          "id": "2ITY",
+          "path": "data/targets/EGFR/rcsb/2ITY/2ITY.pdb",
+          "source_url": "https://files.rcsb.org/download/2ITY.pdb",
+          "sha256": "c49febda8422da4d8d072f1c45614abd1a6a64c1ad9420e6dc550babfdab9e6d",
+          "entry_url": "https://data.rcsb.org/rest/v1/core/entry/2ITY",
+          "entry_path": "data/targets/EGFR/rcsb/2ITY/entry.json",
+          "entry_sha256": "4b1778159673c8c61c71f102091ecaf916a61cda6da3e3c6d7b4cdca5afd8ce3",
+          "experimental_methods": [
+            "X-RAY DIFFRACTION"
+          ],
+          "resolution_angstrom": 3.42,
+          "verified_mapping": {
+            "uniprot_accession": "P00533",
+            "organism": "Homo sapiens",
+            "entities": [
+              {
+                "entity_id": "1",
+                "entity_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/2ITY/1",
+                "entity_path": "data/targets/EGFR/rcsb/2ITY/entity-1.json",
+                "entity_sha256": "82db348abc861c8dca4584fa964cbe623d7cdf34e142f5b9b922c5c00917f665",
+                "label_asym_ids": [
+                  "A"
+                ],
+                "author_chain_ids": [
+                  "A"
+                ],
+                "organism": "Homo sapiens",
+                "taxon_id": 9606,
+                "alignment_source": "RCSB SIFTS",
+                "aligned_regions": [
+                  {
+                    "entity_start": 1,
+                    "entity_end": 327,
+                    "uniprot_start": 696,
+                    "uniprot_end": 1022
+                  }
+                ],
+                "sequence_differences": [],
+                "rcsb_mutation_count": 0,
+                "rcsb_conflict_count": 0,
+                "entity_sequence_length": 327,
+                "entity_sequence": "GEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQG"
+              }
+            ],
+            "scope": "Entity sequence aligned regions; does not assert coordinate completeness or binding-model coverage.",
+            "residue_mapping_status": "entity_reference_alignment_only"
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "ERBB2",
+      "accession": "P04626",
+      "name": "Receptor tyrosine-protein kinase erbB-2",
+      "sequence": "MELAALCRWGLLLALLPPGAASTQVCTGTDMKLRLPASPETHLDMLRHLYQGCQVVQGNLELTYLPTNASLSFLQDIQEVQGYVLIAHNQVRQVPLQRLRIVRGTQLFEDNYALAVLDNGDPLNNTTPVTGASPGGLRELQLRSLTEILKGGVLIQRNPQLCYQDTILWKDIFHKNNQLALTLIDTNRSRACHPCSPMCKGSRCWGESSEDCQSLTRTVCAGGCARCKGPLPTDCCHEQCAAGCTGPKHSDCLACLHFNHSGICELHCPALVTYNTDTFESMPNPEGRYTFGASCVTACPYNYLSTDVGSCTLVCPLHNQEVTAEDGTQRCEKCSKPCARVCYGLGMEHLREVRAVTSANIQEFAGCKKIFGSLAFLPESFDGDPASNTAPLQPEQLQVFETLEEITGYLYISAWPDSLPDLSVFQNLQVIRGRILHNGAYSLTLQGLGISWLGLRSLRELGSGLALIHHNTHLCFVHTVPWDQLFRNPHQALLHTANRPEDECVGEGLACHQLCARGHCWGPGPTQCVNCSQFLRGQECVEECRVLQGLPREYVNARHCLPCHPECQPQNGSVTCFGPEADQCVACAHYKDPPFCVARCPSGVKPDLSYMPIWKFPDEEGACQPCPINCTHSCVDLDDKGCPAEQRASPLTSIISAVVGILLVVVLGVVFGILIKRRQQKIRKYTMRRLLQETELVEPLTPSGAMPNQAQMRILKETELRKVKVLGSGAFGTVYKGIWIPDGENVKIPVAIKVLRENTSPKANKEILDEAYVMAGVGSPYVSRLLGICLTSTVQLVTQLMPYGCLLDHVRENRGRLGSQDLLNWCMQIAKGMSYLEDVRLVHRDLAARNVLVKSPNHVKITDFGLARLLDIDETEYHADGGKVPIKWMALESILRRRFTHQSDVWSYGVTVWELMTFGAKPYDGIPAREIPDLLEKGERLPQPPICTIDVYMIMVKCWMIDSECRPRFRELVSEFSRMARDPQRFVVIQNEDLGPASPLDSTFYRSLLEDDDMGDLVDAEEYLVPQQGFFCPDPAPGAGGMVHHRHRSSSTRSGGGDLTLGLEPSEEEAPRSPLAPSEGAGSDVFDGDLGMGAAKGLQSLPTHDPSPLQRYSEDPTVPLPSETDGYVAPLTCSPQPEYVNQPDVRPQPPSPREGPLPAARPAGATLERPKTLSPGKNGVVKDVFAFGGAVENPEYLTPQGGAAPQPHPPPAFSPAFDNLYYWDQDPPERGAPPSTFKGTPTAENPEYLGLDVPV",
+      "length": 1255,
+      "uniprot": {
+        "url": "https://rest.uniprot.org/uniprotkb/P04626.json",
+        "path": "data/targets/ERBB2/uniprot.json",
+        "sha256": "00b9dae0ddc89f1cb42ebb4cc1c98db6eb5a505044a170e61b9610c9cb47210a",
+        "reviewed": true,
+        "organism": "Homo sapiens",
+        "taxon_id": 9606,
+        "canonical": true,
+        "verified_gene_names": [
+          "ERBB2"
+        ]
+      },
+      "structures": [
+        {
+          "kind": "alphafold_predicted",
+          "path": "data/targets/ERBB2/alphafold.pdb",
+          "source_url": "https://alphafold.ebi.ac.uk/files/AF-P04626-F1-model_v6.pdb",
+          "sha256": "67779a57b099b435e48bb163ad1238d9e86df0e57a898bce4ec3a3c4b8880e3c",
+          "metadata_url": "https://alphafold.ebi.ac.uk/api/prediction/P04626",
+          "metadata_path": "data/targets/ERBB2/alphafold-metadata.json",
+          "metadata_sha256": "8f82f949f4cdedf1c51041a5ff7ef706aaf9df81b520520d7ff75d930257c275",
+          "confidence": {
+            "type": "pLDDT",
+            "classification": "predicted",
+            "storage": "PDB B-factor of each atom",
+            "mean_ca_plddt": 73.98,
+            "min_ca_plddt": 22.91,
+            "max_ca_plddt": 98.31
+          },
+          "verified_mapping": {
+            "method": "PDB CA residue numbers and amino acids compared directly to UniProt canonical sequence",
+            "uniprot_accession": "P04626",
+            "start": 1,
+            "end": 1255,
+            "ca_count": 1255,
+            "sequence_identical": true
+          }
+        },
+        {
+          "kind": "rcsb_experimental",
+          "id": "3PP0",
+          "path": "data/targets/ERBB2/rcsb/3PP0/3PP0.pdb",
+          "source_url": "https://files.rcsb.org/download/3PP0.pdb",
+          "sha256": "221706c699bb2cf2b97a4e1255b410cb2454d89138e57356cc0fd2c369dfd1e9",
+          "entry_url": "https://data.rcsb.org/rest/v1/core/entry/3PP0",
+          "entry_path": "data/targets/ERBB2/rcsb/3PP0/entry.json",
+          "entry_sha256": "1cf632aa97bfd20ea83e3edcb4032693e601e821966b5143e5405bbd90a27749",
+          "experimental_methods": [
+            "X-RAY DIFFRACTION"
+          ],
+          "resolution_angstrom": 2.25,
+          "verified_mapping": {
+            "uniprot_accession": "P04626",
+            "organism": "Homo sapiens",
+            "entities": [
+              {
+                "entity_id": "1",
+                "entity_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/3PP0/1",
+                "entity_path": "data/targets/ERBB2/rcsb/3PP0/entity-1.json",
+                "entity_sha256": "4a2557e110cdba734745643ed77726d8cf3f64ecec5ae5d1a2ff0a5b1674cfab",
+                "label_asym_ids": [
+                  "A",
+                  "B"
+                ],
+                "author_chain_ids": [
+                  "A",
+                  "B"
+                ],
+                "organism": "Homo sapiens",
+                "taxon_id": 9606,
+                "alignment_source": "RCSB SIFTS",
+                "aligned_regions": [
+                  {
+                    "entity_start": 2,
+                    "entity_end": 338,
+                    "uniprot_start": 703,
+                    "uniprot_end": 1039
+                  }
+                ],
+                "sequence_differences": [
+                  {
+                    "entity_position": 5,
+                    "uniprot_position": 706,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "M"
+                  },
+                  {
+                    "entity_position": 10,
+                    "uniprot_position": 711,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "Q"
+                  },
+                  {
+                    "entity_position": 11,
+                    "uniprot_position": 712,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "M"
+                  },
+                  {
+                    "entity_position": 329,
+                    "uniprot_position": 1030,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "F"
+                  },
+                  {
+                    "entity_position": 330,
+                    "uniprot_position": 1031,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "F"
+                  },
+                  {
+                    "entity_position": 331,
+                    "uniprot_position": 1032,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "C"
+                  },
+                  {
+                    "entity_position": 332,
+                    "uniprot_position": 1033,
+                    "entity_amino_acid": "S",
+                    "uniprot_amino_acid": "P"
+                  },
+                  {
+                    "entity_position": 333,
+                    "uniprot_position": 1034,
+                    "entity_amino_acid": "H",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 334,
+                    "uniprot_position": 1035,
+                    "entity_amino_acid": "H",
+                    "uniprot_amino_acid": "P"
+                  },
+                  {
+                    "entity_position": 335,
+                    "uniprot_position": 1036,
+                    "entity_amino_acid": "H",
+                    "uniprot_amino_acid": "A"
+                  },
+                  {
+                    "entity_position": 336,
+                    "uniprot_position": 1037,
+                    "entity_amino_acid": "H",
+                    "uniprot_amino_acid": "P"
+                  },
+                  {
+                    "entity_position": 337,
+                    "uniprot_position": 1038,
+                    "entity_amino_acid": "H",
+                    "uniprot_amino_acid": "G"
+                  },
+                  {
+                    "entity_position": 338,
+                    "uniprot_position": 1039,
+                    "entity_amino_acid": "H",
+                    "uniprot_amino_acid": "A"
+                  }
+                ],
+                "rcsb_mutation_count": 3,
+                "rcsb_conflict_count": 0,
+                "entity_sequence_length": 338,
+                "entity_sequence": "MSGAAPNQALLRILKETELRKVKVLGSGAFGTVYKGIWIPDGENVKIPVAIKVLRENTSPKANKEILDEAYVMAGVGSPYVSRLLGICLTSTVQLVTQLMPYGCLLDHVRENRGRLGSQDLLNWCMQIAKGMSYLEDVRLVHRDLAARNVLVKSPNHVKITDFGLARLLDIDETEYHADGGKVPIKWMALESILRRRFTHQSDVWSYGVTVWELMTFGAKPYDGIPAREIPDLLEKGERLPQPPICTIDVYMIMVKCWMIDSECRPRFRELVSEFSRMARDPQRFVVIQNEDLGPASPLDSTFYRSLLEDDDMGDLVDAEEYLVPQQGAAASHHHHHH"
+              }
+            ],
+            "scope": "Entity sequence aligned regions; does not assert coordinate completeness or binding-model coverage.",
+            "residue_mapping_status": "entity_reference_alignment_only"
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "BRAF",
+      "accession": "P15056",
+      "name": "Serine/threonine-protein kinase B-raf",
+      "sequence": "MAALSGGGGGGAEPGQALFNGDMEPEAGAGAGAAASSAADPAIPEEVWNIKQMIKLTQEHIEALLDKFGGEHNPPSIYLEAYEEYTSKLDALQQREQQLLESLGNGTDFSVSSSASMDTVTSSSSSSLSVLPSSLSVFQNPTDVARSNPKSPQKPIVRVFLPNKQRTVVPARCGVTVRDSLKKALMMRGLIPECCAVYRIQDGEKKPIGWDTDISWLTGEELHVEVLENVPLTTHNFVRKTFFTLAFCDFCRKLLFQGFRCQTCGYKFHQRCSTEVPLMCVNYDQLDLLFVSKFFEHHPIPQEEASLAETALTSGSSPSAPASDSIGPQILTSPSPSKSIPIPQPFRPADEDHRNQFGQRDRSSSAPNVHINTIEPVNIDDLIRDQGFRGDGGSTTGLSATPPASLPGSLTNVKALQKSPGPQRERKSSSSSEDRNRMKTLGRRDSSDDWEIPDGQITVGQRIGSGSFGTVYKGKWHGDVAVKMLNVTAPTPQQLQAFKNEVGVLRKTRHVNILLFMGYSTKPQLAIVTQWCEGSSLYHHLHIIETKFEMIKLIDIARQTAQGMDYLHAKSIIHRDLKSNNIFLHEDLTVKIGDFGLATVKSRWSGSHQFEQLSGSILWMAPEVIRMQDKNPYSFQSDVYAFGIVLYELMTGQLPYSNINNRDQIIFMVGRGYLSPDLSKVRSNCPKAMKRLMAECLKKKRDERPLFPQILASIELLARSLPKIHRSASEPSLNRAGFQTEDFSLYACASPKTPIQAGGYGAFPVH",
+      "length": 766,
+      "uniprot": {
+        "url": "https://rest.uniprot.org/uniprotkb/P15056.json",
+        "path": "data/targets/BRAF/uniprot.json",
+        "sha256": "f4d1e9e4534be377e91691c09016add1972ecb6f149195320fad2b40260cdc46",
+        "reviewed": true,
+        "organism": "Homo sapiens",
+        "taxon_id": 9606,
+        "canonical": true,
+        "verified_gene_names": [
+          "BRAF"
+        ]
+      },
+      "structures": [
+        {
+          "kind": "alphafold_predicted",
+          "path": "data/targets/BRAF/alphafold.pdb",
+          "source_url": "https://alphafold.ebi.ac.uk/files/AF-P15056-F1-model_v6.pdb",
+          "sha256": "73e7fde74dca04df65fb3370fd969cd485d83b2f9dd102975f10a87fdfa78766",
+          "metadata_url": "https://alphafold.ebi.ac.uk/api/prediction/P15056",
+          "metadata_path": "data/targets/BRAF/alphafold-metadata.json",
+          "metadata_sha256": "7a9bc563a8210ca90169fbad7bc77020b68c751daeeef85b1888ae23a2a652ad",
+          "confidence": {
+            "type": "pLDDT",
+            "classification": "predicted",
+            "storage": "PDB B-factor of each atom",
+            "mean_ca_plddt": 66.39,
+            "min_ca_plddt": 23.34,
+            "max_ca_plddt": 98.69
+          },
+          "verified_mapping": {
+            "method": "PDB CA residue numbers and amino acids compared directly to UniProt canonical sequence",
+            "uniprot_accession": "P15056",
+            "start": 1,
+            "end": 766,
+            "ca_count": 766,
+            "sequence_identical": true
+          }
+        },
+        {
+          "kind": "rcsb_experimental",
+          "id": "1UWH",
+          "path": "data/targets/BRAF/rcsb/1UWH/1UWH.pdb",
+          "source_url": "https://files.rcsb.org/download/1UWH.pdb",
+          "sha256": "d7a45e99371a0d71a50b3dd4c22a255ad45fcdbd19c67c81a8b2f67d5c1515fa",
+          "entry_url": "https://data.rcsb.org/rest/v1/core/entry/1UWH",
+          "entry_path": "data/targets/BRAF/rcsb/1UWH/entry.json",
+          "entry_sha256": "64d7b3712d60c91ddcba9909572a4c5c585f5d461d66022b9e42fe6f82e875a6",
+          "experimental_methods": [
+            "X-RAY DIFFRACTION"
+          ],
+          "resolution_angstrom": 2.95,
+          "verified_mapping": {
+            "uniprot_accession": "P15056",
+            "organism": "Homo sapiens",
+            "entities": [
+              {
+                "entity_id": "1",
+                "entity_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/1UWH/1",
+                "entity_path": "data/targets/BRAF/rcsb/1UWH/entity-1.json",
+                "entity_sha256": "f5d4e888232b6fa71c943aad00ff51b92b9e6f8193d924755a0802d1bb99a84b",
+                "label_asym_ids": [
+                  "A",
+                  "B"
+                ],
+                "author_chain_ids": [
+                  "A",
+                  "B"
+                ],
+                "organism": "Homo sapiens",
+                "taxon_id": 9606,
+                "alignment_source": "RCSB SIFTS",
+                "aligned_regions": [
+                  {
+                    "entity_start": 1,
+                    "entity_end": 276,
+                    "uniprot_start": 448,
+                    "uniprot_end": 723
+                  }
+                ],
+                "sequence_differences": [
+                  {
+                    "entity_position": 75,
+                    "uniprot_position": 522,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "K"
+                  }
+                ],
+                "rcsb_mutation_count": 0,
+                "rcsb_conflict_count": 0,
+                "entity_sequence_length": 276,
+                "entity_sequence": "DDWEIPDGQITVGQRIGSGSFGTVYKGKWHGDVAVKMLNVTAPTPQQLQAFKNEVGVLRKTRHVNILLFMGYSTAPQLAIVTQWCEGSSLYHHLHIIETKFEMIKLIDIARQTAQGMDYLHAKSIIHRDLKSNNIFLHEDLTVKIGDFGLATVKSRWSGSHQFEQLSGSILWMAPEVIRMQDKNPYSFQSDVYAFGIVLYELMTGQLPYSNINNRDQIIFMVGRGYLSPDLSKVRSNCPKAMKRLMAECLKKKRDERPLFPQILASIELLARSLPK"
+              }
+            ],
+            "scope": "Entity sequence aligned regions; does not assert coordinate completeness or binding-model coverage.",
+            "residue_mapping_status": "entity_reference_alignment_only"
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "ALK",
+      "accession": "Q9UM73",
+      "name": "ALK tyrosine kinase receptor",
+      "sequence": "MGAIGLLWLLPLLLSTAAVGSGMGTGQRAGSPAAGPPLQPREPLSYSRLQRKSLAVDFVVPSLFRVYARDLLLPPSSSELKAGRPEARGSLALDCAPLLRLLGPAPGVSWTAGSPAPAEARTLSRVLKGGSVRKLRRAKQLVLELGEEAILEGCVGPPGEAAVGLLQFNLSELFSWWIRQGEGRLRIRLMPEKKASEVGREGRLSAAIRASQPRLLFQIFGTGHSSLESPTNMPSPSPDYFTWNLTWIMKDSFPFLSHRSRYGLECSFDFPCELEYSPPLHDLRNQSWSWRRIPSEEASQMDLLDGPGAERSKEMPRGSFLLLNTSADSKHTILSPWMRSSSEHCTLAVSVHRHLQPSGRYIAQLLPHNEAAREILLMPTPGKHGWTVLQGRIGRPDNPFRVALEYISSGNRSLSAVDFFALKNCSEGTSPGSKMALQSSFTCWNGTVLQLGQACDFHQDCAQGEDESQMCRKLPVGFYCNFEDGFCGWTQGTLSPHTPQWQVRTLKDARFQDHQDHALLLSTTDVPASESATVTSATFPAPIKSSPCELRMSWLIRGVLRGNVSLVLVENKTGKEQGRMVWHVAAYEGLSLWQWMVLPLLDVSDRFWLQMVAWWGQGSRAIVAFDNISISLDCYLTISGEDKILQNTAPKSRNLFERNPNKELKPGENSPRQTPIFDPTVHWLFTTCGASGPHGPTQAQCNNAYQNSNLSVEVGSEGPLKGIQIWKVPATDTYSISGYGAAGGKGGKNTMMRSHGVSVLGIFNLEKDDMLYILVGQQGEDACPSTNQLIQKVCIGENNVIEEEIRVNRSVHEWAGGGGGGGGATYVFKMKDGVPVPLIIAAGGGGRAYGAKTDTFHPERLENNSSVLGLNGNSGAAGGGGGWNDNTSLLWAGKSLQEGATGGHSCPQAMKKWGWETRGGFGGGGGGCSSGGGGGGYIGGNAASNNDPEMDGEDGVSFISPLGILYTPALKVMEGHGEVNIKHYLNCSHCEVDECHMDPESHKVICFCDHGTVLAEDGVSCIVSPTPEPHLPLSLILSVVTSALVAALVLAFSGIMIVYRRKHQELQAMQMELQSPEYKLSKLRTSTIMTDYNPNYCFAGKTSSISDLKEVPRKNITLIRGLGHGAFGEVYEGQVSGMPNDPSPLQVAVKTLPEVCSEQDELDFLMEALIISKFNHQNIVRCIGVSLQSLPRFILLELMAGGDLKSFLRETRPRPSQPSSLAMLDLLHVARDIACGCQYLEENHFIHRDIAARNCLLTCPGPGRVAKIGDFGMARDIYRASYYRKGGCAMLPVKWMPPEAFMEGIFTSKTDTWSFGVLLWEIFSLGYMPYPSKSNQEVLEFVTSGGRMDPPKNCPGPVYRIMTQCWQHQPEDRPNFAIILERIEYCTQDPDVINTALPIEYGPLVEEEEKVPVRPKDPEGVPPLLVSQQAKREEERSPAAPPPLPTTSSGKAAKKPTAAEISVRVPRGPAVEGGHVNMAFSQSNPPSELHKVHGSRNKPTSLWNPTYGSWFTEKPTKKNNPIAKKEPHDRGNLGLEGSCTVPPNVATGRLPGASLLLEPSSLTANMKEVPLFRLRHFPCGNVNYGYQQQGLPLEAATAPGAGHYEDTILKSKNSMNQPGP",
+      "length": 1620,
+      "uniprot": {
+        "url": "https://rest.uniprot.org/uniprotkb/Q9UM73.json",
+        "path": "data/targets/ALK/uniprot.json",
+        "sha256": "affd4df6e7d0014d423631cb9bfb124fc062c860aecc569b1df59c5e953fae96",
+        "reviewed": true,
+        "organism": "Homo sapiens",
+        "taxon_id": 9606,
+        "canonical": true,
+        "verified_gene_names": [
+          "ALK"
+        ]
+      },
+      "structures": [
+        {
+          "kind": "alphafold_predicted",
+          "path": "data/targets/ALK/alphafold.pdb",
+          "source_url": "https://alphafold.ebi.ac.uk/files/AF-Q9UM73-F1-model_v6.pdb",
+          "sha256": "1ca4b3901a9315bfc73425e520d354e4ef90d2d80857b174a13d68e3fb9bdd94",
+          "metadata_url": "https://alphafold.ebi.ac.uk/api/prediction/Q9UM73",
+          "metadata_path": "data/targets/ALK/alphafold-metadata.json",
+          "metadata_sha256": "a218a1d9f6e5dc83281e98c83e300350b91d201b69e970e583adafef2daccb2c",
+          "confidence": {
+            "type": "pLDDT",
+            "classification": "predicted",
+            "storage": "PDB B-factor of each atom",
+            "mean_ca_plddt": 68.19,
+            "min_ca_plddt": 23.91,
+            "max_ca_plddt": 98.5
+          },
+          "verified_mapping": {
+            "method": "PDB CA residue numbers and amino acids compared directly to UniProt canonical sequence",
+            "uniprot_accession": "Q9UM73",
+            "start": 1,
+            "end": 1620,
+            "ca_count": 1620,
+            "sequence_identical": true
+          }
+        },
+        {
+          "kind": "rcsb_experimental",
+          "id": "2XP2",
+          "path": "data/targets/ALK/rcsb/2XP2/2XP2.pdb",
+          "source_url": "https://files.rcsb.org/download/2XP2.pdb",
+          "sha256": "ae10f08162b356ba9006a8ac2c8e707ad144f73aa5e7b17a4a4c75ef4ed07185",
+          "entry_url": "https://data.rcsb.org/rest/v1/core/entry/2XP2",
+          "entry_path": "data/targets/ALK/rcsb/2XP2/entry.json",
+          "entry_sha256": "33a97ab5fcdcc24fb15257c9bdabe584978450733bacbd709d0b67e33d34d1c8",
+          "experimental_methods": [
+            "X-RAY DIFFRACTION"
+          ],
+          "resolution_angstrom": 1.9,
+          "verified_mapping": {
+            "uniprot_accession": "Q9UM73",
+            "organism": "Homo sapiens",
+            "entities": [
+              {
+                "entity_id": "1",
+                "entity_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/2XP2/1",
+                "entity_path": "data/targets/ALK/rcsb/2XP2/entity-1.json",
+                "entity_sha256": "34c18a3449064303b54746c778d42d7e74f8419ae73a41cfd894ef44f3a2eb6e",
+                "label_asym_ids": [
+                  "A"
+                ],
+                "author_chain_ids": [
+                  "A"
+                ],
+                "organism": "Homo sapiens",
+                "taxon_id": 9606,
+                "alignment_source": "RCSB SIFTS",
+                "aligned_regions": [
+                  {
+                    "entity_start": 9,
+                    "entity_end": 327,
+                    "uniprot_start": 1093,
+                    "uniprot_end": 1411
+                  }
+                ],
+                "sequence_differences": [],
+                "rcsb_mutation_count": 0,
+                "rcsb_conflict_count": 0,
+                "entity_sequence_length": 327,
+                "entity_sequence": "MAHHHHHHNPNYCFAGKTSSISDLKEVPRKNITLIRGLGHGAFGEVYEGQVSGMPNDPSPLQVAVKTLPEVCSEQDELDFLMEALIISKFNHQNIVRCIGVSLQSLPRFILLELMAGGDLKSFLRETRPRPSQPSSLAMLDLLHVARDIACGCQYLEENHFIHRDIAARNCLLTCPGPGRVAKIGDFGMARDIYRASYYRKGGCAMLPVKWMPPEAFMEGIFTSKTDTWSFGVLLWEIFSLGYMPYPSKSNQEVLEFVTSGGRMDPPKNCPGPVYRIMTQCWQHQPEDRPNFAIILERIEYCTQDPDVINTALPIEYGPLVEEEEKV"
+              }
+            ],
+            "scope": "Entity sequence aligned regions; does not assert coordinate completeness or binding-model coverage.",
+            "residue_mapping_status": "entity_reference_alignment_only"
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "MET",
+      "accession": "P08581",
+      "name": "Hepatocyte growth factor receptor",
+      "sequence": "MKAPAVLAPGILVLLFTLVQRSNGECKEALAKSEMNVNMKYQLPNFTAETPIQNVILHEHHIFLGATNYIYVLNEEDLQKVAEYKTGPVLEHPDCFPCQDCSSKANLSGGVWKDNINMALVVDTYYDDQLISCGSVNRGTCQRHVFPHNHTADIQSEVHCIFSPQIEEPSQCPDCVVSALGAKVLSSVKDRFINFFVGNTINSSYFPDHPLHSISVRRLKETKDGFMFLTDQSYIDVLPEFRDSYPIKYVHAFESNNFIYFLTVQRETLDAQTFHTRIIRFCSINSGLHSYMEMPLECILTEKRKKRSTKKEVFNILQAAYVSKPGAQLARQIGASLNDDILFGVFAQSKPDSAEPMDRSAMCAFPIKYVNDFFNKIVNKNNVRCLQHFYGPNHEHCFNRTLLRNSSGCEARRDEYRTEFTTALQRVDLFMGQFSEVLLTSISTFIKGDLTIANLGTSEGRFMQVVVSRSGPSTPHVNFLLDSHPVSPEVIVEHTLNQNGYTLVITGKKITKIPLNGLGCRHFQSCSQCLSAPPFVQCGWCHDKCVRSEECLSGTWTQQICLPAIYKVFPNSAPLEGGTRLTICGWDFGFRRNNKFDLKKTRVLLGNESCTLTLSESTMNTLKCTVGPAMNKHFNMSIIISNGHGTTQYSTFSYVDPVITSISPKYGPMAGGTLLTLTGNYLNSGNSRHISIGGKTCTLKSVSNSILECYTPAQTISTEFAVKLKIDLANRETSIFSYREDPIVYEIHPTKSFISGGSTITGVGKNLNSVSVPRMVINVHEAGRNFTVACQHRSNSEIICCTTPSLQQLNLQLPLKTKAFFMLDGILSKYFDLIYVHNPVFKPFEKPVMISMGNENVLEIKGNDIDPEAVKGEVLKVGNKSCENIHLHSEAVLCTVPNDLLKLNSELNIEWKQAISSTVLGKVIVQPDQNFTGLIAGVVSISTALLLLLGFFLWLKKRKQIKDLGSELVRYDARVHTPHLDRLVSARSVSPTTEMVSNESVDYRATFPEDQFPNSSQNGSCRQVQYPLTDMSPILTSGDSDISSPLLQNTVHIDLSALNPELVQAVQHVVIGPSSLIVHFNEVIGRGHFGCVYHGTLLDNDGKKIHCAVKSLNRITDIGEVSQFLTEGIIMKDFSHPNVLSLLGICLRSEGSPLVVLPYMKHGDLRNFIRNETHNPTVKDLIGFGLQVAKGMKYLASKKFVHRDLAARNCMLDEKFTVKVADFGLARDMYDKEYYSVHNKTGAKLPVKWMALESLQTQKFTTKSDVWSFGVLLWELMTRGAPPYPDVNTFDITVYLLQGRRLLQPEYCPDPLYEVMLKCWHPKAEMRPSFSELVSRISAIFSTFIGEHYVHVNATYVNVKCVAPYPSLLSSEDNADDEVDTRPASFWETS",
+      "length": 1390,
+      "uniprot": {
+        "url": "https://rest.uniprot.org/uniprotkb/P08581.json",
+        "path": "data/targets/MET/uniprot.json",
+        "sha256": "e889bf8efe1d16bb9704f05bf48b89b8bc59019490b5c36504ed2b6a68f93086",
+        "reviewed": true,
+        "organism": "Homo sapiens",
+        "taxon_id": 9606,
+        "canonical": true,
+        "verified_gene_names": [
+          "MET"
+        ]
+      },
+      "structures": [
+        {
+          "kind": "alphafold_predicted",
+          "path": "data/targets/MET/alphafold.pdb",
+          "source_url": "https://alphafold.ebi.ac.uk/files/AF-P08581-F1-model_v6.pdb",
+          "sha256": "89e72b972fc7d870780430ef88a5fca1cef5b4ff37d7f96f8aef91273e812f6d",
+          "metadata_url": "https://alphafold.ebi.ac.uk/api/prediction/P08581",
+          "metadata_path": "data/targets/MET/alphafold-metadata.json",
+          "metadata_sha256": "01bdedbc1ee4289b1b17ddb453a556699e897c7a0d75eb5a83c7fd639154e022",
+          "confidence": {
+            "type": "pLDDT",
+            "classification": "predicted",
+            "storage": "PDB B-factor of each atom",
+            "mean_ca_plddt": 79.23,
+            "min_ca_plddt": 22.12,
+            "max_ca_plddt": 98.19
+          },
+          "verified_mapping": {
+            "method": "PDB CA residue numbers and amino acids compared directly to UniProt canonical sequence",
+            "uniprot_accession": "P08581",
+            "start": 1,
+            "end": 1390,
+            "ca_count": 1390,
+            "sequence_identical": true
+          }
+        },
+        {
+          "kind": "rcsb_experimental",
+          "id": "3DKC",
+          "path": "data/targets/MET/rcsb/3DKC/3DKC.pdb",
+          "source_url": "https://files.rcsb.org/download/3DKC.pdb",
+          "sha256": "b91fd4bc0bcb9f63c74634649b8e979a7c6bf96b12951179a7acec04462f4874",
+          "entry_url": "https://data.rcsb.org/rest/v1/core/entry/3DKC",
+          "entry_path": "data/targets/MET/rcsb/3DKC/entry.json",
+          "entry_sha256": "6b972d2a7defce51908dbf6bdc8b6b216cb7ab726702c892001d837e2a03c6a5",
+          "experimental_methods": [
+            "X-RAY DIFFRACTION"
+          ],
+          "resolution_angstrom": 1.52,
+          "verified_mapping": {
+            "uniprot_accession": "P08581",
+            "organism": "Homo sapiens",
+            "entities": [
+              {
+                "entity_id": "1",
+                "entity_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/3DKC/1",
+                "entity_path": "data/targets/MET/rcsb/3DKC/entity-1.json",
+                "entity_sha256": "e6d1786ca4525a911aaaa653b4fd969e05c06a291e88131bae7e130b18ea46bd",
+                "label_asym_ids": [
+                  "A"
+                ],
+                "author_chain_ids": [
+                  "A"
+                ],
+                "organism": "Homo sapiens",
+                "taxon_id": 9606,
+                "alignment_source": "RCSB SIFTS",
+                "aligned_regions": [
+                  {
+                    "entity_start": 4,
+                    "entity_end": 315,
+                    "uniprot_start": 1049,
+                    "uniprot_end": 1360
+                  }
+                ],
+                "sequence_differences": [
+                  {
+                    "entity_position": 149,
+                    "uniprot_position": 1194,
+                    "entity_amino_acid": "F",
+                    "uniprot_amino_acid": "Y"
+                  },
+                  {
+                    "entity_position": 189,
+                    "uniprot_position": 1234,
+                    "entity_amino_acid": "F",
+                    "uniprot_amino_acid": "Y"
+                  },
+                  {
+                    "entity_position": 190,
+                    "uniprot_position": 1235,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "Y"
+                  }
+                ],
+                "rcsb_mutation_count": 3,
+                "rcsb_conflict_count": 0,
+                "entity_sequence_length": 317,
+                "entity_sequence": "GSLNTVHIDLSALNPELVQAVQHVVIGPSSLIVHFNEVIGRGHFGCVYHGTLLDNDGKKIHCAVKSLNRITDIGEVSQFLTEGIIMKDFSHPNVLSLLGICLRSEGSPLVVLPYMKHGDLRNFIRNETHNPTVKDLIGFGLQVAKGMKFLASKKFVHRDLAARNCMLDEKFTVKVADFGLARDMYDKEFDSVHNKTGAKLPVKWMALESLQTQKFTTKSDVWSFGVLLWELMTRGAPPYPDVNTFDITVYLLQGRRLLQPEYCPDPLYEVMLKCWHPKAEMRPSFSELVSRISAIFSTFIGEHYVHVNATYVNVKEG"
+              }
+            ],
+            "scope": "Entity sequence aligned regions; does not assert coordinate completeness or binding-model coverage.",
+            "residue_mapping_status": "entity_reference_alignment_only"
+          }
+        },
+        {
+          "kind": "rcsb_experimental",
+          "id": "8AU3",
+          "path": "data/targets/MET/rcsb/8AU3/8AU3.pdb",
+          "source_url": "https://files.rcsb.org/download/8AU3.pdb",
+          "sha256": "4da5ca1c51ff891d33402d111b0e906d4df8e81bb7bf424adc2d6e123ad79d9e",
+          "entry_path": "data/targets/MET/rcsb/8AU3/entry.json",
+          "entry_sha256": "d616acf06c853e6d6f1d78d1b2ba8587bc46ff236be660ee20974ef15adad475",
+          "entry_url": "https://data.rcsb.org/rest/v1/core/entry/8AU3",
+          "receptor_state": {
+            "variant": "Y1234E/Y1235E",
+            "cofactors": [],
+            "label": "MET Y1234E/Y1235E · kinase domain"
+          },
+          "verified_mapping": {
+            "uniprot_accession": "P08581",
+            "residue_mapping_status": "unresolved_construct_alignment",
+            "entities": [
+              {
+                "entity_path": "data/targets/MET/rcsb/8AU3/entity-1.json",
+                "entity_sha256": "4dd08085595c0d8b470db79e3e6b9c51b44ff91f5e7b1e1a05af852174e4a840",
+                "entity_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/8AU3/1"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "rcsb_experimental",
+          "id": "6SDE",
+          "path": "data/targets/MET/rcsb/6SDE/6SDE.pdb",
+          "source_url": "https://files.rcsb.org/download/6SDE.pdb",
+          "sha256": "e3feeb51658a06abea449db45511a5919dd3c879f163d07edc2cecc1cd34d9ce",
+          "entry_path": "data/targets/MET/rcsb/6SDE/entry.json",
+          "entry_sha256": "dad040dff6a2272595bbf77c683643f971ed5cd66bb74b4412fcf8d159821a09",
+          "entry_url": "https://data.rcsb.org/rest/v1/core/entry/6SDE",
+          "receptor_state": {
+            "variant": "WT",
+            "cofactors": [],
+            "label": "MET WT · kinase domain"
+          },
+          "verified_mapping": {
+            "uniprot_accession": "P08581",
+            "residue_mapping_status": "unresolved_construct_alignment",
+            "entities": [
+              {
+                "entity_path": "data/targets/MET/rcsb/6SDE/entity-1.json",
+                "entity_sha256": "b8bd097d07cde32849abc98110bcf49394a309714156db4a71bc73f9a2fda193",
+                "entity_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/6SDE/1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "KIT",
+      "accession": "P10721",
+      "name": "Mast/stem cell growth factor receptor Kit",
+      "sequence": "MRGARGAWDFLCVLLLLLRVQTGSSQPSVSPGEPSPPSIHPGKSDLIVRVGDEIRLLCTDPGFVKWTFEILDETNENKQNEWITEKAEATNTGKYTCTNKHGLSNSIYVFVRDPAKLFLVDRSLYGKEDNDTLVRCPLTDPEVTNYSLKGCQGKPLPKDLRFIPDPKAGIMIKSVKRAYHRLCLHCSVDQEGKSVLSEKFILKVRPAFKAVPVVSVSKASYLLREGEEFTVTCTIKDVSSSVYSTWKRENSQTKLQEKYNSWHHGDFNYERQATLTISSARVNDSGVFMCYANNTFGSANVTTTLEVVDKGFINIFPMINTTVFVNDGENVDLIVEYEAFPKPEHQQWIYMNRTFTDKWEDYPKSENESNIRYVSELHLTRLKGTEGGTYTFLVSNSDVNAAIAFNVYVNTKPEILTYDRLVNGMLQCVAAGFPEPTIDWYFCPGTEQRCSASVLPVDVQTLNSSGPPFGKLVVQSSIDSSAFKHNGTVECKAYNDVGKTSAYFNFAFKGNNKEQIHPHTLFTPLLIGFVIVAGMMCIIVMILTYKYLQKPMYEVQWKVVEEINGNNYVYIDPTQLPYDHKWEFPRNRLSFGKTLGAGAFGKVVEATAYGLIKSDAAMTVAVKMLKPSAHLTEREALMSELKVLSYLGNHMNIVNLLGACTIGGPTLVITEYCCYGDLLNFLRRKRDSFICSKQEDHAEAALYKNLLHSKESSCSDSTNEYMDMKPGVSYVVPTKADKRRSVRIGSYIERDVTPAIMEDDELALDLEDLLSFSYQVAKGMAFLASKNCIHRDLAARNILLTHGRITKICDFGLARDIKNDSNYVVKGNARLPVKWMAPESIFNCVYTFESDVWSYGIFLWELFSLGSSPYPGMPVDSKFYKMIKEGFRMLSPEHAPAEMYDIMKTCWDADPLKRPTFKQIVQLIEKQISESTNHIYSNLANCSPNRQKPVVDHSVRINSVGSTASSSQPLLVHDDV",
+      "length": 976,
+      "uniprot": {
+        "url": "https://rest.uniprot.org/uniprotkb/P10721.json",
+        "path": "data/targets/KIT/uniprot.json",
+        "sha256": "b97ba8af441657772973eec4dfa9201830e63fb692738d372704c1c9f20606ab",
+        "reviewed": true,
+        "organism": "Homo sapiens",
+        "taxon_id": 9606,
+        "canonical": true,
+        "verified_gene_names": [
+          "KIT"
+        ]
+      },
+      "structures": [
+        {
+          "kind": "alphafold_predicted",
+          "path": "data/targets/KIT/alphafold.pdb",
+          "source_url": "https://alphafold.ebi.ac.uk/files/AF-P10721-F1-model_v6.pdb",
+          "sha256": "9851e93bec5a1cde118acf28c06e7ea1ad50569073214f3da2db2dfbb56280d2",
+          "metadata_url": "https://alphafold.ebi.ac.uk/api/prediction/P10721",
+          "metadata_path": "data/targets/KIT/alphafold-metadata.json",
+          "metadata_sha256": "88a41657f81b116ade825287bf84e461fcdda61ac5bb02c0f46fe5783442385d",
+          "confidence": {
+            "type": "pLDDT",
+            "classification": "predicted",
+            "storage": "PDB B-factor of each atom",
+            "mean_ca_plddt": 78.19,
+            "min_ca_plddt": 21.64,
+            "max_ca_plddt": 98.06
+          },
+          "verified_mapping": {
+            "method": "PDB CA residue numbers and amino acids compared directly to UniProt canonical sequence",
+            "uniprot_accession": "P10721",
+            "start": 1,
+            "end": 976,
+            "ca_count": 976,
+            "sequence_identical": true
+          }
+        },
+        {
+          "kind": "rcsb_experimental",
+          "id": "1T46",
+          "path": "data/targets/KIT/rcsb/1T46/1T46.pdb",
+          "source_url": "https://files.rcsb.org/download/1T46.pdb",
+          "sha256": "af7e14e6eb586366cec728fc22953a624d8b7007ef55029d714be3dfe41ee1c9",
+          "entry_url": "https://data.rcsb.org/rest/v1/core/entry/1T46",
+          "entry_path": "data/targets/KIT/rcsb/1T46/entry.json",
+          "entry_sha256": "0e4af2fee8dfdf82e0af025db52190080aa650c734594b7034c06067abcd5e6f",
+          "experimental_methods": [
+            "X-RAY DIFFRACTION"
+          ],
+          "resolution_angstrom": 1.6,
+          "verified_mapping": {
+            "uniprot_accession": "P10721",
+            "organism": "Homo sapiens",
+            "entities": [
+              {
+                "entity_id": "1",
+                "entity_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/1T46/1",
+                "entity_path": "data/targets/KIT/rcsb/1T46/entity-1.json",
+                "entity_sha256": "50f8fde18db09a62a05cb68b80d161942a874fa32a9d084f640dcd98fdeeb32e",
+                "label_asym_ids": [
+                  "A"
+                ],
+                "author_chain_ids": [
+                  "A"
+                ],
+                "organism": "Homo sapiens",
+                "taxon_id": 9606,
+                "alignment_source": "RCSB SIFTS",
+                "aligned_regions": [
+                  {
+                    "entity_start": 1,
+                    "entity_end": 313,
+                    "uniprot_start": 565,
+                    "uniprot_end": 877
+                  }
+                ],
+                "sequence_differences": [
+                  {
+                    "entity_position": 130,
+                    "uniprot_position": 694,
+                    "entity_amino_acid": "T",
+                    "uniprot_amino_acid": "Q"
+                  },
+                  {
+                    "entity_position": 131,
+                    "uniprot_position": 695,
+                    "entity_amino_acid": "S",
+                    "uniprot_amino_acid": "E"
+                  },
+                  {
+                    "entity_position": 132,
+                    "uniprot_position": 696,
+                    "entity_amino_acid": "P",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 133,
+                    "uniprot_position": 697,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "H"
+                  },
+                  {
+                    "entity_position": 134,
+                    "uniprot_position": 698,
+                    "entity_amino_acid": "I",
+                    "uniprot_amino_acid": "A"
+                  },
+                  {
+                    "entity_position": 135,
+                    "uniprot_position": 699,
+                    "entity_amino_acid": "M",
+                    "uniprot_amino_acid": "E"
+                  },
+                  {
+                    "entity_position": 136,
+                    "uniprot_position": 700,
+                    "entity_amino_acid": "E",
+                    "uniprot_amino_acid": "A"
+                  },
+                  {
+                    "entity_position": 137,
+                    "uniprot_position": 701,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "A"
+                  },
+                  {
+                    "entity_position": 138,
+                    "uniprot_position": 702,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 139,
+                    "uniprot_position": 703,
+                    "entity_amino_acid": "E",
+                    "uniprot_amino_acid": "Y"
+                  },
+                  {
+                    "entity_position": 140,
+                    "uniprot_position": 704,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "K"
+                  },
+                  {
+                    "entity_position": 141,
+                    "uniprot_position": 705,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "N"
+                  },
+                  {
+                    "entity_position": 143,
+                    "uniprot_position": 707,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 144,
+                    "uniprot_position": 708,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "H"
+                  },
+                  {
+                    "entity_position": 145,
+                    "uniprot_position": 709,
+                    "entity_amino_acid": "E",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 146,
+                    "uniprot_position": 710,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "K"
+                  },
+                  {
+                    "entity_position": 147,
+                    "uniprot_position": 711,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "E"
+                  },
+                  {
+                    "entity_position": 148,
+                    "uniprot_position": 712,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 150,
+                    "uniprot_position": 714,
+                    "entity_amino_acid": "F",
+                    "uniprot_amino_acid": "C"
+                  },
+                  {
+                    "entity_position": 152,
+                    "uniprot_position": 716,
+                    "entity_amino_acid": "Y",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 153,
+                    "uniprot_position": 717,
+                    "entity_amino_acid": "Q",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 154,
+                    "uniprot_position": 718,
+                    "entity_amino_acid": "V",
+                    "uniprot_amino_acid": "T"
+                  },
+                  {
+                    "entity_position": 155,
+                    "uniprot_position": 719,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "N"
+                  },
+                  {
+                    "entity_position": 156,
+                    "uniprot_position": 720,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "E"
+                  },
+                  {
+                    "entity_position": 157,
+                    "uniprot_position": 721,
+                    "entity_amino_acid": "G",
+                    "uniprot_amino_acid": "Y"
+                  },
+                  {
+                    "entity_position": 159,
+                    "uniprot_position": 723,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 160,
+                    "uniprot_position": 724,
+                    "entity_amino_acid": "F",
+                    "uniprot_amino_acid": "M"
+                  },
+                  {
+                    "entity_position": 161,
+                    "uniprot_position": 725,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "K"
+                  },
+                  {
+                    "entity_position": 162,
+                    "uniprot_position": 726,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "P"
+                  },
+                  {
+                    "entity_position": 163,
+                    "uniprot_position": 727,
+                    "entity_amino_acid": "S",
+                    "uniprot_amino_acid": "G"
+                  },
+                  {
+                    "entity_position": 164,
+                    "uniprot_position": 728,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "V"
+                  },
+                  {
+                    "entity_position": 165,
+                    "uniprot_position": 729,
+                    "entity_amino_acid": "N",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 166,
+                    "uniprot_position": 730,
+                    "entity_amino_acid": "C",
+                    "uniprot_amino_acid": "Y"
+                  },
+                  {
+                    "entity_position": 167,
+                    "uniprot_position": 731,
+                    "entity_amino_acid": "I",
+                    "uniprot_amino_acid": "V"
+                  },
+                  {
+                    "entity_position": 168,
+                    "uniprot_position": 732,
+                    "entity_amino_acid": "H",
+                    "uniprot_amino_acid": "V"
+                  },
+                  {
+                    "entity_position": 169,
+                    "uniprot_position": 733,
+                    "entity_amino_acid": "R",
+                    "uniprot_amino_acid": "P"
+                  },
+                  {
+                    "entity_position": 170,
+                    "uniprot_position": 734,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "T"
+                  },
+                  {
+                    "entity_position": 171,
+                    "uniprot_position": 735,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "K"
+                  },
+                  {
+                    "entity_position": 173,
+                    "uniprot_position": 737,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 174,
+                    "uniprot_position": 738,
+                    "entity_amino_acid": "R",
+                    "uniprot_amino_acid": "K"
+                  },
+                  {
+                    "entity_position": 175,
+                    "uniprot_position": 739,
+                    "entity_amino_acid": "N",
+                    "uniprot_amino_acid": "R"
+                  },
+                  {
+                    "entity_position": 176,
+                    "uniprot_position": 740,
+                    "entity_amino_acid": "I",
+                    "uniprot_amino_acid": "R"
+                  },
+                  {
+                    "entity_position": 177,
+                    "uniprot_position": 741,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 178,
+                    "uniprot_position": 742,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "V"
+                  },
+                  {
+                    "entity_position": 179,
+                    "uniprot_position": 743,
+                    "entity_amino_acid": "T",
+                    "uniprot_amino_acid": "R"
+                  },
+                  {
+                    "entity_position": 180,
+                    "uniprot_position": 744,
+                    "entity_amino_acid": "H",
+                    "uniprot_amino_acid": "I"
+                  },
+                  {
+                    "entity_position": 182,
+                    "uniprot_position": 746,
+                    "entity_amino_acid": "R",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 183,
+                    "uniprot_position": 747,
+                    "entity_amino_acid": "I",
+                    "uniprot_amino_acid": "Y"
+                  },
+                  {
+                    "entity_position": 184,
+                    "uniprot_position": 748,
+                    "entity_amino_acid": "T",
+                    "uniprot_amino_acid": "I"
+                  },
+                  {
+                    "entity_position": 185,
+                    "uniprot_position": 749,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "E"
+                  },
+                  {
+                    "entity_position": 186,
+                    "uniprot_position": 750,
+                    "entity_amino_acid": "I",
+                    "uniprot_amino_acid": "R"
+                  },
+                  {
+                    "entity_position": 187,
+                    "uniprot_position": 751,
+                    "entity_amino_acid": "C",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 188,
+                    "uniprot_position": 752,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "V"
+                  },
+                  {
+                    "entity_position": 189,
+                    "uniprot_position": 753,
+                    "entity_amino_acid": "F",
+                    "uniprot_amino_acid": "T"
+                  },
+                  {
+                    "entity_position": 190,
+                    "uniprot_position": 754,
+                    "entity_amino_acid": "G",
+                    "uniprot_amino_acid": "P"
+                  },
+                  {
+                    "entity_position": 191,
+                    "uniprot_position": 755,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "A"
+                  },
+                  {
+                    "entity_position": 192,
+                    "uniprot_position": 756,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "I"
+                  },
+                  {
+                    "entity_position": 193,
+                    "uniprot_position": 757,
+                    "entity_amino_acid": "R",
+                    "uniprot_amino_acid": "M"
+                  },
+                  {
+                    "entity_position": 194,
+                    "uniprot_position": 758,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "E"
+                  },
+                  {
+                    "entity_position": 195,
+                    "uniprot_position": 759,
+                    "entity_amino_acid": "I",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 196,
+                    "uniprot_position": 760,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 197,
+                    "uniprot_position": 761,
+                    "entity_amino_acid": "N",
+                    "uniprot_amino_acid": "E"
+                  },
+                  {
+                    "entity_position": 198,
+                    "uniprot_position": 762,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 199,
+                    "uniprot_position": 763,
+                    "entity_amino_acid": "S",
+                    "uniprot_amino_acid": "A"
+                  },
+                  {
+                    "entity_position": 200,
+                    "uniprot_position": 764,
+                    "entity_amino_acid": "N",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 201,
+                    "uniprot_position": 765,
+                    "entity_amino_acid": "Y",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 202,
+                    "uniprot_position": 766,
+                    "entity_amino_acid": "V",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 203,
+                    "uniprot_position": 767,
+                    "entity_amino_acid": "V",
+                    "uniprot_amino_acid": "E"
+                  },
+                  {
+                    "entity_position": 204,
+                    "uniprot_position": 768,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 205,
+                    "uniprot_position": 769,
+                    "entity_amino_acid": "G",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 206,
+                    "uniprot_position": 770,
+                    "entity_amino_acid": "N",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 207,
+                    "uniprot_position": 771,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 208,
+                    "uniprot_position": 772,
+                    "entity_amino_acid": "R",
+                    "uniprot_amino_acid": "F"
+                  },
+                  {
+                    "entity_position": 209,
+                    "uniprot_position": 773,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 210,
+                    "uniprot_position": 774,
+                    "entity_amino_acid": "P",
+                    "uniprot_amino_acid": "Y"
+                  },
+                  {
+                    "entity_position": 211,
+                    "uniprot_position": 775,
+                    "entity_amino_acid": "V",
+                    "uniprot_amino_acid": "Q"
+                  },
+                  {
+                    "entity_position": 212,
+                    "uniprot_position": 776,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "V"
+                  },
+                  {
+                    "entity_position": 213,
+                    "uniprot_position": 777,
+                    "entity_amino_acid": "W",
+                    "uniprot_amino_acid": "A"
+                  },
+                  {
+                    "entity_position": 214,
+                    "uniprot_position": 778,
+                    "entity_amino_acid": "M",
+                    "uniprot_amino_acid": "K"
+                  },
+                  {
+                    "entity_position": 215,
+                    "uniprot_position": 779,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "G"
+                  },
+                  {
+                    "entity_position": 216,
+                    "uniprot_position": 780,
+                    "entity_amino_acid": "P",
+                    "uniprot_amino_acid": "M"
+                  },
+                  {
+                    "entity_position": 217,
+                    "uniprot_position": 781,
+                    "entity_amino_acid": "E",
+                    "uniprot_amino_acid": "A"
+                  },
+                  {
+                    "entity_position": 218,
+                    "uniprot_position": 782,
+                    "entity_amino_acid": "S",
+                    "uniprot_amino_acid": "F"
+                  },
+                  {
+                    "entity_position": 219,
+                    "uniprot_position": 783,
+                    "entity_amino_acid": "I",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 220,
+                    "uniprot_position": 784,
+                    "entity_amino_acid": "F",
+                    "uniprot_amino_acid": "A"
+                  },
+                  {
+                    "entity_position": 221,
+                    "uniprot_position": 785,
+                    "entity_amino_acid": "N",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 222,
+                    "uniprot_position": 786,
+                    "entity_amino_acid": "C",
+                    "uniprot_amino_acid": "K"
+                  },
+                  {
+                    "entity_position": 223,
+                    "uniprot_position": 787,
+                    "entity_amino_acid": "V",
+                    "uniprot_amino_acid": "N"
+                  },
+                  {
+                    "entity_position": 224,
+                    "uniprot_position": 788,
+                    "entity_amino_acid": "Y",
+                    "uniprot_amino_acid": "C"
+                  },
+                  {
+                    "entity_position": 225,
+                    "uniprot_position": 789,
+                    "entity_amino_acid": "T",
+                    "uniprot_amino_acid": "I"
+                  },
+                  {
+                    "entity_position": 226,
+                    "uniprot_position": 790,
+                    "entity_amino_acid": "F",
+                    "uniprot_amino_acid": "H"
+                  },
+                  {
+                    "entity_position": 227,
+                    "uniprot_position": 791,
+                    "entity_amino_acid": "E",
+                    "uniprot_amino_acid": "R"
+                  },
+                  {
+                    "entity_position": 228,
+                    "uniprot_position": 792,
+                    "entity_amino_acid": "S",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 229,
+                    "uniprot_position": 793,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 230,
+                    "uniprot_position": 794,
+                    "entity_amino_acid": "V",
+                    "uniprot_amino_acid": "A"
+                  },
+                  {
+                    "entity_position": 231,
+                    "uniprot_position": 795,
+                    "entity_amino_acid": "W",
+                    "uniprot_amino_acid": "A"
+                  },
+                  {
+                    "entity_position": 232,
+                    "uniprot_position": 796,
+                    "entity_amino_acid": "S",
+                    "uniprot_amino_acid": "R"
+                  },
+                  {
+                    "entity_position": 233,
+                    "uniprot_position": 797,
+                    "entity_amino_acid": "Y",
+                    "uniprot_amino_acid": "N"
+                  },
+                  {
+                    "entity_position": 234,
+                    "uniprot_position": 798,
+                    "entity_amino_acid": "G",
+                    "uniprot_amino_acid": "I"
+                  },
+                  {
+                    "entity_position": 235,
+                    "uniprot_position": 799,
+                    "entity_amino_acid": "I",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 236,
+                    "uniprot_position": 800,
+                    "entity_amino_acid": "F",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 237,
+                    "uniprot_position": 801,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "T"
+                  },
+                  {
+                    "entity_position": 238,
+                    "uniprot_position": 802,
+                    "entity_amino_acid": "W",
+                    "uniprot_amino_acid": "H"
+                  },
+                  {
+                    "entity_position": 239,
+                    "uniprot_position": 803,
+                    "entity_amino_acid": "E",
+                    "uniprot_amino_acid": "G"
+                  },
+                  {
+                    "entity_position": 240,
+                    "uniprot_position": 804,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "R"
+                  },
+                  {
+                    "entity_position": 241,
+                    "uniprot_position": 805,
+                    "entity_amino_acid": "F",
+                    "uniprot_amino_acid": "I"
+                  },
+                  {
+                    "entity_position": 242,
+                    "uniprot_position": 806,
+                    "entity_amino_acid": "S",
+                    "uniprot_amino_acid": "T"
+                  },
+                  {
+                    "entity_position": 243,
+                    "uniprot_position": 807,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "K"
+                  },
+                  {
+                    "entity_position": 244,
+                    "uniprot_position": 808,
+                    "entity_amino_acid": "G",
+                    "uniprot_amino_acid": "I"
+                  },
+                  {
+                    "entity_position": 245,
+                    "uniprot_position": 809,
+                    "entity_amino_acid": "S",
+                    "uniprot_amino_acid": "C"
+                  },
+                  {
+                    "entity_position": 246,
+                    "uniprot_position": 810,
+                    "entity_amino_acid": "S",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 247,
+                    "uniprot_position": 811,
+                    "entity_amino_acid": "P",
+                    "uniprot_amino_acid": "F"
+                  },
+                  {
+                    "entity_position": 248,
+                    "uniprot_position": 812,
+                    "entity_amino_acid": "Y",
+                    "uniprot_amino_acid": "G"
+                  },
+                  {
+                    "entity_position": 249,
+                    "uniprot_position": 813,
+                    "entity_amino_acid": "P",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 250,
+                    "uniprot_position": 814,
+                    "entity_amino_acid": "G",
+                    "uniprot_amino_acid": "A"
+                  },
+                  {
+                    "entity_position": 251,
+                    "uniprot_position": 815,
+                    "entity_amino_acid": "M",
+                    "uniprot_amino_acid": "R"
+                  },
+                  {
+                    "entity_position": 252,
+                    "uniprot_position": 816,
+                    "entity_amino_acid": "P",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 253,
+                    "uniprot_position": 817,
+                    "entity_amino_acid": "V",
+                    "uniprot_amino_acid": "I"
+                  },
+                  {
+                    "entity_position": 254,
+                    "uniprot_position": 818,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "K"
+                  },
+                  {
+                    "entity_position": 255,
+                    "uniprot_position": 819,
+                    "entity_amino_acid": "S",
+                    "uniprot_amino_acid": "N"
+                  },
+                  {
+                    "entity_position": 256,
+                    "uniprot_position": 820,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 257,
+                    "uniprot_position": 821,
+                    "entity_amino_acid": "F",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 258,
+                    "uniprot_position": 822,
+                    "entity_amino_acid": "Y",
+                    "uniprot_amino_acid": "N"
+                  },
+                  {
+                    "entity_position": 259,
+                    "uniprot_position": 823,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "Y"
+                  },
+                  {
+                    "entity_position": 260,
+                    "uniprot_position": 824,
+                    "entity_amino_acid": "M",
+                    "uniprot_amino_acid": "V"
+                  },
+                  {
+                    "entity_position": 261,
+                    "uniprot_position": 825,
+                    "entity_amino_acid": "I",
+                    "uniprot_amino_acid": "V"
+                  },
+                  {
+                    "entity_position": 263,
+                    "uniprot_position": 827,
+                    "entity_amino_acid": "E",
+                    "uniprot_amino_acid": "G"
+                  },
+                  {
+                    "entity_position": 264,
+                    "uniprot_position": 828,
+                    "entity_amino_acid": "G",
+                    "uniprot_amino_acid": "N"
+                  },
+                  {
+                    "entity_position": 265,
+                    "uniprot_position": 829,
+                    "entity_amino_acid": "F",
+                    "uniprot_amino_acid": "A"
+                  },
+                  {
+                    "entity_position": 267,
+                    "uniprot_position": 831,
+                    "entity_amino_acid": "M",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 268,
+                    "uniprot_position": 832,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "P"
+                  },
+                  {
+                    "entity_position": 269,
+                    "uniprot_position": 833,
+                    "entity_amino_acid": "S",
+                    "uniprot_amino_acid": "V"
+                  },
+                  {
+                    "entity_position": 270,
+                    "uniprot_position": 834,
+                    "entity_amino_acid": "P",
+                    "uniprot_amino_acid": "K"
+                  },
+                  {
+                    "entity_position": 271,
+                    "uniprot_position": 835,
+                    "entity_amino_acid": "E",
+                    "uniprot_amino_acid": "W"
+                  },
+                  {
+                    "entity_position": 272,
+                    "uniprot_position": 836,
+                    "entity_amino_acid": "H",
+                    "uniprot_amino_acid": "M"
+                  },
+                  {
+                    "entity_position": 275,
+                    "uniprot_position": 839,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "E"
+                  },
+                  {
+                    "entity_position": 276,
+                    "uniprot_position": 840,
+                    "entity_amino_acid": "E",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 277,
+                    "uniprot_position": 841,
+                    "entity_amino_acid": "M",
+                    "uniprot_amino_acid": "I"
+                  },
+                  {
+                    "entity_position": 278,
+                    "uniprot_position": 842,
+                    "entity_amino_acid": "Y",
+                    "uniprot_amino_acid": "F"
+                  },
+                  {
+                    "entity_position": 279,
+                    "uniprot_position": 843,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "N"
+                  },
+                  {
+                    "entity_position": 280,
+                    "uniprot_position": 844,
+                    "entity_amino_acid": "I",
+                    "uniprot_amino_acid": "C"
+                  },
+                  {
+                    "entity_position": 281,
+                    "uniprot_position": 845,
+                    "entity_amino_acid": "M",
+                    "uniprot_amino_acid": "V"
+                  },
+                  {
+                    "entity_position": 282,
+                    "uniprot_position": 846,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "Y"
+                  },
+                  {
+                    "entity_position": 284,
+                    "uniprot_position": 848,
+                    "entity_amino_acid": "C",
+                    "uniprot_amino_acid": "F"
+                  },
+                  {
+                    "entity_position": 285,
+                    "uniprot_position": 849,
+                    "entity_amino_acid": "W",
+                    "uniprot_amino_acid": "E"
+                  },
+                  {
+                    "entity_position": 286,
+                    "uniprot_position": 850,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 287,
+                    "uniprot_position": 851,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 288,
+                    "uniprot_position": 852,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "V"
+                  },
+                  {
+                    "entity_position": 289,
+                    "uniprot_position": 853,
+                    "entity_amino_acid": "P",
+                    "uniprot_amino_acid": "W"
+                  },
+                  {
+                    "entity_position": 290,
+                    "uniprot_position": 854,
+                    "entity_amino_acid": "L",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 291,
+                    "uniprot_position": 855,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "Y"
+                  },
+                  {
+                    "entity_position": 292,
+                    "uniprot_position": 856,
+                    "entity_amino_acid": "R",
+                    "uniprot_amino_acid": "G"
+                  },
+                  {
+                    "entity_position": 293,
+                    "uniprot_position": 857,
+                    "entity_amino_acid": "P",
+                    "uniprot_amino_acid": "I"
+                  },
+                  {
+                    "entity_position": 294,
+                    "uniprot_position": 858,
+                    "entity_amino_acid": "T",
+                    "uniprot_amino_acid": "F"
+                  },
+                  {
+                    "entity_position": 295,
+                    "uniprot_position": 859,
+                    "entity_amino_acid": "F",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 296,
+                    "uniprot_position": 860,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "W"
+                  },
+                  {
+                    "entity_position": 297,
+                    "uniprot_position": 861,
+                    "entity_amino_acid": "Q",
+                    "uniprot_amino_acid": "E"
+                  },
+                  {
+                    "entity_position": 298,
+                    "uniprot_position": 862,
+                    "entity_amino_acid": "I",
+                    "uniprot_amino_acid": "L"
+                  },
+                  {
+                    "entity_position": 299,
+                    "uniprot_position": 863,
+                    "entity_amino_acid": "V",
+                    "uniprot_amino_acid": "F"
+                  },
+                  {
+                    "entity_position": 300,
+                    "uniprot_position": 864,
+                    "entity_amino_acid": "Q",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 302,
+                    "uniprot_position": 866,
+                    "entity_amino_acid": "I",
+                    "uniprot_amino_acid": "G"
+                  },
+                  {
+                    "entity_position": 303,
+                    "uniprot_position": 867,
+                    "entity_amino_acid": "E",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 304,
+                    "uniprot_position": 868,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "S"
+                  },
+                  {
+                    "entity_position": 305,
+                    "uniprot_position": 869,
+                    "entity_amino_acid": "Q",
+                    "uniprot_amino_acid": "P"
+                  },
+                  {
+                    "entity_position": 306,
+                    "uniprot_position": 870,
+                    "entity_amino_acid": "I",
+                    "uniprot_amino_acid": "Y"
+                  },
+                  {
+                    "entity_position": 307,
+                    "uniprot_position": 871,
+                    "entity_amino_acid": "S",
+                    "uniprot_amino_acid": "P"
+                  },
+                  {
+                    "entity_position": 308,
+                    "uniprot_position": 872,
+                    "entity_amino_acid": "E",
+                    "uniprot_amino_acid": "G"
+                  },
+                  {
+                    "entity_position": 309,
+                    "uniprot_position": 873,
+                    "entity_amino_acid": "S",
+                    "uniprot_amino_acid": "M"
+                  },
+                  {
+                    "entity_position": 310,
+                    "uniprot_position": 874,
+                    "entity_amino_acid": "T",
+                    "uniprot_amino_acid": "P"
+                  },
+                  {
+                    "entity_position": 311,
+                    "uniprot_position": 875,
+                    "entity_amino_acid": "N",
+                    "uniprot_amino_acid": "V"
+                  },
+                  {
+                    "entity_position": 312,
+                    "uniprot_position": 876,
+                    "entity_amino_acid": "H",
+                    "uniprot_amino_acid": "D"
+                  },
+                  {
+                    "entity_position": 313,
+                    "uniprot_position": 877,
+                    "entity_amino_acid": "I",
+                    "uniprot_amino_acid": "S"
+                  }
+                ],
+                "rcsb_mutation_count": 0,
+                "rcsb_conflict_count": 0,
+                "entity_sequence_length": 313,
+                "entity_sequence": "GNNYVYIDPTQLPYDHKWEFPRNRLSFGKTLGAGAFGKVVEATAYGLIKSDAAMTVAVKMLKPSAHLTEREALMSELKVLSYLGNHMNIVNLLGACTIGGPTLVITEYCCYGDLLNFLRRKRDSFICSKTSPAIMEDDELALDLEDLLSFSYQVAKGMAFLASKNCIHRDLAARNILLTHGRITKICDFGLARDIKNDSNYVVKGNARLPVKWMAPESIFNCVYTFESDVWSYGIFLWELFSLGSSPYPGMPVDSKFYKMIKEGFRMLSPEHAPAEMYDIMKTCWDADPLKRPTFKQIVQLIEKQISESTNHI"
+              }
+            ],
+            "scope": "Entity sequence aligned regions; does not assert coordinate completeness or binding-model coverage.",
+            "residue_mapping_status": "unresolved_construct_alignment"
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "PIK3CA",
+      "accession": "P42336",
+      "name": "Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",
+      "sequence": "MPPRPSSGELWGIHLMPPRILVECLLPNGMIVTLECLREATLITIKHELFKEARKYPLHQLLQDESSYIFVSVTQEAEREEFFDETRRLCDLRLFQPFLKVIEPVGNREEKILNREIGFAIGMPVCEFDMVKDPEVQDFRRNILNVCKEAVDLRDLNSPHSRAMYVYPPNVESSPELPKHIYNKLDKGQIIVVIWVIVSPNNDKQKYTLKINHDCVPEQVIAEAIRKKTRSMLLSSEQLKLCVLEYQGKYILKVCGCDEYFLEKYPLSQYKYIRSCIMLGRMPNLMLMAKESLYSQLPMDCFTMPSYSRRISTATPYMNGETSTKSLWVINSALRIKILCATYVNVNIRDIDKIYVRTGIYHGGEPLCDNVNTQRVPCSNPRWNEWLNYDIYIPDLPRAARLCLSICSVKGRKGAKEEHCPLAWGNINLFDYTDTLVSGKMALNLWPVPHGLEDLLNPIGVTGSNPNKETPCLELEFDWFSSVVKFPDMSVIEEHANWSVSREAGFSYSHAGLSNRLARDNELRENDKEQLKAISTRDPLSEITEQEKDFLWSHRHYCVTIPEILPKLLLSVKWNSRDEVAQMYCLVKDWPPIKPEQAMELLDCNYPDPMVRGFAVRCLEKYLTDDKLSQYLIQLVQVLKYEQYLDNLLVRFLLKKALTNQRIGHFFFWHLKSEMHNKTVSQRFGLLLESYCRACGMYLKHLNRQVEAMEKLINLTDILKQEKKDETQKVQMKFLVEQMRRPDFMDALQGFLSPLNPAHQLGNLRLEECRIMSSAKRPLWLNWENPDIMSELLFQNNEIIFKNGDDLRQDMLTLQIIRIMENIWQNQGLDLRMLPYGCLSIGDCVGLIEVVRNSHTIMQIQCKGGLKGALQFNSHTLHQWLKDKNKGEIYDAAIDLFTRSCAGYCVATFILGIGDRHNSNIMVKDDGQLFHIDFGHFLDHKKKKFGYKRERVPFVLTQDFLIVISKGAQECTKTREFERFQEMCYKAYLAIRQHANLFINLFSMMLGSGMPELQSFDDIAYIRKTLALDKTEQEALEYFMKQMNDAHHGGWTTKMDWIFHTIKQHALN",
+      "length": 1068,
+      "uniprot": {
+        "url": "https://rest.uniprot.org/uniprotkb/P42336.json",
+        "path": "data/targets/PIK3CA/uniprot.json",
+        "sha256": "5acda08dd2bc3de94c52e7ae07262477cd44eef22f9653750d40d4861ee0d422",
+        "reviewed": true,
+        "organism": "Homo sapiens",
+        "taxon_id": 9606,
+        "canonical": true,
+        "verified_gene_names": [
+          "PIK3CA"
+        ]
+      },
+      "structures": [
+        {
+          "kind": "alphafold_predicted",
+          "path": "data/targets/PIK3CA/alphafold.pdb",
+          "source_url": "https://alphafold.ebi.ac.uk/files/AF-P42336-F1-model_v6.pdb",
+          "sha256": "8042943cec4d40cf92f40dd60eec4d3e42107e70cc2da678ba3260e8ef38f244",
+          "metadata_url": "https://alphafold.ebi.ac.uk/api/prediction/P42336",
+          "metadata_path": "data/targets/PIK3CA/alphafold-metadata.json",
+          "metadata_sha256": "1178fd89e3076d325b9ff88faf4d94e783092ca809f4cce8c9a9afb104b173be",
+          "confidence": {
+            "type": "pLDDT",
+            "classification": "predicted",
+            "storage": "PDB B-factor of each atom",
+            "mean_ca_plddt": 92.36,
+            "min_ca_plddt": 29.27,
+            "max_ca_plddt": 98.94
+          },
+          "verified_mapping": {
+            "method": "PDB CA residue numbers and amino acids compared directly to UniProt canonical sequence",
+            "uniprot_accession": "P42336",
+            "start": 1,
+            "end": 1068,
+            "ca_count": 1068,
+            "sequence_identical": true
+          }
+        },
+        {
+          "kind": "rcsb_experimental",
+          "id": "4JPS",
+          "path": "data/targets/PIK3CA/rcsb/4JPS/4JPS.pdb",
+          "source_url": "https://files.rcsb.org/download/4JPS.pdb",
+          "sha256": "ed55b6619d6c43ce3da1a52eb7c458324d6ab15bec22da717e81024b599b46ff",
+          "entry_url": "https://data.rcsb.org/rest/v1/core/entry/4JPS",
+          "entry_path": "data/targets/PIK3CA/rcsb/4JPS/entry.json",
+          "entry_sha256": "e4473e21cc21aab3dd75d58d4fc43ecb1e25ec6e5903a5d40a0f6b399d98b561",
+          "experimental_methods": [
+            "X-RAY DIFFRACTION"
+          ],
+          "resolution_angstrom": 2.2,
+          "verified_mapping": {
+            "uniprot_accession": "P42336",
+            "organism": "Homo sapiens",
+            "entities": [
+              {
+                "entity_id": "1",
+                "entity_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/4JPS/1",
+                "entity_path": "data/targets/PIK3CA/rcsb/4JPS/entity-1.json",
+                "entity_sha256": "2d3a767e7cd6e51c674ad604296de1a82ca1f26bb3eb2ec03f759f1160a56ac9",
+                "label_asym_ids": [
+                  "A"
+                ],
+                "author_chain_ids": [
+                  "A"
+                ],
+                "organism": "Homo sapiens",
+                "taxon_id": 9606,
+                "alignment_source": "RCSB SIFTS",
+                "aligned_regions": [
+                  {
+                    "entity_start": 1,
+                    "entity_end": 1068,
+                    "uniprot_start": 1,
+                    "uniprot_end": 1068
+                  }
+                ],
+                "sequence_differences": [
+                  {
+                    "entity_position": 232,
+                    "uniprot_position": 232,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "M"
+                  },
+                  {
+                    "entity_position": 233,
+                    "uniprot_position": 233,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "L"
+                  }
+                ],
+                "rcsb_mutation_count": 2,
+                "rcsb_conflict_count": 0,
+                "entity_sequence_length": 1074,
+                "entity_sequence": "MPPRPSSGELWGIHLMPPRILVECLLPNGMIVTLECLREATLITIKHELFKEARKYPLHQLLQDESSYIFVSVTQEAEREEFFDETRRLCDLRLFQPFLKVIEPVGNREEKILNREIGFAIGMPVCEFDMVKDPEVQDFRRNILNVCKEAVDLRDLNSPHSRAMYVYPPNVESSPELPKHIYNKLDKGQIIVVIWVIVSPNNDKQKYTLKINHDCVPEQVIAEAIRKKTRSKKLSSEQLKLCVLEYQGKYILKVCGCDEYFLEKYPLSQYKYIRSCIMLGRMPNLMLMAKESLYSQLPMDCFTMPSYSRRISTATPYMNGETSTKSLWVINSALRIKILCATYVNVNIRDIDKIYVRTGIYHGGEPLCDNVNTQRVPCSNPRWNEWLNYDIYIPDLPRAARLCLSICSVKGRKGAKEEHCPLAWGNINLFDYTDTLVSGKMALNLWPVPHGLEDLLNPIGVTGSNPNKETPCLELEFDWFSSVVKFPDMSVIEEHANWSVSREAGFSYSHAGLSNRLARDNELRENDKEQLKAISTRDPLSEITEQEKDFLWSHRHYCVTIPEILPKLLLSVKWNSRDEVAQMYCLVKDWPPIKPEQAMELLDCNYPDPMVRGFAVRCLEKYLTDDKLSQYLIQLVQVLKYEQYLDNLLVRFLLKKALTNQRIGHFFFWHLKSEMHNKTVSQRFGLLLESYCRACGMYLKHLNRQVEAMEKLINLTDILKQEKKDETQKVQMKFLVEQMRRPDFMDALQGFLSPLNPAHQLGNLRLEECRIMSSAKRPLWLNWENPDIMSELLFQNNEIIFKNGDDLRQDMLTLQIIRIMENIWQNQGLDLRMLPYGCLSIGDCVGLIEVVRNSHTIMQIQCKGGLKGALQFNSHTLHQWLKDKNKGEIYDAAIDLFTRSCAGYCVATFILGIGDRHNSNIMVKDDGQLFHIDFGHFLDHKKKKFGYKRERVPFVLTQDFLIVISKGAQECTKTREFERFQEMCYKAYLAIRQHANLFINLFSMMLGSGMPELQSFDDIAYIRKTLALDKTEQEALEYFMKQMNDAHHGGWTTKMDWIFHTIKQHALNHHHHHH"
+              }
+            ],
+            "scope": "Entity sequence aligned regions; does not assert coordinate completeness or binding-model coverage.",
+            "residue_mapping_status": "entity_reference_alignment_only"
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "AKT1",
+      "accession": "P31749",
+      "name": "RAC-alpha serine/threonine-protein kinase",
+      "sequence": "MSDVAIVKEGWLHKRGEYIKTWRPRYFLLKNDGTFIGYKERPQDVDQREAPLNNFSVAQCQLMKTERPRPNTFIIRCLQWTTVIERTFHVETPEEREEWTTAIQTVADGLKKQEEEEMDFRSGSPSDNSGAEEMEVSLAKPKHRVTMNEFEYLKLLGKGTFGKVILVKEKATGRYYAMKILKKEVIVAKDEVAHTLTENRVLQNSRHPFLTALKYSFQTHDRLCFVMEYANGGELFFHLSRERVFSEDRARFYGAEIVSALDYLHSEKNVVYRDLKLENLMLDKDGHIKITDFGLCKEGIKDGATMKTFCGTPEYLAPEVLEDNDYGRAVDWWGLGVVMYEMMCGRLPFYNQDHEKLFELILMEEIRFPRTLGPEAKSLLSGLLKKDPKQRLGGGSEDAKEIMQHRFFAGIVWQHVYEKKLSPPFKPQVTSETDTRYFDEEFTAQMITITPPDQDDSMECVDSERRPHFPQFSYSASGTA",
+      "length": 480,
+      "uniprot": {
+        "url": "https://rest.uniprot.org/uniprotkb/P31749.json",
+        "path": "data/targets/AKT1/uniprot.json",
+        "sha256": "0ad759a09b677cb38afec8fe566daa24048926b8209716c4ade006a01e07ab31",
+        "reviewed": true,
+        "organism": "Homo sapiens",
+        "taxon_id": 9606,
+        "canonical": true,
+        "verified_gene_names": [
+          "AKT1"
+        ]
+      },
+      "structures": [
+        {
+          "kind": "alphafold_predicted",
+          "path": "data/targets/AKT1/alphafold.pdb",
+          "source_url": "https://alphafold.ebi.ac.uk/files/AF-P31749-F1-model_v6.pdb",
+          "sha256": "76beb2c6fdfdada1eea8583ef5c23e2f9e8708c81fbe7e6fc9fde7c698e90cca",
+          "metadata_url": "https://alphafold.ebi.ac.uk/api/prediction/P31749",
+          "metadata_path": "data/targets/AKT1/alphafold-metadata.json",
+          "metadata_sha256": "48ef79974d1bd10c1144c757fb1b1dc895c0d7a28a78bf3915cc7b3d02052e19",
+          "confidence": {
+            "type": "pLDDT",
+            "classification": "predicted",
+            "storage": "PDB B-factor of each atom",
+            "mean_ca_plddt": 83.05,
+            "min_ca_plddt": 25.02,
+            "max_ca_plddt": 98.69
+          },
+          "verified_mapping": {
+            "method": "PDB CA residue numbers and amino acids compared directly to UniProt canonical sequence",
+            "uniprot_accession": "P31749",
+            "start": 1,
+            "end": 480,
+            "ca_count": 480,
+            "sequence_identical": true
+          }
+        },
+        {
+          "kind": "rcsb_experimental",
+          "id": "4EJN",
+          "path": "data/targets/AKT1/rcsb/4EJN/4EJN.pdb",
+          "source_url": "https://files.rcsb.org/download/4EJN.pdb",
+          "sha256": "b207385ac12b7d862d5c4cbecc0d9d7f4bb737869ba9eb48e54e145011c93307",
+          "entry_url": "https://data.rcsb.org/rest/v1/core/entry/4EJN",
+          "entry_path": "data/targets/AKT1/rcsb/4EJN/entry.json",
+          "entry_sha256": "e76a867c7efb6da33c4fe12d55361b54a130b2bac5ab19cb48a218051b13cf2c",
+          "experimental_methods": [
+            "X-RAY DIFFRACTION"
+          ],
+          "resolution_angstrom": 2.19,
+          "verified_mapping": {
+            "uniprot_accession": "P31749",
+            "organism": "Homo sapiens",
+            "entities": [
+              {
+                "entity_id": "1",
+                "entity_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/4EJN/1",
+                "entity_path": "data/targets/AKT1/rcsb/4EJN/entity-1.json",
+                "entity_sha256": "b18e80004683814ff13491d38400de949df2e94b3aeb041cdbcfbde947047adc",
+                "label_asym_ids": [
+                  "A"
+                ],
+                "author_chain_ids": [
+                  "A"
+                ],
+                "organism": "Homo sapiens",
+                "taxon_id": 9606,
+                "alignment_source": "RCSB SIFTS",
+                "aligned_regions": [
+                  {
+                    "entity_start": 2,
+                    "entity_end": 446,
+                    "uniprot_start": 2,
+                    "uniprot_end": 446
+                  }
+                ],
+                "sequence_differences": [
+                  {
+                    "entity_position": 114,
+                    "uniprot_position": 114,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "E"
+                  },
+                  {
+                    "entity_position": 115,
+                    "uniprot_position": 115,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "E"
+                  },
+                  {
+                    "entity_position": 116,
+                    "uniprot_position": 116,
+                    "entity_amino_acid": "A",
+                    "uniprot_amino_acid": "E"
+                  }
+                ],
+                "rcsb_mutation_count": 3,
+                "rcsb_conflict_count": 0,
+                "entity_sequence_length": 446,
+                "entity_sequence": "GSDVAIVKEGWLHKRGEYIKTWRPRYFLLKNDGTFIGYKERPQDVDQREAPLNNFSVAQCQLMKTERPRPNTFIIRCLQWTTVIERTFHVETPEEREEWTTAIQTVADGLKKQAAAEMDFRSGSPSDNSGAEEMEVSLAKPKHRVTMNEFEYLKLLGKGTFGKVILVKEKATGRYYAMKILKKEVIVAKDEVAHTLTENRVLQNSRHPFLTALKYSFQTHDRLCFVMEYANGGELFFHLSRERVFSEDRARFYGAEIVSALDYLHSEKNVVYRDLKLENLMLDKDGHIKITDFGLCKEGIKDGATMKTFCGTPEYLAPEVLEDNDYGRAVDWWGLGVVMYEMMCGRLPFYNQDHEKLFELILMEEIRFPRTLGPEAKSLLSGLLKKDPKQRLGGGSEDAKEIMQHRFFAGIVWQHVYEKKLSPPFKPQVTSETDTRYFDEEFTAQM"
+              }
+            ],
+            "scope": "Entity sequence aligned regions; does not assert coordinate completeness or binding-model coverage.",
+            "residue_mapping_status": "entity_reference_alignment_only"
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "KRAS",
+      "accession": "P01116",
+      "name": "GTPase KRas",
+      "sequence": "MTEYKLVVVGAGGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAGQEEYSAMRDQYMRTGEGFLCVFAINNTKSFEDIHHYREQIKRVKDSEDVPMVLVGNKCDLPSRTVDTKQAQDLARSYGIPFIETSAKTRQRVEDAFYTLVREIRQYRLKKISKEEKTPGCVKIKKCIIM",
+      "length": 189,
+      "uniprot": {
+        "url": "https://rest.uniprot.org/uniprotkb/P01116.json",
+        "path": "data/targets/KRAS/uniprot.json",
+        "sha256": "54e2d937a79f84a4b9e6039fe4de4632290b1456cfc069b71b98dcd1880140fa",
+        "reviewed": true,
+        "organism": "Homo sapiens",
+        "taxon_id": 9606,
+        "canonical": true,
+        "verified_gene_names": [
+          "KRAS"
+        ]
+      },
+      "structures": [
+        {
+          "kind": "alphafold_predicted",
+          "path": "data/targets/KRAS/alphafold.pdb",
+          "source_url": "https://alphafold.ebi.ac.uk/files/AF-P01116-F1-model_v6.pdb",
+          "sha256": "91d0235061e6ce0b08057c3742d5c899a99fbe38d2e1b5b6d54fa3029c54d34f",
+          "metadata_url": "https://alphafold.ebi.ac.uk/api/prediction/P01116",
+          "metadata_path": "data/targets/KRAS/alphafold-metadata.json",
+          "metadata_sha256": "269a704ded006be6eeff7a692eccbc128911ec6639b9e51416403bedeb3526a6",
+          "confidence": {
+            "type": "pLDDT",
+            "classification": "predicted",
+            "storage": "PDB B-factor of each atom",
+            "mean_ca_plddt": 91.52,
+            "min_ca_plddt": 45.16,
+            "max_ca_plddt": 98.94
+          },
+          "verified_mapping": {
+            "method": "PDB CA residue numbers and amino acids compared directly to UniProt canonical sequence",
+            "uniprot_accession": "P01116",
+            "start": 1,
+            "end": 189,
+            "ca_count": 189,
+            "sequence_identical": true
+          }
+        },
+        {
+          "kind": "rcsb_experimental",
+          "id": "6GJ8",
+          "path": "data/targets/KRAS/rcsb/6GJ8/6GJ8.pdb",
+          "source_url": "https://files.rcsb.org/download/6GJ8.pdb",
+          "sha256": "b50fb0fd4af9a4a5bb070ce3e7c15ded37f70893c9f17246608406415263e0a5",
+          "entry_url": "https://data.rcsb.org/rest/v1/core/entry/6GJ8",
+          "entry_path": "data/targets/KRAS/rcsb/6GJ8/entry.json",
+          "entry_sha256": "f21e90608066ad64d7912cf4a60cebd8966f78b444c7f85e2772bc86da0b79e7",
+          "experimental_methods": [
+            "X-RAY DIFFRACTION"
+          ],
+          "resolution_angstrom": 1.65,
+          "verified_mapping": {
+            "uniprot_accession": "P01116",
+            "organism": "Homo sapiens",
+            "entities": [
+              {
+                "entity_id": "1",
+                "entity_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/6GJ8/1",
+                "entity_path": "data/targets/KRAS/rcsb/6GJ8/entity-1.json",
+                "entity_sha256": "08365eda6feb4a89075107c1955aac0f1064be26c6b901a5b18910b9983777fe",
+                "label_asym_ids": [
+                  "A"
+                ],
+                "author_chain_ids": [
+                  "A"
+                ],
+                "organism": "Homo sapiens",
+                "taxon_id": 9606,
+                "alignment_source": "RCSB SIFTS",
+                "aligned_regions": [
+                  {
+                    "entity_start": 2,
+                    "entity_end": 168,
+                    "uniprot_start": 1,
+                    "uniprot_end": 167
+                  }
+                ],
+                "sequence_differences": [
+                  {
+                    "entity_position": 13,
+                    "uniprot_position": 12,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "G"
+                  },
+                  {
+                    "entity_position": 152,
+                    "uniprot_position": 151,
+                    "entity_amino_acid": "G",
+                    "uniprot_amino_acid": "R"
+                  },
+                  {
+                    "entity_position": 154,
+                    "uniprot_position": 153,
+                    "entity_amino_acid": "D",
+                    "uniprot_amino_acid": "E"
+                  },
+                  {
+                    "entity_position": 166,
+                    "uniprot_position": 165,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "Q"
+                  },
+                  {
+                    "entity_position": 167,
+                    "uniprot_position": 166,
+                    "entity_amino_acid": "H",
+                    "uniprot_amino_acid": "Y"
+                  },
+                  {
+                    "entity_position": 168,
+                    "uniprot_position": 167,
+                    "entity_amino_acid": "K",
+                    "uniprot_amino_acid": "R"
+                  }
+                ],
+                "rcsb_mutation_count": 1,
+                "rcsb_conflict_count": 0,
+                "entity_sequence_length": 169,
+                "entity_sequence": "GMTEYKLVVVGADGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAGQEEYSAMRDQYMRTGEGFLCVFAINNTKSFEDIHHYREQIKRVKDSEDVPMVLVGNKCDLPSRTVDTKQAQDLARSYGIPFIETSAKTRQGVDDAFYTLVREIRKHKE"
+              }
+            ],
+            "scope": "Entity sequence aligned regions; does not assert coordinate completeness or binding-model coverage.",
+            "residue_mapping_status": "entity_reference_alignment_only"
+          }
+        },
+        {
+          "kind": "rcsb_experimental",
+          "id": "7RPZ",
+          "path": "data/targets/KRAS/rcsb/7RPZ/7RPZ.pdb",
+          "source_url": "https://files.rcsb.org/download/7RPZ.pdb",
+          "sha256": "6dae3273f94ab03890b77a28c5440416da6df9065eae8e69cb19b35a17333dff",
+          "entry_path": "data/targets/KRAS/rcsb/7RPZ/entry.json",
+          "entry_sha256": "a040901ea54bcfeafa1d10438e81cb6f2e1f635a100465ccb4717dbe99c8382a",
+          "entry_url": "https://data.rcsb.org/rest/v1/core/entry/7RPZ",
+          "receptor_state": {
+            "variant": "G12D",
+            "nucleotide": "GDP",
+            "cofactors": [
+              "GDP",
+              "Mg"
+            ],
+            "label": "KRAS G12D · GDP / Mg"
+          },
+          "verified_mapping": {
+            "uniprot_accession": "P01116",
+            "residue_mapping_status": "unresolved_construct_alignment",
+            "entities": [
+              {
+                "entity_path": "data/targets/KRAS/rcsb/7RPZ/entity-1.json",
+                "entity_sha256": "ed54de811d61d26235b890c9d03d25dcf55d68945010b518117a9c56e8c091ab",
+                "entity_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/7RPZ/1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "ESR1",
+      "accession": "P03372",
+      "name": "Estrogen receptor",
+      "sequence": "MTMTLHTKASGMALLHQIQGNELEPLNRPQLKIPLERPLGEVYLDSSKPAVYNYPEGAAYEFNAAAAANAQVYGQTGLPYGPGSEAAAFGSNGLGGFPPLNSVSPSPLMLLHPPPQLSPFLQPHGQQVPYYLENEPSGYTVREAGPPAFYRPNSDNRRQGGRERLASTNDKGSMAMESAKETRYCAVCNDYASGYHYGVWSCEGCKAFFKRSIQGHNDYMCPATNQCTIDKNRRKSCQACRLRKCYEVGMMKGGIRKDRRGGRMLKHKRQRDDGEGRGEVGSAGDMRAANLWPSPLMIKRSKKNSLALSLTADQMVSALLDAEPPILYSEYDPTRPFSEASMMGLLTNLADRELVHMINWAKRVPGFVDLTLHDQVHLLECAWLEILMIGLVWRSMEHPGKLLFAPNLLLDRNQGKCVEGMVEIFDMLLATSSRFRMMNLQGEEFVCLKSIILLNSGVYTFLSSTLKSLEEKDHIHRVLDKITDTLIHLMAKAGLTLQQQHQRLAQLLLILSHIRHMSNKGMEHLYSMKCKNVVPLYDLLLEMLDAHRLHAPTSRGGASVEETDQSHLATAGSTSSHSLQKYYITGEAEGFPATV",
+      "length": 595,
+      "uniprot": {
+        "url": "https://rest.uniprot.org/uniprotkb/P03372.json",
+        "path": "data/targets/ESR1/uniprot.json",
+        "sha256": "5f6464bbe967bd3baa3fdfdad41d5b36369e963f16826a9ed1b8a86db90efa38",
+        "reviewed": true,
+        "organism": "Homo sapiens",
+        "taxon_id": 9606,
+        "canonical": true,
+        "verified_gene_names": [
+          "ESR1"
+        ]
+      },
+      "structures": [
+        {
+          "kind": "alphafold_predicted",
+          "path": "data/targets/ESR1/alphafold.pdb",
+          "source_url": "https://alphafold.ebi.ac.uk/files/AF-P03372-F1-model_v6.pdb",
+          "sha256": "2fa13dc7aaca375b258691e99c228cbe5970692fb1793be69690370c9543c2c1",
+          "metadata_url": "https://alphafold.ebi.ac.uk/api/prediction/P03372",
+          "metadata_path": "data/targets/ESR1/alphafold-metadata.json",
+          "metadata_sha256": "376f38ef69625ca449f28e52c5c6fffe2f3c82f25c6a5966671fc02ad2b3c5ce",
+          "confidence": {
+            "type": "pLDDT",
+            "classification": "predicted",
+            "storage": "PDB B-factor of each atom",
+            "mean_ca_plddt": 66.43,
+            "min_ca_plddt": 26.55,
+            "max_ca_plddt": 98.62
+          },
+          "verified_mapping": {
+            "method": "PDB CA residue numbers and amino acids compared directly to UniProt canonical sequence",
+            "uniprot_accession": "P03372",
+            "start": 1,
+            "end": 595,
+            "ca_count": 595,
+            "sequence_identical": true
+          }
+        },
+        {
+          "kind": "rcsb_experimental",
+          "id": "3ERT",
+          "path": "data/targets/ESR1/rcsb/3ERT/3ERT.pdb",
+          "source_url": "https://files.rcsb.org/download/3ERT.pdb",
+          "sha256": "9810b43b6956ef1d85d0e3760a1c24189d58f0ea956820927549b56e7f44b5f3",
+          "entry_url": "https://data.rcsb.org/rest/v1/core/entry/3ERT",
+          "entry_path": "data/targets/ESR1/rcsb/3ERT/entry.json",
+          "entry_sha256": "fd61f93e3c2aa32320f48e1ce6c18379bef10b9cf8ca7303e1ce821f405c8d74",
+          "experimental_methods": [
+            "X-RAY DIFFRACTION"
+          ],
+          "resolution_angstrom": 1.9,
+          "verified_mapping": {
+            "uniprot_accession": "P03372",
+            "organism": "Homo sapiens",
+            "entities": [
+              {
+                "entity_id": "1",
+                "entity_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/3ERT/1",
+                "entity_path": "data/targets/ESR1/rcsb/3ERT/entity-1.json",
+                "entity_sha256": "d9cbcc5e43b7aed66c1bcb42d1cc6250f6da55039f660723afd1bc9b8a80857c",
+                "label_asym_ids": [
+                  "A"
+                ],
+                "author_chain_ids": [
+                  "A"
+                ],
+                "organism": "Homo sapiens",
+                "taxon_id": 9606,
+                "alignment_source": "RCSB SIFTS",
+                "aligned_regions": [
+                  {
+                    "entity_start": 4,
+                    "entity_end": 261,
+                    "uniprot_start": 297,
+                    "uniprot_end": 554
+                  }
+                ],
+                "sequence_differences": [],
+                "rcsb_mutation_count": 0,
+                "rcsb_conflict_count": 0,
+                "entity_sequence_length": 261,
+                "entity_sequence": "MDPMIKRSKKNSLALSLTADQMVSALLDAEPPILYSEYDPTRPFSEASMMGLLTNLADRELVHMINWAKRVPGFVDLTLHDQVHLLECAWLEILMIGLVWRSMEHPGKLLFAPNLLLDRNQGKCVEGMVEIFDMLLATSSRFRMMNLQGEEFVCLKSIILLNSGVYTFLSSTLKSLEEKDHIHRVLDKITDTLIHLMAKAGLTLQQQHQRLAQLLLILSHIRHMSNKGMEHLYSMKCKNVVPLYDLLLEMLDAHRLHAPTS"
+              }
+            ],
+            "scope": "Entity sequence aligned regions; does not assert coordinate completeness or binding-model coverage.",
+            "residue_mapping_status": "entity_reference_alignment_only"
+          }
+        }
+      ]
+    }
+  ]
+}

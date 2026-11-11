@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    17:
+HEADER 0  - Pocket Score                      : 0.0373
+HEADER 1  - Drug Score                        : 0.0095
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 4.0739
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6130
+HEADER 5  - Mean B-factor of pocket residues  : 0.8301
+HEADER 6  - Hydrophobicity Score              : 14.6250
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 394.7828
+HEADER 10 - Pocket volume (convex hull)       : 43.3782
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.6190
+ATOM   3348  NH2 ARG A 412      27.532 -17.843  -6.432  0.34  4.37           N 0
+ATOM   3393  OE1 GLU A 418      25.960 -15.728  -7.363  0.00  0.00           O 0
+ATOM   3334   NZ LYS A 410      32.213 -12.943  -5.705  0.00  0.00           N 0
+ATOM   3394  OE2 GLU A 418      27.979 -15.742  -8.142  0.72  1.07           O 0
+ATOM   3408   CB CYS A 420      24.005  -9.764  -9.646  0.00  0.00           C 0
+ATOM   3392   CD GLU A 418      26.754 -15.490  -8.293  0.00  0.00           C 0
+ATOM   3391   CG GLU A 418      26.222 -15.038  -9.665  0.00  0.00           C 0
+ATOM   3329   CB LYS A 410      30.631 -12.973 -10.330  0.00  0.00           C 0
+ATOM   3390    O GLU A 418      27.360 -13.075 -12.596  0.00  0.00           O 0
+ATOM   3332   CD LYS A 410      31.181 -13.484  -7.914  0.00  0.00           C 0
+ATOM   3349   CZ ARG A 412      28.245 -18.715  -7.072  0.00  0.00           C 0
+ATOM   3333   CE LYS A 410      32.347 -13.751  -6.946  0.00  0.00           C 0
+ATOM   3346   NE ARG A 412      29.103 -18.332  -8.003  0.00  0.00           N 0
+ATOM   2844    O ASP A 350      32.964 -10.942  -7.927  0.65  2.14           O 0
+ATOM   2853  CG1 ILE A 351      30.941  -8.084  -8.663  0.00  0.00           C 0
+ATOM   2855  CD1 ILE A 351      29.929  -6.996  -8.284  0.00  0.00           C 0
+ATOM   3318   OG SER A 408      26.782  -7.929 -10.828  0.60  4.29           O 0
+ATOM   3410   SG CYS A 420      23.074  -8.900  -8.354  0.00  0.00           S 0
+ATOM   3425  CD2 LEU A 422      26.014  -4.682  -9.267  0.00  0.00           C 0
+ATOM   2843   CB ASP A 350      33.253  -9.575  -5.256  0.00  0.00           C 0
+TER
+END

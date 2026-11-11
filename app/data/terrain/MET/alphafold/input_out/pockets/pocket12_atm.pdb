@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : -0.0072
+HEADER 1  - Drug Score                        : 0.0106
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.5324
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3983
+HEADER 5  - Mean B-factor of pocket residues  : 0.7253
+HEADER 6  - Hydrophobicity Score              : 78.3750
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 4.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 106.6413
+HEADER 10 - Pocket volume (convex hull)       : 2.2303
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 17.0000
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.9000
+ATOM   8265  CD2 LEU A1055     -19.243  -3.355  37.520  0.00  0.00           C 0
+ATOM   8283  CD1 LEU A1058     -16.481  -5.299  35.667  0.00  0.00           C 0
+ATOM   8798  CD1 LEU A1125     -15.082  -1.942  35.109  0.00  0.00           C 0
+ATOM   8341   CB VAL A1066     -13.660  -0.718  40.317  0.00  0.00           C 0
+ATOM   8345    N GLN A1067     -13.840  -0.771  43.645  0.00  0.00           N 0
+ATOM   8964  CD1 LEU A1147     -18.572  -0.396  40.049  0.00  0.00           C 0
+ATOM   8321    O VAL A1063     -13.631  -3.658  42.604  0.64  1.07           O 0
+ATOM   8350   CG GLN A1067     -15.496  -2.858  45.374  0.00  0.00           C 0
+ATOM   8344  CG2 VAL A1066     -12.908  -0.778  38.977  0.00  0.00           C 0
+ATOM   8322  CG1 VAL A1063     -15.755  -6.165  41.903  0.00  0.00           C 0
+ATOM   8318   CA VAL A1063     -13.608  -5.284  40.844  0.00  0.00           C 0
+ATOM   8317    N VAL A1063     -12.435  -5.636  40.024  0.00  0.00           N 0
+ATOM   8313    O LEU A1062     -11.598  -3.552  39.938  0.00  0.00           O 0
+ATOM   8343  CG1 VAL A1066     -14.868   0.195  40.065  0.00  0.00           C 0
+ATOM   8323  CG2 VAL A1063     -15.104  -6.944  39.648  0.00  0.00           C 0
+TER
+END

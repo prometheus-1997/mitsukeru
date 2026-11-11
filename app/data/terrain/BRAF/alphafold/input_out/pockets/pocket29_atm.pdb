@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    29:
+HEADER 0  - Pocket Score                      : -0.0922
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.1290
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6728
+HEADER 5  - Mean B-factor of pocket residues  : 0.1103
+HEADER 6  - Hydrophobicity Score              : 4.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 288.6708
+HEADER 10 - Pocket volume (convex hull)       : 4.8957
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1250
+ATOM   2937   NE ARG A 384      -5.108 -45.678  -1.805  0.47  7.66           N 0
+ATOM   2942   CA ASP A 385      -0.699 -46.211  -6.225  0.00  0.00           C 0
+ATOM   2934    O ARG A 384      -3.427 -45.486  -6.013  0.75  5.36           O 0
+ATOM   2935   CG ARG A 384      -3.869 -44.103  -3.276  0.00  0.00           C 0
+ATOM   2947  OD1 ASP A 385      -0.706 -48.961  -6.056  0.11  5.36           O 0
+ATOM   2958    N GLY A 387       4.276 -46.548  -3.239  0.30  3.28           N 0
+ATOM   2953    O GLN A 386       3.602 -45.155  -4.752  0.00  0.00           O 0
+ATOM   2951    C GLN A 386       3.605 -46.320  -4.382  0.00  0.00           C 0
+ATOM   2949    N GLN A 386       1.416 -47.177  -5.421  0.00  0.00           N 0
+ATOM   2941    N ASP A 385      -1.286 -44.865  -6.277  0.57  1.09           N 0
+ATOM   2931   CA ARG A 384      -2.911 -43.212  -5.487  0.00  0.00           C 0
+ATOM   2926    O ILE A 383      -2.070 -40.533  -5.911  0.56  6.43           O 0
+ATOM   2943    C ASP A 385       0.834 -46.150  -6.065  0.00  0.00           C 0
+ATOM   2945    O ASP A 385       1.442 -45.198  -6.545  0.45  4.29           O 0
+ATOM   2928  CG2 ILE A 383      -0.171 -39.716  -8.258  0.00  0.00           C 0
+TER
+END

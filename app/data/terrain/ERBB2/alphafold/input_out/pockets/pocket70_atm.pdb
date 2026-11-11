@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    70:
+HEADER 0  - Pocket Score                      : -0.0860
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.0859
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4778
+HEADER 5  - Mean B-factor of pocket residues  : 0.9471
+HEADER 6  - Hydrophobicity Score              : 10.2222
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 197.4614
+HEADER 10 - Pocket volume (convex hull)       : 5.2356
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   4326   CB CYS A 563     -33.915   8.444  37.206  0.00  0.00           C 0
+ATOM   4232   CB ARG A 552     -37.795  10.558  36.902  0.00  0.00           C 0
+ATOM   4229    N ARG A 552     -38.560   9.497  34.800  0.70  3.28           N 0
+ATOM   4359    O CYS A 567     -37.562   6.297  40.910  0.56  6.43           O 0
+ATOM   4375   CG PRO A 569     -41.315   7.973  40.004  0.00  0.00           C 0
+ATOM   4504   CB ALA A 588     -38.741   2.518  43.491  0.00  0.00           C 0
+ATOM   4343    O PRO A 565     -37.149   2.402  39.323  0.61  6.43           O 0
+ATOM   4376   CD PRO A 569     -40.788   7.325  41.282  0.00  0.00           C 0
+ATOM   4223   CA PRO A 551     -39.606   8.181  33.023  0.00  0.00           C 0
+ATOM   4221  CD2 LEU A 550     -42.798   8.435  36.191  0.00  0.00           C 0
+ATOM   4225   CB PRO A 551     -38.475   7.304  32.471  0.00  0.00           C 0
+ATOM   4340   CA PRO A 565     -35.593   2.305  37.499  0.00  0.00           C 0
+ATOM   4333    O HIS A 564     -34.412   4.662  38.412  0.57  1.07           O 0
+ATOM   4327    O CYS A 563     -33.660   5.739  35.414  0.59  3.21           O 0
+ATOM   4233    O ARG A 552     -35.844   9.700  34.472  0.00  0.00           O 0
+TER
+END

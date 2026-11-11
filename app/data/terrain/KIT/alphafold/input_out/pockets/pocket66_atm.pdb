@@ -1,0 +1,58 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    66:
+HEADER 0  - Pocket Score                      : -0.2913
+HEADER 1  - Drug Score                        : 0.0307
+HEADER 2  - Number of alpha spheres           :    60
+HEADER 3  - Mean alpha-sphere radius          : 3.9115
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4559
+HEADER 5  - Mean B-factor of pocket residues  : 0.4255
+HEADER 6  - Hydrophobicity Score              : 19.6667
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.7778
+HEADER 9  - Pocket volume (Monte Carlo)       : 711.3739
+HEADER 10 - Pocket volume (convex hull)       : 222.3984
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 25.6216
+HEADER 13 - Number of apolar alpha sphere     :    37
+HEADER 14 - Proportion of apolar alpha sphere : 0.6167
+ATOM   6536  ND2 ASN A 828     -33.619 -29.858  11.970  0.00  0.00           N 0
+ATOM   4351   NZ LYS A 550     -32.077 -33.929  17.410  0.00  0.00           N 0
+ATOM   4349   CD LYS A 550     -31.617 -31.732  18.464  0.00  0.00           C 0
+ATOM   4323  CE2 TYR A 547     -37.325 -30.457  18.891  0.00  0.00           C 0
+ATOM   6537  OD1 ASN A 828     -32.087 -31.412  11.828  0.81  9.64           O 0
+ATOM   6535   CG ASN A 828     -32.434 -30.268  11.584  0.00  0.00           C 0
+ATOM   6530    N ASN A 828     -29.378 -30.096  11.653  0.56  1.09           N 0
+ATOM   4356    O PRO A 551     -28.447 -26.617  16.412  0.58  7.50           O 0
+ATOM   6533   CB ASN A 828     -31.551 -29.260  10.868  0.00  0.00           C 0
+ATOM   4371    O TYR A 553     -29.183 -24.072  11.245  0.57  8.57           O 0
+ATOM   4366   CE MET A 552     -34.580 -24.447  13.761  0.00  0.00           C 0
+ATOM   4362   CB MET A 552     -31.693 -24.147  15.359  0.00  0.00           C 0
+ATOM   4360   CA MET A 552     -30.283 -24.747  15.439  0.00  0.00           C 0
+ATOM   4318    O TYR A 547     -33.737 -28.507  21.410  0.59  4.29           O 0
+ATOM   4333  CD2 LEU A 548     -36.597 -24.651  23.879  0.00  0.00           C 0
+ATOM   4322  CE1 TYR A 547     -37.965 -28.349  19.949  0.00  0.00           C 0
+ATOM   4327   CA LEU A 548     -34.078 -26.633  23.548  0.00  0.00           C 0
+ATOM   6527   CA GLY A 827     -27.829 -31.318  13.102  0.00  0.00           C 0
+ATOM   4348   CG LYS A 550     -30.755 -30.980  19.486  0.00  0.00           C 0
+ATOM   4358   CD PRO A 551     -27.308 -27.516  19.602  0.00  0.00           C 0
+ATOM   4364   CG MET A 552     -32.749 -25.177  15.777  0.00  0.00           C 0
+ATOM   4324   OH TYR A 547     -38.411 -28.750  17.621  0.00  0.00           O 0
+ATOM   4325   CZ TYR A 547     -37.909 -29.176  18.807  0.00  0.00           C 0
+ATOM   4365   SD MET A 552     -34.475 -24.661  15.561  0.00  0.00           S 0
+ATOM   4330    O LEU A 548     -32.040 -25.500  23.019  0.00  0.00           O 0
+ATOM   4346   CB LYS A 550     -31.025 -29.476  19.363  0.00  0.00           C 0
+ATOM   4353   CA PRO A 551     -28.333 -25.603  18.601  0.00  0.00           C 0
+ATOM   4347    O LYS A 550     -30.809 -26.600  19.234  0.00  0.00           O 0
+ATOM   4359    N MET A 552     -29.845 -24.903  16.820  0.00  0.00           N 0
+ATOM   4376  CE2 TYR A 553     -24.815 -27.006  15.329  0.00  0.00           C 0
+ATOM   6526    N GLY A 827     -26.391 -31.484  12.869  0.59  7.66           N 0
+ATOM   6522   CG LYS A 826     -22.770 -30.289  13.970  0.00  0.00           C 0
+ATOM   4350   CE LYS A 550     -31.272 -33.223  18.438  0.00  0.00           C 0
+ATOM   4357   CG PRO A 551     -26.245 -26.778  18.798  0.00  0.00           C 0
+ATOM   6524   CE LYS A 826     -21.268 -29.631  15.925  0.00  0.00           C 0
+ATOM   4377   OH TYR A 553     -22.898 -26.561  16.717  0.62  2.14           O 0
+TER
+END

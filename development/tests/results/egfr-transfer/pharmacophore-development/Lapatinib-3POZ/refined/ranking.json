@@ -1,0 +1,16 @@
+{
+  "workers": 4,
+  "scoring": "vina",
+  "method": "local refinement ranked by native log score",
+  "rejected_outside": 28,
+  "ranks": [
+    {
+      "original_rank": 22,
+      "vina_score": 3.885
+    },
+    {
+      "original_rank": 19,
+      "vina_score": 18.073
+    }
+  ]
+}

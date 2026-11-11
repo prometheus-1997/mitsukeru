@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    20:
+HEADER 0  - Pocket Score                      : -0.0561
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8104
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6111
+HEADER 5  - Mean B-factor of pocket residues  : 0.8841
+HEADER 6  - Hydrophobicity Score              : -27.8571
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 191.2790
+HEADER 10 - Pocket volume (convex hull)       : 1.4915
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4118
+ATOM   7556   CD PRO A 975     -16.127  29.758  43.517  0.00  0.00           C 0
+ATOM   7562   CG GLN A 976     -17.135  34.682  45.778  0.00  0.00           C 0
+ATOM   7553   CB PRO A 975     -15.084  31.509  42.362  0.00  0.00           C 0
+ATOM   7555   CG PRO A 975     -15.857  30.229  42.093  0.00  0.00           C 0
+ATOM   7632  OD2 ASP A 984     -17.510  36.064  42.973  0.00  0.00           O 0
+ATOM   7564  NE2 GLN A 976     -19.496  35.194  45.630  0.00  0.00           N 0
+ATOM   6233  OE1 GLN A 812     -18.288  28.839  40.112  0.00  0.00           O 0
+ATOM   7543   CA ASP A 974     -15.035  28.151  45.832  0.00  0.00           C 0
+ATOM   7548  OD1 ASP A 974     -15.248  29.393  48.357  0.00  0.00           O 0
+ATOM   7535    O ARG A 973     -16.877  26.100  45.018  0.00  0.00           O 0
+ATOM   6224   OG SER A 811     -15.771  34.513  41.731  0.25  1.07           O 0
+ATOM   6228   CB GLN A 812     -17.655  31.706  38.722  0.00  0.00           C 0
+ATOM   7560   CB GLN A 976     -16.052  34.234  46.766  0.00  0.00           C 0
+ATOM   7557    N GLN A 976     -14.801  32.831  45.219  0.69  1.09           N 0
+ATOM   7565  OE1 GLN A 976     -18.748  34.475  47.561  0.00  0.00           O 0
+ATOM   7563   CD GLN A 976     -18.520  34.775  46.401  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    79:
+HEADER 0  - Pocket Score                      : -0.2308
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 4.0416
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5491
+HEADER 5  - Mean B-factor of pocket residues  : 0.1062
+HEADER 6  - Hydrophobicity Score              : 15.5714
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 382.8880
+HEADER 10 - Pocket volume (convex hull)       : 6.3686
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.0952
+ATOM   9288    O TYR A1197       2.914  17.016  -2.661  0.41  4.29           O 0
+ATOM   9287   CB TYR A1197       0.672  15.329  -2.682  0.00  0.00           C 0
+ATOM   9284    N TYR A1197       2.445  13.927  -3.728  0.52  2.19           N 0
+ATOM   5367  NE2 GLN A 701       1.607  12.870   4.059  0.00  0.00           N 0
+ATOM   9266    O ASN A1194       2.216   9.624  -1.467  0.27  3.21           O 0
+ATOM   9271   CA ALA A1195       4.973  10.080  -1.673  0.00  0.00           C 0
+ATOM   9302  CD1 LEU A1198       6.003  19.062  -1.660  0.00  0.00           C 0
+ATOM   9273   CB ALA A1195       6.366   9.840  -1.068  0.00  0.00           C 0
+ATOM   5804   CE LYS A 757       8.298  19.069   4.334  0.00  0.00           C 0
+ATOM   9274    O ALA A1195       6.089  11.030  -3.592  0.00  0.00           O 0
+ATOM   9299   CB LEU A1198       5.397  18.048  -3.884  0.00  0.00           C 0
+ATOM   9276   CA GLU A1196       3.878  12.189  -4.744  0.00  0.00           C 0
+ATOM   9300    O LEU A1198       6.111  17.601  -6.617  0.70  6.43           O 0
+ATOM   9280   CG GLU A1196       5.013  12.401  -7.005  0.00  0.00           C 0
+ATOM   9286    C TYR A1197       2.779  16.383  -3.701  0.00  0.00           C 0
+ATOM   9272    C ALA A1195       5.010  10.819  -3.037  0.00  0.00           C 0
+ATOM   9296    N LEU A1198       3.532  16.634  -4.786  0.00  0.00           N 0
+ATOM   9291  CD2 TYR A1197      -1.154  13.605  -2.996  0.00  0.00           C 0
+ATOM   5368  OE1 GLN A 701      -0.043  11.862   3.055  0.42  7.50           O 0
+TER
+END

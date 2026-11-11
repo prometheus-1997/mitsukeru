@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    42:
+HEADER 0  - Pocket Score                      : -0.1558
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    28
+HEADER 3  - Mean alpha-sphere radius          : 3.9366
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4963
+HEADER 5  - Mean B-factor of pocket residues  : 0.0785
+HEADER 6  - Hydrophobicity Score              : 28.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 460.6739
+HEADER 10 - Pocket volume (convex hull)       : 40.1794
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.1429
+ATOM   2906    N ASP A 381      -9.618 -38.786  -7.405  0.61  1.09           N 0
+ATOM   2907   CA ASP A 381      -9.579 -40.151  -7.987  0.00  0.00           C 0
+ATOM   2914    N LEU A 382      -7.323 -39.681  -8.938  0.32  2.19           N 0
+ATOM   2918    O LEU A 382      -4.766 -38.892  -7.974  0.65  7.50           O 0
+ATOM   2899   CA ASP A 380     -10.106 -37.109  -5.640  0.00  0.00           C 0
+ATOM   2900    C ASP A 380     -10.166 -38.547  -6.202  0.00  0.00           C 0
+ATOM   2904  OD1 ASP A 380      -8.559 -35.806  -3.441  0.00  0.00           O 0
+ATOM   2902    O ASP A 380     -10.742 -39.436  -5.577  0.67  4.29           O 0
+ATOM   2901   CB ASP A 380     -10.461 -37.062  -4.136  0.00  0.00           C 0
+ATOM   2936   CD ARG A 384      -5.175 -44.390  -2.526  0.00  0.00           C 0
+ATOM   2938  NH1 ARG A 384      -7.191 -45.583  -0.851  0.00  0.00           N 0
+ATOM   2912  OD1 ASP A 381     -10.662 -42.720  -7.487  0.00  0.00           O 0
+ATOM   2933   CB ARG A 384      -4.108 -43.209  -4.513  0.00  0.00           C 0
+ATOM   2926    O ILE A 383      -2.070 -40.533  -5.911  0.56  6.43           O 0
+ATOM   2934    O ARG A 384      -3.427 -45.486  -6.013  0.75  5.36           O 0
+ATOM   2910    O ASP A 381      -8.539 -41.294  -9.870  0.00  0.00           O 0
+ATOM   2894    O ILE A 379      -9.401 -35.320  -7.704  0.17  5.36           O 0
+ATOM   2908    C ASP A 381      -8.441 -40.420  -9.008  0.00  0.00           C 0
+ATOM   2930    N ARG A 384      -3.187 -42.336  -6.638  0.41  4.37           N 0
+ATOM   2915   CA LEU A 382      -6.081 -40.029  -9.650  0.00  0.00           C 0
+ATOM   2922    N ILE A 383      -3.816 -40.656  -9.004  0.00  0.00           N 0
+ATOM   2919   CG LEU A 382      -6.689 -39.934 -12.180  0.00  0.00           C 0
+TER
+END

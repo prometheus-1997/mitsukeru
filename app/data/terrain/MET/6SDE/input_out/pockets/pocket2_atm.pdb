@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : 0.1917
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.4994
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3785
+HEADER 5  - Mean B-factor of pocket residues  : 0.0725
+HEADER 6  - Hydrophobicity Score              : 11.5455
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 3.9091
+HEADER 9  - Pocket volume (Monte Carlo)       : 104.4771
+HEADER 10 - Pocket volume (convex hull)       : 1.8075
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3182
+ATOM    978    O ARG A1203      28.538  16.856  55.966  0.57  1.07           O 0
+ATOM   1431  CE2 PHE A1260      30.947  13.926  54.888  0.00  0.00           C 0
+ATOM   1353   CG MET A1250      33.636  15.425  57.772  0.00  0.00           C 0
+ATOM   1496   OG SER A1268      28.868  15.225  61.423  0.60  5.36           O 0
+ATOM   1349   CA MET A1250      33.337  14.443  60.120  0.00  0.00           C 0
+ATOM   1316   CG PRO A1246      31.920  19.386  56.800  0.00  0.00           C 0
+ATOM   1429  CD2 PHE A1260      29.826  13.106  55.067  0.00  0.00           C 0
+ATOM   1356    N ALA A1251      32.864  12.130  60.703  0.62  1.09           N 0
+ATOM   1383   OG SER A1254      31.622  10.450  56.903  0.00  0.00           O 0
+ATOM   1468  OD1 ASP A1265      25.098  14.158  58.523  0.55  1.07           O 0
+ATOM   1459    O SER A1264      28.190  12.166  61.454  0.00  0.00           O 0
+ATOM   1458    C SER A1264      27.508  11.384  60.789  0.00  0.00           C 0
+ATOM   1461   OG SER A1264      27.891  10.094  57.965  0.00  0.00           O 0
+ATOM   1336    C TRP A1249      32.560  16.143  61.709  0.00  0.00           C 0
+ATOM   1460   CB SER A1264      28.808  10.052  59.036  0.00  0.00           C 0
+ATOM   1338   CB TRP A1249      31.708  18.504  61.834  0.00  0.00           C 0
+ATOM    987   CA ASP A1204      27.383  19.059  57.235  0.00  0.00           C 0
+TER
+END

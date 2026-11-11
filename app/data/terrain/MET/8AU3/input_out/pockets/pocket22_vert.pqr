@@ -1,0 +1,48 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    22:
+HEADER 0  - Pocket Score                      : -0.0743
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of V. Vertices             :    26
+HEADER 3  - Mean alpha-sphere radius          : 3.8644
+HEADER 4  - Mean alpha-sphere SA              : 0.5256
+HEADER 5  - Mean B-factor                     : 0.2415
+HEADER 6  - Hydrophobicity Score              : 29.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Volume Score                      : 4.7500
+HEADER 9  - Real volume (approximation)       : 293.5272
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 4.0000
+HEADER 12 - Number of apolar alpha sphere     :     5
+HEADER 13 - Proportion of apolar alpha sphere : 0.1923
+ATOM      1    O STP    22      38.849 -27.422  21.818    0.00     4.64
+ATOM      2    O STP    22      37.332 -29.443  23.921    0.00     4.54
+ATOM      3    O STP    22      37.873 -28.934  23.674    0.00     4.66
+ATOM      4    O STP    22      37.867 -28.416  23.075    0.00     4.47
+ATOM      5    O STP    22      37.748 -28.279  22.841    0.00     4.36
+ATOM      6    O STP    22      38.344 -27.986  22.456    0.00     4.50
+ATOM      7    O STP    22      37.017 -27.456  22.142    0.00     3.70
+ATOM      8    C STP    22      37.382 -27.172  21.803    0.00     3.78
+ATOM      9    O STP    22      36.585 -29.003  22.943    0.00     3.85
+ATOM     10    O STP    22      36.876 -29.505  23.704    0.00     4.28
+ATOM     11    O STP    22      35.919 -29.714  24.083    0.00     3.88
+ATOM     12    C STP    22      37.540 -26.754  20.783    0.00     3.56
+ATOM     13    O STP    22      36.824 -27.963  25.470    0.00     3.56
+ATOM     14    O STP    22      36.838 -27.870  25.592    0.00     3.48
+ATOM     15    O STP    22      35.742 -29.828  24.939    0.00     4.01
+ATOM     16    O STP    22      34.449 -29.716  25.474    0.00     3.71
+ATOM     17    O STP    22      35.155 -30.658  25.708    0.00     3.69
+ATOM     18    C STP    22      38.743 -26.721  22.071    0.00     4.02
+ATOM     19    O STP    22      34.062 -29.662  25.506    0.00     3.65
+ATOM     20    O STP    22      36.679 -27.836  25.587    0.00     3.44
+ATOM     21    C STP    22      36.818 -27.856  25.605    0.00     3.46
+ATOM     22    C STP    22      36.843 -27.840  25.619    0.00     3.45
+ATOM     23    O STP    22      33.601 -30.067  25.708    0.00     3.44
+ATOM     24    O STP    22      32.869 -28.844  26.074    0.00     3.45
+ATOM     25    O STP    22      32.665 -28.746  25.991    0.00     3.40
+ATOM     26    O STP    22      32.995 -28.985  25.975    0.00     3.46
+TER
+END

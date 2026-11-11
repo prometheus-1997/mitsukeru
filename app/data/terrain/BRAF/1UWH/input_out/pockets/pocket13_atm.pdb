@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : -0.0034
+HEADER 1  - Drug Score                        : 0.0021
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.7214
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4054
+HEADER 5  - Mean B-factor of pocket residues  : 0.2636
+HEADER 6  - Hydrophobicity Score              : 33.5455
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 5.0909
+HEADER 9  - Pocket volume (Monte Carlo)       : 208.1184
+HEADER 10 - Pocket volume (convex hull)       : 9.2861
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.5652
+ATOM   3060    C ALA B 568      94.217  39.937  52.375  0.00  0.00           C 0
+ATOM   3061    O ALA B 568      94.520  41.036  51.914  0.00  0.00           O 0
+ATOM   3062   CB ALA B 568      91.985  39.044  51.684  0.00  0.00           C 0
+ATOM   3069   CD LYS B 569      93.302  42.004  56.629  0.00  0.00           C 0
+ATOM     54   CD PRO A 452      89.797  47.095  51.108  0.00  0.00           C 0
+ATOM     75  NE2 GLN A 455      89.701  44.719  49.198  0.67  6.56           N 0
+ATOM     74  OE1 GLN A 455      88.634  42.955  50.089  0.69  5.36           O 0
+ATOM     53   CG PRO A 452      90.754  47.535  50.030  0.00  0.00           C 0
+ATOM   3070   CE LYS B 569      91.985  42.299  57.311  0.00  0.00           C 0
+ATOM   3068   CG LYS B 569      93.459  40.528  56.389  0.00  0.00           C 0
+ATOM   3036  CE1 TYR B 565      89.236  39.339  57.283  0.00  0.00           C 0
+ATOM    236  NE2 HIS A 476      88.689  39.073  52.074  0.00  0.00           N 0
+ATOM   3071   NZ LYS B 569      91.913  43.742  57.680  0.57  4.37           N 0
+ATOM     34    O GLU A 450      90.005  48.311  54.424  0.54  1.07           O 0
+ATOM     20    O TRP A 449      87.987  48.424  57.743  0.00  0.00           O 0
+ATOM     45  CG1 ILE A 451      86.457  46.157  54.655  0.00  0.00           C 0
+ATOM    545    O MET A 516      86.829  44.025  59.493  0.75  1.07           O 0
+ATOM    226  CH2 TRP A 475      87.479  42.227  55.399  0.00  0.00           C 0
+ATOM    224  CZ2 TRP A 475      87.594  42.498  54.060  0.00  0.00           C 0
+TER
+END

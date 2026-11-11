@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    29:
+HEADER 0  - Pocket Score                      : -0.0648
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8692
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7356
+HEADER 5  - Mean B-factor of pocket residues  : 0.2187
+HEADER 6  - Hydrophobicity Score              : 0.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 145.4379
+HEADER 10 - Pocket volume (convex hull)       : 0.6693
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM    320   CZ TYR A  46     -24.954 -36.523 -11.719  0.00  0.00           C 0
+ATOM    317  CE1 TYR A  46     -24.990 -35.114 -11.649  0.00  0.00           C 0
+ATOM    318  CE2 TYR A  46     -24.811 -37.283 -10.541  0.00  0.00           C 0
+ATOM    354  OE1 GLN A  50     -22.621 -32.313 -11.615  0.42  4.29           O 0
+ATOM    319   OH TYR A  46     -25.052 -37.149 -12.920  0.26  6.43           O 0
+ATOM    353  NE2 GLN A  50     -22.501 -32.198 -13.800  0.64  9.84           N 0
+ATOM    307    O SER A  45     -20.609 -34.180  -6.786  0.00  0.00           O 0
+ATOM    292    O PRO A  43     -20.050 -39.538  -7.689  0.56  5.36           O 0
+ATOM    314   CG TYR A  46     -24.769 -35.236  -9.222  0.00  0.00           C 0
+ATOM    310   CA TYR A  46     -23.259 -34.112  -7.511  0.00  0.00           C 0
+ATOM    309    N TYR A  46     -22.633 -35.091  -6.607  0.65  4.37           N 0
+ATOM    305    C SER A  45     -21.349 -34.991  -6.238  0.00  0.00           C 0
+ATOM    316  CD2 TYR A  46     -24.716 -36.641  -9.292  0.00  0.00           C 0
+ATOM    315  CD1 TYR A  46     -24.896 -34.473 -10.400  0.00  0.00           C 0
+TER
+END

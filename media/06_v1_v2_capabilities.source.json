@@ -1,0 +1,27 @@
+{
+  "figure": "06_v1_v2_capabilities",
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "metrics": {
+    "comparison_type": "reported V1 gaps versus verified V2 checks",
+    "v1_matched_holdout_replayed": false,
+    "v2_targets": 10,
+    "v2_structures": 23,
+    "queued_design_unique_products": 30
+  },
+  "sources": [
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\data\\targets\\catalog.json",
+      "sha256": "0db9574f347a5748c4c36f0eec48d6f7d96a3828017df14619f1b3730c383ba9"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\models\\phase4\\affinity.json",
+      "sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699"
+    }
+  ],
+  "renderer_sha256": "b48dcfe60b507bb5bf4c9c557370e9d641a9f5d79a871193bfd14844835f83ff",
+  "visual_method": "Matplotlib drawing from actual recorded data; neural topology verified against saved tensor shapes.",
+  "template_renderer_sha256": "cf7be4276ad1f126dca5508618c7559fc77ad85eb65f6d1db1df6c0caee7a3b0"
+}

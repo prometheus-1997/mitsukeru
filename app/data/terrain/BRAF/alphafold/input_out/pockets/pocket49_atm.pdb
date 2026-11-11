@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    49:
+HEADER 0  - Pocket Score                      : -0.2251
+HEADER 1  - Drug Score                        : 0.0148
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 4.3095
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5964
+HEADER 5  - Mean B-factor of pocket residues  : 0.7424
+HEADER 6  - Hydrophobicity Score              : 40.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 510.3528
+HEADER 10 - Pocket volume (convex hull)       : 12.4227
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 20.0000
+HEADER 13 - Number of apolar alpha sphere     :    21
+HEADER 14 - Proportion of apolar alpha sphere : 0.9130
+ATOM   2706    O ASN A 355      23.005 -18.559  -3.056  0.57  8.57           O 0
+ATOM   5129   CB ASP A 663      13.905 -14.897  -0.430  0.00  0.00           C 0
+ATOM    536  CD1 ILE A  77      21.466 -15.426   5.638  0.00  0.00           C 0
+ATOM   5166  CD2 PHE A 667      20.118 -10.321  -1.860  0.00  0.00           C 0
+ATOM   5141  NE2 GLN A 664      16.670 -15.438  -9.273  0.00  0.00           N 0
+ATOM   5167  CE1 PHE A 667      21.278 -10.468  -4.418  0.00  0.00           C 0
+ATOM   5176   SD MET A 668      17.090 -11.644  -9.168  0.00  0.00           S 0
+ATOM   5175   CG MET A 668      17.567 -10.565  -7.785  0.00  0.00           C 0
+ATOM   5165  CD1 PHE A 667      19.888 -10.619  -4.265  0.00  0.00           C 0
+ATOM   5169   CZ PHE A 667      22.089 -10.250  -3.290  0.00  0.00           C 0
+ATOM   5168  CE2 PHE A 667      21.509 -10.178  -2.011  0.00  0.00           C 0
+ATOM   5139   CG GLN A 664      15.854 -14.425  -7.210  0.00  0.00           C 0
+ATOM   5164   CG PHE A 667      19.304 -10.547  -2.986  0.00  0.00           C 0
+ATOM   5162   CB PHE A 667      17.807 -10.729  -2.818  0.00  0.00           C 0
+ATOM   5135   CA GLN A 664      15.106 -13.671  -4.893  0.00  0.00           C 0
+ATOM   2727  CE1 PHE A 357      16.617 -18.213  -4.324  0.00  0.00           C 0
+ATOM   5134    N GLN A 664      14.435 -14.149  -3.688  0.00  0.00           N 0
+ATOM   5128    C ASP A 663      14.402 -13.481  -2.531  0.00  0.00           C 0
+ATOM   5130    O ASP A 663      15.057 -12.456  -2.360  0.48  4.29           O 0
+ATOM   5137   CB GLN A 664      15.002 -14.752  -5.977  0.00  0.00           C 0
+ATOM   2729   CZ PHE A 357      17.155 -18.677  -5.537  0.00  0.00           C 0
+ATOM   5140   CD GLN A 664      15.852 -15.541  -8.250  0.00  0.00           C 0
+TER
+END

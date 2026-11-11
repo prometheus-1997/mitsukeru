@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    63:
+HEADER 0  - Pocket Score                      : -0.1732
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.8612
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4296
+HEADER 5  - Mean B-factor of pocket residues  : 0.9114
+HEADER 6  - Hydrophobicity Score              : -19.0000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.1250
+HEADER 9  - Pocket volume (Monte Carlo)       : 177.0470
+HEADER 10 - Pocket volume (convex hull)       : 3.4549
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.4444
+ATOM   3064   CE LYS A 399       8.996   2.394 -19.172  0.00  0.00           C 0
+ATOM   2550   CD PRO A 332       6.814  -2.401 -16.907  0.00  0.00           C 0
+ATOM   2541   CA GLY A 331       4.334  -1.944 -18.497  0.00  0.00           C 0
+ATOM   4098  NH2 ARG A 533      10.047  -2.212 -24.015  0.00  0.00           N 0
+ATOM   3257  OD1 ASN A 422      12.720  -1.633 -22.009  0.47  1.07           O 0
+ATOM   3256  ND2 ASN A 422      13.440  -2.850 -20.335  0.67  5.47           N 0
+ATOM   3255   CG ASN A 422      13.256  -1.688 -20.910  0.00  0.00           C 0
+ATOM   3038    O LYS A 396      13.622  -2.667 -17.534  0.76  4.29           O 0
+ATOM   3253   CB ASN A 422      13.701  -0.444 -20.164  0.00  0.00           C 0
+ATOM   2549   CG PRO A 332       7.655  -3.048 -15.809  0.00  0.00           C 0
+ATOM   3044   CA THR A 397      12.381  -2.189 -15.089  0.00  0.00           C 0
+ATOM   3062   CG LYS A 399      11.101   2.920 -17.841  0.00  0.00           C 0
+ATOM   3047    O THR A 397      11.788   0.113 -15.076  0.81  1.07           O 0
+ATOM   2535    O GLU A 330       4.319   0.780 -19.270  0.48  4.29           O 0
+ATOM   3065   NZ LYS A 399       8.197   3.226 -20.105  0.10  4.37           N 0
+TER
+END

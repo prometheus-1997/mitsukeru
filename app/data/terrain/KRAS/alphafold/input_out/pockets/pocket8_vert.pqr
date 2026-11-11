@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket     8:
+HEADER 0  - Pocket Score                      : -0.0493
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of V. Vertices             :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.6609
+HEADER 4  - Mean alpha-sphere SA              : 0.3555
+HEADER 5  - Mean B-factor                     : 0.9639
+HEADER 6  - Hydrophobicity Score              : 14.9167
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Volume Score                      : 4.4167
+HEADER 9  - Real volume (approximation)       : 192.1796
+HEADER 10 - Charge Score                      :    -2
+HEADER 11 - Local hydrophobic density Score   : 1.0000
+HEADER 12 - Number of apolar alpha sphere     :     2
+HEADER 13 - Proportion of apolar alpha sphere : 0.1000
+ATOM      1    O STP     8     -14.145  -6.207   0.704    0.00     3.80
+ATOM      2    O STP     8     -14.325  -6.316   0.840    0.00     3.86
+ATOM      3    O STP     8     -13.074  -8.297   1.977    0.00     3.50
+ATOM      4    O STP     8     -13.829  -7.157   0.957    0.00     3.72
+ATOM      5    O STP     8     -13.065  -8.422   1.315    0.00     3.88
+ATOM      6    O STP     8     -13.338  -8.406   1.063    0.00     3.84
+ATOM      7    O STP     8     -13.068  -8.428   1.310    0.00     3.88
+ATOM      8    O STP     8     -16.515  -6.890   0.212    0.00     3.75
+ATOM      9    O STP     8     -18.022  -4.443   1.445    0.00     3.40
+ATOM     10    O STP     8     -14.788  -5.362   1.782    0.00     3.67
+ATOM     11    O STP     8     -15.590  -4.710   3.279    0.00     3.54
+ATOM     12    C STP     8     -15.583  -4.690   3.294    0.00     3.52
+ATOM     13    O STP     8     -17.833  -4.398   1.720    0.00     3.49
+ATOM     14    O STP     8     -17.396  -4.731   2.801    0.00     3.53
+ATOM     15    C STP     8     -15.726  -4.386   3.052    0.00     3.52
+ATOM     16    O STP     8     -16.908  -4.846   2.244    0.00     3.73
+ATOM     17    O STP     8     -17.121  -4.833   2.739    0.00     3.63
+ATOM     18    O STP     8     -15.780  -4.638   2.480    0.00     3.77
+ATOM     19    O STP     8     -15.794  -4.598   2.913    0.00     3.69
+ATOM     20    O STP     8     -13.536  -5.276   0.513    0.00     3.47
+TER
+END

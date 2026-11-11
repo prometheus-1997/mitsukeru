@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    16:
+HEADER 0  - Pocket Score                      : -0.0509
+HEADER 1  - Drug Score                        : 0.0246
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.7091
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3854
+HEADER 5  - Mean B-factor of pocket residues  : 0.6509
+HEADER 6  - Hydrophobicity Score              : 42.8889
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 172.0621
+HEADER 10 - Pocket volume (convex hull)       : 3.5978
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 16.5556
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.7200
+ATOM   1391    O GLY A 189     -15.034  23.059   1.056  0.48  2.14           O 0
+ATOM   2127    O MET A 279     -10.135  26.015   0.748  0.56  2.14           O 0
+ATOM   1406  CG2 ILE A 191     -16.894  27.579   2.616  0.00  0.00           C 0
+ATOM   2111   CB PRO A 277     -10.692  26.261   4.582  0.00  0.00           C 0
+ATOM   2113   CG PRO A 277     -10.619  27.439   5.552  0.00  0.00           C 0
+ATOM   2162   OH TYR A 283     -14.275  31.793   2.477  0.61  5.36           O 0
+ATOM   2143  CG2 VAL A 281     -12.751  27.953  -0.936  0.00  0.00           C 0
+ATOM   1758  CE1 HIS A 235      -6.835  27.403   2.083  0.00  0.00           C 0
+ATOM   2161  CE2 TYR A 283     -12.298  32.613   1.393  0.00  0.00           C 0
+ATOM   2018  CD2 TYR A 266      -7.667  31.048   5.694  0.00  0.00           C 0
+ATOM   2141    O VAL A 281      -9.694  31.163  -1.215  0.55  1.07           O 0
+ATOM   2137    N VAL A 281      -9.870  28.251  -1.399  0.00  0.00           N 0
+ATOM   2140   CB VAL A 281     -12.049  29.312  -1.097  0.00  0.00           C 0
+ATOM   2005    O CYS A 264      -5.760  33.464   0.702  0.74  7.50           O 0
+ATOM   2159  CD2 TYR A 283     -11.686  33.543   0.529  0.00  0.00           C 0
+ATOM   2006   SG CYS A 264      -6.159  30.311   0.541  0.00  0.00           S 0
+TER
+END

@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : 0.0074
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.0685
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5655
+HEADER 5  - Mean B-factor of pocket residues  : 0.8043
+HEADER 6  - Hydrophobicity Score              : 19.2000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 317.8703
+HEADER 10 - Pocket volume (convex hull)       : 7.6199
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.5625
+ATOM   2008   CA GLN A 256      20.849  24.433   1.184  0.00  0.00           C 0
+ATOM   1997   CE LYS A 254      22.154  27.144  -4.917  0.00  0.00           C 0
+ATOM   2020    O GLU A 257      21.914  20.435  -1.267  0.00  0.00           O 0
+ATOM   2016    N GLU A 257      20.344  22.428  -0.095  0.51  1.09           N 0
+ATOM   2003    O LEU A 255      19.666  25.663  -1.003  0.69  3.21           O 0
+ATOM   2042  CE1 TYR A 259      23.398  18.741  -5.990  0.00  0.00           C 0
+ATOM   1998   NZ LYS A 254      23.405  27.153  -5.712  0.00  0.00           N 0
+ATOM   1995   CG LYS A 254      20.545  28.438  -3.526  0.00  0.00           C 0
+ATOM   1996   CD LYS A 254      21.829  28.531  -4.355  0.00  0.00           C 0
+ATOM   2023  OE1 GLU A 257      18.864  22.248  -5.186  0.40  3.21           O 0
+ATOM   2012   CG GLN A 256      22.710  25.661   2.422  0.00  0.00           C 0
+ATOM   2010   CB GLN A 256      21.751  24.459   2.427  0.00  0.00           C 0
+ATOM   2013   CD GLN A 256      23.717  25.627   3.570  0.00  0.00           C 0
+ATOM   1994    O LYS A 254      19.739  29.253  -0.065  0.59  4.29           O 0
+ATOM   2021   CG GLU A 257      19.389  21.711  -2.919  0.00  0.00           C 0
+TER
+END

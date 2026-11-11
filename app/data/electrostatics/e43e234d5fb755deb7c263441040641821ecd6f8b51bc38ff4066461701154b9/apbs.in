@@ -1,0 +1,29 @@
+read
+    mol pqr protein.pqr
+end
+elec name protein-potential
+    mg-auto
+    dime 97 97 97
+    cglen 101.687000 105.963000 99.444000
+    fglen 77.687000 81.963000 75.444000
+    cgcent 37.574500 47.016500 16.383000
+    fgcent 37.574500 47.016500 16.383000
+    mol 1
+    lpbe
+    bcfl sdh
+    ion charge 1 conc 0.15 radius 2.0
+    ion charge -1 conc 0.15 radius 2.0
+    pdie 2.0
+    sdie 78.54
+    chgm spl2
+    srfm smol
+    srad 1.4
+    swin 0.3
+    sdens 10.0
+    temp 298.15
+    etol 1.0e-6
+    calcenergy no
+    calcforce no
+    write pot dx potential
+end
+quit

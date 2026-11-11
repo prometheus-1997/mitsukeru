@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    28:
+HEADER 0  - Pocket Score                      : -0.0408
+HEADER 1  - Drug Score                        : 0.0015
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.6926
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4291
+HEADER 5  - Mean B-factor of pocket residues  : 0.5340
+HEADER 6  - Hydrophobicity Score              : 17.8750
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 179.0066
+HEADER 10 - Pocket volume (convex hull)       : 4.4514
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.4286
+ATOM   3587   CB SER A 451     -64.532  10.575  39.021  0.00  0.00           C 0
+ATOM   3584    N SER A 451     -62.775   9.712  40.536  0.43  4.37           N 0
+ATOM   3557  OE2 GLU A 447     -66.963   4.743  40.361  0.61  8.57           O 0
+ATOM   3589   OG SER A 451     -64.532   9.359  38.293  0.65  2.14           O 0
+ATOM   3571    O ARG A 449     -63.058   6.020  39.785  0.61  2.14           O 0
+ATOM   3552   CB GLU A 447     -65.384   2.701  41.403  0.00  0.00           C 0
+ATOM   3528   CB CYS A 443     -62.064   6.123  45.241  0.00  0.00           C 0
+ATOM   3537   CD PRO A 444     -65.948   7.857  45.738  0.00  0.00           C 0
+ATOM   3535    O PRO A 444     -67.171   4.561  45.583  0.71  4.29           O 0
+ATOM   3536   CG PRO A 444     -67.466   7.808  45.896  0.00  0.00           C 0
+ATOM   3579   CA CYS A 450     -61.410   7.780  41.256  0.00  0.00           C 0
+ATOM   3593   CB ALA A 452     -64.145  13.447  43.448  0.00  0.00           C 0
+ATOM   3590    N ALA A 452     -62.958  12.293  41.662  0.00  0.00           N 0
+ATOM   3526   CA CYS A 443     -63.062   7.147  45.818  0.00  0.00           C 0
+ATOM   3518    O PHE A 442     -62.847   9.921  45.238  0.50  2.14           O 0
+TER
+END

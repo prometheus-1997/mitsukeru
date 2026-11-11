@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    15:
+HEADER 0  - Pocket Score                      : 0.0517
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.7332
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5651
+HEADER 5  - Mean B-factor of pocket residues  : 0.5610
+HEADER 6  - Hydrophobicity Score              : 9.6000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 168.7636
+HEADER 10 - Pocket volume (convex hull)       : 1.9877
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   1874   CB THR A1289      -3.724  20.287  20.035  0.00  0.00           C 0
+ATOM   1493  CG2 THR A1241      -4.685  22.040  23.160  0.00  0.00           C 0
+ATOM   1875  OG1 THR A1289      -4.371  19.325  19.194  0.49  2.14           O 0
+ATOM   1492  OG1 THR A1241      -6.434  21.427  24.698  0.00  0.00           O 0
+ATOM   1490    O THR A1241      -2.813  19.586  23.180  0.56  1.07           O 0
+ATOM   1894  OD1 ASP A1291      -7.543  16.520  19.472  0.00  0.00           O 0
+ATOM   1881   CB PHE A1290      -1.917  16.083  22.297  0.00  0.00           C 0
+ATOM   1893   CG ASP A1291      -6.535  15.835  19.182  0.00  0.00           C 0
+ATOM   1895  OD2 ASP A1291      -6.281  14.729  19.715  0.54  6.43           O 0
+ATOM   1485    O LYS A1240      -3.954  17.938  26.528  0.00  0.00           O 0
+ATOM   1876  CG2 THR A1289      -4.322  21.673  19.775  0.00  0.00           C 0
+ATOM   1888    N ASP A1291      -3.408  16.382  19.349  0.00  0.00           N 0
+ATOM   1488   CA THR A1241      -4.297  20.276  24.964  0.00  0.00           C 0
+TER
+END

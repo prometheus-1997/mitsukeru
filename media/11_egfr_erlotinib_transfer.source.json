@@ -1,0 +1,122 @@
+{
+  "figure": "11_egfr_erlotinib_transfer",
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "metrics": {
+    "names": [
+      "Erlotinib",
+      "Lapatinib",
+      "TAK-285"
+    ],
+    "first_pose_rmsd_search": [
+      9.333582609627754,
+      8.456476237788417,
+      9.511324146110193
+    ],
+    "first_pose_rmsd_scaffold_prior": [
+      1.2429964431369307,
+      2.7671954782540857,
+      3.6949664747208737
+    ],
+    "physical_evaluation": [
+      {
+        "name": "Lapatinib",
+        "pdb": "1XKK",
+        "method": "search",
+        "n": 39,
+        "alignment_ca_rmsd": 1.0179789999082105,
+        "top_rmsd": 8.456476237788417,
+        "best_rmsd": 6.017549637377745,
+        "top_physical": true,
+        "top_failed_checks": [],
+        "valid_first_pose": false,
+        "any_valid_pose": false,
+        "valid_ranks": []
+      },
+      {
+        "name": "Lapatinib",
+        "pdb": "1XKK",
+        "method": "template",
+        "n": 5,
+        "alignment_ca_rmsd": 1.0179789999082105,
+        "top_rmsd": 2.7671954782540857,
+        "best_rmsd": 2.751690683458451,
+        "top_physical": false,
+        "top_failed_checks": [
+          "minimum_distance_to_protein"
+        ],
+        "valid_first_pose": false,
+        "any_valid_pose": false,
+        "valid_ranks": []
+      },
+      {
+        "name": "TAK-285",
+        "pdb": "3POZ",
+        "method": "search",
+        "n": 40,
+        "alignment_ca_rmsd": 0.9459258004390312,
+        "top_rmsd": 9.511324146110193,
+        "best_rmsd": 6.963647330042976,
+        "top_physical": true,
+        "top_failed_checks": [],
+        "valid_first_pose": false,
+        "any_valid_pose": false,
+        "valid_ranks": []
+      },
+      {
+        "name": "TAK-285",
+        "pdb": "3POZ",
+        "method": "template",
+        "n": 9,
+        "alignment_ca_rmsd": 0.9459258004390312,
+        "top_rmsd": 3.6949664747208737,
+        "best_rmsd": 2.5175718012562536,
+        "top_physical": false,
+        "top_failed_checks": [
+          "minimum_distance_to_protein",
+          "volume_overlap_with_protein"
+        ],
+        "valid_first_pose": false,
+        "any_valid_pose": false,
+        "valid_ranks": []
+      },
+      {
+        "name": "Erlotinib",
+        "scope": "development diagnostic",
+        "method": "search",
+        "top_physical": true,
+        "top_failed_checks": []
+      },
+      {
+        "name": "Erlotinib",
+        "scope": "development diagnostic",
+        "method": "template",
+        "top_physical": true,
+        "top_failed_checks": []
+      }
+    ],
+    "scope": "Three known-pocket EGFR ligands, two follow-ups; all outcomes retained"
+  },
+  "sources": [
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\release-work\\tests\\results\\egfr-transfer\\evaluation.json",
+      "sha256": "a8d55f39b9164b48515b89216ad963b7901ba8d03da827fe852fb779070ba4be"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\release-work\\tests\\results\\egfr-transfer\\execution.json",
+      "sha256": "64f0aed6d75f8c73611cd24a4f7abbeb283ee7c0ff4f209e4606c106dba10fc3"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\release-work\\tests\\results\\erlotinib-2ity-crossdock.json",
+      "sha256": "772a2478d1176390b39b225182c47856b095fbadd1a2b913d196cda3a2a2d7a9"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\release-work\\tests\\results\\erlotinib-2ity-template-crossdock.json",
+      "sha256": "a4b0ba34d03170a15c62a86b1dc98b75ed5774b910a7d4823fef1c8fed325f17"
+    }
+  ],
+  "renderer_sha256": "95a8e661ed544ba4cdab6b65ff4bde653f89d816ff42dca42b33f906776a1949",
+  "method": "Scientific figure from recorded experiment results"
+}

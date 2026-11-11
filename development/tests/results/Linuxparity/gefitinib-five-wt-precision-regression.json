@@ -1,0 +1,512 @@
+{
+  "None": {
+    "predictions": {
+      "AKT1": {
+        "status": "estimated",
+        "model_row": "AKT1",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 7.08366374320328,
+        "Kd_nM": 82.47764591875094,
+        "pKd_interval": [
+          4.348332626119609,
+          9.818994860286951
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": null,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.19387754797935486,
+        "domain_similarity_threshold": 0.12156863063573838,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+      },
+      "BRAF": {
+        "status": "estimated",
+        "model_row": "BRAF",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 6.857621160836077,
+        "Kd_nM": 138.79660367939948,
+        "pKd_interval": [
+          5.17728749657932,
+          8.537954825092834
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": 0.6243012760022313,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.2626262605190277,
+        "domain_similarity_threshold": 0.22731958627700805,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Held-out calibration sigmoid; not efficacy probability"
+      },
+      "EGFR": {
+        "status": "estimated",
+        "model_row": "EGFR",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 8.55395585373917,
+        "Kd_nM": 2.792827719204709,
+        "pKd_interval": [
+          5.9024580694619555,
+          11.205453638016385
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": null,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.6973684430122375,
+        "domain_similarity_threshold": 0.13087719678878784,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+      },
+      "ERBB2": {
+        "status": "estimated",
+        "model_row": "ERBB2",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 6.652359481942864,
+        "Kd_nM": 222.6591352540578,
+        "pKd_interval": [
+          4.636827180034414,
+          8.667891783851314
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": null,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.6973684430122375,
+        "domain_similarity_threshold": 0.19568965807557107,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+      },
+      "KIT": {
+        "status": "estimated",
+        "model_row": "KIT",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 6.631129258585276,
+        "Kd_nM": 233.81412367046656,
+        "pKd_interval": [
+          5.159105949623324,
+          8.103152567547228
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": null,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.6973684430122375,
+        "domain_similarity_threshold": 0.15878459215164184,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+      }
+    },
+    "specificity": {
+      "panel": [
+        {
+          "target": "AKT1",
+          "status": "estimated",
+          "pKd": 7.08366374320328,
+          "pKd_interval": [
+            4.348332626119609,
+            9.818994860286951
+          ],
+          "training_compound": false
+        },
+        {
+          "target": "BRAF",
+          "status": "estimated",
+          "pKd": 6.857621160836077,
+          "pKd_interval": [
+            5.17728749657932,
+            8.537954825092834
+          ],
+          "training_compound": false
+        },
+        {
+          "target": "ERBB2",
+          "status": "estimated",
+          "pKd": 6.652359481942864,
+          "pKd_interval": [
+            4.636827180034414,
+            8.667891783851314
+          ],
+          "training_compound": false
+        },
+        {
+          "target": "KIT",
+          "status": "estimated",
+          "pKd": 6.631129258585276,
+          "pKd_interval": [
+            5.159105949623324,
+            8.103152567547228
+          ],
+          "training_compound": false
+        }
+      ],
+      "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+      "selectivity_claim": false
+    }
+  },
+  "1": {
+    "predictions": {
+      "AKT1": {
+        "status": "estimated",
+        "model_row": "AKT1",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 7.08366374320328,
+        "Kd_nM": 82.47764591875094,
+        "pKd_interval": [
+          4.348332626119609,
+          9.818994860286951
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": null,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.19387754797935486,
+        "domain_similarity_threshold": 0.12156863063573838,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+      },
+      "BRAF": {
+        "status": "estimated",
+        "model_row": "BRAF",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 6.857621160836077,
+        "Kd_nM": 138.79660367939948,
+        "pKd_interval": [
+          5.17728749657932,
+          8.537954825092834
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": 0.6243012760022313,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.2626262605190277,
+        "domain_similarity_threshold": 0.22731958627700805,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Held-out calibration sigmoid; not efficacy probability"
+      },
+      "EGFR": {
+        "status": "estimated",
+        "model_row": "EGFR",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 8.55395585373917,
+        "Kd_nM": 2.792827719204709,
+        "pKd_interval": [
+          5.9024580694619555,
+          11.205453638016385
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": null,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.6973684430122375,
+        "domain_similarity_threshold": 0.13087719678878784,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+      },
+      "ERBB2": {
+        "status": "estimated",
+        "model_row": "ERBB2",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 6.652359481942864,
+        "Kd_nM": 222.6591352540578,
+        "pKd_interval": [
+          4.636827180034414,
+          8.667891783851314
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": null,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.6973684430122375,
+        "domain_similarity_threshold": 0.19568965807557107,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+      },
+      "KIT": {
+        "status": "estimated",
+        "model_row": "KIT",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 6.631129258585276,
+        "Kd_nM": 233.81412367046656,
+        "pKd_interval": [
+          5.159105949623324,
+          8.103152567547228
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": null,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.6973684430122375,
+        "domain_similarity_threshold": 0.15878459215164184,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+      }
+    },
+    "specificity": {
+      "panel": [
+        {
+          "target": "AKT1",
+          "status": "estimated",
+          "pKd": 7.08366374320328,
+          "pKd_interval": [
+            4.348332626119609,
+            9.818994860286951
+          ],
+          "training_compound": false
+        },
+        {
+          "target": "BRAF",
+          "status": "estimated",
+          "pKd": 6.857621160836077,
+          "pKd_interval": [
+            5.17728749657932,
+            8.537954825092834
+          ],
+          "training_compound": false
+        },
+        {
+          "target": "ERBB2",
+          "status": "estimated",
+          "pKd": 6.652359481942864,
+          "pKd_interval": [
+            4.636827180034414,
+            8.667891783851314
+          ],
+          "training_compound": false
+        },
+        {
+          "target": "KIT",
+          "status": "estimated",
+          "pKd": 6.631129258585276,
+          "pKd_interval": [
+            5.159105949623324,
+            8.103152567547228
+          ],
+          "training_compound": false
+        }
+      ],
+      "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+      "selectivity_claim": false
+    }
+  },
+  "4": {
+    "predictions": {
+      "AKT1": {
+        "status": "estimated",
+        "model_row": "AKT1",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 7.08366374320328,
+        "Kd_nM": 82.47764591875094,
+        "pKd_interval": [
+          4.348332626119609,
+          9.818994860286951
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": null,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.19387754797935486,
+        "domain_similarity_threshold": 0.12156863063573838,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+      },
+      "BRAF": {
+        "status": "estimated",
+        "model_row": "BRAF",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 6.857621160836077,
+        "Kd_nM": 138.79660367939948,
+        "pKd_interval": [
+          5.17728749657932,
+          8.537954825092834
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": 0.6243012760022313,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.2626262605190277,
+        "domain_similarity_threshold": 0.22731958627700805,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Held-out calibration sigmoid; not efficacy probability"
+      },
+      "EGFR": {
+        "status": "estimated",
+        "model_row": "EGFR",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 8.55395585373917,
+        "Kd_nM": 2.792827719204709,
+        "pKd_interval": [
+          5.9024580694619555,
+          11.205453638016385
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": null,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.6973684430122375,
+        "domain_similarity_threshold": 0.13087719678878784,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+      },
+      "ERBB2": {
+        "status": "estimated",
+        "model_row": "ERBB2",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 6.652359481942864,
+        "Kd_nM": 222.6591352540578,
+        "pKd_interval": [
+          4.636827180034414,
+          8.667891783851314
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": null,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.6973684430122375,
+        "domain_similarity_threshold": 0.19568965807557107,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+      },
+      "KIT": {
+        "status": "estimated",
+        "model_row": "KIT",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 6.631129258585276,
+        "Kd_nM": 233.81412367046656,
+        "pKd_interval": [
+          5.159105949623324,
+          8.103152567547228
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": null,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.6973684430122375,
+        "domain_similarity_threshold": 0.15878459215164184,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+      }
+    },
+    "specificity": {
+      "panel": [
+        {
+          "target": "AKT1",
+          "status": "estimated",
+          "pKd": 7.08366374320328,
+          "pKd_interval": [
+            4.348332626119609,
+            9.818994860286951
+          ],
+          "training_compound": false
+        },
+        {
+          "target": "BRAF",
+          "status": "estimated",
+          "pKd": 6.857621160836077,
+          "pKd_interval": [
+            5.17728749657932,
+            8.537954825092834
+          ],
+          "training_compound": false
+        },
+        {
+          "target": "ERBB2",
+          "status": "estimated",
+          "pKd": 6.652359481942864,
+          "pKd_interval": [
+            4.636827180034414,
+            8.667891783851314
+          ],
+          "training_compound": false
+        },
+        {
+          "target": "KIT",
+          "status": "estimated",
+          "pKd": 6.631129258585276,
+          "pKd_interval": [
+            5.159105949623324,
+            8.103152567547228
+          ],
+          "training_compound": false
+        }
+      ],
+      "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+      "selectivity_claim": false
+    }
+  }
+}

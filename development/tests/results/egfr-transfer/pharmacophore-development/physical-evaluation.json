@@ -1,0 +1,145 @@
+[
+  {
+    "name": "TAK-285",
+    "records": [
+      {
+        "rank": 1,
+        "rmsd": 3.9721853019573787,
+        "physical": true,
+        "failed_checks": []
+      },
+      {
+        "rank": 2,
+        "rmsd": 1.1848258684992647,
+        "physical": false,
+        "failed_checks": [
+          "minimum_distance_to_protein"
+        ]
+      },
+      {
+        "rank": 3,
+        "rmsd": 2.4324017739703008,
+        "physical": true,
+        "failed_checks": []
+      },
+      {
+        "rank": 4,
+        "rmsd": 2.0028749840121685,
+        "physical": false,
+        "failed_checks": [
+          "minimum_distance_to_protein"
+        ]
+      },
+      {
+        "rank": 5,
+        "rmsd": 2.4455028776679133,
+        "physical": false,
+        "failed_checks": [
+          "minimum_distance_to_protein"
+        ]
+      },
+      {
+        "rank": 6,
+        "rmsd": 2.1093110372104156,
+        "physical": false,
+        "failed_checks": [
+          "minimum_distance_to_protein"
+        ]
+      },
+      {
+        "rank": 7,
+        "rmsd": 1.7146427622041973,
+        "physical": false,
+        "failed_checks": [
+          "minimum_distance_to_protein"
+        ]
+      },
+      {
+        "rank": 8,
+        "rmsd": 4.771487228244588,
+        "physical": false,
+        "failed_checks": [
+          "minimum_distance_to_protein"
+        ]
+      },
+      {
+        "rank": 9,
+        "rmsd": 2.9717186169537273,
+        "physical": false,
+        "failed_checks": [
+          "internal_steric_clash",
+          "minimum_distance_to_protein"
+        ]
+      },
+      {
+        "rank": 10,
+        "rmsd": 2.9715431008377986,
+        "physical": false,
+        "failed_checks": [
+          "minimum_distance_to_protein"
+        ]
+      },
+      {
+        "rank": 11,
+        "rmsd": 3.4349647855409104,
+        "physical": false,
+        "failed_checks": [
+          "internal_energy",
+          "minimum_distance_to_protein",
+          "volume_overlap_with_protein"
+        ]
+      },
+      {
+        "rank": 12,
+        "rmsd": 4.507182695511507,
+        "physical": false,
+        "failed_checks": [
+          "minimum_distance_to_protein",
+          "volume_overlap_with_protein"
+        ]
+      },
+      {
+        "rank": 13,
+        "rmsd": 4.094352690237331,
+        "physical": false,
+        "failed_checks": [
+          "minimum_distance_to_protein",
+          "volume_overlap_with_protein"
+        ]
+      }
+    ],
+    "first_physical_pose": {
+      "rank": 1,
+      "rmsd": 3.9721853019573787,
+      "physical": true,
+      "failed_checks": []
+    },
+    "near_native_physical_ranks": [],
+    "selection_rule": "Physical pass then existing native energy order. Development ablation; no held-out qualification."
+  },
+  {
+    "name": "Lapatinib",
+    "records": [
+      {
+        "rank": 1,
+        "rmsd": 2.111650795332193,
+        "physical": false,
+        "failed_checks": [
+          "minimum_distance_to_protein"
+        ]
+      },
+      {
+        "rank": 2,
+        "rmsd": 3.4539890179291555,
+        "physical": false,
+        "failed_checks": [
+          "minimum_distance_to_protein",
+          "volume_overlap_with_protein"
+        ]
+      }
+    ],
+    "first_physical_pose": null,
+    "near_native_physical_ranks": [],
+    "selection_rule": "Physical pass then existing native energy order. Development ablation; no held-out qualification."
+  }
+]

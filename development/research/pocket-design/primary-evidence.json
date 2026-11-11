@@ -1,0 +1,68 @@
+{
+  "schema": "mitsukeru.primary-method-evidence.v1",
+  "date": "2026-11-09",
+  "tools": [
+    "Exa web_search_exa and web_fetch_exa",
+    "Firecrawl firecrawl_search and firecrawl_scrape"
+  ],
+  "searches": {
+    "exa_results_requested": 27,
+    "exa_searches": 5,
+    "firecrawl_results_requested": 8,
+    "firecrawl_searches": 2
+  },
+  "sources": [
+    {
+      "title": "PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences",
+      "url": "https://pubs.rsc.org/sc/article/15/9/3130/827511/PoseBusters-AI-based-docking-methods-fail-to",
+      "doi": "10.1039/D3SC04185A",
+      "type": "primary peer-reviewed, Chemical Science 2024",
+      "finding": "Assess chemical identity, intramolecular geometry and receptor clashes alongside RMSD. Evaluate time-separated and novel-sequence examples separately from familiar benchmarks. Historical comparisons concern the methods and versions evaluated in the paper; they do not establish that all newer learned docking methods underperform.",
+      "application": "Our new module checks finite coordinates, chemical/stereo identity, force-field convergence, bond lengths, aromatic planarity and normalized receptor heavy-atom clashes. These are explicitly a subset of checks and not a complete PoseBusters certification."
+    },
+    {
+      "title": "GNINA 1.0: molecular docking with deep learning",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8191141/",
+      "type": "primary peer-reviewed, Journal of Cheminformatics 2021",
+      "finding": "CNNs can score and optimize protein-ligand poses. Redocking and cross-docking differ, and a pose-ranking score or model affinity estimate is not an experimental confirmation. CPU/GPU compute choices must be timed with the actual scoring configuration and pose identity.",
+      "application": "Keep release GNINA default scientific scorer and pinned weights unchanged. The geometry enumerator does not reuse a CNN score as a HIT probability or Kd. Free-host GPU availability remains an operational check."
+    },
+    {
+      "title": "Pocket2Mol: Efficient Molecular Sampling Based on 3D Protein Pockets",
+      "url": "https://proceedings.mlr.press/v162/peng22b.html",
+      "type": "primary peer-reviewed, ICML/PMLR 2022",
+      "finding": "An equivariant learned network conditions atom/bond sampling on 3D pocket representations. Its architecture, weights and sampling procedure are substantive requirements.",
+      "application": "No checkpoint has been installed, so the release heuristic cannot be represented as Pocket2Mol, a learned generator or an equivalent validated replacement."
+    },
+    {
+      "title": "AutoGrow4: an open-source genetic algorithm for de novo drug design and lead optimization",
+      "url": "https://link.springer.com/article/10.1186/s13321-020-00429-4",
+      "type": "primary peer-reviewed, Journal of Cheminformatics 2020",
+      "finding": "Chemical mutation/crossover, conformer generation, docking and fitness selection form a structure-based design pipeline. Chemical filters and expert interpretation remain necessary; a predicted docking improvement is not a synthetic or biological result.",
+      "application": "A bounded compatible first step is chemically constrained fragment enumeration plus explicit geometry screening. The release addition has no genetic optimization, reaction feasibility proof or full docking search, and says so."
+    },
+    {
+      "title": "Benchmarking 3D Structure-Based Molecule Generators",
+      "url": "https://pubs.acs.org/jcisd8/article/65/15/8006/3687404/Benchmarking-3D-Structure-Based-Molecule",
+      "code": "https://github.com/gskcheminformatics/SBDD-benchmarking",
+      "type": "primary peer-reviewed, JCIM 2025; author code",
+      "finding": "The evaluation separates structural validity, ligand conformations, protein interactions and blinded target tasks. The authors' code describes retrained generators and independent tasks including unseen enzyme classes, selectivity and experimental screening sets.",
+      "application": "Record all generated molecules, accepted/rejected placements and residue contacts, rather than reporting only an optimized score. The packaged EGFR/MET/KRAS comparison is retrospective engineering validation with known cavities, not their blinded benchmark or unseen-target evidence."
+    },
+    {
+      "title": "LIT-PCBA: An Unbiased Data Set for Machine Learning and Virtual Screening",
+      "url": "https://doi.org/10.1021/acs.jcim.0c00155",
+      "doi": "10.1021/acs.jcim.0c00155",
+      "canonical_verification": "Exa confirmed original title/authors/DOI; Firecrawl followed canonical DOI to ACS article, 2026-11-09. Figure viewer replaced.",
+      "type": "primary peer-reviewed, JCIM 2020",
+      "finding": "Virtual screening should include experimentally supported inactives and realistic prevalence, with attention to chemical biases and assay artifacts. Active recovery, precision, enrichment and coverage address a different task from pose similarity or geometry validity.",
+      "application": "The existing ESR1 functional assay ranking evidence remains its own retrospective cohort. New generated fragments have no assay labels; neither geometric pass rate nor docking ranking can be described as improved HIT precision."
+    }
+  ],
+  "benchmark_interpretation": {
+    "release_docking": "Existing 5/6 versus 4/6 is a small known-site crossdock comparison; not universal accuracy. Target-held-out small-ranker split does not by itself establish that GNINA had never seen a related protein/ligand.",
+    "new_design": "12 declared chemical products in 6 packaged cavities; no new external structures or label acquisition. Full-complex fpocket cavities are ligand influenced. No parameters fitted to observed outcomes.",
+    "unseen_test_needed": "A genuinely external target/scaffold/time-split benchmark requires lineage audit, docking/pose validity and independently measured active/inactive screening outcomes; prospective wet-lab claims require experiments.",
+    "gpu": "Authorization changed after the initial research: the user authorized company GPU spend above $200; root owns provisioning and deployment. No GPU benchmark has been executed by this agent. Availability, runtime parity and actual device timings must still be observed before an acceleration claim."
+  }
+}

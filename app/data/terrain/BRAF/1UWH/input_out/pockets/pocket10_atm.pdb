@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : 0.0071
+HEADER 1  - Drug Score                        : 0.0027
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.9939
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6321
+HEADER 5  - Mean B-factor of pocket residues  : 0.3474
+HEADER 6  - Hydrophobicity Score              : 4.5714
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 274.3472
+HEADER 10 - Pocket volume (convex hull)       : 8.6094
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 9.0909
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.4783
+ATOM   4117   OG SER B 712      85.815  24.221  43.358  0.48  8.57           O 0
+ATOM   3940   CA LEU B 691      89.344  20.687  43.639  0.00  0.00           C 0
+ATOM   3939    N LEU B 691      88.851  19.501  42.949  0.00  0.00           N 0
+ATOM   3933   CG ARG B 690      88.711  18.343  39.064  0.00  0.00           C 0
+ATOM   3932   CB ARG B 690      88.017  18.043  40.372  0.00  0.00           C 0
+ATOM   4090  NE2 GLN B 708      90.384  27.408  40.320  0.58  9.84           N 0
+ATOM   4054   CG PRO B 704      93.525  25.941  43.139  0.00  0.00           C 0
+ATOM   3945  CD1 LEU B 691      89.403  23.457  44.811  0.00  0.00           C 0
+ATOM   3964   CB GLU B 694      93.106  21.874  41.427  0.00  0.00           C 0
+ATOM   3910   CB ALA B 687      82.760  19.728  42.174  0.00  0.00           C 0
+ATOM   3936   CZ ARG B 690      85.655  17.117  37.331  0.00  0.00           C 0
+ATOM   3938  NH2 ARG B 690      84.787  16.145  37.614  0.60  5.47           N 0
+ATOM   3937  NH1 ARG B 690      85.502  17.850  36.231  0.00  0.00           N 0
+ATOM   3909    O ALA B 687      85.879  19.554  43.002  0.55  3.21           O 0
+ATOM   3934   CD ARG B 690      87.673  18.404  37.958  0.00  0.00           C 0
+ATOM   3965   CG GLU B 694      92.388  21.404  40.173  0.00  0.00           C 0
+ATOM   3930    C ARG B 690      89.610  18.796  42.119  0.00  0.00           C 0
+ATOM   3907   CA ALA B 687      83.881  18.715  41.975  0.00  0.00           C 0
+ATOM   3935   NE ARG B 690      86.670  17.359  38.155  0.00  0.00           N 0
+ATOM   3906    N ALA B 687      83.342  17.370  41.922  0.00  0.00           N 0
+TER
+END

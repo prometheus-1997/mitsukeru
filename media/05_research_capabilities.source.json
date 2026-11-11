@@ -1,0 +1,30 @@
+{
+  "figure": "05_research_capabilities",
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "metrics": {
+    "binding_balanced_accuracy": 0.8311264632508155,
+    "binding_n": 220,
+    "PTEN_balanced_accuracy": 0.7448402384956428,
+    "PTEN_n": 335
+  },
+  "sources": [
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\outputs\\affinity-censored-upgrade\\benchmark.json",
+      "sha256": "d4c7e9155b3f82fc3400cdceded7c40d4d37ef1ae2a8c5f8113425fb1ab341b1"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\outputs\\affinity-censored-upgrade\\benchmark-analysis.json",
+      "sha256": "8c4c6b6c9faa3893e547a1dacac4f09d7a1e9c38247e9ff96c7781365eb0fbb4"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\models\\pten-upgrade\\benchmark.json",
+      "sha256": "d98ea18fc302048efef89a83608e6856e8064ed65c9987a4909a9734a8879752"
+    }
+  ],
+  "renderer_sha256": "b48dcfe60b507bb5bf4c9c557370e9d641a9f5d79a871193bfd14844835f83ff",
+  "visual_method": "Matplotlib drawing from actual recorded data; neural topology verified against saved tensor shapes.",
+  "template_renderer_sha256": "cf7be4276ad1f126dca5508618c7559fc77ad85eb65f6d1db1df6c0caee7a3b0"
+}

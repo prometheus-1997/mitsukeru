@@ -1,0 +1,63 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    53:
+HEADER 0  - Pocket Score                      : -0.0939
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    47
+HEADER 3  - Mean alpha-sphere radius          : 4.0766
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6419
+HEADER 5  - Mean B-factor of pocket residues  : 0.4041
+HEADER 6  - Hydrophobicity Score              : 16.9167
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 4.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 677.9283
+HEADER 10 - Pocket volume (convex hull)       : 138.9911
+HEADER 11 - Charge Score                      :     4
+HEADER 12 - Local hydrophobic density Score   : 2.3333
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.1277
+ATOM   3203    O THR A 401      36.245  24.190 -16.814  0.00  0.00           O 0
+ATOM   3227   CG ARG A 404      32.981  28.107 -20.437  0.00  0.00           C 0
+ATOM   3229   NE ARG A 404      34.336  30.131 -19.893  0.60  7.66           N 0
+ATOM   3228   CD ARG A 404      34.354  28.786 -20.509  0.00  0.00           C 0
+ATOM   3198   CZ ARG A 400      31.272  19.071  -7.912  0.00  0.00           C 0
+ATOM   3045    O VAL A 383      27.985  16.834 -12.288  0.62  3.21           O 0
+ATOM   3196  NH1 ARG A 400      30.809  20.278  -7.728  0.61  5.47           N 0
+ATOM   3195   NE ARG A 400      32.334  18.838  -8.665  0.38  2.19           N 0
+ATOM   3193   CG ARG A 400      33.710  19.251 -10.703  0.00  0.00           C 0
+ATOM   3194   CD ARG A 400      33.114  19.838  -9.418  0.00  0.00           C 0
+ATOM   3192    O ARG A 400      33.889  21.775 -14.157  0.00  0.00           O 0
+ATOM   2997    O ILE A 377      26.457  23.616 -16.567  0.38  3.21           O 0
+ATOM   3005    O VAL A 378      27.350  27.475 -15.145  0.31  3.21           O 0
+ATOM   3217   CB LEU A 403      30.645  22.022 -17.634  0.00  0.00           C 0
+ATOM   3218    O LEU A 403      30.434  24.753 -18.488  0.52  5.36           O 0
+ATOM   3225   CB ARG A 404      33.081  26.613 -20.786  0.00  0.00           C 0
+ATOM   3214    N LEU A 403      32.985  22.481 -18.211  0.00  0.00           N 0
+ATOM   3220  CD1 LEU A 403      30.168  19.915 -16.332  0.00  0.00           C 0
+ATOM   3191   CB ARG A 400      34.312  20.391 -11.534  0.00  0.00           C 0
+ATOM   3022   CD LYS A 380      21.194  25.167 -10.082  0.00  0.00           C 0
+ATOM   3021   CG LYS A 380      22.680  25.093 -10.426  0.00  0.00           C 0
+ATOM   3031  ND2 ASN A 381      26.833  21.979  -5.461  0.00  0.00           N 0
+ATOM   3019   CB LYS A 380      23.289  23.689 -10.594  0.00  0.00           C 0
+ATOM   3040  OD1 ASN A 382      22.048  20.338  -9.276  0.00  0.00           O 0
+ATOM   3003    C VAL A 378      26.493  26.665 -15.471  0.00  0.00           C 0
+ATOM   3008    N ASN A 379      25.727  26.082 -14.526  0.00  0.00           N 0
+ATOM   3216    C LEU A 403      31.246  24.069 -19.116  0.00  0.00           C 0
+ATOM   3025    N ASN A 381      25.508  21.891  -9.270  0.50  2.19           N 0
+ATOM   3012    O ASN A 379      25.260  26.470 -10.842  0.52  4.29           O 0
+ATOM   3032  OD1 ASN A 381      28.228  21.332  -7.016  0.00  0.00           O 0
+ATOM   3030   CG ASN A 381      27.089  21.345  -6.581  0.00  0.00           C 0
+ATOM   3016    N LYS A 380      25.256  24.514 -11.908  0.00  0.00           N 0
+ATOM   3010    C ASN A 379      25.405  25.855 -11.900  0.00  0.00           C 0
+ATOM   3009   CA ASN A 379      25.670  26.697 -13.176  0.00  0.00           C 0
+ATOM   3028   CB ASN A 381      25.960  20.581  -7.245  0.00  0.00           C 0
+ATOM  10697   NZ LYS A1360      21.579  24.255  -1.240  0.00  0.00           N 0
+ATOM   3017   CA LYS A 380      24.835  23.765 -10.684  0.00  0.00           C 0
+ATOM   3018    C LYS A 380      25.463  22.373 -10.521  0.00  0.00           C 0
+ATOM   3020    O LYS A 380      25.812  21.734 -11.503  0.39  2.14           O 0
+ATOM   3044   CB VAL A 383      26.446  17.975 -14.840  0.00  0.00           C 0
+ATOM   3026   CA ASN A 381      25.987  20.569  -8.799  0.00  0.00           C 0
+TER
+END

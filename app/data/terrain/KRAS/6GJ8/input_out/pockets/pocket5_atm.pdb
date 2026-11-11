@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : 0.1014
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.0854
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7123
+HEADER 5  - Mean B-factor of pocket residues  : 0.1942
+HEADER 6  - Hydrophobicity Score              : 13.2500
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 293.0017
+HEADER 10 - Pocket volume (convex hull)       : 12.6307
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM   1151    O PHE A 141      22.633  14.693   4.582  0.00  0.00           O 0
+ATOM   1155  CD2 PHE A 141      19.899  15.399   6.983  0.00  0.00           C 0
+ATOM   1157  CE2 PHE A 141      19.411  16.645   7.402  0.00  0.00           C 0
+ATOM   1167    N GLU A 143      21.581  19.126   4.182  0.62  2.19           N 0
+ATOM   1078  NE2 GLN A 131      22.608  14.642  11.230  0.00  0.00           N 0
+ATOM   1174  OE1 GLU A 143      21.468  21.032   8.824  0.31  6.43           O 0
+ATOM   1046  CG2 THR A 127      20.704  17.724  11.338  0.00  0.00           C 0
+ATOM   1160   CA ILE A 142      22.012  16.993   3.071  0.00  0.00           C 0
+ATOM   1256  OD2 ASP A 154      27.397  17.420   1.566  0.00  0.00           O 0
+ATOM   1231   CA GLY A 151      25.291  22.269   0.859  0.00  0.00           C 0
+ATOM   1226   CG GLN A 150      24.614  25.184   4.173  0.00  0.00           C 0
+ATOM   1229  NE2 GLN A 150      24.214  24.613   6.473  0.52  4.37           N 0
+ATOM   1230    N GLY A 151      25.567  23.649   1.258  0.00  0.00           N 0
+ATOM   1170    O GLU A 143      22.622  21.448   3.152  0.00  0.00           O 0
+ATOM   1164  CG1 ILE A 142      23.804  15.864   1.639  0.00  0.00           C 0
+ATOM   1165  CG2 ILE A 142      23.529  18.402   1.538  0.00  0.00           C 0
+ATOM   1172   CG GLU A 143      20.440  20.084   6.899  0.00  0.00           C 0
+ATOM   1171   CB GLU A 143      21.233  20.870   5.877  0.00  0.00           C 0
+TER
+END

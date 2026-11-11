@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    49:
+HEADER 0  - Pocket Score                      : -0.0932
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.9248
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5375
+HEADER 5  - Mean B-factor of pocket residues  : 0.9592
+HEADER 6  - Hydrophobicity Score              : -18.6000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 296.4244
+HEADER 10 - Pocket volume (convex hull)       : 15.3412
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.4737
+ATOM   1608   CB ARG A 205      19.897  12.942 -26.861  0.00  0.00           C 0
+ATOM    996   CD LYS A 127      17.355  17.198 -29.780  0.00  0.00           C 0
+ATOM   1620    O PRO A 206      15.804  14.419 -25.573  0.67  6.43           O 0
+ATOM    997   CE LYS A 127      16.258  17.676 -28.822  0.00  0.00           C 0
+ATOM   1611   CD ARG A 205      22.142  14.115 -26.676  0.00  0.00           C 0
+ATOM   1884   OG SER A 241      18.247  17.252 -20.016  0.00  0.00           O 0
+ATOM   1872   OG SER A 239      18.552  13.848 -20.088  0.55  7.50           O 0
+ATOM   1882   CB SER A 241      19.345  17.726 -19.272  0.00  0.00           C 0
+ATOM    995   CG LYS A 127      17.320  15.667 -29.851  0.00  0.00           C 0
+ATOM   1610   CG ARG A 205      21.392  12.780 -26.556  0.00  0.00           C 0
+ATOM   1613  NH1 ARG A 205      23.294  16.576 -27.663  0.00  0.00           N 0
+ATOM    998   NZ LYS A 127      16.227  19.156 -28.705  0.00  0.00           N 0
+ATOM   1615   CZ ARG A 205      22.880  15.660 -28.496  0.00  0.00           C 0
+ATOM   1614  NH2 ARG A 205      23.057  15.879 -29.769  0.00  0.00           N 0
+ATOM   1612   NE ARG A 205      22.305  14.542 -28.081  0.00  0.00           N 0
+ATOM   1622   CD PRO A 206      17.343  11.652 -24.278  0.00  0.00           C 0
+TER
+END

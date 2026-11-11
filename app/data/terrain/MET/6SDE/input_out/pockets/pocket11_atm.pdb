@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : -0.0560
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    30
+HEADER 3  - Mean alpha-sphere radius          : 3.9253
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4623
+HEADER 5  - Mean B-factor of pocket residues  : 0.4087
+HEADER 6  - Hydrophobicity Score              : 11.5000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 344.8896
+HEADER 10 - Pocket volume (convex hull)       : 29.9284
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.3000
+ATOM   1170  NH1 ARG A1227      23.579  19.767  47.132  0.00  0.00           N 0
+ATOM    982   NE ARG A1203      25.364  13.159  51.451  0.00  0.00           N 0
+ATOM    981   CD ARG A1203      26.333  14.155  51.924  0.00  0.00           C 0
+ATOM    968    O HIS A1202      24.150  17.139  54.415  0.40  9.64           O 0
+ATOM    990   CB ASP A1204      27.682  20.089  56.122  0.00  0.00           C 0
+ATOM   1167   CD ARG A1227      24.202  21.337  49.411  0.00  0.00           C 0
+ATOM    979   CB ARG A1203      26.707  15.559  54.010  0.00  0.00           C 0
+ATOM   1128    O ASP A1222      22.946  22.558  54.568  0.46  3.21           O 0
+ATOM   1134   CA PHE A1223      20.506  21.767  53.399  0.00  0.00           C 0
+ATOM   1165   CB ARG A1227      23.183  23.031  50.978  0.00  0.00           C 0
+ATOM    395   CG GLU A1127      17.956  19.583  45.847  0.00  0.00           C 0
+ATOM    955  CE1 PHE A1200      18.419  16.683  52.348  0.00  0.00           C 0
+ATOM   1145   CA GLY A1224      18.850  21.366  49.979  0.00  0.00           C 0
+ATOM   1169   CZ ARG A1227      22.930  20.909  47.328  0.00  0.00           C 0
+ATOM    396   CD GLU A1127      18.459  18.409  45.024  0.00  0.00           C 0
+ATOM    398  OE2 GLU A1127      17.875  17.305  45.134  0.00  0.00           O 0
+ATOM    957   CZ PHE A1200      19.113  17.370  53.327  0.00  0.00           C 0
+ATOM   1137   CB PHE A1223      19.870  20.670  54.279  0.00  0.00           C 0
+ATOM   1144    N GLY A1224      19.579  21.182  51.224  0.67  2.19           N 0
+ATOM    397  OE1 GLU A1127      19.449  18.591  44.280  0.65  6.43           O 0
+ATOM   1132  OD2 ASP A1222      25.463  23.792  55.620  0.00  0.00           O 0
+ATOM   1166   CG ARG A1227      24.471  22.501  50.363  0.00  0.00           C 0
+ATOM    993  OD2 ASP A1204      28.434  22.312  55.730  0.42  4.29           O 0
+ATOM    961    O VAL A1201      22.176  14.500  53.766  0.55  5.36           O 0
+TER
+END

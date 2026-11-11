@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : -0.0436
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.0133
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5710
+HEADER 5  - Mean B-factor of pocket residues  : 0.7311
+HEADER 6  - Hydrophobicity Score              : -3.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 165.2957
+HEADER 10 - Pocket volume (convex hull)       : 2.3637
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 15.0000
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.9412
+ATOM   8655   CE MET A1138      -5.942 -19.283  31.898  0.00  0.00           C 0
+ATOM   8662   CD PRO A1139      -3.245 -23.504  35.209  0.00  0.00           C 0
+ATOM   8436   CE LYS A1109      -5.190 -21.991  29.431  0.00  0.00           C 0
+ATOM   8653   CG MET A1138      -3.929 -19.769  33.787  0.00  0.00           C 0
+ATOM   8460   CD PRO A1112     -11.925 -22.499  33.822  0.00  0.00           C 0
+ATOM   8647    O GLY A1137      -6.086 -21.812  37.748  0.00  0.00           O 0
+ATOM   8442    O GLU A1110     -10.944 -23.539  30.088  0.00  0.00           O 0
+ATOM   8453  CG2 VAL A1111      -9.486 -19.743  30.478  0.00  0.00           C 0
+ATOM   8654   SD MET A1138      -5.534 -18.948  33.627  0.00  0.00           S 0
+ATOM   8649   CA MET A1138      -4.040 -20.746  36.164  0.00  0.00           C 0
+ATOM   8487  ND2 ASN A1115      -9.901 -20.616  37.675  0.38  2.19           N 0
+ATOM   8452  CG1 VAL A1111     -10.570 -19.058  32.595  0.00  0.00           C 0
+ATOM   8448   CA VAL A1111     -11.531 -21.008  31.261  0.00  0.00           C 0
+TER
+END

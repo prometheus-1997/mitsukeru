@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : -0.0237
+HEADER 1  - Drug Score                        : 0.0039
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.7321
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5520
+HEADER 5  - Mean B-factor of pocket residues  : 0.8577
+HEADER 6  - Hydrophobicity Score              : 33.5714
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 181.9240
+HEADER 10 - Pocket volume (convex hull)       : 5.9201
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.7000
+ATOM   3419   CA TRP A 450     -17.778   7.942  16.169  0.00  0.00           C 0
+ATOM   3625  CH2 TRP A 476     -22.767   4.866  12.060  0.00  0.00           C 0
+ATOM   3414    O ASP A 449     -19.527  10.148  16.643  0.00  0.00           O 0
+ATOM   3947    O MET A 517     -19.016   5.983  11.189  0.89  5.36           O 0
+ATOM   3626  CZ2 TRP A 476     -23.400   4.250  13.152  0.00  0.00           C 0
+ATOM   3446  CG1 ILE A 452     -20.452   2.832  15.082  0.00  0.00           C 0
+ATOM   3426  CE2 TRP A 450     -17.518  11.279  12.920  0.00  0.00           C 0
+ATOM   3429  CH2 TRP A 450     -18.661  11.101  10.799  0.00  0.00           C 0
+ATOM   3425  CD2 TRP A 450     -17.427   9.859  13.051  0.00  0.00           C 0
+ATOM   3430  CZ2 TRP A 450     -18.115  11.902  11.814  0.00  0.00           C 0
+ATOM   3436    O GLU A 451     -20.251   5.224  18.997  0.49  5.36           O 0
+ATOM   3431  CZ3 TRP A 450     -18.549   9.699  10.872  0.00  0.00           C 0
+ATOM   3427  CE3 TRP A 450     -17.935   9.091  11.983  0.00  0.00           C 0
+ATOM   3422    O TRP A 450     -17.445   5.575  15.946  0.00  0.00           O 0
+ATOM   3420    C TRP A 450     -17.649   6.513  16.721  0.00  0.00           C 0
+ATOM   3442   CA ILE A 452     -20.793   2.811  17.610  0.00  0.00           C 0
+ATOM   3455   CD PRO A 453     -23.089   3.459  19.407  0.00  0.00           C 0
+TER
+END

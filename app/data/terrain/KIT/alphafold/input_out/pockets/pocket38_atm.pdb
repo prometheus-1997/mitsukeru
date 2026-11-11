@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    38:
+HEADER 0  - Pocket Score                      : -0.0723
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9351
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6914
+HEADER 5  - Mean B-factor of pocket residues  : 0.9359
+HEADER 6  - Hydrophobicity Score              : -7.7143
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 221.5857
+HEADER 10 - Pocket volume (convex hull)       : 4.1409
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.6667
+ATOM   2880   CA TYR A 362      -9.646   7.001  18.321  0.00  0.00           C 0
+ATOM   2978  CD1 TYR A 373      -5.766  11.284  18.835  0.00  0.00           C 0
+ATOM   2897   CD PRO A 363      -7.391   7.105  16.422  0.00  0.00           C 0
+ATOM   2881    C TYR A 362      -9.229   8.308  17.630  0.00  0.00           C 0
+ATOM   2706   CG PRO A 343      -3.655  11.853  22.304  0.00  0.00           C 0
+ATOM   2705    O PRO A 343      -1.105  10.257  23.828  0.38  7.50           O 0
+ATOM   2734  NE2 GLN A 346      -4.787   9.011  24.689  0.00  0.00           N 0
+ATOM   2980  CE1 TYR A 373      -4.407  11.222  18.468  0.00  0.00           C 0
+ATOM   2707   CD PRO A 343      -2.526  12.521  21.525  0.00  0.00           C 0
+ATOM   2891    N PRO A 363      -8.222   8.260  16.742  0.00  0.00           N 0
+ATOM   2874   CB ASP A 361      -9.377   6.814  22.822  0.00  0.00           C 0
+ATOM   2873    C ASP A 361     -10.157   6.281  20.580  0.00  0.00           C 0
+ATOM   2875    O ASP A 361      -9.671   5.166  20.358  0.00  0.00           O 0
+ATOM   2879    N TYR A 362     -10.207   7.222  19.645  0.66  1.09           N 0
+ATOM   2735  OE1 GLN A 346      -6.679   9.358  23.736  0.55  2.14           O 0
+ATOM   2698   CD LYS A 342       2.261   9.907  20.210  0.00  0.00           C 0
+ATOM   2695   CB LYS A 342       0.680  11.885  20.114  0.00  0.00           C 0
+ATOM   2982   OH TYR A 373      -2.350  12.358  17.963  0.42  4.29           O 0
+TER
+END

@@ -1,0 +1,47 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    89:
+HEADER 0  - Pocket Score                      : -0.2731
+HEADER 1  - Drug Score                        : 0.0039
+HEADER 2  - Number of alpha spheres           :    31
+HEADER 3  - Mean alpha-sphere radius          : 4.1930
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5675
+HEADER 5  - Mean B-factor of pocket residues  : 0.6376
+HEADER 6  - Hydrophobicity Score              : 25.2500
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 465.0876
+HEADER 10 - Pocket volume (convex hull)       : 35.1622
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.4839
+ATOM  10243    O PRO A1305      11.634  27.098  14.177  0.00  0.00           O 0
+ATOM  10247   CA GLU A1306      10.735  28.888  12.134  0.00  0.00           C 0
+ATOM  10250    O GLU A1306      11.840  30.541  13.490  0.00  0.00           O 0
+ATOM  10235   CG GLN A1304      14.758  25.244  14.675  0.00  0.00           C 0
+ATOM  10234    O GLN A1304      12.488  24.585  11.814  0.24  9.64           O 0
+ATOM  10707   CB VAL A1362      22.470  19.834   8.617  0.00  0.00           C 0
+ATOM  10693    O LYS A1360      18.793  22.089   5.825  0.66  6.43           O 0
+ATOM  10311  CE1 TYR A1313      17.277  21.605  15.128  0.00  0.00           C 0
+ATOM  10238  OE1 GLN A1304      17.146  25.499  14.545  0.00  0.00           O 0
+ATOM  10704    N VAL A1362      20.380  19.346   7.353  0.00  0.00           N 0
+ATOM  10710  CG2 VAL A1362      22.832  20.999   7.685  0.00  0.00           C 0
+ATOM  10233   CB GLN A1304      14.893  24.135  13.614  0.00  0.00           C 0
+ATOM  10685   CB VAL A1359      15.511  25.523   6.096  0.00  0.00           C 0
+ATOM  10687  CG1 VAL A1359      16.986  25.919   6.248  0.00  0.00           C 0
+ATOM  10688  CG2 VAL A1359      14.673  26.793   6.313  0.00  0.00           C 0
+ATOM  10313   OH TYR A1313      16.317  19.957  13.690  0.55  5.36           O 0
+ATOM  10708    O VAL A1362      20.324  17.789   9.623  0.54  6.43           O 0
+ATOM  10236   CD GLN A1304      16.095  25.896  15.021  0.00  0.00           C 0
+ATOM  10237  NE2 GLN A1304      16.095  26.887  15.881  0.23  1.09           N 0
+ATOM  10251   CG GLU A1306      10.187  30.811  10.492  0.00  0.00           C 0
+ATOM  10229  CD2 LEU A1303      15.117  19.619   8.703  0.00  0.00           C 0
+ATOM  10686    O VAL A1359      15.434  22.498   4.864  0.75  1.07           O 0
+ATOM  10230    N GLN A1304      13.897  22.156  12.586  0.58  1.09           N 0
+ATOM  10225   CB LEU A1303      13.123  20.715   9.835  0.00  0.00           C 0
+ATOM  10228  CD1 LEU A1303      13.197  20.410   7.343  0.00  0.00           C 0
+TER
+END

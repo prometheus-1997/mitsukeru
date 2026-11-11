@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    94:
+HEADER 0  - Pocket Score                      : -0.1803
+HEADER 1  - Drug Score                        : 0.0038
+HEADER 2  - Number of alpha spheres           :    30
+HEADER 3  - Mean alpha-sphere radius          : 4.0220
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5248
+HEADER 5  - Mean B-factor of pocket residues  : 0.0618
+HEADER 6  - Hydrophobicity Score              : 39.2000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 432.6175
+HEADER 10 - Pocket volume (convex hull)       : 27.9497
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 21.9130
+HEADER 13 - Number of apolar alpha sphere     :    23
+HEADER 14 - Proportion of apolar alpha sphere : 0.7667
+ATOM  11966   CB ASN A1565     -26.127 -11.011  49.619  0.00  0.00           C 0
+ATOM  11986   CE LYS A1567     -27.226  -3.721  50.439  0.00  0.00           C 0
+ATOM  11972   CA MET A1566     -26.167  -8.562  45.860  0.00  0.00           C 0
+ATOM  11984   CG LYS A1567     -27.912  -4.490  48.159  0.00  0.00           C 0
+ATOM  11969  ND2 ASN A1565     -26.678 -11.197  51.974  0.00  0.00           N 0
+ATOM  11987   NZ LYS A1567     -26.123  -3.081  51.203  0.00  0.00           N 0
+ATOM  11391  CD1 LEU A1489     -26.519  -3.349  56.233  0.00  0.00           C 0
+ATOM  11967    O ASN A1565     -24.644 -10.509  47.236  0.00  0.00           O 0
+ATOM  11977   SD MET A1566     -22.659  -7.247  44.021  0.00  0.00           S 0
+ATOM  11983    O LYS A1567     -28.206  -4.830  43.504  0.72  5.36           O 0
+ATOM  11982   CB LYS A1567     -27.966  -4.184  46.655  0.00  0.00           C 0
+ATOM  11978   CE MET A1566     -21.402  -6.507  45.099  0.00  0.00           C 0
+ATOM  11968   CG ASN A1565     -27.133 -11.133  50.746  0.00  0.00           C 0
+ATOM  11970  OD1 ASN A1565     -28.334 -11.150  50.543  0.00  0.00           O 0
+ATOM  11979    N LYS A1567     -27.278  -6.368  45.720  0.69  1.09           N 0
+ATOM  11976   CG MET A1566     -23.894  -7.701  45.261  0.00  0.00           C 0
+ATOM  11985   CD LYS A1567     -27.177  -3.390  48.940  0.00  0.00           C 0
+ATOM  12003  CG2 VAL A1569     -27.194  -1.675  41.402  0.00  0.00           C 0
+ATOM  11973    C MET A1566     -27.419  -7.697  45.615  0.00  0.00           C 0
+ATOM  11975    O MET A1566     -28.514  -8.226  45.440  0.00  0.00           O 0
+ATOM  11964   CA ASN A1565     -26.721 -11.285  48.218  0.00  0.00           C 0
+TER
+END

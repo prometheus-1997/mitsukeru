@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    21:
+HEADER 0  - Pocket Score                      : -0.0160
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.8864
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4841
+HEADER 5  - Mean B-factor of pocket residues  : 0.9546
+HEADER 6  - Hydrophobicity Score              : 25.5714
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 247.1237
+HEADER 10 - Pocket volume (convex hull)       : 5.9960
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.4167
+ATOM   3135   CB LEU A 393      -8.646  13.887  32.380  0.00  0.00           C 0
+ATOM   2720   CB HIS A 345      -2.589  10.278  30.592  0.00  0.00           C 0
+ATOM   3152   OG SER A 395      -1.796  13.626  30.293  0.00  0.00           O 0
+ATOM   2743  NE2 GLN A 347      -6.937  10.476  34.875  0.59  7.66           N 0
+ATOM   2723  CD2 HIS A 345      -0.192  10.473  31.519  0.00  0.00           C 0
+ATOM   2722   CG HIS A 345      -1.222   9.763  30.964  0.00  0.00           C 0
+ATOM   3142    C VAL A 394      -5.174  15.218  28.719  0.00  0.00           C 0
+ATOM   3144    O VAL A 394      -5.228  16.392  29.091  0.00  0.00           O 0
+ATOM   3150   CB SER A 395      -2.100  14.990  30.083  0.00  0.00           C 0
+ATOM   3185   CB ASN A 400      -3.035  18.633  32.141  0.00  0.00           C 0
+ATOM   3188  ND2 ASN A 400      -1.620  17.483  33.743  0.00  0.00           N 0
+ATOM   3187   CG ASN A 400      -1.804  17.814  32.488  0.00  0.00           C 0
+ATOM   3139  CD2 LEU A 393      -8.519  14.736  34.751  0.00  0.00           C 0
+ATOM   2721    O HIS A 345      -4.566  11.699  28.668  0.68  1.07           O 0
+ATOM   3140    N VAL A 394      -7.479  14.715  29.406  0.00  0.00           N 0
+ATOM   3147    N SER A 395      -4.014  14.585  28.565  0.00  0.00           N 0
+ATOM   2719    C HIS A 345      -4.391  10.494  28.831  0.00  0.00           C 0
+ATOM   3136    O LEU A 393      -8.266  12.610  29.611  0.00  0.00           O 0
+ATOM   2741   CG GLN A 347      -8.483   9.904  33.081  0.00  0.00           C 0
+ATOM   3194    O ALA A 401      -7.808  17.512  30.206  0.84  1.07           O 0
+TER
+END

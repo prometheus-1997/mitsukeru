@@ -1,0 +1,22 @@
+{
+  "pdb": "8AU3",
+  "chain": "A",
+  "residue_ca_anchors": [
+    1157,
+    1160,
+    1222,
+    1230
+  ],
+  "center": [
+    57.366249999999994,
+    24.033749999999998,
+    18.941
+  ],
+  "box_edges_angstrom": [
+    22,
+    22,
+    22
+  ],
+  "retained_cofactors": [],
+  "smiles": "CN1CCC(COc2cnc(-c3cccc(Cn4nc(-c5cccc(C#N)c5)ccc4=O)c3)nc2)CC1"
+}

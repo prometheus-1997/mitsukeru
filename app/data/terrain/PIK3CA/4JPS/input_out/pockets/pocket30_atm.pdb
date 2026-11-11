@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    30:
+HEADER 0  - Pocket Score                      : 0.0223
+HEADER 1  - Drug Score                        : 0.0026
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.8584
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4880
+HEADER 5  - Mean B-factor of pocket residues  : 0.2144
+HEADER 6  - Hydrophobicity Score              : 27.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 219.8160
+HEADER 10 - Pocket volume (convex hull)       : 3.4684
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.7500
+ATOM   4515   SG CYS A 618     -27.197 -41.044  24.594  0.00  0.00           S 0
+ATOM   4479    O PHE A 614     -25.800 -42.071  27.448  0.00  0.00           O 0
+ATOM   4482  CD1 PHE A 614     -29.438 -42.866  27.857  0.00  0.00           C 0
+ATOM   4503   CB ARG A 617     -24.167 -45.180  26.457  0.00  0.00           C 0
+ATOM   4484  CE1 PHE A 614     -30.172 -42.480  26.731  0.00  0.00           C 0
+ATOM   4311   CB PRO A 592     -29.033 -43.255  21.851  0.00  0.00           C 0
+ATOM   4510    N CYS A 618     -24.288 -42.357  24.688  0.00  0.00           N 0
+ATOM   4312   CG PRO A 592     -29.563 -44.630  21.498  0.00  0.00           C 0
+ATOM   4502    O ARG A 617     -23.251 -44.017  23.566  0.64  3.21           O 0
+ATOM   4505   CD ARG A 617     -24.488 -47.349  27.747  0.00  0.00           C 0
+ATOM   4506   NE ARG A 617     -25.699 -46.888  28.426  0.75  6.56           N 0
+ATOM   4289    O TRP A 590     -32.374 -45.171  25.703  0.42  4.29           O 0
+ATOM   4539   CD LYS A 621     -25.360 -46.471  19.694  0.00  0.00           C 0
+ATOM   4272    O LYS A 588     -31.542 -48.762  29.075  0.50  5.36           O 0
+ATOM   4509  NH2 ARG A 617     -26.918 -46.192  30.248  0.41  2.19           N 0
+ATOM   4265    O VAL A 587     -31.754 -45.399  30.043  0.00  0.00           O 0
+ATOM   4501    C ARG A 617     -23.592 -43.511  24.626  0.00  0.00           C 0
+TER
+END

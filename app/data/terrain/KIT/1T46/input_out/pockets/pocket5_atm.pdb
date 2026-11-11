@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : 0.0255
+HEADER 1  - Drug Score                        : 0.0183
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.7464
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5233
+HEADER 5  - Mean B-factor of pocket residues  : 0.2433
+HEADER 6  - Hydrophobicity Score              : 36.7778
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 360.6380
+HEADER 10 - Pocket volume (convex hull)       : 25.7985
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 16.3333
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.7500
+ATOM    219    O LEU A 589      19.174  25.583  59.057  0.38  9.64           O 0
+ATOM    204  ND2 ASN A 587      12.979  27.517  59.871  0.00  0.00           N 0
+ATOM    238  CE1 PHE A 591      19.825  29.443  56.588  0.00  0.00           C 0
+ATOM    189    O ARG A 586      15.871  26.042  57.352  0.52  6.43           O 0
+ATOM    198   CA ASN A 587      14.277  25.145  59.427  0.00  0.00           C 0
+ATOM    201   CB ASN A 587      13.071  25.136  60.372  0.00  0.00           C 0
+ATOM    200    O ASN A 587      15.714  23.711  60.703  0.00  0.00           O 0
+ATOM    777   CG PRO A 665      15.953  34.846  53.458  0.00  0.00           C 0
+ATOM    240   CZ PHE A 591      19.699  28.877  55.325  0.00  0.00           C 0
+ATOM    778   CD PRO A 665      14.762  34.041  53.864  0.00  0.00           C 0
+ATOM    470    O LEU A 625      19.705  36.231  50.072  0.71  1.07           O 0
+ATOM    465   SD MET A 624      22.115  32.903  52.439  0.00  0.00           S 0
+ATOM    776   CB PRO A 665      16.238  34.455  52.048  0.00  0.00           C 0
+ATOM    490   CD PRO A 627      20.260  39.608  52.683  0.00  0.00           C 0
+ATOM    192   CD ARG A 586      12.962  29.551  55.565  0.00  0.00           C 0
+ATOM    191   CG ARG A 586      13.118  28.120  56.073  0.00  0.00           C 0
+ATOM    190   CB ARG A 586      13.998  27.268  55.206  0.00  0.00           C 0
+ATOM    196  NH2 ARG A 586      14.468  30.522  53.371  0.53  1.09           N 0
+ATOM    793  CD2 LEU A 667      18.261  30.824  51.427  0.00  0.00           C 0
+ATOM    792  CD1 LEU A 667      17.394  28.769  52.509  0.00  0.00           C 0
+TER
+END

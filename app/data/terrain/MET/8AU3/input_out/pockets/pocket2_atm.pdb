@@ -1,0 +1,91 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : 0.4618
+HEADER 1  - Drug Score                        : 0.7885
+HEADER 2  - Number of alpha spheres           :   130
+HEADER 3  - Mean alpha-sphere radius          : 3.9504
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4461
+HEADER 5  - Mean B-factor of pocket residues  : 0.1421
+HEADER 6  - Hydrophobicity Score              : 23.8400
+HEADER 7  - Polarity Score                    :    11
+HEADER 8  - Amino Acid based volume Score     : 4.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 1085.8475
+HEADER 10 - Pocket volume (convex hull)       : 400.7379
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 53.2250
+HEADER 13 - Number of apolar alpha sphere     :    80
+HEADER 14 - Proportion of apolar alpha sphere : 0.6154
+ATOM    250   CB ILE A1084      63.871  22.140  25.202  0.00  0.00           C 0
+ATOM    830    O MET A1160      57.060  24.524  27.113  0.00  0.00           O 0
+ATOM    838    O LYS A1161      57.351  23.319  30.267  0.51  4.29           O 0
+ATOM    826   OH TYR A1159      61.224  25.070  29.955  0.50  4.29           O 0
+ATOM    252  CG2 ILE A1084      64.552  22.549  26.495  0.00  0.00           C 0
+ATOM   1215   CB ARG A1208      53.670  14.876  19.211  0.00  0.00           C 0
+ATOM    883  NH1 ARG A1166      54.073   9.637  22.373  0.00  0.00           N 0
+ATOM    892  ND2 ASN A1167      57.039  14.469  24.501  0.00  0.00           N 0
+ATOM    865  OD2 ASP A1164      54.526  15.818  22.939  0.00  0.00           O 0
+ATOM    880   CD ARG A1166      52.033  11.496  21.430  0.00  0.00           C 0
+ATOM   1393  CD1 TYR A1230      59.962  19.011  17.010  0.00  0.00           C 0
+ATOM    249    O ILE A1084      62.447  19.824  23.990  0.62  4.29           O 0
+ATOM   1242   SD MET A1211      55.459  22.204  21.625  0.00  0.00           S 0
+ATOM    864  OD1 ASP A1164      56.193  16.977  23.832  0.66  4.29           O 0
+ATOM    862   CB ASP A1164      54.531  18.180  22.612  0.00  0.00           C 0
+ATOM    855   CA GLY A1163      56.056  21.016  26.280  0.00  0.00           C 0
+ATOM    823  CE1 TYR A1159      61.402  26.223  27.877  0.00  0.00           C 0
+ATOM   1243   CE MET A1211      56.272  22.701  23.117  0.00  0.00           C 0
+ATOM    253  CD1 ILE A1084      63.112  24.503  24.449  0.00  0.00           C 0
+ATOM    309  CG1 VAL A1092      62.870  24.330  20.586  0.00  0.00           C 0
+ATOM   1214    O ARG A1208      54.089  17.972  19.443  0.00  0.00           O 0
+ATOM    863   CG ASP A1164      55.126  16.898  23.171  0.00  0.00           C 0
+ATOM   1391   CB TYR A1230      58.557  16.926  17.097  0.00  0.00           C 0
+ATOM   1397   CZ TYR A1230      59.271  20.962  15.809  0.00  0.00           C 0
+ATOM   1395  CE1 TYR A1230      60.200  20.312  16.600  0.00  0.00           C 0
+ATOM   1394  CD2 TYR A1230      57.890  19.008  15.852  0.00  0.00           C 0
+ATOM   1323   CB ALA A1221      53.146  24.362  17.840  0.00  0.00           C 0
+ATOM   1359   CB ALA A1226      57.380  25.772  14.386  0.00  0.00           C 0
+ATOM   1398   OH TYR A1230      59.494  22.243  15.401  0.85  1.07           O 0
+ATOM   1324    N ASP A1222      53.876  23.579  15.121  0.00  0.00           N 0
+ATOM   1390    O TYR A1230      58.684  13.625  16.795  0.64  2.14           O 0
+ATOM   1389    C TYR A1230      59.463  14.553  17.086  0.00  0.00           C 0
+ATOM    858    N ASP A1164      55.080  19.603  24.601  0.00  0.00           N 0
+ATOM    686  CD2 LEU A1140      55.042  27.802  17.688  0.00  0.00           C 0
+ATOM   1392   CG TYR A1230      58.806  18.341  16.647  0.00  0.00           C 0
+ATOM   1396  CE2 TYR A1230      58.112  20.308  15.433  0.00  0.00           C 0
+ATOM   1223   CA ASN A1209      52.434  19.058  17.400  0.00  0.00           C 0
+ATOM   1451  CH2 TRP A1249      50.019   9.402  15.675  0.00  0.00           C 0
+ATOM    884  NH2 ARG A1166      52.654   7.875  21.919  0.32  6.56           N 0
+ATOM   1713   CB PRO A1282      50.720   4.571  19.501  0.00  0.00           C 0
+ATOM   1413  CD1 LEU A1245      54.679   9.190  13.889  0.00  0.00           C 0
+ATOM   1710   CA PRO A1282      49.478   5.456  19.661  0.00  0.00           C 0
+ATOM    881   NE ARG A1166      51.944  10.034  21.496  0.63  4.37           N 0
+ATOM   1414  CD2 LEU A1245      56.340  10.965  13.312  0.00  0.00           C 0
+ATOM   1405  OD1 ASP A1231      60.892  11.474  16.512  0.00  0.00           O 0
+ATOM   1401    C ASP A1231      60.711  13.610  20.340  0.00  0.00           C 0
+ATOM   1399    N ASP A1231      60.395  14.488  18.041  0.00  0.00           N 0
+ATOM    891  OD1 ASN A1167      56.239  12.597  25.447  0.72  6.43           O 0
+ATOM    854    N GLY A1163      55.675  21.821  27.438  0.00  0.00           N 0
+ATOM    310  CG2 VAL A1092      62.638  22.557  18.861  0.00  0.00           C 0
+ATOM    308   CB VAL A1092      63.455  23.015  20.066  0.00  0.00           C 0
+ATOM   1225    O ASN A1209      51.756  21.351  17.425  0.00  0.00           O 0
+ATOM   1328   CB ASP A1222      54.021  21.252  14.283  0.00  0.00           C 0
+ATOM    806  CD1 LEU A1157      59.808  27.859  17.128  0.00  0.00           C 0
+ATOM   1217   CD ARG A1208      54.406  13.458  17.199  0.00  0.00           C 0
+ATOM    882   CZ ARG A1166      52.895   9.195  21.923  0.00  0.00           C 0
+ATOM   1220  NH1 ARG A1208      51.995  12.228  16.026  0.71  2.19           N 0
+ATOM   1400   CA ASP A1231      60.614  13.270  18.844  0.00  0.00           C 0
+ATOM   1402    O ASP A1231      61.238  14.664  20.730  0.63  6.43           O 0
+ATOM   1241   CG MET A1211      54.364  23.599  21.271  0.00  0.00           C 0
+ATOM    255   CA GLY A1085      63.364  19.073  21.433  0.00  0.00           C 0
+ATOM    811    O PRO A1158      57.646  29.109  22.844  0.00  0.00           O 0
+ATOM    685  CD1 LEU A1140      54.208  28.479  19.915  0.00  0.00           C 0
+ATOM    804   CB LEU A1157      59.364  29.580  18.954  0.00  0.00           C 0
+ATOM    827    N MET A1160      57.371  27.185  25.708  0.00  0.00           N 0
+ATOM    821  CD1 TYR A1159      61.038  27.283  27.050  0.00  0.00           C 0
+ATOM    832   CG MET A1160      55.158  26.638  23.817  0.00  0.00           C 0
+ATOM    831   CB MET A1160      55.649  25.710  24.916  0.00  0.00           C 0
+ATOM    434   CB ALA A1108      61.378  27.580  22.239  0.00  0.00           C 0
+TER
+END

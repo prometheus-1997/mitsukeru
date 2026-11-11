@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Lapatinib",
+    "pdb": "1XKK",
+    "method": "search",
+    "n": 39,
+    "alignment_ca_rmsd": 1.0179789999082105,
+    "top_rmsd": 8.456476237788417,
+    "best_rmsd": 6.017549637377745,
+    "top_physical": true,
+    "top_failed_checks": [],
+    "valid_first_pose": false,
+    "any_valid_pose": false,
+    "valid_ranks": []
+  },
+  {
+    "name": "Lapatinib",
+    "pdb": "1XKK",
+    "method": "template",
+    "n": 5,
+    "alignment_ca_rmsd": 1.0179789999082105,
+    "top_rmsd": 2.7671954782540857,
+    "best_rmsd": 2.751690683458451,
+    "top_physical": false,
+    "top_failed_checks": [
+      "minimum_distance_to_protein"
+    ],
+    "valid_first_pose": false,
+    "any_valid_pose": false,
+    "valid_ranks": []
+  },
+  {
+    "name": "TAK-285",
+    "pdb": "3POZ",
+    "method": "search",
+    "n": 40,
+    "alignment_ca_rmsd": 0.9459258004390312,
+    "top_rmsd": 9.511324146110193,
+    "best_rmsd": 6.963647330042976,
+    "top_physical": true,
+    "top_failed_checks": [],
+    "valid_first_pose": false,
+    "any_valid_pose": false,
+    "valid_ranks": []
+  },
+  {
+    "name": "TAK-285",
+    "pdb": "3POZ",
+    "method": "template",
+    "n": 9,
+    "alignment_ca_rmsd": 0.9459258004390312,
+    "top_rmsd": 3.6949664747208737,
+    "best_rmsd": 2.5175718012562536,
+    "top_physical": false,
+    "top_failed_checks": [
+      "minimum_distance_to_protein",
+      "volume_overlap_with_protein"
+    ],
+    "valid_first_pose": false,
+    "any_valid_pose": false,
+    "valid_ranks": []
+  },
+  {
+    "name": "Erlotinib",
+    "scope": "development diagnostic",
+    "method": "search",
+    "top_physical": true,
+    "top_failed_checks": []
+  },
+  {
+    "name": "Erlotinib",
+    "scope": "development diagnostic",
+    "method": "template",
+    "top_physical": true,
+    "top_failed_checks": []
+  }
+]

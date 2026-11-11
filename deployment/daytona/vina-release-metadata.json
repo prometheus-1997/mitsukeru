@@ -1,0 +1,66 @@
+{
+  "url": "https://github.com/forlilab/AutoDock-Vina/releases/tag/v1.2.7",
+  "tag": "v1.2.7",
+  "assets": [
+    {
+      "name": "vina_1.2.7_linux_aarch64",
+      "url": "https://github.com/forlilab/AutoDock-Vina/releases/download/v1.2.7/vina_1.2.7_linux_aarch64",
+      "digest": null,
+      "size": 4414616
+    },
+    {
+      "name": "vina_1.2.7_linux_x86_64",
+      "url": "https://github.com/forlilab/AutoDock-Vina/releases/download/v1.2.7/vina_1.2.7_linux_x86_64",
+      "digest": null,
+      "size": 4056088
+    },
+    {
+      "name": "vina_1.2.7_mac_aarch64",
+      "url": "https://github.com/forlilab/AutoDock-Vina/releases/download/v1.2.7/vina_1.2.7_mac_aarch64",
+      "digest": null,
+      "size": 1171704
+    },
+    {
+      "name": "vina_1.2.7_mac_x86_64",
+      "url": "https://github.com/forlilab/AutoDock-Vina/releases/download/v1.2.7/vina_1.2.7_mac_x86_64",
+      "digest": null,
+      "size": 1215392
+    },
+    {
+      "name": "vina_1.2.7_win.exe",
+      "url": "https://github.com/forlilab/AutoDock-Vina/releases/download/v1.2.7/vina_1.2.7_win.exe",
+      "digest": null,
+      "size": 1233920
+    },
+    {
+      "name": "vina_split_1.2.7_linux_aarch64",
+      "url": "https://github.com/forlilab/AutoDock-Vina/releases/download/v1.2.7/vina_split_1.2.7_linux_aarch64",
+      "digest": null,
+      "size": 2682584
+    },
+    {
+      "name": "vina_split_1.2.7_linux_x86_64",
+      "url": "https://github.com/forlilab/AutoDock-Vina/releases/download/v1.2.7/vina_split_1.2.7_linux_x86_64",
+      "digest": null,
+      "size": 2830368
+    },
+    {
+      "name": "vina_split_1.2.7_mac_aarch64",
+      "url": "https://github.com/forlilab/AutoDock-Vina/releases/download/v1.2.7/vina_split_1.2.7_mac_aarch64",
+      "digest": null,
+      "size": 370664
+    },
+    {
+      "name": "vina_split_1.2.7_mac_x86_64",
+      "url": "https://github.com/forlilab/AutoDock-Vina/releases/download/v1.2.7/vina_split_1.2.7_mac_x86_64",
+      "digest": null,
+      "size": 351904
+    },
+    {
+      "name": "vina_split_1.2.7_win.exe",
+      "url": "https://github.com/forlilab/AutoDock-Vina/releases/download/v1.2.7/vina_split_1.2.7_win.exe",
+      "digest": null,
+      "size": 687616
+    }
+  ]
+}

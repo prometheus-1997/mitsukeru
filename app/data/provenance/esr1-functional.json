@@ -1,0 +1,9 @@
+{
+  "schema": "mitsukeru.esr1-functional-provenance.v1",
+  "source_archive_sha256": "1f50ef6bf66b8e987f056a2d2528f1d5a9031ad542ddc97f8ee2fbfd651c8de3",
+  "model_sha256": "e597d200ab0d10a65bf698edcc465b01bc7e1ba5d14bd83e16139313003bdbbe",
+  "source": "LIT-PCBA AVE-unbiased public archive; PubChem AID743080",
+  "reference": "https://pubchem.ncbi.nlm.nih.gov/bioassay/743080",
+  "endpoint": "ESR1 antagonist functional assay",
+  "scope": "Research ranking only. Original archive hash retained; training archive omitted from inference package."
+}

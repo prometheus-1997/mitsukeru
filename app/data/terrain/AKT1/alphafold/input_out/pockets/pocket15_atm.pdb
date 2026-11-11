@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    15:
+HEADER 0  - Pocket Score                      : 0.0608
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.7702
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5415
+HEADER 5  - Mean B-factor of pocket residues  : 0.7706
+HEADER 6  - Hydrophobicity Score              : -7.2857
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 234.5395
+HEADER 10 - Pocket volume (convex hull)       : 16.3441
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM   2903   CB GLU A 355      21.325   2.956   8.264  0.00  0.00           C 0
+ATOM    171  CG2 THR A  21      23.291   9.058   5.010  0.00  0.00           C 0
+ATOM    155  CG2 ILE A  19      20.052   7.868   5.628  0.00  0.00           C 0
+ATOM   2908  OE2 GLU A 355      22.979   4.143  10.247  0.00  0.00           O 0
+ATOM   2904    O GLU A 355      20.826   3.155   4.972  0.00  0.00           O 0
+ATOM   2914   CG LYS A 356      24.006  -0.426   5.239  0.00  0.00           C 0
+ATOM   2889  OD2 ASP A 353      23.592  -1.266   8.794  0.00  0.00           O 0
+ATOM   2916   CE LYS A 356      25.927  -1.522   6.310  0.00  0.00           C 0
+ATOM    157    N LYS A  20      20.571   9.108   9.176  0.62  2.19           N 0
+ATOM    166    N THR A  21      22.510  10.439   7.629  0.00  0.00           N 0
+ATOM    160   CB LYS A  20      22.103   9.185  11.068  0.00  0.00           C 0
+ATOM    159    C LYS A  20      22.708  10.472   8.945  0.00  0.00           C 0
+ATOM    161    O LYS A  20      23.745  10.906   9.448  0.00  0.00           O 0
+ATOM   2902    C GLU A 355      20.890   2.290   5.850  0.00  0.00           C 0
+ATOM   2909    N LYS A 356      21.409   1.075   5.623  0.00  0.00           N 0
+ATOM   2940   CB GLU A 359      22.349   4.036   1.760  0.00  0.00           C 0
+ATOM   2945  OE2 GLU A 359      25.010   3.656   2.512  0.64  3.21           O 0
+TER
+END

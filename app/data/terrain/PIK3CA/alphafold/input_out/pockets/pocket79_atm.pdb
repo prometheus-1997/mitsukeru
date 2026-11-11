@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    79:
+HEADER 0  - Pocket Score                      : -0.1402
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.9644
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5622
+HEADER 5  - Mean B-factor of pocket residues  : 0.8946
+HEADER 6  - Hydrophobicity Score              : 3.5833
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 444.4635
+HEADER 10 - Pocket volume (convex hull)       : 38.1247
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2174
+ATOM   5483   NZ LYS A 672       1.889  12.458   4.606  0.00  5.47           N 0
+ATOM   5817  CD1 ILE A 713       3.350   9.294  10.811  0.00  0.00           C 0
+ATOM   6874    O ILE A 841       0.494   7.921   5.723  0.74  7.50           O 0
+ATOM   6879   CA GLY A 842       2.733   6.173   5.453  0.00  0.00           C 0
+ATOM   6899   CB VAL A 845       3.176   4.191  10.018  0.00  0.00           C 0
+ATOM   5816  CG2 ILE A 713       5.945   9.099  12.636  0.00  0.00           C 0
+ATOM   6567  OD1 ASN A 803       6.734   3.260  12.933  0.00  6.43           O 0
+ATOM   6901  CG1 VAL A 845       3.177   5.300   8.961  0.00  0.00           C 0
+ATOM   6565   CG ASN A 803       6.000   3.815  13.731  0.00  0.00           C 0
+ATOM     45    O SER A   6       9.637  14.790  10.857  0.00  0.00           O 0
+ATOM     27    O ARG A   4      10.547  13.579   6.792  0.00  0.00           O 0
+ATOM     43    C SER A   6       9.849  13.734  11.451  0.00  0.00           C 0
+ATOM     52   OG SER A   7       6.218  12.724  11.802  0.00  0.00           O 0
+ATOM     32  NH2 ARG A   4       5.457  15.239   9.537  0.00  0.00           N 0
+ATOM   6882    N ASP A 843       4.938   5.135   5.344  0.00  0.00           N 0
+ATOM   5848  OD2 ASP A 717       8.949   8.193  13.952  0.59  7.50           O 0
+ATOM   6566  ND2 ASN A 803       6.405   4.904  14.334  0.00  0.00           N 0
+ATOM   5847  OD1 ASP A 717       8.965   6.076  14.615  0.50  5.36           O 0
+ATOM   6886    O ASP A 843       6.004   3.673   7.732  0.00  0.00           O 0
+ATOM   6885   CB ASP A 843       7.351   4.663   5.254  0.00  0.00           C 0
+ATOM     42   CA SER A   6      11.082  12.884  11.114  0.00  0.00           C 0
+ATOM     47    N SER A   7       9.021  13.290  12.401  0.00  0.00           N 0
+ATOM     38    O PRO A   5      12.807  11.613   9.245  0.00  0.00           O 0
+ATOM   6889  OD2 ASP A 843       9.603   4.037   4.836  0.00  0.00           O 0
+TER
+END

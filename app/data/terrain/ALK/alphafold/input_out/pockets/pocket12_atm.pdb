@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : -0.0412
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9250
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5495
+HEADER 5  - Mean B-factor of pocket residues  : 0.6436
+HEADER 6  - Hydrophobicity Score              : 27.5000
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 3.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 189.1346
+HEADER 10 - Pocket volume (convex hull)       : 3.3631
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   8817   CG ASP A1160     -23.893 -11.428  15.073  0.00  0.00           C 0
+ATOM   8565    O ALA A1126     -19.459  -6.215  15.867  0.45  8.57           O 0
+ATOM   8818  OD1 ASP A1160     -23.280 -10.879  14.138  0.74  5.36           O 0
+ATOM   8819  OD2 ASP A1160     -25.131 -11.322  15.250  0.00  0.00           O 0
+ATOM   8785   CB CYS A1156     -25.355 -11.856  19.137  0.00  0.00           C 0
+ATOM   8783   CA CYS A1156     -26.859 -11.713  18.861  0.00  0.00           C 0
+ATOM   8779    O VAL A1155     -27.630  -9.530  20.537  0.00  0.00           O 0
+ATOM   8815   CB ASP A1160     -23.134 -12.375  16.006  0.00  0.00           C 0
+ATOM   8567   CA PHE A1127     -19.071  -7.853  18.134  0.00  0.00           C 0
+ATOM   8570    O PHE A1127     -20.495  -8.194  20.004  0.48  4.29           O 0
+ATOM   8764   CG PRO A1153     -23.357  -8.116  22.254  0.00  0.00           C 0
+ATOM   8765   CD PRO A1153     -22.316  -9.215  22.074  0.00  0.00           C 0
+ATOM   8572  CD1 PHE A1127     -18.629  -9.614  15.687  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,217 @@
+{
+  "figure": "08_neural_training_history",
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "metrics": {
+    "history": [
+      {
+        "epoch": 1,
+        "validation_MSE": 1.8931547022291417
+      },
+      {
+        "epoch": 2,
+        "validation_MSE": 1.7320062951424016
+      },
+      {
+        "epoch": 3,
+        "validation_MSE": 1.7658849199519906
+      },
+      {
+        "epoch": 4,
+        "validation_MSE": 1.8830400240628804
+      },
+      {
+        "epoch": 5,
+        "validation_MSE": 1.9471241784701985
+      },
+      {
+        "epoch": 6,
+        "validation_MSE": 1.8760874355503736
+      },
+      {
+        "epoch": 7,
+        "validation_MSE": 1.7359878180972361
+      },
+      {
+        "epoch": 8,
+        "validation_MSE": 1.617663665876673
+      },
+      {
+        "epoch": 9,
+        "validation_MSE": 1.5434459444894415
+      },
+      {
+        "epoch": 10,
+        "validation_MSE": 1.5008890922132778
+      },
+      {
+        "epoch": 11,
+        "validation_MSE": 1.4904404272120044
+      },
+      {
+        "epoch": 12,
+        "validation_MSE": 1.507091464161262
+      },
+      {
+        "epoch": 13,
+        "validation_MSE": 1.524469743546901
+      },
+      {
+        "epoch": 14,
+        "validation_MSE": 1.5107958170227038
+      },
+      {
+        "epoch": 15,
+        "validation_MSE": 1.4580903606429971
+      },
+      {
+        "epoch": 16,
+        "validation_MSE": 1.3864792320925279
+      },
+      {
+        "epoch": 17,
+        "validation_MSE": 1.323958032508503
+      },
+      {
+        "epoch": 18,
+        "validation_MSE": 1.2858531016009371
+      },
+      {
+        "epoch": 19,
+        "validation_MSE": 1.2742522316350111
+      },
+      {
+        "epoch": 20,
+        "validation_MSE": 1.2839678829805325
+      },
+      {
+        "epoch": 21,
+        "validation_MSE": 1.3045269359277043
+      },
+      {
+        "epoch": 22,
+        "validation_MSE": 1.3182153522454487
+      },
+      {
+        "epoch": 23,
+        "validation_MSE": 1.3105486466857115
+      },
+      {
+        "epoch": 24,
+        "validation_MSE": 1.2854343480299124
+      },
+      {
+        "epoch": 25,
+        "validation_MSE": 1.260958412476811
+      },
+      {
+        "epoch": 26,
+        "validation_MSE": 1.2515905795925264
+      },
+      {
+        "epoch": 27,
+        "validation_MSE": 1.2597327201323445
+      },
+      {
+        "epoch": 28,
+        "validation_MSE": 1.2803963380478953
+      },
+      {
+        "epoch": 29,
+        "validation_MSE": 1.3018942847136843
+      },
+      {
+        "epoch": 30,
+        "validation_MSE": 1.3112065635632881
+      },
+      {
+        "epoch": 31,
+        "validation_MSE": 1.304070297490755
+      },
+      {
+        "epoch": 32,
+        "validation_MSE": 1.2885959546471515
+      },
+      {
+        "epoch": 33,
+        "validation_MSE": 1.2767223221264612
+      },
+      {
+        "epoch": 34,
+        "validation_MSE": 1.275909740698428
+      },
+      {
+        "epoch": 35,
+        "validation_MSE": 1.2849048088105448
+      },
+      {
+        "epoch": 36,
+        "validation_MSE": 1.294860947587941
+      },
+      {
+        "epoch": 37,
+        "validation_MSE": 1.2942858532990482
+      },
+      {
+        "epoch": 38,
+        "validation_MSE": 1.2809394863761598
+      },
+      {
+        "epoch": 39,
+        "validation_MSE": 1.2645402346136854
+      },
+      {
+        "epoch": 40,
+        "validation_MSE": 1.2569846230198438
+      },
+      {
+        "epoch": 41,
+        "validation_MSE": 1.2619623686398627
+      },
+      {
+        "epoch": 42,
+        "validation_MSE": 1.2738198245367798
+      },
+      {
+        "epoch": 43,
+        "validation_MSE": 1.2805742689891562
+      },
+      {
+        "epoch": 44,
+        "validation_MSE": 1.2752994002311253
+      }
+    ],
+    "best_checkpoint": {
+      "epoch": 26,
+      "validation_MSE": 1.2515905795925264
+    },
+    "cohort_partitions": {
+      "train": 432,
+      "validation": 142,
+      "calibration": 186,
+      "test": 141
+    },
+    "parameters": 744449,
+    "loss_units": "pKd squared",
+    "hybrid_supported_test_n": 50
+  },
+  "sources": [
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\data\\phase4\\selection-locked.json",
+      "sha256": "5024ec1bbb3b2ff4eadd50012edf332eeb202fd0ec910aa412b86a885211ef62"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\data\\phase4\\cohort.json",
+      "sha256": "d60950b6d34f79546a256ae593bfbafa1b33e5a396fa3b9055ab9cc33e46b575"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\models\\phase4\\affinity.json",
+      "sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699"
+    }
+  ],
+  "renderer_sha256": "b48dcfe60b507bb5bf4c9c557370e9d641a9f5d79a871193bfd14844835f83ff",
+  "visual_method": "Matplotlib drawing from actual recorded data; neural topology verified against saved tensor shapes.",
+  "template_renderer_sha256": "cf7be4276ad1f126dca5508618c7559fc77ad85eb65f6d1db1df6c0caee7a3b0"
+}

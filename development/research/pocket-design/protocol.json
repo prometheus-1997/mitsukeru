@@ -1,0 +1,19 @@
+{
+  "schema": "mitsukeru.pocket-design-experiment.v1",
+  "frozen_before_outcomes": true,
+  "date": "2026-11-09",
+  "seed": 20261109,
+  "scaffold": "c1ccc([*:1])cc1",
+  "fragments": ["[*:1]C", "[*:1]CC", "[*:1]CCC", "[*:1]C(C)C", "[*:1]O", "[*:1]OC", "[*:1]N", "[*:1]C#N", "[*:1]C(N)=O", "[*:1]C(F)(F)F", "[*:1]c1ccccc1", "[*:1]c1ccncc1"],
+  "pockets": [
+    {"target": "EGFR", "structure_id": "2ITY", "pocket_id": 1},
+    {"target": "EGFR", "structure_id": "2ITY", "pocket_id": 2},
+    {"target": "MET", "structure_id": "8AU3", "pocket_id": 1},
+    {"target": "MET", "structure_id": "8AU3", "pocket_id": 2},
+    {"target": "KRAS", "structure_id": "7RPZ", "pocket_id": 1},
+    {"target": "KRAS", "structure_id": "7RPZ", "pocket_id": 2}
+  ],
+  "metrics": ["same canonical products versus existing enumeration", "chemical identity and stereochemistry", "converged isolated conformer geometry", "declared steric and containment pass rate", "per-residue geometric contacts", "deterministic repeat", "independent PoseBusters when already installed"],
+  "baseline": "Existing enumeration supplies 2D chemical products and no pocket coordinates or 3D fit claim. A separate declared center-only placement diagnostic compares the geometry search with its own first initial rigid pose; that diagnostic is not the previous product algorithm.",
+  "interpretation": "Retrospective packaged-pocket engineering validation. No binding-affinity accuracy, novel target generalization, molecular novelty, synthetic feasibility or experimental hit claim. No thresholds changed after outcomes. All rejected candidates retained with status."
+}

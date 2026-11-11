@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : -0.0027
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.0216
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7030
+HEADER 5  - Mean B-factor of pocket residues  : 0.3524
+HEADER 6  - Hydrophobicity Score              : -20.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 6.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 145.8452
+HEADER 10 - Pocket volume (convex hull)       : 0.7684
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4118
+ATOM   3932   CB ARG B 690      88.017  18.043  40.372  0.00  0.00           C 0
+ATOM   3929   CA ARG B 690      88.945  17.593  41.486  0.00  0.00           C 0
+ATOM   3935   NE ARG B 690      86.670  17.359  38.155  0.00  0.00           N 0
+ATOM   3933   CG ARG B 690      88.711  18.343  39.064  0.00  0.00           C 0
+ATOM   3900    O LYS B 686      85.370  16.460  41.705  0.68  1.07           O 0
+ATOM   3938  NH2 ARG B 690      84.787  16.145  37.614  0.60  5.47           N 0
+ATOM   3923   CB LYS B 689      87.453  13.961  43.770  0.00  0.00           C 0
+ATOM   3925   CD LYS B 689      88.088  11.556  43.372  0.00  0.00           C 0
+ATOM   3924   CG LYS B 689      88.593  12.970  43.666  0.00  0.00           C 0
+ATOM   3928    N ARG B 690      88.181  16.878  42.490  0.00  0.00           N 0
+ATOM   3922    O LYS B 689      89.965  15.778  43.257  0.00  0.00           O 0
+ATOM   3901   CB LYS B 686      83.018  14.686  40.299  0.00  0.00           C 0
+ATOM   3902   CG LYS B 686      82.485  13.275  40.065  0.00  0.00           C 0
+ATOM   3898   CA LYS B 686      83.513  14.957  41.724  0.00  0.00           C 0
+ATOM   3921    C LYS B 689      88.768  16.010  43.298  0.00  0.00           C 0
+TER
+END

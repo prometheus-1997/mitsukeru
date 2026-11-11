@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    99:
+HEADER 0  - Pocket Score                      : -0.2009
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.2837
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5312
+HEADER 5  - Mean B-factor of pocket residues  : 0.2090
+HEADER 6  - Hydrophobicity Score              : 31.8333
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 386.3690
+HEADER 10 - Pocket volume (convex hull)       : 21.5491
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.5294
+ATOM    930    O LYS A 128     -47.628 -28.403   3.197  0.00  0.00           O 0
+ATOM    931   CG LYS A 128     -51.308 -26.172   3.647  0.00  0.00           C 0
+ATOM    927   CA LYS A 128     -49.036 -26.613   2.500  0.00  0.00           C 0
+ATOM    929   CB LYS A 128     -50.354 -27.224   3.039  0.00  0.00           C 0
+ATOM  12195    N LEU A1593     -49.388 -20.867  10.055  0.52  1.09           N 0
+ATOM  12199    O LEU A1593     -51.623 -22.215  10.432  0.38  9.64           O 0
+ATOM  12189   CA PRO A1592     -47.163 -21.539  10.835  0.00  0.00           C 0
+ATOM  12191   CB PRO A1592     -47.356 -22.453  12.056  0.00  0.00           C 0
+ATOM    922    O LEU A 127     -48.120 -23.967   2.094  0.00  0.00           O 0
+ATOM  12184    O LEU A1591     -45.495 -20.279   8.890  0.00  0.00           O 0
+ATOM  12198   CB LEU A1593     -50.810 -19.561   8.538  0.00  0.00           C 0
+ATOM    932   CD LYS A 128     -52.328 -26.759   4.650  0.00  0.00           C 0
+ATOM    933   CE LYS A 128     -53.169 -25.632   5.285  0.00  0.00           C 0
+ATOM  12210  OE1 GLU A1594     -55.059 -23.790   7.420  0.76  4.29           O 0
+ATOM    934   NZ LYS A 128     -53.922 -26.037   6.505  0.00  0.00           N 0
+ATOM  12202  CD2 LEU A1593     -52.316 -18.143   7.084  0.00  0.00           C 0
+ATOM    921   CB LEU A 127     -49.918 -22.560   0.021  0.00  0.00           C 0
+TER
+END

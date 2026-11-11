@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    21:
+HEADER 0  - Pocket Score                      : -0.0728
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.9272
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5527
+HEADER 5  - Mean B-factor of pocket residues  : 0.6040
+HEADER 6  - Hydrophobicity Score              : 28.1667
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 388.9348
+HEADER 10 - Pocket volume (convex hull)       : 29.2542
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 8.5455
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.4583
+ATOM   2371  NE2 HIS B1068      15.247   6.788  46.080  0.00  0.00           N 0
+ATOM   2867  OD1 ASP B1133      16.403   2.337  39.754  0.00  0.00           O 0
+ATOM   2368  ND1 HIS B1068      15.668   5.267  47.529  0.00  0.00           N 0
+ATOM   2370  CE1 HIS B1068      14.746   6.107  47.095  0.00  0.00           C 0
+ATOM   2369  CD2 HIS B1068      16.537   6.372  45.857  0.00  0.00           C 0
+ATOM   2342   CA ALA B1065      19.046   8.967  43.021  0.00  0.00           C 0
+ATOM   2345   CB ALA B1065      19.320   8.925  41.524  0.00  0.00           C 0
+ATOM   2344    O ALA B1065      20.088   6.945  43.813  0.53  3.21           O 0
+ATOM   2367   CG HIS B1068      16.811   5.412  46.772  0.00  0.00           C 0
+ATOM   2859   CE LYS B1132      19.030   0.140  45.543  0.00  0.00           C 0
+ATOM   2366   CB HIS B1068      18.056   4.604  47.003  0.00  0.00           C 0
+ATOM   2831    O ILE B1129      21.425   3.190  39.090  0.63  4.29           O 0
+ATOM   2868  OD2 ASP B1133      16.003   3.089  37.726  0.00  0.00           O 0
+ATOM   2834  CG2 ILE B1129      22.375   6.497  38.830  0.00  0.00           C 0
+ATOM   2833  CG1 ILE B1129      22.866   5.176  40.956  0.00  0.00           C 0
+ATOM   2857   CG LYS B1132      19.279   1.117  43.232  0.00  0.00           C 0
+ATOM   2837   CA ILE B1130      20.798   2.769  36.333  0.00  0.00           C 0
+ATOM   2841  CG1 ILE B1130      20.459   4.225  34.250  0.00  0.00           C 0
+ATOM   2836    N ILE B1130      21.904   3.564  36.930  0.00  0.00           N 0
+ATOM   2856   CB LYS B1132      19.996   1.230  41.891  0.00  0.00           C 0
+TER
+END

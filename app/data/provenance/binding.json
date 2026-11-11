@@ -1,0 +1,10 @@
+{
+  "schema": "mitsukeru.packaged-model-provenance.v1",
+  "model_path": "models/affinity-censored-upgrade/model.json",
+  "model_sha256": "b3526c682400bca1577c8c48a4fe937b2e4d9250a967da2f2ea92c0cbb5bbcb8",
+  "historical_training_artifact_sha256": {
+    "data/affinity-censored-upgrade/cohort.json": "9fbe0183cc206ed8822db88392e93a7a06de9963a8629e7d21a80b73cf30b6df",
+    "data/affinity-censored-upgrade/protocol.json": "9f5f4ed37ec3212b71bbcb7901e499725064cf3aca963646411a1ed8919fc7d3"
+  },
+  "scope": "Immutable historical training provenance; raw training/evaluation files are not required for inference and are not packaged."
+}

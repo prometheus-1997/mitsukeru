@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.2005
+HEADER 1  - Drug Score                        : 0.0198
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.6625
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4515
+HEADER 5  - Mean B-factor of pocket residues  : 0.1399
+HEADER 6  - Hydrophobicity Score              : 64.2222
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.4444
+HEADER 9  - Pocket volume (Monte Carlo)       : 133.1048
+HEADER 10 - Pocket volume (convex hull)       : 3.5833
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 17.0000
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.7500
+ATOM   1329    N ASP A1222      20.497  25.270  21.702  0.42  4.37           N 0
+ATOM   1347   CZ PHE A1223      25.217  22.602  22.824  0.00  0.00           C 0
+ATOM   1337    N PHE A1223      20.275  22.675  22.580  0.00  0.00           N 0
+ATOM   1345  CE1 PHE A1223      24.434  22.907  21.710  0.00  0.00           C 0
+ATOM   1340    O PHE A1223      20.810  21.605  25.181  0.00  0.00           O 0
+ATOM   1358  CD1 LEU A1225      20.021  25.868  26.708  0.00  0.00           C 0
+ATOM   1346  CE2 PHE A1223      24.800  21.635  23.711  0.00  0.00           C 0
+ATOM    792  CG1 VAL A1155      22.662  27.675  29.800  0.00  0.00           C 0
+ATOM    606   CE MET A1131      23.872  22.447  29.036  0.00  0.00           C 0
+ATOM    695  CD1 LEU A1142      26.165  27.237  28.173  0.00  0.00           C 0
+ATOM   1359  CD2 LEU A1225      20.377  23.984  28.343  0.00  0.00           C 0
+ATOM    605   SD MET A1131      23.907  21.717  27.408  0.00  0.00           S 0
+ATOM    693   CB LEU A1142      27.857  25.932  26.837  0.00  0.00           C 0
+ATOM    808  CD2 LEU A1157      24.289  29.362  24.907  0.00  0.00           C 0
+ATOM    684    O SER A1141      27.668  28.026  23.372  0.00  0.00           O 0
+ATOM    676    O LEU A1140      27.113  25.229  21.566  0.00  0.00           O 0
+ATOM    680  CD2 LEU A1140      24.178  29.004  20.687  0.00  0.00           C 0
+ATOM    677   CB LEU A1140      25.453  27.043  19.745  0.00  0.00           C 0
+TER
+END

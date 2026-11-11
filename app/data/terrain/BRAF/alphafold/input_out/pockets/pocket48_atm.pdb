@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    48:
+HEADER 0  - Pocket Score                      : -0.2164
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 4.2901
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6093
+HEADER 5  - Mean B-factor of pocket residues  : 0.3626
+HEADER 6  - Hydrophobicity Score              : 1.3333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 249.7580
+HEADER 10 - Pocket volume (convex hull)       : 3.5949
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1364
+ATOM   5122   NE ARG A 662       7.992 -13.040   1.276  0.37  3.28           N 0
+ATOM   5125   CZ ARG A 662       6.785 -12.683   1.677  0.00  0.00           C 0
+ATOM   5123  NH1 ARG A 662       5.714 -13.331   1.310  0.32  7.66           N 0
+ATOM   5121   CD ARG A 662       8.362 -14.214   0.460  0.00  0.00           C 0
+ATOM   5124  NH2 ARG A 662       6.614 -11.668   2.473  0.62  2.19           N 0
+ATOM   2776   CB SER A 363       2.259 -16.259   5.439  0.00  0.00           C 0
+ATOM   2778   OG SER A 363       2.704 -17.125   6.458  0.00  0.00           O 0
+ATOM   2758    O ASP A 361       5.156 -19.430   3.534  0.54  6.43           O 0
+ATOM   4720  OE1 GLN A 612       6.736 -11.308  10.668  0.74  7.50           O 0
+ATOM   4734   OG SER A 614       3.209  -9.938   7.631  0.43  7.50           O 0
+ATOM   4732   CB SER A 614       4.362  -9.140   7.440  0.00  0.00           C 0
+ATOM   4730   CA SER A 614       4.718  -9.057   5.950  0.00  0.00           C 0
+ATOM   4718   CD GLN A 612       7.899 -11.440  10.325  0.00  0.00           C 0
+ATOM   4719  NE2 GLN A 612       8.518 -12.571  10.585  0.00  0.00           N 0
+ATOM   4717   CG GLN A 612       8.632 -10.346   9.545  0.00  0.00           C 0
+ATOM   4725    O LEU A 613       7.002  -9.491   4.237  0.43  2.14           O 0
+TER
+END

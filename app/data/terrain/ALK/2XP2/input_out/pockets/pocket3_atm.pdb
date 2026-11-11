@@ -1,0 +1,63 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : 0.1995
+HEADER 1  - Drug Score                        : 0.0046
+HEADER 2  - Number of alpha spheres           :    55
+HEADER 3  - Mean alpha-sphere radius          : 3.9522
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6127
+HEADER 5  - Mean B-factor of pocket residues  : 0.3554
+HEADER 6  - Hydrophobicity Score              : 42.1429
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 603.5935
+HEADER 10 - Pocket volume (convex hull)       : 137.5905
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.1091
+ATOM   1077  ND2 ASN A1243      36.410  33.766  29.046  0.69  4.37           N 0
+ATOM   1086  CE1 HIS A1244      42.224  33.312  31.881  0.00  0.00           C 0
+ATOM   1084  ND1 HIS A1244      42.303  33.156  30.571  0.56  7.66           N 0
+ATOM   1064    O GLU A1242      39.481  35.674  31.601  0.71  6.43           O 0
+ATOM     55    C ALA A1099      37.841  28.648  28.015  0.00  0.00           C 0
+ATOM     56    O ALA A1099      36.983  28.381  28.856  0.00  0.00           O 0
+ATOM   1124   NE ARG A1248      48.079  37.891  18.882  0.66  2.19           N 0
+ATOM   1103   CB ILE A1246      46.096  38.903  22.849  0.00  0.00           C 0
+ATOM   1102    O ILE A1246      44.379  38.715  20.478  0.66  3.21           O 0
+ATOM   1127  NH2 ARG A1248      49.584  36.470  19.884  0.00  0.00           N 0
+ATOM   1104  CG1 ILE A1246      46.545  38.372  24.210  0.00  0.00           C 0
+ATOM   1106  CD1 ILE A1246      48.033  38.103  24.299  0.00  0.00           C 0
+ATOM   1081    O HIS A1244      43.708  34.672  25.894  0.56  3.21           O 0
+ATOM   1099    N ILE A1246      43.887  37.834  23.213  0.00  0.00           N 0
+ATOM     38    C CYS A1097      40.300  28.142  22.358  0.00  0.00           C 0
+ATOM     58    N GLY A1100      38.687  27.742  27.540  0.51  4.37           N 0
+ATOM     42    N PHE A1098      39.250  28.299  23.160  0.00  0.00           N 0
+ATOM     61    O GLY A1100      39.640  25.202  26.158  0.64  2.14           O 0
+ATOM     49  CD2 PHE A1098      38.320  32.754  23.938  0.00  0.00           C 0
+ATOM   1073    O ASN A1243      40.590  34.074  27.317  0.67  2.14           O 0
+ATOM     43   CA PHE A1098      38.966  29.570  23.819  0.00  0.00           C 0
+ATOM     54   CA ALA A1099      37.980  30.064  27.464  0.00  0.00           C 0
+ATOM   1337    N TYR A1278      47.108  33.251  15.242  0.00  0.00           N 0
+ATOM   1308    O ALA A1274      44.764  35.213  15.820  0.68  6.43           O 0
+ATOM   1338   CA TYR A1278      46.670  31.933  15.684  0.00  0.00           C 0
+ATOM   1341   CB TYR A1278      45.156  31.937  15.921  0.00  0.00           C 0
+ATOM   1343  CD1 TYR A1278      44.560  30.606  17.984  0.00  0.00           C 0
+ATOM     40   CB CYS A1097      41.764  26.126  22.508  0.00  0.00           C 0
+ATOM     39    O CYS A1097      41.054  29.066  22.051  0.73  7.50           O 0
+ATOM   1345  CE1 TYR A1278      44.077  29.467  18.610  0.00  0.00           C 0
+ATOM   1094  CD1 PHE A1245      40.814  35.162  21.548  0.00  0.00           C 0
+ATOM   1089   CA PHE A1245      42.268  36.469  24.391  0.00  0.00           C 0
+ATOM     53    N ALA A1099      38.658  30.083  26.170  0.60  2.19           N 0
+ATOM   1082   CB HIS A1244      43.464  34.204  28.592  0.00  0.00           C 0
+ATOM   1309   CB ALA A1274      42.967  37.638  17.039  0.00  0.00           C 0
+ATOM   1098   CZ PHE A1245      40.929  36.336  19.463  0.00  0.00           C 0
+ATOM   1096  CE1 PHE A1245      40.835  35.150  20.162  0.00  0.00           C 0
+ATOM   1332    O ILE A1277      49.291  32.711  15.241  0.48  5.36           O 0
+ATOM   1335  CG2 ILE A1277      49.997  35.471  16.525  0.00  0.00           C 0
+ATOM     33  CE2 TYR A1096      40.291  30.558  19.008  0.00  0.00           C 0
+ATOM     35   OH TYR A1096      39.058  32.175  20.257  0.00  0.00           O 0
+TER
+END

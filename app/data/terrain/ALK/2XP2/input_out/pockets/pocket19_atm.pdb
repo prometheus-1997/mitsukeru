@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    19:
+HEADER 0  - Pocket Score                      : -0.0447
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.1091
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6486
+HEADER 5  - Mean B-factor of pocket residues  : 0.1938
+HEADER 6  - Hydrophobicity Score              : 34.1111
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.1111
+HEADER 9  - Pocket volume (Monte Carlo)       : 331.3822
+HEADER 10 - Pocket volume (convex hull)       : 22.6092
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3529
+ATOM   1361    N MET A1290      51.956  46.221   6.158  0.50  6.56           N 0
+ATOM   1737  ND2 ASN A1335      53.032  51.505   8.302  0.65  9.84           N 0
+ATOM   1362   CA MET A1290      50.559  45.847   6.525  0.00  0.00           C 0
+ATOM   1372    O LEU A1291      51.423  48.160  10.378  0.38  6.43           O 0
+ATOM   1736  OD1 ASN A1335      52.463  53.145   9.722  0.77  4.29           O 0
+ATOM   1412  CZ3 TRP A1295      46.621  52.497  12.519  0.00  0.00           C 0
+ATOM   1399   NZ LYS A1294      50.302  57.476  10.165  0.65  7.66           N 0
+ATOM   1398   CE LYS A1294      50.927  56.274  10.788  0.00  0.00           C 0
+ATOM   1682   CE MET A1328      45.300  56.230   8.495  0.00  0.00           C 0
+ATOM   1681   SD MET A1328      46.157  56.303  10.080  0.00  0.00           S 0
+ATOM   1397   CD LYS A1294      50.087  55.739  11.938  0.00  0.00           C 0
+ATOM   1378   CA PRO A1292      49.372  48.360  12.257  0.00  0.00           C 0
+ATOM   1364    O MET A1290      49.211  45.757   8.516  0.35  4.29           O 0
+ATOM   1363    C MET A1290      50.348  45.786   8.040  0.00  0.00           C 0
+ATOM   1164  NH2 ARG A1253      44.870  48.849  12.401  0.41  1.09           N 0
+ATOM   1162   CZ ARG A1253      43.894  49.518  11.805  0.00  0.00           C 0
+ATOM   1161   NE ARG A1253      42.983  48.878  11.076  0.43  7.66           N 0
+ATOM   1391    N LYS A1294      51.169  51.865  14.032  0.00  0.00           N 0
+ATOM   1384    N VAL A1293      51.513  49.349  12.894  0.00  0.00           N 0
+ATOM   1381   CB PRO A1292      48.052  47.909  12.872  0.00  0.00           C 0
+TER
+END

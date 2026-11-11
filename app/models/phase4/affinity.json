@@ -1,0 +1,801 @@
+{
+  "schema": "mitsukeru.affinity.v1",
+  "target_names": [
+    "AKT1",
+    "ALK",
+    "BRAF",
+    "EGFR",
+    "ERBB2",
+    "ESR1",
+    "KIT",
+    "KRAS",
+    "MET",
+    "PIK3CA"
+  ],
+  "feature_recipe": "Morgan radius2 2048bits +10target +WT +40substitutiononehot +position",
+  "scope": "Assay-specific Kd model, not docking or cell efficacy; source-assigned WT is not verified atomic sequence",
+  "rows": {
+    "AKT1": {
+      "counts": {
+        "train": 29,
+        "validation": 27,
+        "calibration": 9,
+        "test": 10
+      },
+      "model_row": "AKT1",
+      "target": "AKT1",
+      "status": "available",
+      "prefix": "row0",
+      "mean": 7.265926772950602,
+      "lambda": 0.01,
+      "neural_weight": 0.5,
+      "interval_half_width_pKd": 2.735331117083671,
+      "nominal_coverage": 0.9,
+      "calibration": null,
+      "domain_similarity_threshold": 0.12156863063573838,
+      "training_smiles": [
+        "CC(=O)OC(C)(C)C(=O)Nc1cccc(-c2ccc3nc(-c4cccnc4N)n(-c4ccc(C5(N)CCC5)cc4)c3n2)c1",
+        "CC(C)(C)C(=O)Nc1cccc(-c2ccc3nc(-c4cccnc4N)n(-c4ccc(C5(N)CCC5)cc4)c3n2)c1",
+        "CC(C)(O)C(=O)Nc1cccc(-c2ccc3nc(-c4cccnc4N)n(-c4ccc(C5(N)CCC5)cc4)c3n2)c1",
+        "CCOC(=O)/C=C/c1c(O)c(O)cc(NS(=O)(=O)c2cccs2)c1SC",
+        "CN1C(=O)CCC(N2C(=O)c3cccc(NCCOCCOCCOCCOCCOCCC(=O)N4CCN(CC[C@H](NC(=O)C5(N)CCN(c6ncnc7[nH]ccc67)CC5)c5ccc(Cl)cc5)CC4)c3C2=O)C1=O",
+        "COc1cc(NS(=O)(=O)c2cccs2)c(SC)c(/C=C/C(=O)O)c1O",
+        "COc1cc([C@@H]2c3cc4c(cc3[C@H](OC(=O)Cc3ccc(NC(=O)COc5cccc(Cl)c5)cc3)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1OC",
+        "CSc1c(NS(=O)(=O)c2cccs2)cc(O)c(O)c1/C=C/C(=O)O",
+        "C[C@@H](O)CNC(=O)c1cccc(-c2ccc3nc(-c4cccnc4N)n(-c4ccc(C5(N)CCC5)cc4)c3n2)c1",
+        "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(=O)NCCCCCCCCNc4cccc5c4C(=O)N(C4CCC(=O)N(C)C4=O)C5=O)c4ccc(Cl)cc4)CC3)c21",
+        "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(=O)NCCCCCCCCNc4cccc5c4C(=O)N(C4CCC(=O)NC4=O)C5=O)c4ccc(Cl)cc4)CC3)c21",
+        "C[C@H](O)CNC(=O)c1cccc(-c2ccc3nc(-c4cccnc4N)n(-c4ccc(C5(N)CCC5)cc4)c3n2)c1",
+        "Cc1ccc(-c2csc(Cn3nc(CC4OCCCO4)c4ccccc4c3=O)n2)cc1",
+        "Cc1ccc(-c2csc(Cn3nc(NS(=O)(=O)c4cccs4)c4ccccc4c3=O)n2)cc1",
+        "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2c1cnn2C",
+        "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+        "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)CCCCCCCCCCC(=O)N2CCN(CC[C@H](NC(=O)C3(N)CCN(c4ncnc5[nH]ccc45)CC3)c3ccc(Cl)cc3)CC2)C(C)(C)C)cc1",
+        "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](OCc3ccccc3)CN2C(=O)[C@@H](NC(=O)CCCCCCCCCCC(=O)N2CCN(CC[C@H](NC(=O)C3(N)CCN(c4ncnc5[nH]ccc45)CC3)c3ccc(Cl)cc3)CC2)C(C)(C)C)cc1",
+        "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)CCCCCCCCCCC(=O)NCCNC[C@@H](C(=O)N2CCN(c3ncnc4c3[C@H](C)C[C@H]4O)CC2)c2ccc(Cl)cc2)C(C)(C)C)cc1",
+        "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@H]2C[C@H](O)CN2C(=O)[C@@H](NC(=O)CCCCCCCCCCC(=O)NCCNC[C@@H](C(=O)N2CCN(c3ncnc4c3[C@H](C)C[C@H]4O)CC2)c2ccc(Cl)cc2)C(C)(C)C)cc1",
+        "Cn1ncc(Cl)c1-c1cc(C(=O)N[C@H](CN)Cc2ccc(F)c(F)c2)oc1Cl",
+        "NC(=O)c1ccc2nc(-c3ccc(C4(N)CCC4)cc3)c(-c3ccccc3)n2n1",
+        "NC1(C(=O)N[C@@H](CCN2CCN(C(=O)CCOCCOCCOCCOCCOCCNc3cccc4c3C(=O)N(C3CCC(=O)NC3=O)C4=O)CC2)c2ccc(Cl)cc2)CCN(c2ncnc3[nH]ccc23)CC1",
+        "NC1(C(=O)N[C@@H](CCO)c2ccc(Cl)cc2)CCN(c2nc[nH]c3nccc2-3)CC1",
+        "Nc1ncccc1-c1nc2ccc(-c3cccc(N4CCC(C(=O)N5CCOCC5)CC4)c3)nc2n1-c1ccc(C2(N)CCC2)cc1",
+        "Nc1ncccc1-c1nc2ccc(-c3cccc(N4CCS(=O)(=O)CC4)c3)nc2n1-c1ccc(C2(N)CCC2)cc1",
+        "Nc1ncccc1-c1nc2ccc(-c3cccc(NC(=O)C4CC4)c3)nc2n1-c1ccc(C2(N)CCC2)cc1",
+        "Nc1ncccc1-c1nc2ccc(Sc3ccccc3)nc2n1-c1ccc(C2(N)CCC2)cc1",
+        "O=C(O)c1ccccc1C(=O)Nc1ccccc1SCCS(=O)(=O)c1ccc(Cl)cc1"
+      ],
+      "validation": {
+        "n": 27,
+        "RMSE_pKd": 0.8457734623434772,
+        "MAE_pKd": 0.6939514701727106,
+        "spearman": 0.6779661095985708,
+        "hit_accuracy": 0.5925925925925926,
+        "balanced_accuracy": 0.7380952380952381,
+        "average_precision": 1.0,
+        "ROC_AUC": 1.0,
+        "MCC": 0.4099600308453939,
+        "positives": 6
+      },
+      "calibration_sample_count": 9,
+      "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift"
+    },
+    "ALK": {
+      "counts": {
+        "train": 23,
+        "validation": 3,
+        "calibration": 5,
+        "test": 3
+      },
+      "model_row": "ALK",
+      "target": "ALK",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "ALK(C1156Y)": {
+      "counts": {
+        "train": 1,
+        "validation": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "model_row": "ALK(C1156Y)",
+      "target": "ALK",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "ALK(F1174L)": {
+      "counts": {
+        "train": 1,
+        "validation": 0,
+        "calibration": 1,
+        "test": 0
+      },
+      "model_row": "ALK(F1174L)",
+      "target": "ALK",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "ALK(L1196M)": {
+      "counts": {
+        "train": 1,
+        "validation": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "model_row": "ALK(L1196M)",
+      "target": "ALK",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "BRAF": {
+      "counts": {
+        "train": 30,
+        "validation": 20,
+        "calibration": 22,
+        "test": 15
+      },
+      "model_row": "BRAF",
+      "target": "BRAF",
+      "status": "available",
+      "prefix": "row5",
+      "mean": 6.811377690270715,
+      "lambda": 1.0,
+      "neural_weight": 0.25,
+      "interval_half_width_pKd": 1.6803336642567572,
+      "nominal_coverage": 0.9,
+      "calibration": {
+        "method": "held-out calibration sigmoid",
+        "slope": 0.659974106709206,
+        "intercept": -4.0180068900559585
+      },
+      "domain_similarity_threshold": 0.22731958627700805,
+      "training_smiles": [
+        "CC(C)(C)c1nc(-c2cccc(NS(=O)(=O)c3c(F)cccc3F)c2F)c(-c2ccnc(N)n2)s1",
+        "CC(C)[C@@H]1NC(=O)[C@H](Cc2cnc[nH]2)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](N)CCCCNC(=O)CC[C@@H](C(N)O)NC(=O)[C@H](C)NC1=O",
+        "CCCS(=O)(=O)Nc1cc(F)c(C(=O)c2c[nH]c3ncc(-c4ccc(Cl)cc4)cc23)c(F)c1",
+        "CCCS(=O)(=O)Nc1cc(F)c(C(=O)c2c[nH]c3ncc(Cl)cc23)c(F)c1",
+        "CCCS(=O)(=O)Nc1ccc(F)c(-n2cc(-c3cncnc3)c3nc(N(C)C4CCN(C(=O)CCOCCOCCOCCNc5cccc6c5C(=O)N(C5CCC(=O)N(C)C5=O)C6=O)CC4)ccc32)c1F",
+        "CCCS(=O)(=O)Nc1ccc(F)c(-n2cc(-c3cncnc3)c3nc(N(C)C4CCN(C(=O)CCOCCOCCOCCNc5cccc6c5C(=O)N(C5CCC(=O)NC5=O)C6=O)CC4)ccc32)c1F",
+        "CCCS(=O)(=O)Nc1ccc(F)c(-n2cc(-c3cncnc3)c3nc(N(C)C4CCN(CC)CC4)ccc32)c1F",
+        "CCCS(=O)(=O)Nc1ccc(F)c(C(=O)c2c[nH]c3ncc(-c4ccc(Cl)cc4)cc23)c1F",
+        "CCN(C)S(=O)(=O)Nc1cc(F)c(C(=O)c2c[nH]c3ncc(-c4ccc(Cl)cc4)cc23)c(F)c1",
+        "CCN(C)S(=O)(=O)Nc1cc(F)c(C(=O)c2c[nH]c3ncc(Cl)cc23)c(F)c1",
+        "CCN1CCN(Cc2ccc(NC(=O)Nc3ccc(Oc4cc(NC)ncn4)cc3)cc2C(F)(F)F)CC1",
+        "CCN1CCN(Cc2ccc(NC(=O)c3cccc(-c4ccc5nc(NC(=O)C6CC6)sc5n4)c3)cc2C(F)(F)F)CC1",
+        "CC[C@H](C)[C@@H]1NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](C(C)C)NC(=O)[C@H](Cc2cnc[nH]2)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H]([C@@H](C)O)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](NC(=O)[C@@H](N)C(C)C)CSSC[C@@H](C(=O)N[C@@H](CCSC)C(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC1=O",
+        "CC[C@H](C)[C@H](NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H](NC(=O)[C@H](C)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](N)C(C)C)[C@@H](C)O)C(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCSC)C(=O)NCC(=O)O",
+        "CN(C)CCOc1ccc(-c2nc(-c3ccncc3)c(-c3ccc4c(c3)CC/C4=N\\O)[nH]2)cc1",
+        "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3cc(C(C)(C)C)nn3-c3ccc4ncccc4c3)c(F)c2)ccn1",
+        "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)c(F)c2)ccn1",
+        "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1",
+        "C[C@@H](NC(=O)c1ncnc(N)c1Cl)c1ncc(C(=O)Nc2cc(C(F)(F)F)c(Cl)cn2)s1",
+        "Cc1ccc(-n2nc(C(C)(C)C)cc2NC(=O)Nc2ccc(OCCN3CCOCC3)c3ccccc23)cc1",
+        "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2c1cnn2C",
+        "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+        "Cc1ccc(NC(=O)c2ccnc(C(F)(F)F)c2)cc1-c1cc(OCCO)nc(N2CCOCC2)c1",
+        "Cc1ccc(Nc2nccc(N(C)c3ccc4c(C)n(C)nc4c3)n2)cc1S(N)(=O)=O",
+        "NS(=O)(=O)c1ccc(-c2cnc3[nH]nc(C(=O)c4c(F)ccc(NS(=O)(=O)Cc5ccccc5)c4F)c3c2)cc1",
+        "Nc1ccc(-c2cnc3[nH]nc(C(=O)c4c(F)ccc(NS(=O)(=O)Cc5ccccc5)c4F)c3c2)cc1",
+        "O/N=C1/CCc2cc(-c3[nH]c(-c4ccccc4)nc3-c3ccncc3)ccc21",
+        "Oc1cc(-c2[nH]c(-c3ccccc3)nc2-c2ccnnc2)ccc1Cl",
+        "Oc1cc(-c2[nH]c(-c3ccco3)nc2-c2ccncc2)ccc1Cl",
+        "Oc1cccc(-c2nc(N3CCOCC3)c3oc4ncccc4c3n2)c1"
+      ],
+      "validation": {
+        "n": 20,
+        "RMSE_pKd": 0.4510999193641164,
+        "MAE_pKd": 0.36791447268041005,
+        "spearman": 0.3420188038260316,
+        "hit_accuracy": 0.95,
+        "balanced_accuracy": 0.8333333333333333,
+        "average_precision": 0.8666666666666667,
+        "ROC_AUC": 0.9607843137254901,
+        "MCC": 0.7934920476158722,
+        "positives": 3
+      },
+      "calibration_sample_count": 22,
+      "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift"
+    },
+    "BRAF(V600E)": {
+      "counts": {
+        "train": 27,
+        "validation": 0,
+        "calibration": 4,
+        "test": 17
+      },
+      "model_row": "BRAF(V600E)",
+      "target": "BRAF",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "EGFR": {
+      "counts": {
+        "train": 53,
+        "validation": 18,
+        "calibration": 14,
+        "test": 9
+      },
+      "model_row": "EGFR",
+      "target": "EGFR",
+      "status": "available",
+      "prefix": "row7",
+      "mean": 7.166353661071025,
+      "lambda": 0.01,
+      "neural_weight": 0,
+      "interval_half_width_pKd": 2.6514977842772147,
+      "nominal_coverage": 0.9,
+      "calibration": null,
+      "domain_similarity_threshold": 0.13087719678878784,
+      "training_smiles": [
+        "Brc1cccc(Nc2ncnc3[nH]ccc23)c1",
+        "C#Cc1cccc(Nc2c(C#N)cnc3cc(OC)c(OC)cc23)c1",
+        "C#Cc1cccc(Nc2ccnc3cc(OC)c(OC)cc23)c1",
+        "C#Cc1cccc(Nc2ccnc3cc(OCCOC)c(OCCOC)cc23)c1",
+        "C#Cc1cccc(Nc2ncnc3cc4c(cc23)OCCOCCOCCO4)c1",
+        "C=CC(=O)N1CCC(Oc2cc3c(Nc4ccc(Cl)c(Cl)c4F)ncnc3cc2OC)CC1",
+        "C=CC(=O)N1CCC([C@@H]2CCNc3c(C(N)=O)c(-c4ccc(Oc5ccccc5)cc4)nn32)CC1",
+        "C=CC(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1",
+        "C=CC(=O)N1CCC[C@H](n2c(=O)n(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1",
+        "C=CC(=O)Nc1cc(Nc2nccc(-c3cn(C)c4ccccc34)n2)c(OC)cc1N(C)CCN(C)C",
+        "C=CC(=O)Nc1cc2c(Nc3ccc(F)c(Cl)c3)ncnc2cc1C#CC(C)(C)N1CCN(C)CC1",
+        "C=CC(=O)Nc1cc2c(Nc3ccc(F)c(Cl)c3)ncnc2cc1OCCCN1CCOCC1",
+        "C=CC(=O)Nc1cccc(-n2c3nc(Nc4ccc(N5CCC(N(C)C)CC5)cc4OC)ncc3c(=O)n3ccnc23)c1",
+        "C=CC(=O)Nc1cccc(Oc2nc(Nc3ccc(N4CCN(C)CC4)cc3OC)ncc2Cl)c1",
+        "CC(C)C[C@H]1CN(C(=O)Cc2ccc3c(c2)OCO3)CC(=O)N[C@@H](Cc2ccccc2)CN(C(=O)CCC2CCCCC2)CC(=O)N[C@@H](Cc2ccccc2)CN(C(=O)Cc2ccc3c(c2)OCO3)CC(=O)N[C@@H](CC(C)C)C(=O)N(CC(N)=O)C(=O)CCSCc2ccc(cc2)C(=O)N1",
+        "CCC(=O)Nc1cccc(Oc2nc(Nc3ccc(N4CCN(C)CC4)cc3OC)ncc2Cl)c1",
+        "CCN1CCN(Cc2ccc(-c3cc4c(N[C@H](C)c5ccccc5)ncnc4[nH]3)cc2)CC1",
+        "CCN1CCN(Cc2ccc(NC(=O)Nc3ccc(Oc4cc(NC)ncn4)cc3)cc2C(F)(F)F)CC1",
+        "CCOc1cc2ncc(C#N)c(Nc3ccc(F)c(Cl)c3)c2cc1NC(=O)/C=C/CN(C)C",
+        "CCOc1cc2ncc(C#N)c(Nc3ccc(OCc4cccc(F)c4)c(Cl)c3)c2cc1NC(=O)CC1CCSS1",
+        "CCOc1cc2ncc(C#N)c(Nc3ccc(OCc4ccccn4)c(Cl)c3)c2cc1NC(=O)/C=C/CN(C)C",
+        "CN1CC[C@H](c2c(O)cc(O)c3c(=O)cc(-c4ccccc4Cl)oc23)[C@H](O)C1",
+        "CNC(=O)CN1CCC(Oc2cc3c(Nc4cccc(Cl)c4F)ncnc3cc2OC)CC1",
+        "COCC(=O)NC/C=C/c1ccc2ncnc(Nc3ccc(Oc4ccc(C)nc4)c(C)c3)c2c1",
+        "COc1cc(CC(=O)N2CC(=O)N[C@@H](Cc3ccccc3)C(=O)N(CC(N)=O)C(=O)CCSCc3ccc(cc3)C(=O)N[C@@H](CCCCN)CN(C(=O)CCC3CCCCC3)CC(=O)N[C@@H](Cc3ccccc3)CN(C(=O)CCc3ccccc3)CC(=O)N[C@@H](Cc3ccccc3)C2)cc(OC)c1",
+        "COc1cc2c(Oc3ccc(NS(=O)(=O)c4c(F)cccc4F)cc3F)ccnc2cc1OCCCN1CCN(C)CC1",
+        "COc1cc2c(Oc3ccc(NS(=O)(=O)c4cc(F)ccc4F)cc3F)ccnc2cc1OCCCN1CCN(C)CC1",
+        "COc1cc2c(Oc3ccc4[nH]c(C)cc4c3F)ncnc2cc1OCCCN1CCCC1",
+        "COc1cc2ncc(C#N)c(Nc3cc(OC)c(OC)c(OC)c3)c2cc1OC",
+        "COc1cc2ncc(C#N)c(Nc3cccc(Br)c3)c2cc1OC",
+        "COc1cc2nccc(Nc3cc(OC)c(OC)c(OC)c3)c2cc1OC",
+        "COc1cc2nccc(Nc3cccc(Br)c3)c2cc1OC",
+        "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1NC(=O)/C=C/CN1CCCCC1",
+        "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCN(C(=O)CCCCCCCCCC(=O)N[C@H](C(=O)N2C[C@@H](O)C[C@@H]2C(=O)NCc2ccc(-c3scnc3C)cc2)C(C)(C)C)CC1",
+        "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCN(C(=O)CCCCCCCCCC(=O)N[C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)NCc2ccc(-c3scnc3C)cc2)C(C)(C)C)CC1",
+        "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCN(C(=O)CCCCCCCCCCNC(=O)C[C@H](NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](c2cc(C)no2)C(C)C)c2ccc(-c3scnc3C)cc2)CC1",
+        "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCN(C(=O)CCCCCCCCCCNC(=O)C[C@H](NC(=O)[C@@H]2C[C@H](O)CN2C(=O)[C@@H](c2cc(C)no2)C(C)C)c2ccc(-c3scnc3C)cc2)CC1",
+        "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCN(CCC(=O)NCCCCCCCCOc2cccc3c2C(=O)N(C2CCC(=O)N(C)C2=O)C3=O)CC1",
+        "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCN(CCC(=O)NCCCCCCCCOc2cccc3c2C(=O)N(C2CCC(=O)NC2=O)C3=O)CC1",
+        "COc1cc2ncnc3c2cc1OCCCCCN(C)Cc1ccc(Br)cc1N3",
+        "COc1cccc(Nc2ncnn3ccc(CN4CC[C@@H](N)[C@H](O)C4)c23)c1",
+        "CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+        "C[C@@H]1COC(Nc2ccc3ncnc(Nc4ccc(OCc5nccs5)c(Cl)c4)c3c2)=N1",
+        "Cc1c(NC(=O)OC[C@@H]2COCCN2)cn2ncnc(Nc3ccc4c(cnn4Cc4cccc(F)c4)c3)c12",
+        "Cc1cc(Nc2ncnc3ccc(NC4=NC(C)(C)CO4)cc23)ccc1Oc1ccn2ncnc2c1",
+        "Cc1ccc(-n2nc(C(C)(C)C)cc2NC(=O)Nc2ccc(OCCN3CCOCC3)c3ccccc23)cc1",
+        "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2c1cnn2C",
+        "Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12",
+        "Cn1cc(-c2[nH]c3cc(NC(=O)[C@H](N)C4CCCCC4)cc4c3c2C=NNC4=O)cn1",
+        "NC(=O)Nc1cc(-c2cccc(F)c2)sc1C(=O)N[C@H]1CCCNC1",
+        "O=C(Nc1ccc(Nc2ncnc3[nH]ccc23)cc1)c1ccccc1",
+        "O=C(Nc1ccccc1)c1ccc(Nc2ncnc3[nH]ccc23)cc1",
+        "c1ccc(COc2ccc(Nc3ncnc4[nH]ccc34)cc2)cc1"
+      ],
+      "validation": {
+        "n": 18,
+        "RMSE_pKd": 1.295614204536254,
+        "MAE_pKd": 1.1523516856222193,
+        "spearman": 0.4097007223942208,
+        "hit_accuracy": 0.5555555555555556,
+        "balanced_accuracy": 0.4666666666666667,
+        "average_precision": 0.4722222222222222,
+        "ROC_AUC": 0.5333333333333333,
+        "MCC": -0.050964719143762556,
+        "positives": 3
+      },
+      "calibration_sample_count": 14,
+      "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift"
+    },
+    "EGFR(G719C)": {
+      "counts": {
+        "train": 9,
+        "validation": 4,
+        "calibration": 6,
+        "test": 5
+      },
+      "model_row": "EGFR(G719C)",
+      "target": "EGFR",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "EGFR(G719S)": {
+      "counts": {
+        "train": 8,
+        "validation": 2,
+        "calibration": 6,
+        "test": 4
+      },
+      "model_row": "EGFR(G719S)",
+      "target": "EGFR",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "EGFR(L858R)": {
+      "counts": {
+        "train": 16,
+        "validation": 3,
+        "calibration": 14,
+        "test": 8
+      },
+      "model_row": "EGFR(L858R)",
+      "target": "EGFR",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "EGFR(L861Q)": {
+      "counts": {
+        "train": 7,
+        "validation": 2,
+        "calibration": 7,
+        "test": 6
+      },
+      "model_row": "EGFR(L861Q)",
+      "target": "EGFR",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "EGFR(T790M)": {
+      "counts": {
+        "train": 2,
+        "validation": 1,
+        "calibration": 1,
+        "test": 1
+      },
+      "model_row": "EGFR(T790M)",
+      "target": "EGFR",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "ERBB2": {
+      "counts": {
+        "train": 18,
+        "validation": 5,
+        "calibration": 14,
+        "test": 4
+      },
+      "model_row": "ERBB2",
+      "target": "ERBB2",
+      "status": "available",
+      "prefix": "row13",
+      "mean": 6.330394385903943,
+      "lambda": 10.0,
+      "neural_weight": 0.25,
+      "interval_half_width_pKd": 2.0155323019084497,
+      "nominal_coverage": 0.9,
+      "calibration": null,
+      "domain_similarity_threshold": 0.19568965807557107,
+      "training_smiles": [
+        "C=CC(=O)N1CCC([C@@H]2CCNc3c(C(N)=O)c(-c4ccc(Oc5ccccc5)cc4)nn32)CC1",
+        "C=CC(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1",
+        "C=CC(=O)Nc1cc2c(Nc3ccc(F)c(Cl)c3)ncnc2cc1OCCCN1CCOCC1",
+        "CC#CC(=O)N1CC[C@@H](n2c(=O)n(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1",
+        "CCCCCCCCCCCCCCCCCC(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CC(=O)N[C@@H](Cc1ccccc1)C(=O)O)c1cccc2ccccc12",
+        "CCOc1cc2ncc(C#N)c(Nc3ccc(F)c(Cl)c3)c2cc1NC(=O)/C=C/CN(C)C",
+        "CC[C@H](C)[C@H](NC(=O)[C@@H](N)CCCNC(=N)N)C(=O)N[C@@H](CCCCN)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCCN)C(=O)NCC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](C(=O)N[C@@H](CCCNC(=N)N)C(=O)O)[C@@H](C)O",
+        "CC[C@H](C)[C@H](NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](C)NC(C)=O)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N1CCC[C@H]1C(=O)N[C@H](C(=O)N[C@@H](CC(N)=O)C(=O)NCC(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@H](C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](Cc1ccc(O)cc1)C(N)=O)[C@@H](C)O)[C@@H](C)O",
+        "CC[C@H](C)[C@H]1C(=O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)C[C@@H](c2cccc3ccccc23)NC(=O)N[C@H]2CSSC[C@H](NC(=O)C[C@@H](c3cccc4ccccc34)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H]3CCCN3C(=O)[C@@H]3CCCN13)C(=O)N[C@@H](Cc1ccccc1)C(=O)N1CCC[C@H]1C(=O)N[C@@H](CC(=O)O)C(=O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](Cc1ccccc1)NC2=O",
+        "CN(C)c1ccc(/C=C/c2ccc3ncnc(NCc4ccccc4)c3c2)cc1",
+        "COCC(=O)NC/C=C/c1ccc2ncnc(Nc3ccc(Oc4ccc(C)nc4)c(C)c3)c2c1",
+        "COc1cc2/c(=N/c3ccc(Br)cc3F)nc[nH]c2cc1OCC1CCN(C)CC1",
+        "CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+        "CSCC[C@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H]1CSSC[C@H](NC(=O)[C@@H](N)Cc2ccccc2)C(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)NCC(=O)N[C@@H](Cc2ccccc2)C(=O)N[C@@H](Cc2ccc(O)cc2)C(=O)N[C@@H](C)C(=O)N1)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@H](C(=O)O)C(C)C",
+        "N=C(N)NCCC[C@H](N)C(=O)N[C@@H](CC(=O)N[C@@H](Cc1ccccc1)C(=O)O)c1cccc2ccccc12",
+        "N=C(N)NCCC[C@H](NC(=O)CNC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@@H]1CCCN1C(=O)[C@@H]1CCCN1C(=O)[C@@H](N)CC(N)=O)C(=O)N[C@@H](CO)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](CC(N)=O)C(=O)N[C@@H](CCC(N)=O)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCCN)C(=O)O",
+        "N=C(N)NCCC[C@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CO)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)CNC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)CC(N)=O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CCCCN)C(=O)O",
+        "N=C(N)NCCC[C@H](NC(=O)[C@H](CCC(N)=O)NC(=O)[C@H](CC(N)=O)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CO)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)CNC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CC(N)=O)NC(=O)[C@@H]1CCCN1C(=O)[C@@H](N)CC(N)=O)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@H](C=O)CCCCN"
+      ],
+      "validation": {
+        "n": 5,
+        "RMSE_pKd": 1.11064850569678,
+        "MAE_pKd": 0.9264717949425044,
+        "spearman": 0.7,
+        "hit_accuracy": 0.8,
+        "balanced_accuracy": 0.5,
+        "average_precision": 1.0,
+        "ROC_AUC": 1.0,
+        "MCC": 0.0,
+        "positives": 1
+      },
+      "calibration_sample_count": 14,
+      "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift"
+    },
+    "ESR1": {
+      "counts": {
+        "train": 22,
+        "validation": 2,
+        "calibration": 4,
+        "test": 6
+      },
+      "model_row": "ESR1",
+      "target": "ESR1",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "KIT": {
+      "counts": {
+        "train": 18,
+        "validation": 15,
+        "calibration": 13,
+        "test": 10
+      },
+      "model_row": "KIT",
+      "target": "KIT",
+      "status": "available",
+      "prefix": "row15",
+      "mean": 7.232272758503021,
+      "lambda": 0.1,
+      "neural_weight": 0.25,
+      "interval_half_width_pKd": 1.472023308961952,
+      "nominal_coverage": 0.9,
+      "calibration": null,
+      "domain_similarity_threshold": 0.15878459215164184,
+      "training_smiles": [
+        "C=CC(=O)Nc1cc2c(Nc3ccc(F)c(Cl)c3)ncnc2cc1OCCCN1CCOCC1",
+        "CC(C)(C)c1cc(NC(=O)Nc2ccc(-c3cn(-c4ccc(OCCN5CCOCC5)cc4Cl)nn3)cc2)no1",
+        "CCN1CCN(Cc2ccc(NC(=O)Nc3ccc(Oc4cc(NC)ncn4)cc3)cc2C(F)(F)F)CC1",
+        "CCN1CCN(Cc2ccc(NC(=O)c3cccc(-c4ccc5nc(NC(=O)C6CC6)sc5n4)c3)cc2C(F)(F)F)CC1",
+        "CN1CCC(Nc2ccc(C(=O)Nc3cc(-c4cc(C#N)cs4)n[nH]3)cc2)CC1",
+        "CN1CCN(c2ccc3nc(-c4c(N)c5c(F)cccc5[nH]c4=O)[nH]c3c2)CC1",
+        "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1",
+        "COc1cc2/c(=N/c3ccc(Br)cc3F)nc[nH]c2cc1OCC1CCN(C)CC1",
+        "COc1cc2c(Oc3ccc(Nc4nn(C)cc4C(=O)NC4CCCCC4)cc3F)ccnc2cc1OCCCN1CCOCC1",
+        "COc1n[nH]c2ncc(C#Cc3c(F)ccc(NS(=O)(=O)c4cccc(C#N)c4)c3F)cc12",
+        "Cc1[nH]c(/C=C2\\C(=O)Nc3ccc(F)cc32)c(C)c1C(=O)NC[C@H](O)CN1CCOCC1",
+        "Cc1cc(Nc2cc(N3CCN(C)CC3)nc(Sc3ccc(NC(=O)C4CC4)cc3)n2)n[nH]1",
+        "Cc1ccc(-n2nc(C(C)(C)C)cc2NC(=O)Nc2ccc(OCCN3CCOCC3)c3ccccc23)cc1",
+        "Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+        "Cc1ccc(Nc2nccc(N(C)c3ccc4c(C)n(C)nc4c3)n2)cc1S(N)(=O)=O",
+        "Cn1cc(NC(=O)c2cc(C(=O)c3c(Cl)ccc(Cl)c3F)c[nH]2)cn1",
+        "O=C(NCCc1cccs1)c1cc(Oc2ccc(NC(=O)c3cn(-c4ccc(F)cc4)c4ccccc4c3=O)cc2)ccn1",
+        "O=c1c2cc(-c3ccnc4ccccc34)ccc2ncn1-c1ccc(N2CCOCC2)cc1"
+      ],
+      "validation": {
+        "n": 15,
+        "RMSE_pKd": 1.3092741681001816,
+        "MAE_pKd": 1.122814896312032,
+        "spearman": 0.2270362405992809,
+        "hit_accuracy": 0.3333333333333333,
+        "balanced_accuracy": 0.5,
+        "average_precision": 0.6333333333333333,
+        "ROC_AUC": 0.6099999999999999,
+        "MCC": 0.0,
+        "positives": 5
+      },
+      "calibration_sample_count": 13,
+      "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift"
+    },
+    "KIT(D816H)": {
+      "counts": {
+        "train": 0,
+        "validation": 0,
+        "calibration": 1,
+        "test": 0
+      },
+      "model_row": "KIT(D816H)",
+      "target": "KIT",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "KIT(D816V)": {
+      "counts": {
+        "train": 9,
+        "validation": 4,
+        "calibration": 7,
+        "test": 7
+      },
+      "model_row": "KIT(D816V)",
+      "target": "KIT",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "KIT(L576P)": {
+      "counts": {
+        "train": 2,
+        "validation": 2,
+        "calibration": 2,
+        "test": 2
+      },
+      "model_row": "KIT(L576P)",
+      "target": "KIT",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "KIT(V559D)": {
+      "counts": {
+        "train": 12,
+        "validation": 4,
+        "calibration": 6,
+        "test": 5
+      },
+      "model_row": "KIT(V559D)",
+      "target": "KIT",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "KRAS": {
+      "counts": {
+        "train": 16,
+        "validation": 1,
+        "calibration": 2,
+        "test": 3
+      },
+      "model_row": "KRAS",
+      "target": "KRAS",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "KRAS(G12C)": {
+      "counts": {
+        "train": 1,
+        "validation": 0,
+        "calibration": 1,
+        "test": 1
+      },
+      "model_row": "KRAS(G12C)",
+      "target": "KRAS",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "KRAS(G12D)": {
+      "counts": {
+        "train": 27,
+        "validation": 5,
+        "calibration": 10,
+        "test": 2
+      },
+      "model_row": "KRAS(G12D)",
+      "target": "KRAS",
+      "status": "available",
+      "prefix": "row22",
+      "mean": 6.7573746711778275,
+      "lambda": 0.1,
+      "neural_weight": 1.0,
+      "interval_half_width_pKd": 2.040908538553566,
+      "nominal_coverage": 0.9,
+      "calibration": null,
+      "domain_similarity_threshold": 0.47184920459985735,
+      "training_smiles": [
+        "CC(=O)N1CCC(N2CCCCCN3/C(=N/S(=O)(=O)c4ccc(O)c(c4)C2=O)Sc2c(Cl)ccc(O)c23)CC1",
+        "CC(C)CN1[C@@H]2CC[C@H]1C[C@@H](N1CCCCCN3/C(=N/S(=O)(=O)c4ccc(O)c(c4)C1=O)Sc1c(Cl)ccc(O)c13)C2",
+        "CCCCCCC[C@@H]1NC(=O)[C@@H]2CSCCCSC[C@@H](NC(=O)[C@H](Cc3c[nH]c4ccccc34)NC(=O)[C@@H]3CCCN3C(=O)[C@H](CC(=O)O)NC(=O)[C@H](Cc3ccc(F)cc3)NC(=O)CNC(=O)[C@H](CO)NC1=O)C(=O)NCCC(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCC)C(=O)N2",
+        "CCCCCCC[C@@H]1NC(=O)[C@@H]2CSCCCSC[C@H](NC(=O)[C@H](Cc3c[nH]c4ccccc34)NC(=O)[C@@H]3CCCN3C(=O)[C@H](CC(=O)O)NC(=O)[C@H](Cc3ccc(F)cc3)NC(=O)[C@H](CO)NC1=O)C(=O)NCCC(=O)N1CCC[C@H]1C(=O)N[C@@H](CCCC)C(=O)N2",
+        "CCCN1CCC(N2CCCCCN3/C(=N/S(=O)(=O)c4ccc(O)c(c4)C2=O)Sc2c(Cl)ccc(O)c23)CC1",
+        "CCCN1[C@@H]2CC[C@H]1C[C@@H](N1CCCCCN3/C(=N/S(=O)(=O)c4ccc(O)c(c4)C1=O)Sc1c(Cl)ccc(O)c13)C2",
+        "CCN1CCCCCN2/C(=N/S(=O)(=O)c3ccc(O)c(c3)C1=O)Sc1c(Cl)ccc(O)c12",
+        "CC[C@H](C)[C@@H]1NC(=O)C2(CCCC2)N(C)C(=O)C[C@@H](C(=O)N2CCCCC2)N(C)C(=O)[C@H](C2CCCCC2)N(C)C(=O)C2(CCCC2)NC(=O)[C@@H]2CCCN2C(=O)[C@H](CCc2ccc(C(F)(F)F)c(Cl)c2)NC(=O)CN(C)C(=O)[C@H](CC2CCCCC2)N(C)C(=O)CN(C)C(=O)CN(C)C1=O",
+        "CC[C@H](C)[C@@H]1NC(=O)[C@H](CC(C)C)N(C)C(=O)C[C@@H](C(=O)N(C)C)N(C)C(=O)[C@H](C2CCCC2)N(C)C(=O)C2(CCCC2)NC(=O)[C@@H]2CCCN2C(=O)[C@H](CCc2ccc(C(F)(F)F)c(Cl)c2)NC(=O)CN(C)C(=O)[C@H](CC2CCCCC2)N(C)C(=O)[C@@H]2CCN2C(=O)[C@H](C)N(C)C1=O",
+        "CC[C@H](C)[C@@H]1NC(=O)[C@H](CC(C)C)N(C)C(=O)C[C@@H](C(=O)N2CCC2)N(C)C(=O)[C@H](C2CCCC2)N(C)C(=O)C2(CCCC2)NC(=O)[C@@H]2CCCN2C(=O)[C@H](CCc2ccc(C(F)(F)F)c(Cl)c2)NC(=O)CN(C)C(=O)[C@H](CC2CCCCC2)N(C)C(=O)[C@@H]2CCN2C(=O)[C@H](C)N(C)C1=O",
+        "CC[C@H](C)[C@@H]1NC(=O)[C@H](CC(C)C)N(C)C(=O)C[C@@H](C(=O)N2CCCCC2)N(C)C(=O)[C@H](C2CCCC2)N(C)C(=O)C2(CCCC2)NC(=O)[C@@H]2CCCN2C(=O)[C@H](CCc2ccc(C(F)(F)F)c(Cl)c2)NC(=O)CN(C)C(=O)[C@H](CC2CCCCC2)N(C)C(=O)[C@@H]2CCN2C(=O)[C@H](C)N(C)C1=O",
+        "CC[C@H](C)[C@@H]1NC(=O)[C@H](CC(C)C)N(C)C(=O)C[C@@H](C(=O)N2CCOCC2)N(C)C(=O)[C@H](C2CCCC2)N(C)C(=O)C2(CCCC2)NC(=O)[C@@H]2CCCN2C(=O)[C@H](CCc2ccc(C(F)(F)F)c(Cl)c2)NC(=O)CN(C)C(=O)[C@H](CC2CCCCC2)N(C)C(=O)[C@@H]2CCN2C(=O)[C@H](C)N(C)C1=O",
+        "CC[C@H](C)[C@@H]1NC(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H]2CCCN2C(=O)[C@@H](NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CCCNC(=N)N)NC(C)=O)CSSC[C@@H](C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CCCNC(=N)N)C(N)=O)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]2CCCN2C(=O)[C@H](CC(=O)O)NC(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@H](CO)NC1=O",
+        "CCn1c(-c2cc(N3CCN(C)CC3)cnc2[C@H](C)OC)c2c3cc(ccc31)-c1csc(n1)C[C@H](NC(=O)[C@H]1C[C@@H]1C)C(=O)N1CCC[C@H](N1)C(=O)OCC(C)(C)C2",
+        "CN(C)Cc1[nH]c2ccccc2c1[C@H]1NC(=O)c2ccc(O)cc21",
+        "CNCCNC1CCN(c2ncc3cc2C(=O)N([C@H]2CC[C@@H](N)CC2)CCCCCN2/C(=N/S3(=O)=O)Sc3c(Cl)ccc(O)c32)CC1",
+        "C[C@@H]1C[C@H](N2CCCCCN3/C(=N/S(=O)(=O)c4ccc(O)c(c4)C2=O)Sc2c(Cl)ccc(O)c23)C[C@H](C)N1Cc1ccccc1",
+        "Cc1ncsc1-c1ccc([C@H](CO)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@H](C(C)C)n2cc(OCCCCN3CCCN(c4nccc(-c5noc([C@@]6(C)CCCc7sc(N)c(C#N)c76)n5)n4)[C@@H](C)C3)nn2)cc1",
+        "Cn1cnc(Cn2ccc3ccc(CNCc4[nH]c5ccccc5c4[C@H]4NC(=O)c5ccc(O)cc54)cc32)c1",
+        "N[C@H]1CC[C@@H](N2CCCCCN3/C(=N/S(=O)(=O)c4ccc(O)c(c4)C2=O)Sc2c(Cl)ccc(O)c23)CC1",
+        "N[C@H]1CC[C@@H](N2CCCCCN3/C(=N/S(=O)(=O)c4cnc(N5CCNCC5)c(c4)C2=O)Sc2c(Cl)ccc(O)c23)CC1",
+        "Nc1ncc2cc1C(=O)N([C@H]1CC[C@@H](N)CC1)CCCCCN1/C(=N/S2(=O)=O)Sc2c(Cl)ccc(O)c21",
+        "O=C1c2cc(ccc2O)S(=O)(=O)/N=C2\\Sc3c(Cl)ccc(O)c3N2CCCCCCN1C1CCNCC1",
+        "O=C1c2cc(ccc2O)S(=O)(=O)/N=C2\\Sc3c(Cl)ccc(O)c3N2CCCCCN1C1CCN(CC(F)F)CC1",
+        "O=C1c2cc(ccc2O)S(=O)(=O)/N=C2\\Sc3c(Cl)ccc(O)c3N2CCCCN1C1CCNCC1",
+        "O=S(=O)(Nc1nc2c(O)ccc(Cl)c2s1)c1ccc(O)cc1",
+        "O=S(=O)(Nc1nc2c(O)ccc(Cl)c2s1)c1cccc(O)c1"
+      ],
+      "validation": {
+        "n": 5,
+        "RMSE_pKd": 1.2735921279705722,
+        "MAE_pKd": 0.9282871277355168,
+        "spearman": 0.8207826816681233,
+        "hit_accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "average_precision": 1.0,
+        "ROC_AUC": 1.0,
+        "MCC": 1.0,
+        "positives": 1
+      },
+      "calibration_sample_count": 10,
+      "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift"
+    },
+    "KRAS(G12V)": {
+      "counts": {
+        "train": 6,
+        "validation": 2,
+        "calibration": 1,
+        "test": 1
+      },
+      "model_row": "KRAS(G12V)",
+      "target": "KRAS",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "MET": {
+      "counts": {
+        "train": 52,
+        "validation": 12,
+        "calibration": 7,
+        "test": 9
+      },
+      "model_row": "MET",
+      "target": "MET",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "MET(D1228V)": {
+      "counts": {
+        "train": 15,
+        "validation": 5,
+        "calibration": 1,
+        "test": 1
+      },
+      "model_row": "MET(D1228V)",
+      "target": "MET",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "MET(M1250T)": {
+      "counts": {
+        "train": 0,
+        "validation": 1,
+        "calibration": 1,
+        "test": 1
+      },
+      "model_row": "MET(M1250T)",
+      "target": "MET",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "MET(Y1235D)": {
+      "counts": {
+        "train": 0,
+        "validation": 1,
+        "calibration": 1,
+        "test": 2
+      },
+      "model_row": "MET(Y1235D)",
+      "target": "MET",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "PIK3CA": {
+      "counts": {
+        "train": 24,
+        "validation": 3,
+        "calibration": 12,
+        "test": 8
+      },
+      "model_row": "PIK3CA",
+      "target": "PIK3CA",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "PIK3CA(C420R)": {
+      "counts": {
+        "train": 0,
+        "validation": 0,
+        "calibration": 2,
+        "test": 0
+      },
+      "model_row": "PIK3CA(C420R)",
+      "target": "PIK3CA",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "PIK3CA(E542K)": {
+      "counts": {
+        "train": 0,
+        "validation": 0,
+        "calibration": 1,
+        "test": 0
+      },
+      "model_row": "PIK3CA(E542K)",
+      "target": "PIK3CA",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "PIK3CA(E545A)": {
+      "counts": {
+        "train": 0,
+        "validation": 0,
+        "calibration": 1,
+        "test": 0
+      },
+      "model_row": "PIK3CA(E545A)",
+      "target": "PIK3CA",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "PIK3CA(E545K)": {
+      "counts": {
+        "train": 1,
+        "validation": 0,
+        "calibration": 1,
+        "test": 0
+      },
+      "model_row": "PIK3CA(E545K)",
+      "target": "PIK3CA",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "PIK3CA(H1047L)": {
+      "counts": {
+        "train": 1,
+        "validation": 0,
+        "calibration": 2,
+        "test": 1
+      },
+      "model_row": "PIK3CA(H1047L)",
+      "target": "PIK3CA",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "PIK3CA(H1047Y)": {
+      "counts": {
+        "train": 0,
+        "validation": 0,
+        "calibration": 2,
+        "test": 0
+      },
+      "model_row": "PIK3CA(H1047Y)",
+      "target": "PIK3CA",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "PIK3CA(I800L)": {
+      "counts": {
+        "train": 1,
+        "validation": 0,
+        "calibration": 1,
+        "test": 0
+      },
+      "model_row": "PIK3CA(I800L)",
+      "target": "PIK3CA",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "PIK3CA(M1043I)": {
+      "counts": {
+        "train": 0,
+        "validation": 0,
+        "calibration": 2,
+        "test": 0
+      },
+      "model_row": "PIK3CA(M1043I)",
+      "target": "PIK3CA",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    },
+    "PIK3CA(Q546K)": {
+      "counts": {
+        "train": 0,
+        "validation": 0,
+        "calibration": 2,
+        "test": 0
+      },
+      "model_row": "PIK3CA(Q546K)",
+      "target": "PIK3CA",
+      "status": "unavailable",
+      "reason": "Insufficient independent training/validation/calibration scaffold support"
+    }
+  },
+  "circuit": {
+    "mean": 7.09033390698737,
+    "scale": 1.4144659693161576,
+    "parameters": 744449,
+    "epochs": 44
+  },
+  "cohort_sha256": "d60950b6d34f79546a256ae593bfbafa1b33e5a396fa3b9055ab9cc33e46b575",
+  "protocol_sha256": "c6c51a82624fd54fe79cc45abd81abace436041942888e7f583c6822bff09802",
+  "arrays_sha256": "218bf0eea6dbbe5f3fe714273a33a0d5a2f329dd37cda0e31ad3d94a2d1e9e98"
+}

@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    26:
+HEADER 0  - Pocket Score                      : -0.0496
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.1310
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5942
+HEADER 5  - Mean B-factor of pocket residues  : 0.4196
+HEADER 6  - Hydrophobicity Score              : 29.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 268.4078
+HEADER 10 - Pocket volume (convex hull)       : 6.5908
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.7000
+ATOM   3774  NH2 ARG B 896      12.351  18.252  -5.296  0.00  0.00           N 0
+ATOM   3762   CG LEU B 895      19.016  19.931  -3.690  0.00  0.00           C 0
+ATOM   3771   NE ARG B 896      12.991  20.456  -5.382  0.52  2.19           N 0
+ATOM   4105  OE2 GLU B 936      18.351  16.635   0.571  0.56  8.57           O 0
+ATOM   3761   CB LEU B 895      18.149  20.541  -4.798  0.00  0.00           C 0
+ATOM   3733  CD2 LEU B 891      19.187  21.278   0.864  0.00  0.00           C 0
+ATOM   3769   CG ARG B 896      14.480  22.294  -5.865  0.00  0.00           C 0
+ATOM   3795  NH1 ARG B 898      11.492  25.611  -4.364  0.00  0.00           N 0
+ATOM   3770   CD ARG B 896      13.075  21.778  -5.987  0.00  0.00           C 0
+ATOM   3738   CB GLU B 892      16.296  25.861  -3.007  0.00  0.00           C 0
+ATOM   3735   CA GLU B 892      17.475  24.941  -3.378  0.00  0.00           C 0
+ATOM   4307  CG2 ILE B 961      16.185  22.638   3.089  0.00  0.00           C 0
+ATOM   3734    N GLU B 892      18.520  24.937  -2.353  0.00  0.00           N 0
+ATOM   3731   CG LEU B 891      19.948  21.854  -0.321  0.00  0.00           C 0
+ATOM   4304    O ILE B 961      15.568  25.772   2.600  0.37  3.21           O 0
+ATOM   3729    O LEU B 891      19.595  23.198  -3.273  0.00  0.00           O 0
+TER
+END

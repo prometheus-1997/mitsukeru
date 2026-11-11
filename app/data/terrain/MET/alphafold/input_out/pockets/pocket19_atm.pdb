@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    19:
+HEADER 0  - Pocket Score                      : -0.0236
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9081
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5422
+HEADER 5  - Mean B-factor of pocket residues  : 0.8730
+HEADER 6  - Hydrophobicity Score              : -2.7143
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 295.5509
+HEADER 10 - Pocket volume (convex hull)       : 8.3813
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2778
+ATOM   4345    N GLU A 549     -24.776   7.309 -42.638  0.67  1.09           N 0
+ATOM   4342   CB SER A 548     -25.245  10.145 -41.244  0.00  0.00           C 0
+ATOM   4339    N SER A 548     -24.320   8.253 -39.988  0.00  0.00           N 0
+ATOM   4257  OE1 GLN A 537     -18.462  10.720 -41.123  0.00  0.00           O 0
+ATOM   4351   CD GLU A 549     -20.974   5.640 -43.684  0.00  0.00           C 0
+ATOM   4353  OE2 GLU A 549     -20.637   6.089 -44.800  0.00  0.00           O 0
+ATOM   4405  CH2 TRP A 556     -24.896  12.509 -37.914  0.00  0.00           C 0
+ATOM   4423  OE1 GLN A 558     -23.556  15.228 -36.023  0.00  0.00           O 0
+ATOM   4422  NE2 GLN A 558     -22.562  13.384 -35.412  0.57  7.66           N 0
+ATOM   4254   CG GLN A 537     -18.057  11.662 -38.941  0.00  0.00           C 0
+ATOM   4228    O PRO A 534     -17.167  13.562 -35.803  0.00  0.00           O 0
+ATOM   4348   CB GLU A 549     -23.423   6.209 -44.337  0.00  0.00           C 0
+ATOM   4252   CB GLN A 537     -19.125  10.693 -38.407  0.00  0.00           C 0
+ATOM   4255   CD GLN A 537     -17.900  11.567 -40.454  0.00  0.00           C 0
+ATOM   4331   CB ARG A 547     -21.780   6.407 -39.556  0.00  0.00           C 0
+ATOM   4253    O GLN A 537     -21.459   9.694 -37.088  0.55  1.07           O 0
+TER
+END

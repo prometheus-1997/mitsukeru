@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    86:
+HEADER 0  - Pocket Score                      : -0.1395
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.0498
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6215
+HEADER 5  - Mean B-factor of pocket residues  : 0.7844
+HEADER 6  - Hydrophobicity Score              : 37.1667
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 339.0775
+HEADER 10 - Pocket volume (convex hull)       : 6.6201
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4375
+ATOM   2570    O CYS A 338      -9.639 -10.424  10.145  0.00  0.00           O 0
+ATOM   2576    O ALA A 339     -11.305  -7.623   9.376  0.57  5.36           O 0
+ATOM   2569   CB CYS A 338      -7.269  -8.333   9.628  0.00  0.00           C 0
+ATOM   2611   OH TYR A 343      -9.890  -6.011   2.933  0.00  0.00           O 0
+ATOM   2588    N VAL A 341     -13.643  -6.768   7.272  0.00  0.00           N 0
+ATOM   2594  CG2 VAL A 341     -12.163  -4.750   5.577  0.00  0.00           C 0
+ATOM   2578   CA ARG A 340     -13.424  -8.980   8.221  0.00  0.00           C 0
+ATOM   2610  CE2 TYR A 343     -12.149  -6.355   2.220  0.00  0.00           C 0
+ATOM   2592    O VAL A 341     -15.151  -6.350   5.074  0.79  4.29           O 0
+ATOM   2580   CB ARG A 340     -14.491 -10.006   7.813  0.00  0.00           C 0
+ATOM   2653  ND1 HIS A 349     -15.013  -7.905  -1.822  0.75  4.37           N 0
+ATOM   2608  CD2 TYR A 343     -13.305  -5.871   1.580  0.00  0.00           C 0
+ATOM   2654  CE1 HIS A 349     -16.106  -7.494  -1.159  0.00  0.00           C 0
+ATOM   2582   CG ARG A 340     -13.880 -11.344   7.375  0.00  0.00           C 0
+ATOM   2583   CD ARG A 340     -14.970 -12.243   6.778  0.00  0.00           C 0
+ATOM   2584   NE ARG A 340     -14.414 -13.497   6.231  0.46  3.28           N 0
+ATOM   2585  NH1 ARG A 340     -16.301 -14.188   5.112  0.00  0.00           N 0
+ATOM   2587   CZ ARG A 340     -15.052 -14.353   5.449  0.00  0.00           C 0
+TER
+END

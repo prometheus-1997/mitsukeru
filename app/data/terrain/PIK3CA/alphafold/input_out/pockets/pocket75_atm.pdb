@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    75:
+HEADER 0  - Pocket Score                      : -0.1177
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8129
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5435
+HEADER 5  - Mean B-factor of pocket residues  : 0.3456
+HEADER 6  - Hydrophobicity Score              : 7.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 202.6189
+HEADER 10 - Pocket volume (convex hull)       : 5.4780
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.6471
+ATOM   8656  CE1 HIS A1060     -28.103 -36.770 -10.472  0.00  0.00           C 0
+ATOM   8657  NE2 HIS A1060     -27.017 -37.482 -10.147  0.00  0.00           N 0
+ATOM   8681   NZ LYS A1063     -24.351 -32.109 -14.379  0.00  0.00           N 0
+ATOM   8679   CD LYS A1063     -25.738 -31.169 -12.515  0.00  0.00           C 0
+ATOM   8648    N HIS A1060     -25.206 -33.623  -7.567  0.70  1.09           N 0
+ATOM   8654  CD2 HIS A1060     -26.527 -36.948  -8.949  0.00  0.00           C 0
+ATOM   8653   CG HIS A1060     -27.348 -35.911  -8.590  0.00  0.00           C 0
+ATOM   8608   CA ASP A1056     -22.120 -37.700  -6.734  0.00  0.00           C 0
+ATOM   8611    O ASP A1056     -24.097 -36.306  -6.768  0.71  1.07           O 0
+ATOM   8640   CB PHE A1059     -22.102 -33.288  -8.582  0.00  0.00           C 0
+ATOM   8655  ND1 HIS A1060     -28.324 -35.812  -9.556  0.57  2.19           N 0
+ATOM   8613  OD1 ASP A1056     -20.552 -39.403  -8.364  0.00  0.00           O 0
+ATOM   8610   CB ASP A1056     -22.457 -39.184  -6.953  0.00  0.00           C 0
+ATOM   8612   CG ASP A1056     -21.304 -39.987  -7.558  0.00  0.00           C 0
+ATOM   8649   CA HIS A1060     -26.662 -33.634  -7.743  0.00  0.00           C 0
+ATOM   8639    C PHE A1059     -24.457 -32.580  -7.942  0.00  0.00           C 0
+TER
+END

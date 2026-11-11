@@ -1,0 +1,63 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   104:
+HEADER 0  - Pocket Score                      : -0.3000
+HEADER 1  - Drug Score                        : 0.0018
+HEADER 2  - Number of alpha spheres           :    60
+HEADER 3  - Mean alpha-sphere radius          : 3.9121
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4625
+HEADER 5  - Mean B-factor of pocket residues  : 0.3588
+HEADER 6  - Hydrophobicity Score              : 0.9333
+HEADER 7  - Polarity Score                    :    10
+HEADER 8  - Amino Acid based volume Score     : 3.9333
+HEADER 9  - Pocket volume (Monte Carlo)       : 814.0441
+HEADER 10 - Pocket volume (convex hull)       : 239.6901
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 8.1818
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.1833
+ATOM   5807  NH2 ARG A 756      30.632 -30.379  -4.099  0.38  6.56           N 0
+ATOM   5597    O GLY A 729      27.968 -29.441  -4.983  0.00  0.00           O 0
+ATOM   9566    O ALA A1243      32.118 -31.859  -8.919  0.52  8.57           O 0
+ATOM   5592    O SER A 728      26.099 -33.349  -5.721  0.00  0.00           O 0
+ATOM   9565   CB ALA A1243      32.506 -34.192  -7.189  0.00  0.00           C 0
+ATOM   9572   CG GLU A1244      34.921 -31.225 -12.523  0.00  0.00           C 0
+ATOM   6797   NZ LYS A 883      31.725 -26.407 -12.018  0.44  6.56           N 0
+ATOM   9568   CA GLU A1244      32.664 -32.094 -11.677  0.00  0.00           C 0
+ATOM   9559    O THR A1242      34.498 -31.638  -6.600  0.50  1.07           O 0
+ATOM   5806  NH1 ARG A 756      32.488 -29.166  -3.928  0.04  5.47           N 0
+ATOM   9551   CB PRO A1241      39.370 -30.040  -8.480  0.00  0.00           C 0
+ATOM   9555    N THR A1242      37.348 -31.341  -6.410  0.28  1.09           N 0
+ATOM   9549   CA PRO A1241      39.264 -29.892  -6.958  0.00  0.00           C 0
+ATOM   5591   CB SER A 728      27.193 -33.914  -2.925  0.00  0.00           C 0
+ATOM   6529   NE ARG A 849      19.690 -28.902 -13.323  0.53  2.19           N 0
+ATOM   6641  OD2 ASP A 863      19.749 -26.219  -7.102  0.64  2.14           O 0
+ATOM   6540  OD1 ASN A 850      17.429 -27.906  -9.972  0.41  3.21           O 0
+ATOM   6528   CD ARG A 849      19.124 -30.253 -13.179  0.00  0.00           C 0
+ATOM   6795   CD LYS A 883      30.200 -24.450 -12.327  0.00  0.00           C 0
+ATOM   5601   CB ALA A 730      27.611 -26.518  -8.107  0.00  0.00           C 0
+ATOM   5602    O ALA A 730      28.763 -25.970  -5.024  0.63  6.43           O 0
+ATOM   5596    C GLY A 729      27.100 -29.430  -5.864  0.00  0.00           C 0
+ATOM   6526    O ARG A 849      15.636 -30.976  -9.572  0.00  0.00           O 0
+ATOM   6525   CB ARG A 849      17.115 -31.555 -12.317  0.00  0.00           C 0
+ATOM   9579   CB ASN A1245      27.797 -31.893 -12.371  0.00  0.00           C 0
+ATOM   9571    O GLU A1244      31.335 -33.921 -12.503  0.48  8.57           O 0
+ATOM   9576    N ASN A1245      30.263 -31.968 -12.212  0.50  1.09           N 0
+ATOM   9580    O ASN A1245      29.408 -30.340 -14.419  0.41  1.07           O 0
+ATOM   9569    C GLU A1244      31.350 -32.745 -12.145  0.00  0.00           C 0
+ATOM   9564    C ALA A1243      32.900 -32.733  -9.293  0.00  0.00           C 0
+ATOM   9557    C THR A1242      35.219 -32.557  -6.987  0.00  0.00           C 0
+ATOM   9610   OH TYR A1248      22.416 -26.043 -12.392  0.68  4.29           O 0
+ATOM   5595   CA GLY A 729      26.036 -30.523  -5.946  0.00  0.00           C 0
+ATOM   9582  ND2 ASN A1245      25.380 -31.958 -12.735  0.69  7.66           N 0
+ATOM   5599   CA ALA A 730      27.907 -27.307  -6.824  0.00  0.00           C 0
+ATOM   5612  CE2 PHE A 731      23.506 -24.414  -7.799  0.00  0.00           C 0
+ATOM   5610  CD2 PHE A 731      23.718 -24.987  -6.532  0.00  0.00           C 0
+ATOM   9607  CD2 TYR A1248      25.675 -27.309 -13.536  0.00  0.00           C 0
+ATOM   9603   CB TYR A1248      27.663 -26.196 -14.645  0.00  0.00           C 0
+ATOM   9609  CE2 TYR A1248      24.387 -27.249 -12.969  0.00  0.00           C 0
+ATOM   5598    N ALA A 730      27.018 -28.469  -6.788  0.56  6.56           N 0
+TER
+END

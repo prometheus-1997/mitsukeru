@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    15:
+HEADER 0  - Pocket Score                      : 0.0357
+HEADER 1  - Drug Score                        : 0.0029
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.0187
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6679
+HEADER 5  - Mean B-factor of pocket residues  : 0.8936
+HEADER 6  - Hydrophobicity Score              : 41.6667
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 326.8303
+HEADER 10 - Pocket volume (convex hull)       : 15.1202
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3125
+ATOM   7435   CB ILE A 961      14.042 -15.500 -31.965  0.00  0.00           C 0
+ATOM   7443   CB ASP A 962      10.519 -11.888 -30.681  0.00  0.00           C 0
+ATOM   7440    N ASP A 962      12.037 -13.746 -30.376  0.70  1.09           N 0
+ATOM   7438  CG2 ILE A 961      15.143 -14.424 -31.886  0.00  0.00           C 0
+ATOM   7269   CZ ARG A 940      14.414 -21.285 -31.666  0.00  0.00           C 0
+ATOM   7266   NE ARG A 940      13.571 -22.094 -31.060  0.00  0.00           N 0
+ATOM   7268  NH2 ARG A 940      14.128 -20.023 -31.654  0.40  2.19           N 0
+ATOM   7249    O GLY A 938      14.570 -23.353 -35.202  0.00  0.00           O 0
+ATOM   7393  CG1 VAL A 956       7.220 -23.192 -32.425  0.00  0.00           C 0
+ATOM   7264   CG ARG A 940      13.069 -24.314 -32.043  0.00  0.00           C 0
+ATOM   7431   CE MET A 960       7.454 -16.259 -32.904  0.00  0.00           C 0
+ATOM   7432    N ILE A 961      12.128 -16.562 -30.755  0.47  2.19           N 0
+ATOM   7437  CG1 ILE A 961      14.614 -16.786 -32.598  0.00  0.00           C 0
+ATOM   7468   SG CYS A 965       6.510 -12.129 -31.267  0.00  0.00           S 0
+ATOM   8739   SG CYS A1133       5.878 -12.001 -34.825  0.00  0.00           S 0
+ATOM   7414    O TRP A 959      11.865 -19.967 -29.894  0.51  1.07           O 0
+ATOM   7425   CA MET A 960      10.126 -17.785 -30.006  0.00  0.00           C 0
+ATOM   7430   SD MET A 960       7.702 -17.939 -32.266  0.00  0.00           S 0
+ATOM   7392    O VAL A 956       7.997 -21.479 -29.748  0.52  1.07           O 0
+TER
+END

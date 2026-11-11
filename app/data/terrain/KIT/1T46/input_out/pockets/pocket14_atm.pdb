@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : -0.0807
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.7708
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4193
+HEADER 5  - Mean B-factor of pocket residues  : 0.3148
+HEADER 6  - Hydrophobicity Score              : 6.4286
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 253.5598
+HEADER 10 - Pocket volume (convex hull)       : 9.7824
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2222
+ATOM   1455    O SER A 821      40.618  40.350  35.148  0.00  0.00           O 0
+ATOM   1556   CG LYS A 834      42.170  37.145  29.326  0.00  0.00           C 0
+ATOM   1461    O ASN A 822      37.879  37.771  33.427  0.50  3.21           O 0
+ATOM   1484  CG2 VAL A 824      39.234  41.953  31.899  0.00  0.00           C 0
+ATOM   1885   CA PRO A 874      46.322  42.510  29.830  0.00  0.00           C 0
+ATOM   1891    N VAL A 875      43.971  42.712  29.212  0.80  4.37           N 0
+ATOM   1888   CB PRO A 874      46.804  43.848  30.399  0.00  0.00           C 0
+ATOM   1558   CE LYS A 834      44.322  38.237  29.947  0.00  0.00           C 0
+ATOM   1559   NZ LYS A 834      45.687  38.053  30.523  0.00  0.00           N 0
+ATOM   1464  OD1 ASN A 822      41.683  35.728  35.573  0.63  6.43           O 0
+ATOM   1845   OG SER A 868      45.380  34.338  36.400  0.50  8.57           O 0
+ATOM   1844   CB SER A 868      45.880  34.339  35.076  0.00  0.00           C 0
+ATOM   1457   OG SER A 821      42.513  39.800  38.127  0.00  0.00           O 0
+ATOM   1897  CG2 VAL A 875      41.644  40.815  29.048  0.00  0.00           C 0
+ATOM   1557   CD LYS A 834      43.428  37.017  30.166  0.00  0.00           C 0
+ATOM   1459   CA ASN A 822      39.458  37.817  35.246  0.00  0.00           C 0
+TER
+END

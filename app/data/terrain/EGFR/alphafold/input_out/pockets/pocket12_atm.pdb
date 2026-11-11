@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : -0.0214
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.7466
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5303
+HEADER 5  - Mean B-factor of pocket residues  : 0.9577
+HEADER 6  - Hydrophobicity Score              : 31.2000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 205.2878
+HEADER 10 - Pocket volume (convex hull)       : 9.8657
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.7222
+ATOM   1182   OG SER A 151      -8.858 -29.139  14.263  0.00  0.00           O 0
+ATOM   1164  NH2 ARG A 149      -6.734 -27.667  11.309  0.00  0.00           N 0
+ATOM    957   OG SER A 123      -6.801 -25.279  18.081  0.00  0.00           O 0
+ATOM   1190  OD1 ASN A 152      -7.922 -29.496  16.804  0.00  0.00           O 0
+ATOM   1180   CB SER A 151      -9.861 -28.141  14.206  0.00  0.00           C 0
+ATOM    950  CD1 LEU A 122      -8.431 -22.805  12.278  0.00  0.00           C 0
+ATOM    891  OE1 GLU A 114      -4.797 -23.974   8.711  0.00  0.00           O 0
+ATOM    882   OH TYR A 113      -5.820 -20.137  10.805  0.00  0.00           O 0
+ATOM    264  CD1 LEU A  38      -3.628 -19.499  13.444  0.00  0.00           C 0
+ATOM    713  CD2 LEU A  93      -5.367 -20.919  19.337  0.00  0.00           C 0
+ATOM    947   CB LEU A 122      -9.204 -23.222  14.630  0.00  0.00           C 0
+ATOM    951  CD2 LEU A 122      -9.825 -24.790  12.713  0.00  0.00           C 0
+ATOM    265  CD2 LEU A  38      -5.609 -18.198  14.151  0.00  0.00           C 0
+ATOM    955   CB SER A 123      -7.299 -24.207  18.862  0.00  0.00           C 0
+ATOM    948    O LEU A 122      -9.460 -22.267  17.431  0.00  0.00           O 0
+ATOM    704   CB ALA A  92      -8.859 -19.336  15.651  0.00  0.00           C 0
+ATOM    711   CG LEU A  93      -5.776 -19.561  18.764  0.00  0.00           C 0
+TER
+END

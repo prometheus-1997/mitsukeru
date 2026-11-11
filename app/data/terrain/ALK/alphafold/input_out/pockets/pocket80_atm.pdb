@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    80:
+HEADER 0  - Pocket Score                      : -0.1460
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 4.0622
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5246
+HEADER 5  - Mean B-factor of pocket residues  : 0.0774
+HEADER 6  - Hydrophobicity Score              : 34.4000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 332.3963
+HEADER 10 - Pocket volume (convex hull)       : 16.5545
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3810
+ATOM  11493  CD1 LEU A1502     -20.883  11.762  20.788  0.00  0.00           C 0
+ATOM  11494  CD2 LEU A1502     -21.508   9.381  20.957  0.00  0.00           C 0
+ATOM  11480  OG1 THR A1500     -20.886  10.721  26.191  0.66  6.43           O 0
+ATOM  12063   CB HIS A1576     -27.979   8.777  25.102  0.00  0.00           C 0
+ATOM  12064    O HIS A1576     -27.064   6.212  24.039  0.00  0.00           O 0
+ATOM  11479  CG2 THR A1500     -21.353   8.899  27.619  0.00  0.00           C 0
+ATOM  11477   CB THR A1500     -20.461   9.410  26.488  0.00  0.00           C 0
+ATOM  12082   CA PRO A1578     -27.522   7.198  18.276  0.00  0.00           C 0
+ATOM  12081    N PRO A1578     -27.440   6.673  19.635  0.00  0.00           N 0
+ATOM  12067  ND1 HIS A1576     -29.688  10.686  24.721  0.00  0.00           N 0
+ATOM  12074    O PHE A1577     -29.649   6.292  19.854  0.00  0.00           O 0
+ATOM  12084   CB PRO A1578     -26.346   8.174  18.163  0.00  0.00           C 0
+ATOM  12070    N PHE A1577     -28.856   6.229  22.689  0.69  2.19           N 0
+ATOM  12087   CD PRO A1578     -26.098   6.865  20.175  0.00  0.00           C 0
+ATOM  12072    C PHE A1577     -28.499   6.158  20.284  0.00  0.00           C 0
+ATOM  12066  CD2 HIS A1576     -28.599  10.755  26.639  0.00  0.00           C 0
+ATOM  12065   CG HIS A1576     -28.726  10.044  25.473  0.00  0.00           C 0
+ATOM  12086   CG PRO A1578     -25.286   7.573  19.087  0.00  0.00           C 0
+TER
+END

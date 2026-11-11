@@ -1,0 +1,62 @@
+{
+  "schema": "mitsukeru.packaged-compute-evidence.v1",
+  "worker_context": {
+    "machine": "ICARUS-YV",
+    "system": "Windows",
+    "version": "10.0.19045",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 78 Stepping 3, GenuineIntel",
+    "usable_cpu_threads": 4,
+    "affinity_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "thread_environment": {
+      "MITSUKERU_DOCK_THREADS": "4",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4"
+    },
+    "gnina_binary_sha256": "3340c1f49cd3c7c84d8699182a1c6af13c7fa2a22448d1204640446106f72172",
+    "runtime_manifest_sha256": "db08dc7a7a28c42bc629d8acd276df43d10ebcc6af95ce39cc1a65970a03b01d"
+  },
+  "runs": [
+    {
+      "threads": 1,
+      "model": "default",
+      "native_seconds": 81.70713749999777,
+      "end_to_end_seconds": 142.23643559999982,
+      "comparison": {
+        "pose_count": 40,
+        "max_cnn_score_absolute_error": 7.450000000241985e-08,
+        "mean_cnn_score_absolute_error": 1.5855000000831315e-08,
+        "max_native_energy_absolute_error": 0.0,
+        "top1_agrees": true,
+        "top5_set_agrees": true,
+        "full_order_agrees": true,
+        "reference_top1_input_rank": 3,
+        "candidate_top1_input_rank": 3
+      }
+    },
+    {
+      "threads": 4,
+      "model": "default",
+      "native_seconds": 72.47358950000125,
+      "end_to_end_seconds": 72.70548080000299,
+      "comparison": {
+        "pose_count": 40,
+        "max_cnn_score_absolute_error": 0.0,
+        "mean_cnn_score_absolute_error": 0.0,
+        "max_native_energy_absolute_error": 0.0,
+        "top1_agrees": true,
+        "top5_set_agrees": true,
+        "full_order_agrees": true,
+        "reference_top1_input_rank": 3,
+        "candidate_top1_input_rank": 3
+      }
+    }
+  ],
+  "original_evidence_sha256": "4511ce96c2f6c2d160f36208ee77028f602382afd6bfc8da8fd2e2ca6df6fa24"
+}

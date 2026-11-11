@@ -1,0 +1,92 @@
+{
+  "figure": "04_real_onco_architecture",
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "metrics": {
+    "parameter_count": 744449,
+    "dimensions": [
+      2100,
+      320,
+      224,
+      1
+    ],
+    "input_branches": {
+      "Morgan_radius2": 2048,
+      "target_identity": 10,
+      "variant_encoding": 42
+    },
+    "weights": {
+      "circuit_w0": {
+        "shape": [
+          2100,
+          320
+        ],
+        "parameters": 672000
+      },
+      "circuit_b0": {
+        "shape": [
+          320
+        ],
+        "parameters": 320
+      },
+      "circuit_w1": {
+        "shape": [
+          320,
+          224
+        ],
+        "parameters": 71680
+      },
+      "circuit_b1": {
+        "shape": [
+          224
+        ],
+        "parameters": 224
+      },
+      "circuit_w2": {
+        "shape": [
+          224,
+          1
+        ],
+        "parameters": 224
+      },
+      "circuit_b2": {
+        "shape": [
+          1
+        ],
+        "parameters": 1
+      }
+    },
+    "epochs": 44,
+    "targets": [
+      "AKT1",
+      "ALK",
+      "BRAF",
+      "EGFR",
+      "ERBB2",
+      "ESR1",
+      "KIT",
+      "KRAS",
+      "MET",
+      "PIK3CA"
+    ]
+  },
+  "sources": [
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\models\\phase4\\affinity.json",
+      "sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\models\\phase4\\affinity-arrays.npz",
+      "sha256": "218bf0eea6dbbe5f3fe714273a33a0d5a2f329dd37cda0e31ad3d94a2d1e9e98"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\mitsukeru\\affinity.py",
+      "sha256": "6583a5f9a22f0c7b2c435c2b8a4340a068c279ba36b0caef5ae58886412e292a"
+    }
+  ],
+  "renderer_sha256": "b48dcfe60b507bb5bf4c9c557370e9d641a9f5d79a871193bfd14844835f83ff",
+  "visual_method": "Matplotlib drawing from actual recorded data; neural topology verified against saved tensor shapes.",
+  "template_renderer_sha256": "cf7be4276ad1f126dca5508618c7559fc77ad85eb65f6d1db1df6c0caee7a3b0"
+}

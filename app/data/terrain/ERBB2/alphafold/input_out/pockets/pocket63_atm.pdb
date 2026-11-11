@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    63:
+HEADER 0  - Pocket Score                      : -0.0686
+HEADER 1  - Drug Score                        : 0.0142
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 4.1295
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5103
+HEADER 5  - Mean B-factor of pocket residues  : 0.6807
+HEADER 6  - Hydrophobicity Score              : 35.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.7000
+HEADER 9  - Pocket volume (Monte Carlo)       : 366.5637
+HEADER 10 - Pocket volume (convex hull)       : 25.3856
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 19.1429
+HEADER 13 - Number of apolar alpha sphere     :    21
+HEADER 14 - Proportion of apolar alpha sphere : 0.8400
+ATOM   6570   CE LYS A 854       3.297 -32.287   1.504  0.00  0.00           C 0
+ATOM   6133    O LEU A 800       9.442 -34.082   2.229  0.57  7.50           O 0
+ATOM   6151   CD PRO A 802       8.112 -36.306  -0.018  0.00  0.00           C 0
+ATOM   6568   CG LYS A 854       4.406 -33.020  -0.601  0.00  0.00           C 0
+ATOM   7910  OD2 ASP A1019       4.565 -32.886   5.184  0.00  0.00           O 0
+ATOM   7894  CD1 LEU A1017       9.195 -39.367  10.058  0.00  0.00           C 0
+ATOM   7875   CE MET A1014      11.909 -40.635   8.261  0.00  0.00           C 0
+ATOM   7800   OH TYR A1005       5.724 -42.935   2.432  0.00  0.00           O 0
+ATOM   6148   CB PRO A 802       8.836 -38.443   0.723  0.00  0.00           C 0
+ATOM   7834  CD2 LEU A1009       8.946 -44.821   5.004  0.00  0.00           C 0
+ATOM   7799  CE2 TYR A1005       7.284 -41.962   0.888  0.00  0.00           C 0
+ATOM   5752   CG PRO A 749       9.001 -35.262   7.843  0.00  0.00           C 0
+ATOM   5750   CB PRO A 749      10.479 -35.641   7.744  0.00  0.00           C 0
+ATOM   6136  CD2 LEU A 800      12.577 -36.697   4.376  0.00  0.00           C 0
+ATOM   6150   CG PRO A 802       7.567 -37.687   0.341  0.00  0.00           C 0
+ATOM   6567    O LYS A 854       4.908 -36.158  -1.579  0.69  4.29           O 0
+ATOM   7823    O LEU A1008      13.305 -43.135   5.369  0.00  0.00           O 0
+ATOM   7822   CB LEU A1008      13.061 -41.880   2.553  0.00  0.00           C 0
+ATOM   7825  CD1 LEU A1008      12.574 -39.887   1.159  0.00  0.00           C 0
+TER
+END

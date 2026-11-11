@@ -1,0 +1,20 @@
+{
+  "figure": "09_unknown_pocket_docking",
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "metrics": {
+    "n": 12,
+    "valid_first_pose": 1,
+    "valid_any_rank": 4
+  },
+  "sources": [
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\outputs\\phase5-blind-scale\\results.json",
+      "sha256": "85121b02c06e708f9892db1796baefc695ca35a0108205b938bd422da51b1c0a"
+    }
+  ],
+  "renderer_sha256": "cf7be4276ad1f126dca5508618c7559fc77ad85eb65f6d1db1df6c0caee7a3b0",
+  "visual_method": "Matplotlib drawing from actual recorded data; neural topology verified against saved tensor shapes."
+}

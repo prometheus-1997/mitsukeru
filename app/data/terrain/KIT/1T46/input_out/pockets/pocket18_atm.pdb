@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.1027
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 3.9664
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5023
+HEADER 5  - Mean B-factor of pocket residues  : 0.1162
+HEADER 6  - Hydrophobicity Score              : 32.8571
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 209.8676
+HEADER 10 - Pocket volume (convex hull)       : 5.7899
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.5385
+ATOM    666   CB HIS A 650      24.804  14.283  35.471  0.00  0.00           C 0
+ATOM   1120   CG LYS A 778      31.175  12.514  30.492  0.00  0.00           C 0
+ATOM   1118    O LYS A 778      29.595  15.448  29.515  0.35  1.07           O 0
+ATOM    684   CBAASN A 652      30.670  15.232  35.097  0.00  0.00           C 0
+ATOM   1124    N GLY A 779      30.865  16.356  31.143  0.00  0.00           N 0
+ATOM   1125   CA GLY A 779      29.786  17.177  31.677  0.00  0.00           C 0
+ATOM    688  OD1AASN A 652      31.694  13.140  34.595  0.65  5.36           O 0
+ATOM    680    N ASN A 652      28.902  14.576  36.690  0.69  1.09           N 0
+ATOM    672    N MET A 651      26.875  12.754  37.237  0.00  0.00           N 0
+ATOM    676   CB MET A 651      28.901  11.387  37.298  0.00  0.00           C 0
+ATOM   1123   NZ LYS A 778      29.134  10.570  29.435  0.20  9.84           N 0
+ATOM    669  CD2 HIS A 650      23.175  13.052  33.877  0.00  0.00           C 0
+ATOM    699  CD1 ILE A 653      25.757  18.092  33.578  0.00  0.00           C 0
+ATOM   1145   CB PHE A 782      25.779  15.912  29.893  0.00  0.00           C 0
+ATOM   1148  CD2 PHE A 782      23.699  14.526  29.831  0.00  0.00           C 0
+ATOM   1146   CG PHE A 782      24.378  15.637  30.320  0.00  0.00           C 0
+TER
+END

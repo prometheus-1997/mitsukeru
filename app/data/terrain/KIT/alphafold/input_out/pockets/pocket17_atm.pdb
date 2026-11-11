@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    17:
+HEADER 0  - Pocket Score                      : 0.0017
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8617
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6631
+HEADER 5  - Mean B-factor of pocket residues  : 0.7777
+HEADER 6  - Hydrophobicity Score              : -8.5000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 169.0493
+HEADER 10 - Pocket volume (convex hull)       : 1.2436
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1333
+ATOM   1719   OG SER A 220       0.497  18.054   6.817  0.53  2.14           O 0
+ATOM   1714    N SER A 220       2.663  17.954   4.875  0.00  0.00           N 0
+ATOM   1705   CG LYS A 218       4.481  14.388   5.809  0.00  0.00           C 0
+ATOM   1709    N ALA A 219       3.361  15.996   2.968  0.00  0.00           N 0
+ATOM   1712   CB ALA A 219       1.269  16.846   2.079  0.00  0.00           C 0
+ATOM   2929  OD1 ASN A 367      -5.112  10.553   6.063  0.00  0.00           O 0
+ATOM   2923   CA ASN A 367      -3.302  10.407   8.266  0.00  0.00           C 0
+ATOM   2930    N GLU A 368      -0.881  10.499   8.704  0.62  3.28           N 0
+ATOM   2925   CB ASN A 367      -3.795  11.750   7.698  0.00  0.00           C 0
+ATOM   1707   CE LYS A 218       3.779  13.881   8.195  0.00  0.00           C 0
+ATOM   2939    N SER A 369      -0.396  13.151   9.422  0.00  0.00           N 0
+ATOM   2933   CB GLU A 368       1.583  10.508   8.668  0.00  0.00           C 0
+ATOM   2927   CG ASN A 367      -4.769  11.617   6.541  0.00  0.00           C 0
+ATOM   2942   CB SER A 369      -0.658  15.415   8.557  0.00  0.00           C 0
+ATOM   2944   OG SER A 369      -1.899  15.141   7.929  0.61  3.21           O 0
+ATOM   2928  ND2 ASN A 367      -5.240  12.727   6.021  0.71  4.37           N 0
+TER
+END

@@ -1,0 +1,27 @@
+{
+  "figure": "02_functional_hit_ranking",
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "metrics": {
+    "n": 482,
+    "actives": 16,
+    "top5": {
+      "n": 25,
+      "hits": 4,
+      "enrichment": 4.82
+    },
+    "average_precision": 0.15244950064280602,
+    "earlier_average_precision": 0.05608109166741017
+  },
+  "sources": [
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\outputs\\build2-validation-acceleration\\affinity\\lit-pcba-esr1-classifier-results.json",
+      "sha256": "483213abdbf38d8795bd509922e05407792fd0c39fedeaefb0f3c1b5264a3313"
+    }
+  ],
+  "renderer_sha256": "b48dcfe60b507bb5bf4c9c557370e9d641a9f5d79a871193bfd14844835f83ff",
+  "visual_method": "Matplotlib drawing from actual recorded data; neural topology verified against saved tensor shapes.",
+  "template_renderer_sha256": "cf7be4276ad1f126dca5508618c7559fc77ad85eb65f6d1db1df6c0caee7a3b0"
+}

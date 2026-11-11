@@ -1,0 +1,63 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    32:
+HEADER 0  - Pocket Score                      : -0.0560
+HEADER 1  - Drug Score                        : 0.0055
+HEADER 2  - Number of alpha spheres           :    65
+HEADER 3  - Mean alpha-sphere radius          : 3.9610
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4682
+HEADER 5  - Mean B-factor of pocket residues  : 0.6380
+HEADER 6  - Hydrophobicity Score              : 26.9412
+HEADER 7  - Polarity Score                    :    10
+HEADER 8  - Amino Acid based volume Score     : 4.8235
+HEADER 9  - Pocket volume (Monte Carlo)       : 538.5803
+HEADER 10 - Pocket volume (convex hull)       : 131.1182
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 9.7143
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.2154
+ATOM   3045    O VAL A 383      27.985  16.834 -12.288  0.62  3.21           O 0
+ATOM   3220  CD1 LEU A 403      30.168  19.915 -16.332  0.00  0.00           C 0
+ATOM   3193   CG ARG A 400      33.710  19.251 -10.703  0.00  0.00           C 0
+ATOM   3189   CA ARG A 400      34.805  19.937 -12.918  0.00  0.00           C 0
+ATOM   3167    O CYS A 397      34.594  14.439 -11.267  0.52  6.43           O 0
+ATOM   3195   NE ARG A 400      32.334  18.838  -8.665  0.38  2.19           N 0
+ATOM   3050    C ARG A 384      29.128  13.642 -14.506  0.00  0.00           C 0
+ATOM   3052    O ARG A 384      28.555  13.799 -15.585  0.00  0.00           O 0
+ATOM   3344  CG2 THR A 418      29.268  15.640 -19.045  0.00  0.00           C 0
+ATOM   3197  NH2 ARG A 400      30.653  18.086  -7.329  0.00  0.00           N 0
+ATOM   3219   CG LEU A 403      30.677  20.480 -17.656  0.00  0.00           C 0
+ATOM   3184    O ASN A 399      36.217  18.518 -14.895  0.57  6.43           O 0
+ATOM   3319   CB TYR A 416      32.004  16.837 -21.844  0.00  0.00           C 0
+ATOM   3209   CB LEU A 402      36.002  20.669 -18.941  0.00  0.00           C 0
+ATOM   3221  CD2 LEU A 403      29.812  19.903 -18.780  0.00  0.00           C 0
+ATOM   3157    O HIS A 396      35.405  14.305 -15.178  0.57  9.64           O 0
+ATOM   3311    O GLU A 415      35.161  16.092 -22.694  0.29  9.64           O 0
+ATOM   3317   CA TYR A 416      32.482  15.490 -22.431  0.00  0.00           C 0
+ATOM   3212  CD1 LEU A 402      38.265  19.534 -18.728  0.00  0.00           C 0
+ATOM   3160  ND1 HIS A 396      38.402  13.792 -18.992  0.53  5.47           N 0
+ATOM   3123    O PRO A 392      34.824   8.243  -9.788  0.00  0.00           O 0
+ATOM   3166   CB CYS A 397      34.854  11.383 -12.209  0.00  0.00           C 0
+ATOM   3177  CE1 PHE A 398      37.571  12.132  -7.289  0.00  0.00           C 0
+ATOM   3080  NE2 GLN A 387      29.870   7.844  -9.793  0.27  7.66           N 0
+ATOM   3064   SG CYS A 385      32.248  10.704 -13.538  0.00  0.00           S 0
+ATOM   3059    N CYS A 385      30.309  13.040 -14.398  0.68  4.37           N 0
+ATOM   3049   CA ARG A 384      28.485  14.119 -13.198  0.00  0.00           C 0
+ATOM   3332    O ARG A 417      30.602  12.324 -19.312  0.83  2.14           O 0
+ATOM   3053   CG ARG A 384      27.624  13.272 -10.924  0.00  0.00           C 0
+ATOM   3046  CG1 VAL A 383      27.023  17.176 -16.015  0.00  0.00           C 0
+ATOM   3060   CA CYS A 385      30.843  12.175 -15.448  0.00  0.00           C 0
+ATOM   3062   CB CYS A 385      32.248  11.718 -15.044  0.00  0.00           C 0
+ATOM   3156   CB HIS A 396      36.917  12.561 -17.287  0.00  0.00           C 0
+ATOM   3113   OH TYR A 390      34.906  11.235 -21.358  0.74  4.29           O 0
+ATOM   3328    N ARG A 417      31.510  13.313 -21.897  0.00  0.00           N 0
+ATOM   3112  CE2 TYR A 390      33.748  10.392 -19.424  0.00  0.00           C 0
+ATOM   3055   NE ARG A 384      26.943  12.269  -8.735  0.42  5.47           N 0
+ATOM   3051   CB ARG A 384      27.979  12.915 -12.375  0.00  0.00           C 0
+ATOM   3054   CD ARG A 384      27.201  12.004 -10.167  0.00  0.00           C 0
+ATOM   3056  NH1 ARG A 384      26.907  10.069  -8.048  0.31  6.56           N 0
+ATOM   3058   CZ ARG A 384      26.822  11.345  -7.793  0.00  0.00           C 0
+TER
+END

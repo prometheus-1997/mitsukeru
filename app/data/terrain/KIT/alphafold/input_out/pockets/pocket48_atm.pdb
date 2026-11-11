@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    48:
+HEADER 0  - Pocket Score                      : -0.0906
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.7455
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6616
+HEADER 5  - Mean B-factor of pocket residues  : 0.5613
+HEADER 6  - Hydrophobicity Score              : 13.8750
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 2.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 250.2081
+HEADER 10 - Pocket volume (convex hull)       : 17.4439
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1765
+ATOM   3985    O ASN A 505     -58.887   3.030  55.603  0.30  8.57           O 0
+ATOM   4000    N ALA A 507     -62.852   2.365  56.665  0.58  4.37           N 0
+ATOM   3984   CB ASN A 505     -58.602   1.068  53.259  0.00  0.00           C 0
+ATOM   4003   CB ALA A 507     -63.743   0.119  56.992  0.00  0.00           C 0
+ATOM   3839    C ASN A 486     -66.129   5.082  52.076  0.00  0.00           C 0
+ATOM   3840   CB ASN A 486     -67.481   3.729  53.716  0.00  0.00           C 0
+ATOM   3841    O ASN A 486     -66.874   5.212  51.103  0.00  0.00           O 0
+ATOM   3539   CA GLY A 445     -66.768   2.247  47.110  0.00  0.00           C 0
+ATOM   3991    C PHE A 506     -62.717   3.060  55.536  0.00  0.00           C 0
+ATOM   3993    O PHE A 506     -63.529   2.990  54.617  0.68  4.29           O 0
+ATOM   3845    N GLY A 487     -64.814   4.952  51.968  0.00  0.00           N 0
+ATOM   3538    N GLY A 445     -66.453   3.636  47.489  0.00  0.00           N 0
+ATOM   3846   CA GLY A 487     -64.110   5.058  50.701  0.00  0.00           C 0
+ATOM   3988  OD1 ASN A 505     -58.546   1.036  50.865  0.71  4.29           O 0
+ATOM   3855  OG1 THR A 488     -60.538   2.621  49.121  0.00  0.00           O 0
+ATOM   3541    O GLY A 445     -64.653   2.025  45.951  0.38  7.50           O 0
+ATOM   3540    C GLY A 445     -65.749   1.536  46.201  0.00  0.00           C 0
+ATOM   3543   CA THR A 446     -65.259  -0.629  44.997  0.00  0.00           C 0
+ATOM   3547  CG2 THR A 446     -65.667  -2.600  46.589  0.00  0.00           C 0
+ATOM   3848    O GLY A 487     -62.091   4.693  51.970  0.00  0.00           O 0
+ATOM   3847    C GLY A 487     -62.606   4.903  50.865  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Lapatinib",
+    "ccd": "FMM",
+    "method": "search",
+    "state": "Docking complete",
+    "browserMs": 113734,
+    "status": "complete",
+    "computeSeconds": 111.40186835825443,
+    "error": null,
+    "poses": 39
+  },
+  {
+    "name": "Lapatinib",
+    "ccd": "FMM",
+    "method": "template",
+    "state": "Docking complete",
+    "browserMs": 15871,
+    "status": "complete",
+    "computeSeconds": 14.388380616903305,
+    "error": null,
+    "poses": 5
+  },
+  {
+    "name": "TAK-285",
+    "ccd": "03P",
+    "method": "search",
+    "state": "Docking complete",
+    "browserMs": 94602,
+    "status": "complete",
+    "computeSeconds": 92.02762232720852,
+    "error": null,
+    "poses": 40
+  },
+  {
+    "name": "TAK-285",
+    "ccd": "03P",
+    "method": "template",
+    "state": "Docking complete",
+    "browserMs": 14500,
+    "status": "complete",
+    "computeSeconds": 12.215638380497694,
+    "error": null,
+    "poses": 9
+  }
+]

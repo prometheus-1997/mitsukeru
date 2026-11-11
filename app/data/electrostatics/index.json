@@ -1,0 +1,414 @@
+{
+  "recipe": {
+    "boundary_condition": "single Debye-Huckel on coarse grid; focused fine grid",
+    "charge_discretization": "spl2",
+    "conditions": {
+      "ionic_strength_molar": 0.15,
+      "ions": [
+        {
+          "charge_e": 1,
+          "concentration_molar": 0.15,
+          "radius_angstrom": 2.0
+        },
+        {
+          "charge_e": -1,
+          "concentration_molar": 0.15,
+          "radius_angstrom": 2.0
+        }
+      ],
+      "pH": 7.4,
+      "solute_relative_permittivity": 2.0,
+      "solvent_probe_radius_angstrom": 1.4,
+      "solvent_relative_permittivity": 78.54,
+      "temperature_kelvin": 298.15
+    },
+    "dielectric_surface": "smol",
+    "equation": "linearized Poisson-Boltzmann",
+    "excluded": "waters, heteroligands, ions, nucleic acids, nonstandard amino acids and residues missing N/CA/C/O backbone; no ligand charge inference",
+    "fine_grid_padding_angstrom_each_side": 12.0,
+    "forcefield": "AMBER",
+    "interpretation": "Approximate continuum-solvent electrostatic potential of a prepared reference protein. Not a measured property, electrostatic force or binding free energy.",
+    "method": "mg-auto focused finite differences",
+    "preparation": "PDB2PQR 3.7.1 / PROPKA 3.5.1",
+    "requested_grid_spacing_angstrom": 1.0,
+    "scope": "standard protein residues in first coordinate model; deterministic dominant alternate conformer",
+    "solver": "APBS 3.5.0",
+    "solver_relative_error_tolerance": 1e-06,
+    "spline_window_angstrom": 0.3,
+    "surface_density": 10,
+    "termini": "charged AMBER termini on observed protein constructs; missing loops are not rebuilt",
+    "version": "1.1"
+  },
+  "schema_version": "1.0",
+  "structures": [
+    {
+      "elapsed_seconds": 14.798939943313599,
+      "grid_dimensions": [
+        97,
+        97,
+        97
+      ],
+      "path": "data/electrostatics/883339454b5753017445edbac6181a5432ba148a1601272ea2ea9eef03d82088/metadata.json",
+      "potential_path": "data/electrostatics/883339454b5753017445edbac6181a5432ba148a1601272ea2ea9eef03d82088/potential.dx",
+      "potential_sha256": "c31da407460d7f9f4fe29acde54cb1cf445cdf847e2ad5ed4a9d6b8f4d0614d8",
+      "sha256": "5e8244cfa0cb00c6aac3dfc8f6cdf40092725da858d70ee499d8c3bb2675936d",
+      "source_sha256": "c49febda8422da4d8d072f1c45614abd1a6a64c1ad9420e6dc550babfdab9e6d",
+      "status": "complete",
+      "structure_id": "2ITY",
+      "target": "EGFR"
+    },
+    {
+      "elapsed_seconds": 90.82096314430237,
+      "grid_dimensions": [
+        193,
+        161,
+        161
+      ],
+      "path": "data/electrostatics/dc6ec2ccbcf9c8720f74c305cb622b19e04a32191a2616da0abaea04aec3f5ce/metadata.json",
+      "potential_path": "data/electrostatics/dc6ec2ccbcf9c8720f74c305cb622b19e04a32191a2616da0abaea04aec3f5ce/potential.dx",
+      "potential_sha256": "2be1e66c92644a99b6acc2342f949e91125cb040131411ab8f217349a6462c2d",
+      "sha256": "7c17442c6725ba575755032b417295fc843cdb477d16eecd2c3b929bfcaa38bf",
+      "source_sha256": "8b381730ae157a75f2fbc78043aff7b9e605a30420dfe749a56cd61f12125cb9",
+      "status": "complete",
+      "structure_id": "P00533-AF",
+      "target": "EGFR"
+    },
+    {
+      "elapsed_seconds": 61.787254095077515,
+      "grid_dimensions": [
+        161,
+        161,
+        161
+      ],
+      "path": "data/electrostatics/d485a5c0c47ed929db4cb6c68cb5620621e050124d9a99612e786408acf0c2f3/metadata.json",
+      "potential_path": "data/electrostatics/d485a5c0c47ed929db4cb6c68cb5620621e050124d9a99612e786408acf0c2f3/potential.dx",
+      "potential_sha256": "8860ef27b6853eaddbb5e1053016fcc7d339a51b384d3c117c351b13b510fc40",
+      "sha256": "18ab701f20787a90c983926580ce9bbc0ee31e669ceef8755d459af510a1bfae",
+      "source_sha256": "67779a57b099b435e48bb163ad1238d9e86df0e57a898bce4ec3a3c4b8880e3c",
+      "status": "complete",
+      "structure_id": "P04626-AF",
+      "target": "ERBB2"
+    },
+    {
+      "elapsed_seconds": 25.246758937835693,
+      "grid_dimensions": [
+        129,
+        97,
+        129
+      ],
+      "path": "data/electrostatics/1b5855759f03449706f84b2528f75ea5a24d8d17927afbf04dafcb2fec23eba9/metadata.json",
+      "potential_path": "data/electrostatics/1b5855759f03449706f84b2528f75ea5a24d8d17927afbf04dafcb2fec23eba9/potential.dx",
+      "potential_sha256": "84220e78d133b1ac8e6d3c8428513fc2c3807276ca9631ec7a238d74644adedf",
+      "sha256": "428504eb4482da12c42931db8cc4922983767e1fd4b19160e6e50b8a2f60270b",
+      "source_sha256": "221706c699bb2cf2b97a4e1255b410cb2454d89138e57356cc0fd2c369dfd1e9",
+      "status": "complete",
+      "structure_id": "3PP0",
+      "target": "ERBB2"
+    },
+    {
+      "elapsed_seconds": 45.47910809516907,
+      "grid_dimensions": [
+        161,
+        161,
+        161
+      ],
+      "path": "data/electrostatics/6dd7e3885d21492da68fdc37989ad56e258f403fcc0222c6482a82f593f44dd9/metadata.json",
+      "potential_path": "data/electrostatics/6dd7e3885d21492da68fdc37989ad56e258f403fcc0222c6482a82f593f44dd9/potential.dx",
+      "potential_sha256": "c7ea0a5380531a4e52e8ce6e3b1f64419e3d8db3e14a1107e60108bbc675a28c",
+      "sha256": "8a8eed6f33501a598ee616f6e2c448115d90d38f0d60cbdb48305c0623223997",
+      "source_sha256": "73e7fde74dca04df65fb3370fd969cd485d83b2f9dd102975f10a87fdfa78766",
+      "status": "complete",
+      "structure_id": "P15056-AF",
+      "target": "BRAF"
+    },
+    {
+      "elapsed_seconds": 22.11168622970581,
+      "grid_dimensions": [
+        129,
+        97,
+        97
+      ],
+      "path": "data/electrostatics/655429ee7caf3568ee619b0001dbd86fa1f29cadd36662d2e92fd471e08adfa3/metadata.json",
+      "potential_path": "data/electrostatics/655429ee7caf3568ee619b0001dbd86fa1f29cadd36662d2e92fd471e08adfa3/potential.dx",
+      "potential_sha256": "ead54f2db20f18b1dec7731a0dffde2fec8534d007837feb471c64dba56eccb6",
+      "sha256": "b71e13c5d2269b074abcad803b25e7a7964b2a0e2a880a905d93936461f0a67d",
+      "source_sha256": "d7a45e99371a0d71a50b3dd4c22a255ad45fcdbd19c67c81a8b2f67d5c1515fa",
+      "status": "complete",
+      "structure_id": "1UWH",
+      "target": "BRAF"
+    },
+    {
+      "elapsed_seconds": 70.99342155456543,
+      "grid_dimensions": [
+        161,
+        161,
+        161
+      ],
+      "path": "data/electrostatics/eccbdfcf21d8a179f1a9fe06efadef5b103a8f58264ea82bec7c2b10fa8b36c8/metadata.json",
+      "potential_path": "data/electrostatics/eccbdfcf21d8a179f1a9fe06efadef5b103a8f58264ea82bec7c2b10fa8b36c8/potential.dx",
+      "potential_sha256": "5449774f455fe47e0e71b28e5ce4006a7fa67f0c0f6841bc0a2f3a57bbf37f31",
+      "sha256": "4956c0c6b63a828f4dcedfb5ebe5731d719347c36aab21c25f79a757be58831e",
+      "source_sha256": "1ca4b3901a9315bfc73425e520d354e4ef90d2d80857b174a13d68e3fb9bdd94",
+      "status": "complete",
+      "structure_id": "Q9UM73-AF",
+      "target": "ALK"
+    },
+    {
+      "elapsed_seconds": 11.374557971954346,
+      "grid_dimensions": [
+        97,
+        97,
+        97
+      ],
+      "path": "data/electrostatics/e43e234d5fb755deb7c263441040641821ecd6f8b51bc38ff4066461701154b9/metadata.json",
+      "potential_path": "data/electrostatics/e43e234d5fb755deb7c263441040641821ecd6f8b51bc38ff4066461701154b9/potential.dx",
+      "potential_sha256": "9aa5bfe8df189043bc9b1bdfb752127ba75fd39773cc303de94421c1debc1766",
+      "sha256": "638afd045470fe67ca13b35a71596cca8d945b8c9992f0af4e03510d84418877",
+      "source_sha256": "ae10f08162b356ba9006a8ac2c8e707ad144f73aa5e7b17a4a4c75ef4ed07185",
+      "status": "complete",
+      "structure_id": "2XP2",
+      "target": "ALK"
+    },
+    {
+      "elapsed_seconds": 72.6124575138092,
+      "grid_dimensions": [
+        161,
+        161,
+        193
+      ],
+      "path": "data/electrostatics/c3952708fb7a1473b62831eeb3d22eecdea45abfd7f2260d83c8085705beb379/metadata.json",
+      "potential_path": "data/electrostatics/c3952708fb7a1473b62831eeb3d22eecdea45abfd7f2260d83c8085705beb379/potential.dx",
+      "potential_sha256": "52cc6570d24d4907f264bb5f9d2bb81acd017b626d2bec23f57e9771afe147d6",
+      "sha256": "f69bf036230d47d658e840112e05fd9d3556c6b7085b860194d13f186d240c87",
+      "source_sha256": "89e72b972fc7d870780430ef88a5fca1cef5b4ff37d7f96f8aef91273e812f6d",
+      "status": "complete",
+      "structure_id": "P08581-AF",
+      "target": "MET"
+    },
+    {
+      "elapsed_seconds": 12.932281255722046,
+      "grid_dimensions": [
+        97,
+        97,
+        97
+      ],
+      "path": "data/electrostatics/191fa6e8ddbac2414e19376303fb1a778723e414288c9d93392dc46c899fc421/metadata.json",
+      "potential_path": "data/electrostatics/191fa6e8ddbac2414e19376303fb1a778723e414288c9d93392dc46c899fc421/potential.dx",
+      "potential_sha256": "7318e43a453d6e852b9e761d10ea40f2b2ed70e0c9a2b717706439a49f04fe8f",
+      "sha256": "9bd0be139094ef8a0260fb5ba5970b4b89eb3a6ad34bc79fe67b0b3cf2db36d8",
+      "source_sha256": "b91fd4bc0bcb9f63c74634649b8e979a7c6bf96b12951179a7acec04462f4874",
+      "status": "complete",
+      "structure_id": "3DKC",
+      "target": "MET"
+    },
+    {
+      "elapsed_seconds": 58.630048751831055,
+      "grid_dimensions": [
+        161,
+        129,
+        193
+      ],
+      "path": "data/electrostatics/2fd4031bde64dcceb4530e1a758c0598fbbbe2f80a2fc1f3da30d021a684b54b/metadata.json",
+      "potential_path": "data/electrostatics/2fd4031bde64dcceb4530e1a758c0598fbbbe2f80a2fc1f3da30d021a684b54b/potential.dx",
+      "potential_sha256": "8023b18b9e445679eea75e93bc9e71fde78d584326fbce76c33cf5937c027b22",
+      "sha256": "141243bf41f91cc83868582a57de8ee05e5c3aa01697f2ff8b77dfe646b22ec6",
+      "source_sha256": "9851e93bec5a1cde118acf28c06e7ea1ad50569073214f3da2db2dfbb56280d2",
+      "status": "complete",
+      "structure_id": "P10721-AF",
+      "target": "KIT"
+    },
+    {
+      "elapsed_seconds": 11.67688512802124,
+      "grid_dimensions": [
+        97,
+        97,
+        97
+      ],
+      "path": "data/electrostatics/6716f4bcccd6495ecd80693a7a04b772e550842fe3df2c1978e33147940802d0/metadata.json",
+      "potential_path": "data/electrostatics/6716f4bcccd6495ecd80693a7a04b772e550842fe3df2c1978e33147940802d0/potential.dx",
+      "potential_sha256": "953336df1d1f4e41149a53da663a18580b86b69405d59c79d4611a33318a18e0",
+      "sha256": "e04f4afebf80b2bd8b19daa439f17af567dc78b42d7ba9e597e554def3780e3f",
+      "source_sha256": "af7e14e6eb586366cec728fc22953a624d8b7007ef55029d714be3dfe41ee1c9",
+      "status": "complete",
+      "structure_id": "1T46",
+      "target": "KIT"
+    },
+    {
+      "elapsed_seconds": 48.61063504219055,
+      "grid_dimensions": [
+        129,
+        129,
+        129
+      ],
+      "path": "data/electrostatics/0104f1d7ec7926e01d145b99e910c12873663720e6b67903b81d830bd3d93a27/metadata.json",
+      "potential_path": "data/electrostatics/0104f1d7ec7926e01d145b99e910c12873663720e6b67903b81d830bd3d93a27/potential.dx",
+      "potential_sha256": "1db74e120ac62609d38509ba3ada88c77c62991b63fe75087facfb2c9f27e2c1",
+      "sha256": "96cae6d7fdc2a1f5dfc7203475dc5c51f07d7197ba23393c76160b6fdb886847",
+      "source_sha256": "8042943cec4d40cf92f40dd60eec4d3e42107e70cc2da678ba3260e8ef38f244",
+      "status": "complete",
+      "structure_id": "P42336-AF",
+      "target": "PIK3CA"
+    },
+    {
+      "elapsed_seconds": 68.00626158714294,
+      "grid_dimensions": [
+        161,
+        129,
+        129
+      ],
+      "path": "data/electrostatics/a29e4419d245a17301b0326e633ec7a66bd163ef8abac7e479dfe57fc041110f/metadata.json",
+      "potential_path": "data/electrostatics/a29e4419d245a17301b0326e633ec7a66bd163ef8abac7e479dfe57fc041110f/potential.dx",
+      "potential_sha256": "747a01d6c272182808636f76053720d3fb0540427a4eccce1b82af10a2c95d4c",
+      "sha256": "c0848d97c68dcbc2ca96669d1324d3323ce3733d3efb7319e9fa7af1216281e7",
+      "source_sha256": "ed55b6619d6c43ce3da1a52eb7c458324d6ab15bec22da717e81024b599b46ff",
+      "status": "complete",
+      "structure_id": "4JPS",
+      "target": "PIK3CA"
+    },
+    {
+      "elapsed_seconds": 24.040077924728394,
+      "grid_dimensions": [
+        129,
+        129,
+        129
+      ],
+      "path": "data/electrostatics/385f99b5f4c00c038aa0690845df876290d8ac74b3b0a7b4cd8abe789b400abd/metadata.json",
+      "potential_path": "data/electrostatics/385f99b5f4c00c038aa0690845df876290d8ac74b3b0a7b4cd8abe789b400abd/potential.dx",
+      "potential_sha256": "f6282139f996f8efb8d310d247a3fb8947d1a7bbc65d8bf568d3c3b79079183e",
+      "sha256": "84ee06102725e598e39c4f5888f74706ff975f5e182cb2aa517a8ddbecd922f9",
+      "source_sha256": "76beb2c6fdfdada1eea8583ef5c23e2f9e8708c81fbe7e6fc9fde7c698e90cca",
+      "status": "complete",
+      "structure_id": "P31749-AF",
+      "target": "AKT1"
+    },
+    {
+      "elapsed_seconds": 23.628832817077637,
+      "grid_dimensions": [
+        97,
+        97,
+        97
+      ],
+      "path": "data/electrostatics/26f3b673f0714e59a9ce12a72fd6ea09ee77f5daa7f58ffbd92d5299fe631f13/metadata.json",
+      "potential_path": "data/electrostatics/26f3b673f0714e59a9ce12a72fd6ea09ee77f5daa7f58ffbd92d5299fe631f13/potential.dx",
+      "potential_sha256": "3fecbd0974393ad778faffec1afc7ab14504db44c8648ce28b08b9ac8b4745ce",
+      "sha256": "329c2e44cc3da3e5443ab41cf25af229c923277870087cbc4553a4c70715babd",
+      "source_sha256": "b207385ac12b7d862d5c4cbecc0d9d7f4bb737869ba9eb48e54e145011c93307",
+      "status": "complete",
+      "structure_id": "4EJN",
+      "target": "AKT1"
+    },
+    {
+      "elapsed_seconds": 11.180524349212646,
+      "grid_dimensions": [
+        97,
+        97,
+        129
+      ],
+      "path": "data/electrostatics/4a84253963346cf5e6c05bbfb639c40be50aee4a707cccab0266dc7388f6c3ad/metadata.json",
+      "potential_path": "data/electrostatics/4a84253963346cf5e6c05bbfb639c40be50aee4a707cccab0266dc7388f6c3ad/potential.dx",
+      "potential_sha256": "bd95a8b1aeeba3b8b79163647695f3afda10906e92bfed8fffeda94e2d318eda",
+      "sha256": "a202388672156137ee72702b2bfe03b8ae1b679d5ba8297f882a14b8f417d357",
+      "source_sha256": "91d0235061e6ce0b08057c3742d5c899a99fbe38d2e1b5b6d54fa3029c54d34f",
+      "status": "complete",
+      "structure_id": "P01116-AF",
+      "target": "KRAS"
+    },
+    {
+      "elapsed_seconds": 10.388227939605713,
+      "grid_dimensions": [
+        97,
+        97,
+        97
+      ],
+      "path": "data/electrostatics/67bd103eec9867edc0ed7fa508023f64bb6fcaa61a1812c9d4e853c5b0be1476/metadata.json",
+      "potential_path": "data/electrostatics/67bd103eec9867edc0ed7fa508023f64bb6fcaa61a1812c9d4e853c5b0be1476/potential.dx",
+      "potential_sha256": "25483e7dd9e3234a6400a85fffb2e1f8185d3616890c8b05741cc8fbbe2766cb",
+      "sha256": "124d2319e7eb731eb6ab2fa86179538f3cc1b97df49af0eecea9e2e1891b4398",
+      "source_sha256": "b50fb0fd4af9a4a5bb070ce3e7c15ded37f70893c9f17246608406415263e0a5",
+      "status": "complete",
+      "structure_id": "6GJ8",
+      "target": "KRAS"
+    },
+    {
+      "elapsed_seconds": 49.725077867507935,
+      "grid_dimensions": [
+        161,
+        129,
+        193
+      ],
+      "path": "data/electrostatics/ebcf2c3897b68e98976e088d457744339a3e0a71a20be164c306d5fb52f18cdd/metadata.json",
+      "potential_path": "data/electrostatics/ebcf2c3897b68e98976e088d457744339a3e0a71a20be164c306d5fb52f18cdd/potential.dx",
+      "potential_sha256": "ebe4d8938e03a0a41e1f23d173c2332ebbbb7ff615320f54f75c663214563709",
+      "sha256": "6332bf58a7c57bfde2aa410d500214919949c79c956e0f248f369fe77dbda095",
+      "source_sha256": "2fa13dc7aaca375b258691e99c228cbe5970692fb1793be69690370c9543c2c1",
+      "status": "complete",
+      "structure_id": "P03372-AF",
+      "target": "ESR1"
+    },
+    {
+      "elapsed_seconds": 10.790973901748657,
+      "grid_dimensions": [
+        97,
+        97,
+        97
+      ],
+      "path": "data/electrostatics/71d3cdd6df64f1d8d324776605b491ed7503eb0db1e36a61b0e20987008f4b38/metadata.json",
+      "potential_path": "data/electrostatics/71d3cdd6df64f1d8d324776605b491ed7503eb0db1e36a61b0e20987008f4b38/potential.dx",
+      "potential_sha256": "4ea9be9df803d85427c47e175529ad6df57509bf653734950f01d4d8b20d97c1",
+      "sha256": "77295b9533813aa618b151297d4e930f5aa0bde5efecda6621d0a201087a35fc",
+      "source_sha256": "9810b43b6956ef1d85d0e3760a1c24189d58f0ea956820927549b56e7f44b5f3",
+      "status": "complete",
+      "structure_id": "3ERT",
+      "target": "ESR1"
+    },
+    {
+      "elapsed_seconds": 34.57209873199463,
+      "grid_dimensions": [
+        129,
+        129,
+        97
+      ],
+      "path": "data/electrostatics/033509fe68d9842c512857bca8d9b46f296f29e5be835d31829419f59b3b3a6b/metadata.json",
+      "potential_path": "data/electrostatics/033509fe68d9842c512857bca8d9b46f296f29e5be835d31829419f59b3b3a6b/potential.dx",
+      "potential_sha256": "148a7b50b5287f9f1aa4642aa29c0dd651e506e0f16cf779c1fb40c901d2c963",
+      "sha256": "c578a3af37dcd07284d323fa7e4862c241fab14dbc90251f578f0115e12946d3",
+      "source_sha256": "4da5ca1c51ff891d33402d111b0e906d4df8e81bb7bf424adc2d6e123ad79d9e",
+      "status": "complete",
+      "structure_id": "8AU3",
+      "target": "MET"
+    },
+    {
+      "elapsed_seconds": 17.881006956100464,
+      "grid_dimensions": [
+        97,
+        97,
+        97
+      ],
+      "path": "data/electrostatics/bec2a737507bf676404c71bdbb073a7180f391a3ed3a453e06ba5f1f0c539bf9/metadata.json",
+      "potential_path": "data/electrostatics/bec2a737507bf676404c71bdbb073a7180f391a3ed3a453e06ba5f1f0c539bf9/potential.dx",
+      "potential_sha256": "9535ac68adcbe9c3616f821a9b2a6504509608512371c4fede376b0784bd4c05",
+      "sha256": "43a4faf79ce7533f6034fa4630d2a4d521f5186f7adb296f8ea1e2b3aaa5f412",
+      "source_sha256": "e3feeb51658a06abea449db45511a5919dd3c879f163d07edc2cecc1cd34d9ce",
+      "status": "complete",
+      "structure_id": "6SDE",
+      "target": "MET"
+    },
+    {
+      "elapsed_seconds": 9.647548913955688,
+      "grid_dimensions": [
+        97,
+        97,
+        65
+      ],
+      "path": "data/electrostatics/68fc6502cfc0dc31c64d1c218de24326e1a59bbc9f9ab9affbe7b07fd0181d56/metadata.json",
+      "potential_path": "data/electrostatics/68fc6502cfc0dc31c64d1c218de24326e1a59bbc9f9ab9affbe7b07fd0181d56/potential.dx",
+      "potential_sha256": "dc2f6e4988ba69a5439a416c6c4495b06d79f1c79db48b5538c8098200b80741",
+      "sha256": "f3b2508f343041b2af7fc496aaf41c8f340106a585c37e99dcbdfe0b7c90ab27",
+      "source_sha256": "6dae3273f94ab03890b77a28c5440416da6df9065eae8e69cb19b35a17333dff",
+      "status": "complete",
+      "structure_id": "7RPZ",
+      "target": "KRAS"
+    }
+  ],
+  "updated_at_unix": 1794050285.897004
+}

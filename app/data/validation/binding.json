@@ -1,0 +1,67 @@
+{
+  "selection": {
+    "weights": [
+      0.5,
+      0.5,
+      0
+    ],
+    "lambda": 0.1,
+    "threshold": 0.3,
+    "validation_BA": 0.923063973063973,
+    "validation_MSE": 0.045030387396133346
+  },
+  "n": 220,
+  "balanced_accuracy": 0.8311264632508155,
+  "accuracy": 0.9272727272727272,
+  "ROC_AUC": 0.8660525810784878,
+  "AP": 0.6870202049943854,
+  "confusion_matrix": [
+    [
+      185,
+      8
+    ],
+    [
+      8,
+      19
+    ]
+  ],
+  "per_row": {
+    "AKT1": {
+      "n": 40,
+      "BA": 0.8333333333333333
+    },
+    "ALK": {
+      "n": 11,
+      "BA": null
+    },
+    "BRAF": {
+      "n": 45,
+      "BA": 0.9239864864864865
+    },
+    "EGFR": {
+      "n": 33,
+      "BA": 0.9516129032258065
+    },
+    "EGFR(L858R)": {
+      "n": 12,
+      "BA": 0.9375
+    },
+    "ERBB2": {
+      "n": 9,
+      "BA": 0.4375
+    },
+    "KIT": {
+      "n": 12,
+      "BA": 0.45
+    },
+    "MET": {
+      "n": 35,
+      "BA": 0.8177083333333333
+    },
+    "PIK3CA": {
+      "n": 23,
+      "BA": 0.5
+    }
+  },
+  "scope": "Global scaffold-held-out source records; subset may overlap previously inspected Phase4 exact data. New censored rows are internal additional-source holdout, not prospective external confirmation"
+}

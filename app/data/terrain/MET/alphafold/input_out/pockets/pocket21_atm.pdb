@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    21:
+HEADER 0  - Pocket Score                      : -0.0280
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.0634
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7372
+HEADER 5  - Mean B-factor of pocket residues  : 0.9742
+HEADER 6  - Hydrophobicity Score              : 10.5714
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 2.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 342.8058
+HEADER 10 - Pocket volume (convex hull)       : 12.3966
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2353
+ATOM  10549   OG SER A1342      15.363  31.557  33.071  0.00  0.00           O 0
+ATOM  10518    O SER A1338      13.404  28.600  32.907  0.63  2.14           O 0
+ATOM  10519   OG SER A1338      12.225  26.811  35.235  0.52  9.64           O 0
+ATOM  10547   CB SER A1342      14.056  31.984  33.401  0.00  0.00           C 0
+ATOM  10521   CA ALA A1339      16.044  28.088  32.154  0.00  0.00           C 0
+ATOM  10520    N ALA A1339      15.018  27.094  32.465  0.00  0.00           N 0
+ATOM  10516    C SER A1338      13.760  27.432  32.771  0.00  0.00           C 0
+ATOM  10517   CB SER A1338      12.712  25.811  34.362  0.00  0.00           C 0
+ATOM  10493    O SER A1335      16.105  24.337  33.283  0.62  1.07           O 0
+ATOM  10490   CA SER A1335      15.607  22.292  34.430  0.00  0.00           C 0
+ATOM  10494   OG SER A1335      17.583  22.508  35.800  0.00  0.00           O 0
+ATOM  10492   CB SER A1335      16.825  21.592  35.040  0.00  0.00           C 0
+ATOM   9327   NZ LYS A1193      12.585  17.428  39.397  0.00  0.00           N 0
+ATOM  10464   OG SER A1331      14.913  16.366  37.898  0.00  0.00           O 0
+ATOM  10463    O SER A1331      15.043  18.361  35.269  0.65  4.29           O 0
+ATOM  10487  CG1 VAL A1334      11.271  21.096  35.774  0.00  0.00           C 0
+ATOM  10486    O VAL A1334      13.005  22.840  33.631  0.00  0.00           O 0
+ATOM  10489    N SER A1335      14.561  21.305  34.125  0.00  0.00           N 0
+TER
+END

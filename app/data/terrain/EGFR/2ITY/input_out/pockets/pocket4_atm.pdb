@@ -1,0 +1,51 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.2229
+HEADER 1  - Drug Score                        : 0.0052
+HEADER 2  - Number of alpha spheres           :    39
+HEADER 3  - Mean alpha-sphere radius          : 4.0031
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5348
+HEADER 5  - Mean B-factor of pocket residues  : 0.1415
+HEADER 6  - Hydrophobicity Score              : 25.7000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 582.5035
+HEADER 10 - Pocket volume (convex hull)       : 66.2737
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 16.9565
+HEADER 13 - Number of apolar alpha sphere     :    23
+HEADER 14 - Proportion of apolar alpha sphere : 0.5897
+ATOM   1889   CG MET A 945     -69.568 -29.042 -19.134  0.00  0.00           C 0
+ATOM   1923   NZ LYS A 949     -72.329 -28.202 -22.535  0.71  6.56           N 0
+ATOM   1864  OD2 ASP A 942     -74.066 -25.896 -13.811  0.45  4.29           O 0
+ATOM   1858   CA ASP A 942     -70.836 -26.044 -14.868  0.00  0.00           C 0
+ATOM   1855  CG2 ILE A 941     -70.446 -29.564 -12.788  0.00  0.00           C 0
+ATOM   1890   SD MET A 945     -69.253 -30.549 -18.155  0.00  0.00           S 0
+ATOM   1860    O ASP A 942     -69.961 -25.006 -16.931  0.00  0.00           O 0
+ATOM   2077  OE2 GLU A 967     -76.003 -21.929 -20.381  0.00  0.00           O 0
+ATOM   1897  CG1 ILE A 946     -69.736 -23.096 -20.273  0.00  0.00           C 0
+ATOM   1899  CD1 ILE A 946     -70.339 -22.215 -19.219  0.00  0.00           C 0
+ATOM   1861   CB ASP A 942     -71.937 -25.133 -14.352  0.00  0.00           C 0
+ATOM   2041   CG GLU A 963     -74.605 -20.386 -28.180  0.00  0.00           C 0
+ATOM   2042   CD GLU A 963     -74.246 -21.617 -28.958  0.00  0.00           C 0
+ATOM   2076  OE1 GLU A 967     -76.839 -21.076 -22.289  0.70  6.43           O 0
+ATOM   2044  OE2 GLU A 963     -75.063 -21.961 -29.863  0.00  0.00           O 0
+ATOM   2043  OE1 GLU A 963     -73.170 -22.221 -28.658  0.00  0.00           O 0
+ATOM   2003   CG PRO A 959     -68.827 -23.119 -26.165  0.00  0.00           C 0
+ATOM   2002   CB PRO A 959     -69.510 -22.128 -26.891  0.00  0.00           C 0
+ATOM   1922   CE LYS A 949     -71.486 -27.662 -23.796  0.00  0.00           C 0
+ATOM   2111   CE MET A 971     -72.581 -21.865 -16.383  0.00  0.00           C 0
+ATOM   1888   CB MET A 945     -69.000 -27.966 -18.274  0.00  0.00           C 0
+ATOM   1921   CD LYS A 949     -70.076 -27.157 -23.176  0.00  0.00           C 0
+ATOM   2045    N LEU A 964     -71.851 -18.052 -25.465  0.00  0.00           N 0
+ATOM   2052  CD2 LEU A 964     -68.584 -19.769 -23.963  0.00  0.00           C 0
+ATOM   2038    C GLU A 963     -73.132 -18.361 -25.374  0.00  0.00           C 0
+ATOM   2074   CG GLU A 967     -74.444 -21.141 -22.019  0.00  0.00           C 0
+ATOM   2040   CB GLU A 963     -73.570 -20.007 -27.138  0.00  0.00           C 0
+ATOM   2075   CD GLU A 967     -75.868 -21.413 -21.531  0.00  0.00           C 0
+ATOM   2039    O GLU A 963     -73.753 -18.447 -24.320  0.00  0.00           O 0
+TER
+END

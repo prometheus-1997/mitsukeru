@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : 0.0197
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    32
+HEADER 3  - Mean alpha-sphere radius          : 4.0122
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4777
+HEADER 5  - Mean B-factor of pocket residues  : 0.4699
+HEADER 6  - Hydrophobicity Score              : 38.5556
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.1111
+HEADER 9  - Pocket volume (Monte Carlo)       : 520.0784
+HEADER 10 - Pocket volume (convex hull)       : 59.7642
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 5.7143
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.2188
+ATOM   1410   CA ILE A 886     -50.886 -25.224 -34.069  0.00  0.00           C 0
+ATOM   1380   CE MET A 881     -51.375 -20.723 -33.213  0.00  0.00           C 0
+ATOM   1412    O ILE A 886     -49.181 -26.063 -35.528  0.38  8.57           O 0
+ATOM   1406    O SER A 885     -51.650 -23.392 -35.843  0.00  0.00           O 0
+ATOM   1333  CG1 VAL A 876     -47.283 -18.964 -32.843  0.00  0.00           C 0
+ATOM   1443   CZ ARG A 889     -46.491 -21.802 -40.986  0.00  0.00           C 0
+ATOM   1326  OE1 GLU A 865     -51.784 -16.608 -43.538  0.00  0.00           O 0
+ATOM   1445  NH2 ARG A 889     -45.366 -21.083 -40.745  0.00  0.00           N 0
+ATOM   1444  NH1 ARG A 889     -46.651 -22.520 -42.190  0.74  6.56           N 0
+ATOM   1349  CD1 ILE A 878     -46.948 -22.700 -30.457  0.00  0.00           C 0
+ATOM   1415  CG2 ILE A 886     -49.290 -26.361 -32.486  0.00  0.00           C 0
+ATOM   1440   CG ARG A 889     -49.800 -21.982 -39.195  0.00  0.00           C 0
+ATOM   1465   OH TYR A 891     -51.616 -18.787 -35.710  0.52  6.43           O 0
+ATOM   1327  OE2 GLU A 865     -52.516 -18.738 -44.135  0.12  9.64           O 0
+ATOM   1442   NE ARG A 889     -47.456 -21.803 -40.052  0.66  2.19           N 0
+ATOM   1334  CG2 VAL A 876     -45.777 -17.308 -33.990  0.00  0.00           C 0
+ATOM   1439   CB ARG A 889     -51.142 -21.889 -39.843  0.00  0.00           C 0
+ATOM   1441   CD ARG A 889     -48.752 -22.551 -40.176  0.00  0.00           C 0
+ATOM   1325   CD GLU A 865     -52.205 -17.463 -44.435  0.00  0.00           C 0
+ATOM   1112  NH2 ARG A 836     -51.703 -15.160 -37.829  0.53  6.56           N 0
+ATOM   1463  CE2 TYR A 891     -53.086 -19.100 -37.587  0.00  0.00           C 0
+ATOM   1438    O ARG A 889     -53.744 -21.237 -40.294  0.52  5.36           O 0
+TER
+END

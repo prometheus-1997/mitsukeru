@@ -1,0 +1,78 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket   102:
+HEADER 0  - Pocket Score                      : -0.2670
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of V. Vertices             :    56
+HEADER 3  - Mean alpha-sphere radius          : 4.1317
+HEADER 4  - Mean alpha-sphere SA              : 0.4968
+HEADER 5  - Mean B-factor                     : 0.7357
+HEADER 6  - Hydrophobicity Score              : -13.8182
+HEADER 7  - Polarity Score                    :    10
+HEADER 8  - Volume Score                      : 4.2727
+HEADER 9  - Real volume (approximation)       : 883.3120
+HEADER 10 - Charge Score                      :    -1
+HEADER 11 - Local hydrophobic density Score   : 7.3333
+HEADER 12 - Number of apolar alpha sphere     :     9
+HEADER 13 - Proportion of apolar alpha sphere : 0.1607
+ATOM      1    O STP   102      -4.738 -12.089 -18.428    0.00     3.56
+ATOM      2    O STP   102       0.925 -13.743 -14.513    0.00     3.56
+ATOM      3    O STP   102      -6.935 -13.060 -19.181    0.00     4.46
+ATOM      4    O STP   102      -6.788 -12.292 -18.433    0.00     3.75
+ATOM      5    O STP   102      -0.358  -9.661 -14.746    0.00     4.85
+ATOM      6    O STP   102      -4.529 -12.079 -18.471    0.00     3.61
+ATOM      7    O STP   102      -0.222 -10.634 -15.184    0.00     4.66
+ATOM      8    O STP   102      -4.161 -15.733 -19.304    0.00     3.46
+ATOM      9    O STP   102      -2.313 -10.874 -20.925    0.00     4.42
+ATOM     10    O STP   102       0.149 -11.181 -15.349    0.00     4.53
+ATOM     11    O STP   102      -0.591 -10.582 -15.951    0.00     4.44
+ATOM     12    O STP   102       0.941  -9.017 -14.075    0.00     4.68
+ATOM     13    C STP   102       0.973  -7.900 -15.370    0.00     3.73
+ATOM     14    O STP   102      -6.315 -16.719 -17.925    0.00     4.04
+ATOM     15    O STP   102      -0.162  -8.113 -16.374    0.00     3.74
+ATOM     16    O STP   102      -0.684  -9.480 -15.322    0.00     4.66
+ATOM     17    O STP   102      -2.133 -10.503 -20.086    0.00     4.13
+ATOM     18    O STP   102      -0.870  -9.705 -18.043    0.00     3.61
+ATOM     19    O STP   102      -0.953 -10.191 -16.447    0.00     4.38
+ATOM     20    O STP   102      -0.773  -9.723 -17.570    0.00     3.75
+ATOM     21    O STP   102      -2.426 -10.907 -18.157    0.00     4.10
+ATOM     22    O STP   102      -1.694 -10.694 -17.507    0.00     4.16
+ATOM     23    O STP   102      -2.248 -11.027 -18.471    0.00     4.24
+ATOM     24    O STP   102       2.307  -9.745 -14.055    0.00     4.37
+ATOM     25    O STP   102       0.243 -11.223 -15.343    0.00     4.50
+ATOM     26    C STP   102       0.887 -13.059 -16.573    0.00     3.44
+ATOM     27    O STP   102       0.325 -11.881 -15.289    0.00     4.27
+ATOM     28    C STP   102       0.276 -11.803 -15.587    0.00     4.25
+ATOM     29    O STP   102       0.215 -11.334 -15.361    0.00     4.48
+ATOM     30    C STP   102      -1.288 -13.273 -19.128    0.00     3.56
+ATOM     31    C STP   102      -1.880 -12.809 -19.146    0.00     3.92
+ATOM     32    C STP   102      -2.768 -13.936 -19.088    0.00     3.41
+ATOM     33    C STP   102      -2.659 -11.972 -19.645    0.00     4.50
+ATOM     34    O STP   102      -2.627 -11.845 -19.961    0.00     4.47
+ATOM     35    C STP   102      -4.976 -14.393 -19.649    0.00     4.27
+ATOM     36    O STP   102      -4.964 -13.255 -19.987    0.00     4.64
+ATOM     37    O STP   102      -4.255 -15.793 -19.444    0.00     3.52
+ATOM     38    O STP   102      -4.256 -15.698 -19.382    0.00     3.57
+ATOM     39    C STP   102      -5.531 -15.901 -19.910    0.00     4.41
+ATOM     40    O STP   102       2.247  -6.514 -10.252    0.00     4.68
+ATOM     41    O STP   102       1.961 -11.496 -14.266    0.00     3.52
+ATOM     42    O STP   102       0.867 -13.208 -14.786    0.00     3.71
+ATOM     43    O STP   102       0.939 -13.105 -15.674    0.00     3.53
+ATOM     44    O STP   102       0.663 -12.528 -15.076    0.00     3.96
+ATOM     45    O STP   102       2.619  -9.235 -13.720    0.00     4.64
+ATOM     46    O STP   102       2.545  -8.906 -13.580    0.00     4.78
+ATOM     47    O STP   102       3.266  -7.731 -11.903    0.00     4.59
+ATOM     48    O STP   102       4.231  -8.084 -11.191    0.00     3.76
+ATOM     49    O STP   102      -2.302 -10.435 -21.488    0.00     4.50
+ATOM     50    O STP   102       2.093  -8.237 -11.879    0.00     4.64
+ATOM     51    O STP   102       2.596  -8.228 -12.094    0.00     4.65
+ATOM     52    O STP   102       2.450  -8.461 -12.423    0.00     4.66
+ATOM     53    O STP   102      -2.167 -10.061 -21.008    0.00     4.25
+ATOM     54    O STP   102      -2.172 -10.068 -21.030    0.00     4.26
+ATOM     55    O STP   102      -0.140  -8.055 -16.506    0.00     3.67
+ATOM     56    O STP   102      -0.346  -7.783 -16.458    0.00     3.45
+TER
+END

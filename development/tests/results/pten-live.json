@@ -1,0 +1,11 @@
+{
+  "endpoint": "PTEN reduced lipid-phosphatase activity in yeast; DMS_score <= -1.11",
+  "rows": [
+    "VariantReduced activity probabilityClassificationTraining overlap",
+    "R130Q68.5%Reduced activityTraining variant",
+    "C124S45.7%Activity retainedTraining variant",
+    "G129E84.6%Reduced activityTraining variant"
+  ],
+  "browserMs": 6666,
+  "invalid": "Substitution does not match the canonical PTEN sequence"
+}

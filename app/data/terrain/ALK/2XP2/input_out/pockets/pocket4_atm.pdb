@@ -1,0 +1,57 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.0683
+HEADER 1  - Drug Score                        : 0.0048
+HEADER 2  - Number of alpha spheres           :    40
+HEADER 3  - Mean alpha-sphere radius          : 4.0480
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5952
+HEADER 5  - Mean B-factor of pocket residues  : 0.1870
+HEADER 6  - Hydrophobicity Score              : 14.0000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 627.7353
+HEADER 10 - Pocket volume (convex hull)       : 108.4436
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.4000
+ATOM   2147  CE2 TYR A1385      37.147  61.835  39.079  0.00  0.00           C 0
+ATOM   1899   CG PRO A1357      39.609  65.055  33.389  0.00  0.00           C 0
+ATOM   1930  NH2 ARG A1360      43.219  65.414  34.575  0.00  0.00           N 0
+ATOM   1898   CB PRO A1357      39.699  63.588  33.035  0.00  0.00           C 0
+ATOM   2179  OD2 ASP A1389      36.163  66.120  35.732  0.68  2.14           O 0
+ATOM   2104    O GLU A1381      36.268  55.118  36.161  0.54  5.36           O 0
+ATOM   2142   CB TYR A1385      36.209  58.722  37.080  0.00  0.00           C 0
+ATOM   2144  CD1 TYR A1385      35.725  59.491  39.444  0.00  0.00           C 0
+ATOM   2108  OE1 GLU A1381      38.795  51.547  39.591  0.00  0.00           O 0
+ATOM   2113    O ARG A1382      37.404  57.698  33.832  0.67  1.07           O 0
+ATOM   2145  CD2 TYR A1385      37.037  60.913  38.044  0.00  0.00           C 0
+ATOM   1897    O PRO A1357      41.437  61.233  31.528  0.74  3.21           O 0
+ATOM   2155   SG CYS A1386      37.652  60.522  32.065  0.00  0.00           S 0
+ATOM   2114   CB ARG A1382      40.035  55.889  34.419  0.00  0.00           C 0
+ATOM   1961  OE1 GLN A1364      45.301  57.702  33.825  0.87  2.14           O 0
+ATOM   1936  CG1 ILE A1361      41.503  57.810  31.170  0.00  0.00           C 0
+ATOM   2111   CA ARG A1382      38.563  55.855  34.832  0.00  0.00           C 0
+ATOM   2116   CD ARG A1382      42.421  55.435  35.123  0.00  0.00           C 0
+ATOM   2119  NH1 ARG A1382      44.627  56.370  36.640  0.00  0.00           N 0
+ATOM   2083  CG2 ILE A1378      43.045  51.650  36.213  0.00  0.00           C 0
+ATOM   2084  CD1 ILE A1378      42.404  49.586  38.321  0.00  0.00           C 0
+ATOM   2120  NH2 ARG A1382      44.949  54.274  37.526  0.56  7.66           N 0
+ATOM   1926   CD ARG A1360      46.040  63.117  34.046  0.00  0.00           C 0
+ATOM   1927   NE ARG A1360      44.727  63.684  34.355  0.00  0.00           N 0
+ATOM   1925   CG ARG A1360      45.937  61.717  33.446  0.00  0.00           C 0
+ATOM   1895   CA PRO A1357      41.049  63.465  32.326  0.00  0.00           C 0
+ATOM   1924   CB ARG A1360      44.873  61.665  32.370  0.00  0.00           C 0
+ATOM   2117   NE ARG A1382      43.237  54.632  36.032  0.67  1.09           N 0
+ATOM   2118   CZ ARG A1382      44.269  55.094  36.733  0.00  0.00           C 0
+ATOM   2141    O TYR A1385      34.302  61.039  35.899  0.47  1.07           O 0
+ATOM   2151   CA CYS A1386      35.100  60.897  33.229  0.00  0.00           C 0
+ATOM   2115   CG ARG A1382      40.960  55.404  35.529  0.00  0.00           C 0
+ATOM   2143   CG TYR A1385      36.326  59.728  38.209  0.00  0.00           C 0
+ATOM   2105   CB GLU A1381      37.623  52.335  37.284  0.00  0.00           C 0
+ATOM   2103    C GLU A1381      37.047  54.233  35.794  0.00  0.00           C 0
+TER
+END

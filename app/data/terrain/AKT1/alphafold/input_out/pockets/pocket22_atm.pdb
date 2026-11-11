@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    22:
+HEADER 0  - Pocket Score                      : 0.0242
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    29
+HEADER 3  - Mean alpha-sphere radius          : 3.9783
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4657
+HEADER 5  - Mean B-factor of pocket residues  : 0.9348
+HEADER 6  - Hydrophobicity Score              : 13.1000
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 4.7000
+HEADER 9  - Pocket volume (Monte Carlo)       : 325.8754
+HEADER 10 - Pocket volume (convex hull)       : 14.0115
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM     76    O TRP A  11      25.630  26.272   4.837  0.45  3.21           O 0
+ATOM    101  ND1 HIS A  13      27.744  20.815   4.776  0.22  4.37           N 0
+ATOM    768   CG GLU A  91      32.312  23.350   5.329  0.00  0.00           C 0
+ATOM    763    N GLU A  91      31.135  24.239   7.907  0.00  0.00           N 0
+ATOM    770  OE1 GLU A  91      32.268  22.784   3.032  0.00  0.00           O 0
+ATOM    757   CA VAL A  90      28.891  23.977   8.806  0.00  0.00           C 0
+ATOM    802  OE1 GLU A  95      31.224  28.894   5.537  0.00  0.00           O 0
+ATOM    769   CD GLU A  91      32.831  23.500   3.894  0.00  0.00           C 0
+ATOM    771  OE2 GLU A  91      33.801  24.257   3.668  0.59  7.50           O 0
+ATOM     75   CB TRP A  11      25.943  25.747   1.753  0.00  0.00           C 0
+ATOM     78  CD1 TRP A  11      26.278  26.829  -0.523  0.00  0.00           C 0
+ATOM     58   NZ LYS A   8      25.819  33.760   7.642  0.00  0.00           N 0
+ATOM     69   CA GLY A  10      23.892  30.010   2.672  0.00  0.00           C 0
+ATOM    843  NE1 TRP A  99      24.853  29.244   7.529  0.00  0.00           N 0
+ATOM    803  OE2 GLU A  95      30.299  27.359   6.839  0.73  3.21           O 0
+ATOM     72    N TRP A  11      24.794  27.767   2.522  0.56  2.19           N 0
+ATOM    102  CE1 HIS A  13      28.471  20.540   3.679  0.00  0.00           C 0
+ATOM    800   CG GLU A  95      30.477  29.622   7.673  0.00  0.00           C 0
+ATOM    832  OE2 GLU A  98      28.383  34.099   8.330  0.00  0.00           O 0
+ATOM    801   CD GLU A  95      30.688  28.532   6.606  0.00  0.00           C 0
+ATOM     63    O GLU A   9      23.678  32.652   3.506  0.00  0.00           O 0
+TER
+END

@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    55:
+HEADER 0  - Pocket Score                      : -0.0520
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.8211
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4185
+HEADER 5  - Mean B-factor of pocket residues  : 0.9242
+HEADER 6  - Hydrophobicity Score              : 11.6250
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.2500
+HEADER 9  - Pocket volume (Monte Carlo)       : 178.0963
+HEADER 10 - Pocket volume (convex hull)       : 1.6432
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.4444
+ATOM    601   CG GLU A  79       7.034  20.471  -6.802  0.00  0.00           C 0
+ATOM    163  CG2 THR A  23       6.438  23.918  -0.631  0.00  0.00           C 0
+ATOM    415  CG2 VAL A  55       4.404  20.974  -3.455  0.00  0.00           C 0
+ATOM    603  OE1 GLU A  79       9.028  20.081  -5.536  0.00  0.00           O 0
+ATOM    590   CB GLN A  78       6.218  24.779  -7.485  0.00  0.00           C 0
+ATOM    594  NE2 GLN A  78       6.460  27.156  -5.229  0.65  1.09           N 0
+ATOM    593   CD GLN A  78       7.130  26.819  -6.308  0.00  0.00           C 0
+ATOM    595  OE1 GLN A  78       8.351  26.947  -6.349  0.16  4.29           O 0
+ATOM   1926    O LEU A 253      12.684  23.316  -7.012  0.53  5.36           O 0
+ATOM   1976  ND2 ASN A 259      11.037  20.787  -0.195  0.43  1.09           N 0
+ATOM    776   NE ARG A 100      10.320  25.936  -8.370  0.00  0.00           N 0
+ATOM    775   CD ARG A 100      10.584  24.681  -9.096  0.00  0.00           C 0
+ATOM    403   CB GLN A  54       3.115  25.341  -3.663  0.00  0.00           C 0
+TER
+END

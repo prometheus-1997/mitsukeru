@@ -1,0 +1,73 @@
+{
+  "selected": {
+    "kind": "logistic",
+    "parameter": 0.1,
+    "embedding": false,
+    "validation_BA": 0.8008008008008007,
+    "raw_threshold": 0.7599999999999997
+  },
+  "calibrator": {
+    "slope": 0.6840416789054871,
+    "intercept": -0.7617560029029846
+  },
+  "threshold": 0.5066808084550503,
+  "counts": {
+    "fit": 2448,
+    "validation": 563,
+    "calibration": 492
+  },
+  "protocol_sha256": "b2b535300966445febbfa0ed82a9168619bb19e6e9f4beef2a066a12c6e9b617",
+  "model_sha256": "3c944cc0789f3dd3cdbedb34d0131c619593bde418fd6e0692ca34ba6b93e877",
+  "arrays_sha256": "f16449a95827ee8dd556cc16bfaafeb424420714601de0a0486aabd7b339e0b2",
+  "evaluations": {
+    "fresh_internal_holdout": {
+      "n": 335,
+      "positives": 124,
+      "accuracy": 0.7791044776119403,
+      "balanced_accuracy": 0.7448402384956428,
+      "MCC": 0.5137913795718133,
+      "ROC_AUC": 0.8139810426540284,
+      "AP": 0.7946834429508449,
+      "Brier": 0.15697752524441458,
+      "sensitivity": 0.6129032258064516,
+      "specificity": 0.8767772511848341,
+      "confusion_matrix_tn_fp_fn_tp": [
+        185,
+        26,
+        48,
+        76
+      ],
+      "positions": 23,
+      "BA_residue_bootstrap95": [
+        0.6537554971289803,
+        0.8142725474754519
+      ],
+      "scope": "Internal same-assay held-out positions; no external confirmation"
+    },
+    "old_test500_exploratory": {
+      "n": 500,
+      "positives": 158,
+      "accuracy": 0.786,
+      "balanced_accuracy": 0.7226848767488341,
+      "MCC": 0.48077190974608625,
+      "ROC_AUC": 0.8101450884595456,
+      "AP": 0.7355404802553347,
+      "Brier": 0.15122321500799363,
+      "sensitivity": 0.5506329113924051,
+      "specificity": 0.8947368421052632,
+      "confusion_matrix_tn_fp_fn_tp": [
+        306,
+        36,
+        71,
+        87
+      ],
+      "positions": 189,
+      "BA_residue_bootstrap95": [
+        0.6583263444729837,
+        0.7765467770860762
+      ],
+      "scope": "Reused benchmark; exploratory only"
+    }
+  },
+  "total_seconds": 432.90760016441345
+}

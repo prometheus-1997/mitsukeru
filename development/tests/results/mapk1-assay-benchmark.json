@@ -1,0 +1,100 @@
+{
+  "scope": "MAPK1 functional inhibition, LIT-PCBA PubChem AID 995",
+  "protocol": "mitsukeru-mapk1-scaffold-v1",
+  "selection": "development AP only",
+  "selected": "fingerprint_logistic",
+  "fit_dev_test": {
+    "fit": {
+      "n": 38114,
+      "active": 183,
+      "scaffolds": 18533
+    },
+    "dev": {
+      "n": 12297,
+      "active": 57,
+      "scaffolds": 6220
+    },
+    "test": {
+      "n": 11464,
+      "active": 68,
+      "scaffolds": 6145
+    }
+  },
+  "rule": "Bemis\u2013Murcko scaffold 60/20/20; all acyclic molecules grouped; fingerprint logistic and fixed rank fusion; nearest-active baseline",
+  "invalid": 0,
+  "conflicting": 0,
+  "development": {
+    "fingerprint_logistic": {
+      "n": 12297,
+      "actives": 57,
+      "average_precision": 0.03930629489199765,
+      "auroc": 0.6517357527806444,
+      "top_1_percent": {
+        "n": 123,
+        "actives": 7,
+        "enrichment": 12.277706461275137
+      }
+    },
+    "nearest_active": {
+      "n": 12297,
+      "actives": 57,
+      "average_precision": 0.03255273540463297,
+      "auroc": 0.6620599701869051,
+      "top_1_percent": {
+        "n": 123,
+        "actives": 6,
+        "enrichment": 10.523748395378691
+      }
+    },
+    "rank_fusion": {
+      "n": 12297,
+      "actives": 57,
+      "average_precision": 0.03838688107664218,
+      "auroc": 0.6776043458319001,
+      "top_1_percent": {
+        "n": 123,
+        "actives": 8,
+        "enrichment": 14.03166452717159
+      }
+    }
+  },
+  "test": {
+    "fingerprint_logistic": {
+      "n": 11464,
+      "actives": 68,
+      "average_precision": 0.026325633991943497,
+      "auroc": 0.6830144219850103,
+      "top_1_percent": {
+        "n": 115,
+        "actives": 8,
+        "enrichment": 11.727877237851661
+      }
+    },
+    "nearest_active": {
+      "n": 11464,
+      "actives": 68,
+      "average_precision": 0.019726082019823888,
+      "auroc": 0.6047065017653253,
+      "top_1_percent": {
+        "n": 115,
+        "actives": 6,
+        "enrichment": 8.795907928388745
+      }
+    },
+    "rank_fusion": {
+      "n": 11464,
+      "actives": 68,
+      "average_precision": 0.02628023713172794,
+      "auroc": 0.6678981789275906,
+      "top_1_percent": {
+        "n": 115,
+        "actives": 7,
+        "enrichment": 10.261892583120204
+      }
+    }
+  },
+  "fit_seconds": 2.8856851999989885,
+  "test_scoring_seconds": 0.798361199998908,
+  "total_seconds": 110.18512999999803,
+  "limits": "Retrospective public assay with held-out scaffolds. Ranking is conditional on this endpoint. No affinity estimate or production promotion."
+}

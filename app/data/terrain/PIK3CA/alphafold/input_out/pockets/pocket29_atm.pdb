@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    29:
+HEADER 0  - Pocket Score                      : 0.0059
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9716
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5377
+HEADER 5  - Mean B-factor of pocket residues  : 0.9867
+HEADER 6  - Hydrophobicity Score              : -9.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 196.9458
+HEADER 10 - Pocket volume (convex hull)       : 3.0110
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1250
+ATOM   4843  NE2 GLN A 597     -16.348 -10.366 -18.790  0.65  6.56           N 0
+ATOM   4560  OE1 GLU A 563     -18.548 -13.231 -22.928  0.00  0.00           O 0
+ATOM   4819   NZ LYS A 594     -21.236 -10.479 -16.293  0.00  0.00           N 0
+ATOM   4818   CE LYS A 594     -21.073  -9.140 -16.911  0.00  0.00           C 0
+ATOM   4559   CD GLU A 563     -17.842 -12.209 -23.070  0.00  0.00           C 0
+ATOM   4800    O PRO A 592     -19.394  -4.089 -23.013  0.00  0.00           O 0
+ATOM   4811    N LYS A 594     -17.792  -5.358 -18.808  0.00  0.00           N 0
+ATOM   4816   CG LYS A 594     -19.623  -7.109 -17.132  0.00  0.00           C 0
+ATOM   4844  OE1 GLN A 597     -16.864  -8.250 -18.915  0.68  2.14           O 0
+ATOM   4561  OE2 GLU A 563     -18.226 -11.162 -23.639  0.00  0.00           O 0
+ATOM   4804   CA ILE A 593     -17.317  -4.756 -21.155  0.00  0.00           C 0
+ATOM   4809  CG2 ILE A 593     -15.832  -6.031 -22.728  0.00  0.00           C 0
+ATOM   4549   CB PRO A 562     -17.685  -7.372 -25.737  0.00  0.00           C 0
+ATOM   4551   CG PRO A 562     -18.946  -7.753 -26.505  0.00  0.00           C 0
+TER
+END

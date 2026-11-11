@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    32:
+HEADER 0  - Pocket Score                      : 0.0211
+HEADER 1  - Drug Score                        : 0.0045
+HEADER 2  - Number of alpha spheres           :    28
+HEADER 3  - Mean alpha-sphere radius          : 3.7511
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5661
+HEADER 5  - Mean B-factor of pocket residues  : 0.2077
+HEADER 6  - Hydrophobicity Score              : 5.6250
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 261.4523
+HEADER 10 - Pocket volume (convex hull)       : 13.7667
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 20.0000
+HEADER 13 - Number of apolar alpha sphere     :    21
+HEADER 14 - Proportion of apolar alpha sphere : 0.7500
+ATOM   4590   CG LYS A 627     -19.298 -32.970  15.977  0.00  0.00           C 0
+ATOM   1400   OG SER A 173     -18.968 -34.340  12.872  0.00  0.00           O 0
+ATOM   4568  CG2 THR A 624     -19.195 -37.926  13.890  0.00  0.00           C 0
+ATOM   4545    O TYR A 622     -21.775 -39.117  16.941  0.48  3.21           O 0
+ATOM   4567  OG1 THR A 624     -18.129 -35.966  14.897  0.00  0.00           O 0
+ATOM   4562    N THR A 624     -18.669 -37.960  16.881  0.00  0.00           N 0
+ATOM   4560  CD1 LEU A 623     -19.551 -35.461  20.150  0.00  0.00           C 0
+ATOM   4331   CB PRO A 595     -23.098 -36.298  20.495  0.00  0.00           C 0
+ATOM   4332   CG PRO A 595     -23.518 -37.172  19.404  0.00  0.00           C 0
+ATOM   4589   CB LYS A 627     -18.547 -33.423  17.241  0.00  0.00           C 0
+ATOM   1399   CB SER A 173     -19.737 -34.301  11.680  0.00  0.00           C 0
+ATOM   4592   CE LYS A 627     -20.141 -31.026  14.583  0.00  0.00           C 0
+ATOM   4333   CD PRO A 595     -24.943 -36.851  19.097  0.00  0.00           C 0
+ATOM   4340   CD GLU A 596     -23.883 -30.474  18.187  0.00  0.00           C 0
+ATOM   4339   CG GLU A 596     -23.806 -31.110  19.563  0.00  0.00           C 0
+ATOM   4338   CB GLU A 596     -25.102 -31.332  20.332  0.00  0.00           C 0
+ATOM   4334    N GLU A 596     -24.768 -33.650  21.120  0.69  1.09           N 0
+ATOM   4342  OE2 GLU A 596     -22.946 -30.703  17.388  0.61  6.43           O 0
+ATOM   4326   CB LYS A 594     -28.342 -35.322  19.009  0.00  0.00           C 0
+ATOM   4341  OE1 GLU A 596     -24.836 -29.703  17.925  0.63  7.50           O 0
+TER
+END

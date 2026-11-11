@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : 0.1101
+HEADER 1  - Drug Score                        : 0.0024
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.7797
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4995
+HEADER 5  - Mean B-factor of pocket residues  : 0.2124
+HEADER 6  - Hydrophobicity Score              : -16.1250
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 288.6834
+HEADER 10 - Pocket volume (convex hull)       : 17.7811
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.4211
+ATOM   1556  CH2 TRP A1249       7.863  24.555  14.213  0.00  0.00           C 0
+ATOM   1818   CB PRO A1282       4.027  27.544   9.877  0.00  0.00           C 0
+ATOM   1815   CA PRO A1282       5.172  26.680   9.332  0.00  0.00           C 0
+ATOM   1827   CD PRO A1283       6.274  24.183  10.662  0.00  0.00           C 0
+ATOM    884  NH1 ARG A1166       8.667  31.512  11.477  0.00  0.00           N 0
+ATOM    882   NE ARG A1166       9.564  29.573  10.590  0.00  0.00           N 0
+ATOM    881   CD ARG A1166      10.861  29.688  11.253  0.00  0.00           C 0
+ATOM   1225  NH1 ARG A1208      10.130  25.712  16.296  0.00  0.00           N 0
+ATOM   1542   NZ LYS A1248       1.775  24.928  12.945  0.00  0.00           N 0
+ATOM   1540   CD LYS A1248       3.276  23.215  13.973  0.00  0.00           C 0
+ATOM    885  NH2 ARG A1166       7.424  30.211  10.046  0.00  0.00           N 0
+ATOM   1554  CZ2 TRP A1249       8.909  24.098  13.456  0.00  0.00           C 0
+ATOM   1555  CZ3 TRP A1249       7.377  23.827  15.315  0.00  0.00           C 0
+ATOM    883   CZ ARG A1166       8.555  30.437  10.707  0.00  0.00           C 0
+ATOM   1222   CD ARG A1208      11.736  27.850  17.176  0.00  0.00           C 0
+ATOM    866  OD2 ASP A1164      15.198  31.685  12.695  0.74  1.07           O 0
+ATOM   1220   CB ARG A1208      13.452  28.630  15.472  0.00  0.00           C 0
+ATOM    865  OD1 ASP A1164      15.739  33.510  13.805  0.85  4.29           O 0
+ATOM    893  ND2 ASN A1167      13.556  34.915  12.734  0.00  0.00           N 0
+TER
+END

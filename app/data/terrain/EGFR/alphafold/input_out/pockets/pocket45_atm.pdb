@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    45:
+HEADER 0  - Pocket Score                      : -0.1248
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9245
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5507
+HEADER 5  - Mean B-factor of pocket residues  : 0.8935
+HEADER 6  - Hydrophobicity Score              : -7.7500
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 180.1779
+HEADER 10 - Pocket volume (convex hull)       : 3.0414
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3750
+ATOM   4602   CE MET A 600     -30.215  -5.075 -18.776  0.00  0.00           C 0
+ATOM   2028    N PRO A 265     -27.221  -2.857 -13.057  0.00  0.00           N 0
+ATOM   2004   CD LYS A 261     -31.451  -5.838 -11.043  0.00  0.00           C 0
+ATOM   2019    O THR A 263     -27.475  -6.684 -11.885  0.67  2.14           O 0
+ATOM   2006   NZ LYS A 261     -32.801  -3.821 -11.597  0.30  6.56           N 0
+ATOM   2033   CG PRO A 265     -29.175  -1.542 -12.719  0.00  0.00           C 0
+ATOM   2029   CA PRO A 265     -27.462  -2.112 -14.294  0.00  0.00           C 0
+ATOM   2026    O CYS A 264     -25.806  -4.362 -13.969  0.59  2.14           O 0
+ATOM   2041   CD PRO A 266     -26.558  -2.754 -17.085  0.00  0.00           C 0
+ATOM   4631  OD1 ASN A 604     -32.595  -2.442 -17.585  0.65  6.43           O 0
+ATOM   2021  OG1 THR A 263     -26.183  -7.788 -14.632  0.00  0.00           O 0
+ATOM   2007    N ASP A 262     -28.700 -10.633 -10.974  0.76  3.28           N 0
+ATOM   2010   CB ASP A 262     -27.677 -12.338 -12.455  0.00  0.00           C 0
+ATOM   2015    N THR A 263     -26.547  -9.231 -12.100  0.00  0.00           N 0
+ATOM   2001   CB LYS A 261     -30.150  -7.884 -10.280  0.00  0.00           C 0
+TER
+END

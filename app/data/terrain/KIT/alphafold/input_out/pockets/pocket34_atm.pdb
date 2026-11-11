@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    34:
+HEADER 0  - Pocket Score                      : -0.0672
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8255
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4978
+HEADER 5  - Mean B-factor of pocket residues  : 0.9247
+HEADER 6  - Hydrophobicity Score              : -1.1429
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 146.1290
+HEADER 10 - Pocket volume (convex hull)       : 2.7710
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM    314    O LYS A  43      35.043  19.373 -60.507  0.70  4.29           O 0
+ATOM    815  OD1 ASN A 105      33.740  25.615 -57.723  0.00  0.00           O 0
+ATOM    284   CB ILE A  39      38.842  24.174 -59.171  0.00  0.00           C 0
+ATOM    814  ND2 ASN A 105      34.911  26.786 -59.172  0.38  5.47           N 0
+ATOM    309    O GLY A  42      34.605  21.031 -64.303  0.59  6.43           O 0
+ATOM    308    C GLY A  42      35.681  20.787 -63.762  0.00  0.00           C 0
+ATOM    324   OG SER A  44      30.435  19.481 -60.671  0.00  0.00           O 0
+ATOM    820    O SER A 106      34.074  21.940 -56.427  0.64  5.36           O 0
+ATOM    319    N SER A  44      33.052  18.557 -61.135  0.00  0.00           N 0
+ATOM    312    C LYS A  43      34.314  18.906 -61.373  0.00  0.00           C 0
+ATOM    320   CA SER A  44      32.486  18.584 -59.777  0.00  0.00           C 0
+ATOM    307   CA GLY A  42      36.866  21.749 -63.937  0.00  0.00           C 0
+ATOM    285    O ILE A  39      38.952  24.043 -62.415  0.08  4.29           O 0
+ATOM    303    O PRO A  41      38.405  20.468 -61.954  0.00  0.00           O 0
+TER
+END

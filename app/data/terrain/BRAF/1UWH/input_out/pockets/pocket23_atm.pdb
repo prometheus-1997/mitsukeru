@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    23:
+HEADER 0  - Pocket Score                      : -0.0572
+HEADER 1  - Drug Score                        : 0.0155
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 4.0299
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5452
+HEADER 5  - Mean B-factor of pocket residues  : 0.3847
+HEADER 6  - Hydrophobicity Score              : 39.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.8750
+HEADER 9  - Pocket volume (Monte Carlo)       : 268.4647
+HEADER 10 - Pocket volume (convex hull)       : 14.8822
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 19.0000
+HEADER 13 - Number of apolar alpha sphere     :    20
+HEADER 14 - Proportion of apolar alpha sphere : 0.7692
+ATOM   2485  CD2 PHE B 497     105.005  39.976  72.617  0.00  0.00           C 0
+ATOM   2494   CG LYS B 498     107.275  42.705  69.299  0.00  0.00           C 0
+ATOM   2675  CG2 THR B 520     104.168  43.434  75.959  0.00  0.00           C 0
+ATOM   2497   NZ LYS B 498     109.332  43.748  71.170  0.89  3.28           N 0
+ATOM   2496   CE LYS B 498     108.759  44.600  70.085  0.00  0.00           C 0
+ATOM   2462  CD1 LEU B 494     109.661  41.341  74.149  0.00  0.00           C 0
+ATOM   2520  CG1 VAL B 501     100.140  41.598  69.503  0.00  0.00           C 0
+ATOM   2661   CZ TYR B 518     100.052  45.148  73.400  0.00  0.00           C 0
+ATOM   2550  NH1 ARG B 505      99.086  46.183  68.442  0.55  6.56           N 0
+ATOM   2492    O LYS B 498     104.147  41.102  66.494  0.53  4.29           O 0
+ATOM   2487  CE2 PHE B 497     103.958  40.437  73.404  0.00  0.00           C 0
+ATOM   2662   OH TYR B 518     100.264  46.503  73.265  0.36  6.43           O 0
+ATOM   2659  CE1 TYR B 518     100.692  44.432  74.396  0.00  0.00           C 0
+ATOM   2490   CA LYS B 498     105.662  40.910  68.340  0.00  0.00           C 0
+ATOM   2493   CB LYS B 498     106.796  41.916  68.085  0.00  0.00           C 0
+ATOM   2519   CB VAL B 501     101.030  40.412  69.260  0.00  0.00           C 0
+ATOM   2522    N GLY B 502     101.264  40.964  66.184  0.00  0.00           N 0
+ATOM   2523   CA GLY B 502     101.051  41.862  65.064  0.00  0.00           C 0
+ATOM   2657  CD1 TYR B 518     100.473  43.067  74.503  0.00  0.00           C 0
+ATOM   2660  CE2 TYR B 518      99.199  44.509  72.517  0.00  0.00           C 0
+TER
+END

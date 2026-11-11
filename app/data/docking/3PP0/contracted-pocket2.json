@@ -1,0 +1,14 @@
+{
+  "rule": "22 angstrom local sub-box at existing cavity center",
+  "source": "data\\terrain\\ERBB2\\3PP0\\input_out\\pockets\\pocket2_vert.pqr",
+  "original_size": [
+    28.055,
+    32.2,
+    24.203
+  ],
+  "center": [
+    16.0025,
+    13.509,
+    27.4865
+  ]
+}

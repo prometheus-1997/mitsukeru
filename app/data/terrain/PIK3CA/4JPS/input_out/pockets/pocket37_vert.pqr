@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    37:
+HEADER 0  - Pocket Score                      : 0.0149
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of V. Vertices             :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.8206
+HEADER 4  - Mean alpha-sphere SA              : 0.6300
+HEADER 5  - Mean B-factor                     : 0.2977
+HEADER 6  - Hydrophobicity Score              : -3.3333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Volume Score                      : 4.8333
+HEADER 9  - Real volume (approximation)       : 249.8168
+HEADER 10 - Charge Score                      :     2
+HEADER 11 - Local hydrophobic density Score   : 5.0000
+HEADER 12 - Number of apolar alpha sphere     :     6
+HEADER 13 - Proportion of apolar alpha sphere : 0.3158
+ATOM      1    C STP    37      43.824 -30.638  52.176    0.00     3.41
+ATOM      2    O STP    37      45.855 -30.383  54.029    0.00     3.86
+ATOM      3    O STP    37      42.682 -29.233  58.008    0.00     3.63
+ATOM      4    O STP    37      46.666 -31.014  54.195    0.00     3.63
+ATOM      5    C STP    37      46.268 -30.387  54.141    0.00     3.98
+ATOM      6    C STP    37      46.189 -30.011  54.083    0.00     4.24
+ATOM      7    C STP    37      45.256 -30.223  53.697    0.00     3.82
+ATOM      8    O STP    37      45.591 -30.528  53.944    0.00     3.68
+ATOM      9    O STP    37      44.464 -28.781  56.539    0.00     3.72
+ATOM     10    O STP    37      45.606 -28.739  55.735    0.00     4.25
+ATOM     11    C STP    37      45.847 -29.467  53.620    0.00     4.48
+ATOM     12    C STP    37      46.030 -29.438  53.845    0.00     4.61
+ATOM     13    O STP    37      42.560 -29.379  58.171    0.00     3.62
+ATOM     14    O STP    37      42.421 -30.156  58.696    0.00     3.40
+ATOM     15    O STP    37      42.215 -30.065  59.878    0.00     3.51
+ATOM     16    O STP    37      42.332 -30.035  58.783    0.00     3.48
+ATOM     17    O STP    37      42.552 -29.374  58.182    0.00     3.62
+ATOM     18    O STP    37      42.648 -29.031  58.048    0.00     3.72
+ATOM     19    O STP    37      42.817 -28.370  57.945    0.00     3.94
+TER
+END

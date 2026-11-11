@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    62:
+HEADER 0  - Pocket Score                      : -0.0849
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.9052
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5268
+HEADER 5  - Mean B-factor of pocket residues  : 0.9911
+HEADER 6  - Hydrophobicity Score              : 30.7500
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 257.4713
+HEADER 10 - Pocket volume (convex hull)       : 9.6827
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3182
+ATOM   6145  CD2 LEU A 752     -15.349  13.825  11.127  0.00  0.00           C 0
+ATOM   5717  CE1 HIS A 701     -14.632  18.841   9.544  0.00  0.00           C 0
+ATOM   6205  OE1 GLN A 760     -18.397  14.867  15.614  0.56  5.36           O 0
+ATOM   6126    O GLY A 750     -11.367  17.460  15.709  0.65  4.29           O 0
+ATOM   6125    C GLY A 750     -11.729  16.425  16.278  0.00  0.00           C 0
+ATOM   6128   CA PHE A 751     -11.322  15.000  14.289  0.00  0.00           C 0
+ATOM   6124   CA GLY A 750     -12.253  16.455  17.717  0.00  0.00           C 0
+ATOM   6215   CA GLY A 762     -14.237  13.035  20.351  0.00  0.00           C 0
+ATOM   6420   CB PRO A 786     -18.565  13.809  19.734  0.00  0.00           C 0
+ATOM   6422   CG PRO A 786     -17.965  13.206  18.468  0.00  0.00           C 0
+ATOM   5716  ND1 HIS A 701     -13.586  17.999   9.487  0.42  5.47           N 0
+ATOM   6203   CD GLN A 760     -18.647  14.306  14.559  0.00  0.00           C 0
+ATOM   6210    O LEU A 761     -12.752  13.205  17.919  0.00  0.00           O 0
+ATOM   6204  NE2 GLN A 760     -19.611  14.781  13.813  0.54  9.84           N 0
+ATOM   6131    O PHE A 751     -12.729  13.053  14.487  0.62  1.07           O 0
+ATOM   6202   CG GLN A 760     -17.862  13.090  14.065  0.00  0.00           C 0
+ATOM   6129    C PHE A 751     -12.068  13.770  13.740  0.00  0.00           C 0
+ATOM   6127    N PHE A 751     -11.653  15.226  15.700  0.00  0.00           N 0
+TER
+END

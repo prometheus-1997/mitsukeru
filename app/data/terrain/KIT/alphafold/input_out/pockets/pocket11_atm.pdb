@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : 0.0182
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.9854
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7250
+HEADER 5  - Mean B-factor of pocket residues  : 0.0169
+HEADER 6  - Hydrophobicity Score              : 47.6667
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 356.5453
+HEADER 10 - Pocket volume (convex hull)       : 17.7690
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.5000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2353
+ATOM   5761    O TYR A 730     -22.819 -22.924 -33.098  0.38  2.14           O 0
+ATOM   5759    C TYR A 730     -21.773 -22.775 -33.703  0.00  0.00           C 0
+ATOM   5749  CG1 VAL A 728     -18.392 -19.317 -29.075  0.00  0.00           C 0
+ATOM   5757    N TYR A 730     -20.144 -23.123 -31.723  0.54  2.19           N 0
+ATOM   5776    N VAL A 732     -20.785 -21.499 -38.166  0.00  0.00           N 0
+ATOM   5758   CA TYR A 730     -20.418 -23.317 -33.166  0.00  0.00           C 0
+ATOM   5760   CB TYR A 730     -20.118 -24.795 -33.507  0.00  0.00           C 0
+ATOM   5782  CG2 VAL A 732     -18.083 -20.509 -38.955  0.00  0.00           C 0
+ATOM   5763  CD1 TYR A 730     -17.682 -25.038 -32.739  0.00  0.00           C 0
+ATOM   5755    O SER A 729     -22.069 -23.640 -30.608  0.36  4.29           O 0
+ATOM   5753    C SER A 729     -20.851 -23.531 -30.657  0.00  0.00           C 0
+ATOM   5769    N VAL A 731     -21.864 -22.084 -34.841  0.50  5.47           N 0
+ATOM   5771    C VAL A 731     -21.682 -21.419 -37.180  0.00  0.00           C 0
+ATOM   5773    O VAL A 731     -22.427 -20.451 -37.052  0.55  4.29           O 0
+ATOM   5770   CA VAL A 731     -21.769 -22.616 -36.211  0.00  0.00           C 0
+ATOM   5751    N SER A 729     -20.054 -22.745 -28.496  0.40  2.19           N 0
+ATOM   5745   CA VAL A 728     -19.204 -20.852 -27.239  0.00  0.00           C 0
+ATOM   5743    O GLY A 727     -21.324 -20.778 -25.348  0.00  0.00           O 0
+ATOM   5750  CG2 VAL A 728     -18.421 -18.486 -26.739  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : 0.0323
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.5130
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3954
+HEADER 5  - Mean B-factor of pocket residues  : 0.9787
+HEADER 6  - Hydrophobicity Score              : 43.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.4444
+HEADER 9  - Pocket volume (Monte Carlo)       : 66.0348
+HEADER 10 - Pocket volume (convex hull)       : 0.3291
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4667
+ATOM   3623    O ASN A 454      -1.640   4.524 -28.390  0.76  2.14           O 0
+ATOM   3529   OG SER A 441       2.004  -0.039 -29.019  0.76  2.14           O 0
+ATOM   3543   OG SER A 443      -0.105   4.699 -32.605  0.00  0.00           O 0
+ATOM   3538    N SER A 443       0.957   5.069 -29.870  0.00  0.00           N 0
+ATOM   3622   CB ASN A 454      -3.128   4.420 -30.986  0.00  0.00           C 0
+ATOM   3896  CG1 VAL A 490       1.888  -0.120 -32.355  0.00  0.00           C 0
+ATOM   3635    N GLY A 456      -1.998   0.421 -26.430  0.88  1.09           N 0
+ATOM   3867  CG1 VAL A 486      -0.491  -3.182 -29.104  0.00  0.00           C 0
+ATOM   3683  CD2 PHE A 462      -4.600  -0.231 -30.682  0.00  0.00           C 0
+ATOM   3685  CE2 PHE A 462      -4.293   0.877 -31.492  0.00  0.00           C 0
+ATOM   3629    C LEU A 455      -3.040   1.209 -26.688  0.00  0.00           C 0
+ATOM   3621    C ASN A 454      -2.834   4.249 -28.505  0.00  0.00           C 0
+ATOM   4008  CG1 VAL A 504      -1.785  -2.942 -32.251  0.00  0.00           C 0
+TER
+END

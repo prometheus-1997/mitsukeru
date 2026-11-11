@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket   105:
+HEADER 0  - Pocket Score                      : -0.2100
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of V. Vertices             :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.7941
+HEADER 4  - Mean alpha-sphere SA              : 0.4197
+HEADER 5  - Mean B-factor                     : 0.5949
+HEADER 6  - Hydrophobicity Score              : 17.6667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Volume Score                      : 4.8333
+HEADER 9  - Real volume (approximation)       : 243.6062
+HEADER 10 - Charge Score                      :     1
+HEADER 11 - Local hydrophobic density Score   : 0.0000
+HEADER 12 - Number of apolar alpha sphere     :     1
+HEADER 13 - Proportion of apolar alpha sphere : 0.0588
+ATOM      1    O STP   105     -37.671  34.221 -32.708    0.00     3.55
+ATOM      2    O STP   105     -37.707  34.113 -32.690    0.00     3.54
+ATOM      3    O STP   105     -38.965  34.973 -32.789    0.00     3.61
+ATOM      4    O STP   105     -37.841  34.273 -32.731    0.00     3.54
+ATOM      5    O STP   105     -40.665  37.150 -31.728    0.00     3.60
+ATOM      6    O STP   105     -37.150  35.148 -32.347    0.00     3.40
+ATOM      7    O STP   105     -40.003  38.147 -32.973    0.00     4.38
+ATOM      8    O STP   105     -39.424  37.058 -32.333    0.00     4.10
+ATOM      9    C STP   105     -34.113  36.587 -31.292    0.00     3.58
+ATOM     10    O STP   105     -34.255  37.226 -30.748    0.00     3.86
+ATOM     11    O STP   105     -35.990  36.534 -30.889    0.00     3.54
+ATOM     12    O STP   105     -35.971  36.615 -30.830    0.00     3.57
+ATOM     13    O STP   105     -36.455  37.173 -30.733    0.00     3.60
+ATOM     14    O STP   105     -40.136  37.475 -31.820    0.00     4.08
+ATOM     15    O STP   105     -40.265  37.015 -31.519    0.00     3.83
+ATOM     16    O STP   105     -39.790  37.875 -32.240    0.00     4.44
+ATOM     17    O STP   105     -39.580  37.436 -32.179    0.00     4.28
+TER
+END

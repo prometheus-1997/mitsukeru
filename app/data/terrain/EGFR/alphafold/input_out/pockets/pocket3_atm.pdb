@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : 0.0295
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9005
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6625
+HEADER 5  - Mean B-factor of pocket residues  : 0.2534
+HEADER 6  - Hydrophobicity Score              : 14.1667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 189.9021
+HEADER 10 - Pocket volume (convex hull)       : 4.7721
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   7742   CB TYR A 998     -27.857  35.342  18.021  0.00  0.00           C 0
+ATOM   7758   NE ARG A 999     -33.618  38.560  19.251  0.41  5.47           N 0
+ATOM   7751    N ARG A 999     -29.509  37.841  16.666  0.00  0.00           N 0
+ATOM   7756   CG ARG A 999     -32.878  38.437  16.848  0.00  0.00           C 0
+ATOM   7718    O SER A 995     -29.016  38.061  20.134  0.50  1.07           O 0
+ATOM   7703    O THR A 993     -31.872  34.192  24.120  0.00  0.00           O 0
+ATOM   7760  NH2 ARG A 999     -33.187  38.684  21.503  0.46  4.37           N 0
+ATOM   7714    N SER A 995     -29.246  37.333  23.105  0.46  3.28           N 0
+ATOM   7717   CB SER A 995     -27.026  37.160  22.095  0.00  0.00           C 0
+ATOM   7696    O PRO A 992     -27.971  32.726  23.846  0.80  8.57           O 0
+ATOM   7752   CA ARG A 999     -30.566  38.426  15.818  0.00  0.00           C 0
+ATOM   7743    O TYR A 998     -28.702  36.462  15.082  0.00  0.00           O 0
+ATOM   7780   CG MET A1002     -30.082  34.531  12.987  0.00  0.00           C 0
+ATOM   7741    C TYR A 998     -28.633  36.930  16.211  0.00  0.00           C 0
+TER
+END

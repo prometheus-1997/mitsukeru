@@ -1,0 +1,35 @@
+{
+  "control": {
+    "state": "started",
+    "ready": true,
+    "retry_after_seconds": 3
+  },
+  "targets": 10,
+  "residues": 320,
+  "pockets": 20,
+  "binding": {
+    "status": "complete",
+    "receipt_sha256": "96ab72ebb08bb5b4e2c55469d122ad8c88fea8491066d0eb6d6423649669dab0"
+  },
+  "PTEN": {
+    "status": "complete"
+  },
+  "pocket_design": {
+    "status": "complete",
+    "products": 2,
+    "counts": {
+      "accepted": 2,
+      "rejected": 0,
+      "unsupported": 0
+    }
+  },
+  "docking": {
+    "status": "complete",
+    "poses": 40
+  },
+  "engine_hardware": {
+    "threads": 4
+  },
+  "page_errors": [],
+  "status": "passed"
+}

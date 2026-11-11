@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    57:
+HEADER 0  - Pocket Score                      : -0.0301
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.9270
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5709
+HEADER 5  - Mean B-factor of pocket residues  : 0.1674
+HEADER 6  - Hydrophobicity Score              : 30.1000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 299.4222
+HEADER 10 - Pocket volume (convex hull)       : 18.9370
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2941
+ATOM    201   CB PRO A  27      30.685 -43.493  45.918  0.00  0.00           C 0
+ATOM    538  CE1 TYR A  68      30.605 -45.374  42.041  0.00  0.00           C 0
+ATOM    500  NE2 GLN A  63      31.558 -49.425  42.896  0.00  0.00           N 0
+ATOM    843  OE1 GLU A 103      28.791 -49.817  43.157  0.00  0.00           O 0
+ATOM    541   OH TYR A  68      32.860 -45.913  42.662  0.61  2.14           O 0
+ATOM   9265   OH TYR B 504      32.599 -47.993  50.319  0.00  0.00           O 0
+ATOM    479    O LEU A  61      35.767 -47.041  45.430  0.18  4.29           O 0
+ATOM    200    O PRO A  27      31.479 -43.700  48.862  0.53  3.21           O 0
+ATOM    834  CG2 ILE A 102      24.249 -42.369  44.640  0.00  0.00           C 0
+ATOM    829   CA ILE A 102      25.917 -43.276  42.882  0.00  0.00           C 0
+ATOM    836    N GLU A 103      25.888 -45.603  42.160  0.00  0.00           N 0
+ATOM    832   CB ILE A 102      24.431 -43.213  43.370  0.00  0.00           C 0
+ATOM    841   CG GLU A 103      27.925 -48.090  41.766  0.00  0.00           C 0
+ATOM    824    O VAL A 101      27.696 -41.629  44.303  0.79  2.14           O 0
+ATOM    840   CB GLU A 103      26.418 -47.995  41.861  0.00  0.00           C 0
+ATOM    820   NZ LYS A 100      25.549 -40.641  48.221  0.43  9.84           N 0
+ATOM   9223  OG1 THR B 500      28.113 -42.433  52.731  0.00  0.00           O 0
+ATOM   9224  CG2 THR B 500      30.365 -42.527  51.925  0.00  0.00           C 0
+ATOM    198   CA PRO A  27      30.924 -42.376  46.944  0.00  0.00           C 0
+TER
+END

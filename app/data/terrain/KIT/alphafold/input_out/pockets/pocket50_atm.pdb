@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    50:
+HEADER 0  - Pocket Score                      : -0.0938
+HEADER 1  - Drug Score                        : 0.0264
+HEADER 2  - Number of alpha spheres           :    27
+HEADER 3  - Mean alpha-sphere radius          : 3.9095
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5105
+HEADER 5  - Mean B-factor of pocket residues  : 0.9265
+HEADER 6  - Hydrophobicity Score              : 56.7500
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 5.1250
+HEADER 9  - Pocket volume (Monte Carlo)       : 225.4173
+HEADER 10 - Pocket volume (convex hull)       : 6.8314
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 24.0000
+HEADER 13 - Number of apolar alpha sphere     :    25
+HEADER 14 - Proportion of apolar alpha sphere : 0.9259
+ATOM   7024   CZ PHE A 887      -1.669 -26.833  11.287  0.00  0.00           C 0
+ATOM   6894   CD PRO A 871      -3.959 -26.914   4.005  0.00  0.00           C 0
+ATOM   6893   CG PRO A 871      -2.810 -27.483   3.178  0.00  0.00           C 0
+ATOM   6892    O PRO A 871      -3.539 -30.431   4.765  0.00  0.00           O 0
+ATOM   6809  CZ2 TRP A 860      -2.955 -23.308   2.605  0.00  0.00           C 0
+ATOM   7044    N LEU A 890      -0.103 -22.452   7.781  0.00  0.00           N 0
+ATOM   6877   CA TYR A 870      -6.166 -26.897   5.966  0.00  0.00           C 0
+ATOM   6906   CE MET A 873      -4.439 -30.093  10.271  0.00  0.00           C 0
+ATOM   7037   CA MET A 889      -2.382 -22.577   8.642  0.00  0.00           C 0
+ATOM   7041   CG MET A 889      -4.507 -23.249   7.415  0.00  0.00           C 0
+ATOM   7047   CB LEU A 890       2.150 -22.880   6.904  0.00  0.00           C 0
+ATOM   7050  CD1 LEU A 890       3.494 -24.925   7.446  0.00  0.00           C 0
+ATOM   7048    O LEU A 890      -0.167 -20.965   5.487  0.75  2.14           O 0
+ATOM   7056    O SER A 891       2.196 -20.635   3.190  0.00  0.00           O 0
+ATOM   7022  CE1 PHE A 887      -3.033 -26.495  11.260  0.00  0.00           C 0
+ATOM   6882  CD1 TYR A 870      -6.400 -25.738   9.112  0.00  0.00           C 0
+ATOM   7049   CG LEU A 890       2.605 -23.827   8.029  0.00  0.00           C 0
+ATOM   7039   CB MET A 889      -3.277 -22.341   7.418  0.00  0.00           C 0
+ATOM   6878    C TYR A 870      -5.873 -28.128   5.087  0.00  0.00           C 0
+TER
+END

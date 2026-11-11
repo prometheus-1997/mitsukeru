@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    23:
+HEADER 0  - Pocket Score                      : 0.0552
+HEADER 1  - Drug Score                        : 0.0021
+HEADER 2  - Number of alpha spheres           :    28
+HEADER 3  - Mean alpha-sphere radius          : 3.7595
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4135
+HEADER 5  - Mean B-factor of pocket residues  : 0.0886
+HEADER 6  - Hydrophobicity Score              : 18.5000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 186.1853
+HEADER 10 - Pocket volume (convex hull)       : 12.4784
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.4643
+ATOM   4677  NE2 GLN A 637     -11.267 -26.842  32.120  0.58  7.66           N 0
+ATOM   5004  OE1 GLU A 674      -9.048 -26.908  33.721  0.65  1.07           O 0
+ATOM   4967    O HIS A 670      -6.167 -28.601  30.910  0.70  1.07           O 0
+ATOM   4996   OG SER A 673      -4.907 -25.906  30.802  0.51  6.43           O 0
+ATOM   4643  CG2 ILE A 633     -12.548 -25.569  26.995  0.00  0.00           C 0
+ATOM   4969   CG HIS A 670      -7.695 -28.653  26.706  0.00  0.00           C 0
+ATOM   4968   CB HIS A 670      -7.362 -29.280  28.024  0.00  0.00           C 0
+ATOM   4970  ND1 HIS A 670      -7.249 -27.380  26.372  0.00  0.00           N 0
+ATOM   6112   CG ARG A 808      -8.174 -20.708  31.061  0.00  0.00           C 0
+ATOM   7685   CE MET A1005     -14.234 -23.838  29.655  0.00  0.00           C 0
+ATOM   6111   CB ARG A 808      -9.247 -19.723  30.594  0.00  0.00           C 0
+ATOM   7703   OG SER A1008     -12.592 -22.844  33.067  0.88  2.14           O 0
+ATOM   4640    O ILE A 633     -13.329 -28.413  28.511  0.00  0.00           O 0
+ATOM   6110    O ARG A 808     -10.901 -19.262  27.826  0.64  2.14           O 0
+ATOM   6113   CD ARG A 808      -8.389 -21.082  32.511  0.00  0.00           C 0
+ATOM   5002   CG GLU A 674      -6.815 -26.228  34.083  0.00  0.00           C 0
+ATOM   5003   CD GLU A 674      -8.281 -26.216  34.425  0.00  0.00           C 0
+ATOM   6150   SD MET A 811      -7.619 -22.602  25.970  0.00  0.00           S 0
+ATOM   6399   CB SER A 840      -4.775 -21.634  28.604  0.00  0.00           C 0
+ATOM   6148   CB MET A 811      -9.219 -20.603  25.319  0.00  0.00           C 0
+TER
+END

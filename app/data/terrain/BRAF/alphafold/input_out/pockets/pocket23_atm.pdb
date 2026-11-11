@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    23:
+HEADER 0  - Pocket Score                      : -0.0664
+HEADER 1  - Drug Score                        : 0.0032
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.9219
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5848
+HEADER 5  - Mean B-factor of pocket residues  : 0.8639
+HEADER 6  - Hydrophobicity Score              : 86.2857
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 5.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 255.1665
+HEADER 10 - Pocket volume (convex hull)       : 8.2471
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.4800
+ATOM   1830  CD1 PHE A 243      11.600  39.324  10.673  0.00  0.00           C 0
+ATOM   1825   CA PHE A 243       8.567  40.489  10.298  0.00  0.00           C 0
+ATOM   1942  CE2 PHE A 256       9.191  37.696  14.981  0.00  0.00           C 0
+ATOM   1828    O PHE A 243       8.070  42.766  10.905  0.00  0.00           O 0
+ATOM   1817    O PHE A 242       6.799  38.728  11.636  0.55  3.21           O 0
+ATOM   1940  CD2 PHE A 256       7.816  37.452  15.135  0.00  0.00           C 0
+ATOM   1923  CD1 LEU A 254       1.063  40.397  15.848  0.00  0.00           C 0
+ATOM   1924  CD2 LEU A 254       2.291  39.778  17.901  0.00  0.00           C 0
+ATOM   1922   CG LEU A 254       1.390  39.240  16.791  0.00  0.00           C 0
+ATOM   1934   CA PHE A 256       5.130  35.824  14.344  0.00  0.00           C 0
+ATOM   1936   CB PHE A 256       5.879  35.923  15.678  0.00  0.00           C 0
+ATOM   1933    N PHE A 256       3.699  35.625  14.624  0.65  3.28           N 0
+ATOM   1839    O THR A 244       4.087  40.952  10.859  0.75  2.14           O 0
+ATOM   1849  CD2 LEU A 245       1.715  43.983  14.805  0.00  0.00           C 0
+ATOM   1843   CA LEU A 245       2.161  42.685  11.906  0.00  0.00           C 0
+ATOM   1929    O LEU A 255       3.020  36.164  12.559  0.00  0.00           O 0
+ATOM   1842    N LEU A 245       3.398  43.063  11.214  0.59  3.28           N 0
+ATOM   1847   CG LEU A 245       1.935  44.727  13.484  0.00  0.00           C 0
+ATOM   1837    C THR A 244       4.252  42.165  10.710  0.00  0.00           C 0
+TER
+END

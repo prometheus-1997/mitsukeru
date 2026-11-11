@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    51:
+HEADER 0  - Pocket Score                      : -0.0998
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0461
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5003
+HEADER 5  - Mean B-factor of pocket residues  : 0.6979
+HEADER 6  - Hydrophobicity Score              : 12.1250
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 268.7628
+HEADER 10 - Pocket volume (convex hull)       : 6.3363
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.5333
+ATOM   8924   NZ LYS A1173      -5.950 -24.853  17.989  0.00  0.00           N 0
+ATOM   8392   OG SER A1103      -6.319 -26.542  15.655  0.29  8.57           O 0
+ATOM   8922   CD LYS A1173      -5.008 -23.422  16.151  0.00  0.00           C 0
+ATOM   8377   CD LYS A1101      -0.232 -27.662  13.792  0.00  0.00           C 0
+ATOM   8365   CB ALA A1099       0.724 -23.454  10.214  0.00  0.00           C 0
+ATOM   9474  OD1 ASN A1243       2.732 -20.611  10.579  0.00  0.00           O 0
+ATOM   9439   OH TYR A1239       1.790 -18.507  14.516  0.00  0.00           O 0
+ATOM   8379   NZ LYS A1101       2.062 -27.461  14.756  0.00  0.00           N 0
+ATOM   8374   CB LYS A1101      -2.398 -27.641  12.472  0.00  0.00           C 0
+ATOM   8359  CE1 PHE A1098      -0.902 -20.253  12.349  0.00  0.00           C 0
+ATOM   8357  CD1 PHE A1098      -1.961 -21.151  12.142  0.00  0.00           C 0
+ATOM   8920    O LYS A1173      -1.297 -20.380  15.979  0.62  2.14           O 0
+ATOM   8919   CB LYS A1173      -4.160 -21.161  15.173  0.00  0.00           C 0
+ATOM   8939   CB ASN A1175       2.317 -19.295  18.676  0.00  0.00           C 0
+ATOM   8355    O PHE A1098      -2.360 -24.639  10.566  0.61  2.14           O 0
+TER
+END

@@ -1,0 +1,15 @@
+{
+  "schema": "mitsukeru.packaged-model-provenance.v1",
+  "model_sha256": "91f3aefbcc5c86956aa1f7c486bf57f127ebd1fb969277ea9448a139113b2b48",
+  "metrics": {
+    "pooled_BA": 0.8559029206088029,
+    "macro_family_BA": 0.6762328625872096,
+    "precision": 0.4381443298969072,
+    "BA_CI95": [
+      0.8212775948414206,
+      0.8814098894555927
+    ]
+  },
+  "reference": "https://doi.org/10.1038/nbt.1990",
+  "scope": "Historical exploratory evaluation, not independent validation."
+}

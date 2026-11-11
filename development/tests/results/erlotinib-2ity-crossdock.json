@@ -1,0 +1,178 @@
+{
+  "test": "Known-site EGFR 2ITY pocket 1, erlotinib cross-dock against held-out 1M17/AQ4 deposition",
+  "aligned_ca": 73,
+  "alignment_rmsd_angstrom": 0.5317559055567801,
+  "ligand_heavy_atoms": 29,
+  "top_pose": {
+    "rank": 1,
+    "heavy_atom_rmsd_angstrom": 9.333582609627754
+  },
+  "best_pose": {
+    "rank": 11,
+    "heavy_atom_rmsd_angstrom": 2.023460967203073
+  },
+  "poses_within_2_angstrom": 0,
+  "poses": [
+    {
+      "rank": 1,
+      "heavy_atom_rmsd_angstrom": 9.333582609627754
+    },
+    {
+      "rank": 2,
+      "heavy_atom_rmsd_angstrom": 9.349753594067083
+    },
+    {
+      "rank": 3,
+      "heavy_atom_rmsd_angstrom": 7.4738364379428655
+    },
+    {
+      "rank": 4,
+      "heavy_atom_rmsd_angstrom": 8.358899974084808
+    },
+    {
+      "rank": 5,
+      "heavy_atom_rmsd_angstrom": 5.797943560225168
+    },
+    {
+      "rank": 6,
+      "heavy_atom_rmsd_angstrom": 5.812430838562397
+    },
+    {
+      "rank": 7,
+      "heavy_atom_rmsd_angstrom": 8.692693815880345
+    },
+    {
+      "rank": 8,
+      "heavy_atom_rmsd_angstrom": 2.6284862472251804
+    },
+    {
+      "rank": 9,
+      "heavy_atom_rmsd_angstrom": 2.1626615851271396
+    },
+    {
+      "rank": 10,
+      "heavy_atom_rmsd_angstrom": 5.194433465913766
+    },
+    {
+      "rank": 11,
+      "heavy_atom_rmsd_angstrom": 2.023460967203073
+    },
+    {
+      "rank": 12,
+      "heavy_atom_rmsd_angstrom": 2.2393496326912277
+    },
+    {
+      "rank": 13,
+      "heavy_atom_rmsd_angstrom": 7.835279072161768
+    },
+    {
+      "rank": 14,
+      "heavy_atom_rmsd_angstrom": 5.744157571263039
+    },
+    {
+      "rank": 15,
+      "heavy_atom_rmsd_angstrom": 4.357389828068966
+    },
+    {
+      "rank": 16,
+      "heavy_atom_rmsd_angstrom": 2.770355611047098
+    },
+    {
+      "rank": 17,
+      "heavy_atom_rmsd_angstrom": 5.133143669854781
+    },
+    {
+      "rank": 18,
+      "heavy_atom_rmsd_angstrom": 8.401536142408238
+    },
+    {
+      "rank": 19,
+      "heavy_atom_rmsd_angstrom": 3.4670733914458616
+    },
+    {
+      "rank": 20,
+      "heavy_atom_rmsd_angstrom": 3.0032783290106897
+    },
+    {
+      "rank": 21,
+      "heavy_atom_rmsd_angstrom": 2.7135983826760657
+    },
+    {
+      "rank": 22,
+      "heavy_atom_rmsd_angstrom": 5.247407286814867
+    },
+    {
+      "rank": 23,
+      "heavy_atom_rmsd_angstrom": 3.199770673891975
+    },
+    {
+      "rank": 24,
+      "heavy_atom_rmsd_angstrom": 7.5035234353817435
+    },
+    {
+      "rank": 25,
+      "heavy_atom_rmsd_angstrom": 8.910403190804523
+    },
+    {
+      "rank": 26,
+      "heavy_atom_rmsd_angstrom": 5.447070363834535
+    },
+    {
+      "rank": 27,
+      "heavy_atom_rmsd_angstrom": 4.084688466173138
+    },
+    {
+      "rank": 28,
+      "heavy_atom_rmsd_angstrom": 7.947178178178187
+    },
+    {
+      "rank": 29,
+      "heavy_atom_rmsd_angstrom": 7.168561809305972
+    },
+    {
+      "rank": 30,
+      "heavy_atom_rmsd_angstrom": 5.23424094583873
+    },
+    {
+      "rank": 31,
+      "heavy_atom_rmsd_angstrom": 4.4602005543139605
+    },
+    {
+      "rank": 32,
+      "heavy_atom_rmsd_angstrom": 7.867693705515947
+    },
+    {
+      "rank": 33,
+      "heavy_atom_rmsd_angstrom": 6.8361640288321475
+    },
+    {
+      "rank": 34,
+      "heavy_atom_rmsd_angstrom": 6.5526024662118365
+    },
+    {
+      "rank": 35,
+      "heavy_atom_rmsd_angstrom": 7.399087257856314
+    },
+    {
+      "rank": 36,
+      "heavy_atom_rmsd_angstrom": 6.703880936368426
+    },
+    {
+      "rank": 37,
+      "heavy_atom_rmsd_angstrom": 10.291781622048266
+    },
+    {
+      "rank": 38,
+      "heavy_atom_rmsd_angstrom": 10.33097758365103
+    },
+    {
+      "rank": 39,
+      "heavy_atom_rmsd_angstrom": 9.195689578530546
+    },
+    {
+      "rank": 40,
+      "heavy_atom_rmsd_angstrom": 6.545826199440756
+    }
+  ],
+  "limits": "Single retrospective diagnostic with a known pocket. Symmetry-aware in-place RMSD, no ligand superposition. No PoseBusters pass is implied."
+}

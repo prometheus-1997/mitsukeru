@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    42:
+HEADER 0  - Pocket Score                      : -0.0773
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.8191
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4560
+HEADER 5  - Mean B-factor of pocket residues  : 0.5499
+HEADER 6  - Hydrophobicity Score              : 9.6250
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 219.9023
+HEADER 10 - Pocket volume (convex hull)       : 6.6835
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1053
+ATOM   3680   CB SER A 464     -33.497  16.899  49.757  0.00  0.00           C 0
+ATOM   3682   OG SER A 464     -32.481  15.929  49.918  0.61  6.43           O 0
+ATOM   3726    O LYS A 471     -34.135  14.042  45.685  0.48  6.43           O 0
+ATOM   3681    O SER A 464     -31.601  19.131  49.449  0.38  9.64           O 0
+ATOM   3690   CA GLY A 466     -28.941  16.120  49.461  0.00  0.00           C 0
+ATOM   3699   CD PRO A 467     -27.484  14.011  48.045  0.00  0.00           C 0
+ATOM   3738  CD2 LEU A 472     -34.782  18.580  44.289  0.00  0.00           C 0
+ATOM   3701   CA PRO A 468     -26.703  17.945  43.602  0.00  0.00           C 0
+ATOM   3692    O GLY A 466     -27.813  17.602  47.939  0.23  2.14           O 0
+ATOM   3721    O GLY A 470     -32.188  14.716  42.807  0.56  7.50           O 0
+ATOM   3704    O PRO A 468     -28.084  17.819  41.648  0.00  0.00           O 0
+ATOM   3440  CE2 PHE A 433     -33.357  17.147  38.937  0.00  0.00           C 0
+ATOM   3697    O PRO A 467     -28.115  16.027  45.158  0.42  2.14           O 0
+ATOM   3691    C GLY A 466     -27.973  16.441  48.314  0.00  0.00           C 0
+ATOM   3719   CA GLY A 470     -30.361  13.423  43.726  0.00  0.00           C 0
+TER
+END

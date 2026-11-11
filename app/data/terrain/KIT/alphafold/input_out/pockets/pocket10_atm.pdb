@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : 0.0548
+HEADER 1  - Drug Score                        : 0.0038
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.8658
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6345
+HEADER 5  - Mean B-factor of pocket residues  : 0.4174
+HEADER 6  - Hydrophobicity Score              : 45.6667
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 301.8243
+HEADER 10 - Pocket volume (convex hull)       : 11.8879
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.7895
+ATOM   4118    O LEU A 521     -62.047 -35.622  49.450  0.81  2.14           O 0
+ATOM   4123   CA PHE A 522     -59.431 -35.550  48.501  0.00  0.00           C 0
+ATOM   4153  CD1 LEU A 525     -58.931 -41.507  45.251  0.00  0.00           C 0
+ATOM   4128  CD1 PHE A 522     -61.175 -36.506  45.928  0.00  0.00           C 0
+ATOM   4130  CE1 PHE A 522     -62.388 -37.027  45.442  0.00  0.00           C 0
+ATOM   4146   CD PRO A 524     -56.552 -38.645  50.424  0.00  0.00           C 0
+ATOM   4119   CG LEU A 521     -63.570 -35.893  52.636  0.00  0.00           C 0
+ATOM   4116    C LEU A 521     -61.223 -35.057  50.144  0.00  0.00           C 0
+ATOM   4121  CD2 LEU A 521     -64.251 -36.947  51.763  0.00  0.00           C 0
+ATOM   4115   CA LEU A 521     -61.631 -34.561  51.542  0.00  0.00           C 0
+ATOM   4122    N PHE A 522     -59.964 -34.877  49.715  0.53  2.19           N 0
+ATOM   4111    O THR A 520     -61.326 -33.636  54.087  0.56  6.43           O 0
+ATOM   4139  OG1 THR A 523     -56.547 -34.914  52.049  0.71  3.21           O 0
+ATOM   4133    N THR A 523     -57.272 -35.764  49.698  0.00  0.00           N 0
+ATOM   4143   CB PRO A 524     -55.126 -40.547  50.073  0.00  0.00           C 0
+ATOM   4147    N LEU A 525     -55.523 -39.454  47.020  0.00  0.00           N 0
+ATOM   4145   CG PRO A 524     -56.077 -39.930  51.097  0.00  0.00           C 0
+ATOM   4150   CB LEU A 525     -56.982 -39.909  45.092  0.00  0.00           C 0
+ATOM   4126    O PHE A 522     -57.313 -36.248  47.530  0.00  0.00           O 0
+ATOM   4124    C PHE A 522     -57.916 -35.870  48.535  0.00  0.00           C 0
+TER
+END

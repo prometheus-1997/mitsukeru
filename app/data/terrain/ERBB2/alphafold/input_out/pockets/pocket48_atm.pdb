@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    48:
+HEADER 0  - Pocket Score                      : -0.0435
+HEADER 1  - Drug Score                        : 0.0033
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9501
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7345
+HEADER 5  - Mean B-factor of pocket residues  : 0.7123
+HEADER 6  - Hydrophobicity Score              : 86.5000
+HEADER 7  - Polarity Score                    :     0
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 193.2383
+HEADER 10 - Pocket volume (convex hull)       : 2.7561
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.7333
+ATOM   5068   CG LEU A 663     -22.009 -34.622  42.571  0.00  0.00           C 0
+ATOM   5063    N LEU A 663     -23.201 -35.741  39.538  0.00  0.00           N 0
+ATOM   5059    O LEU A 662     -23.057 -34.476  37.697  0.00  0.00           O 0
+ATOM   5064   CA LEU A 663     -21.931 -35.282  40.107  0.00  0.00           C 0
+ATOM   5091  CG2 VAL A 666     -22.849 -31.305  37.049  0.00  0.00           C 0
+ATOM   5088   CB VAL A 666     -21.415 -31.587  37.522  0.00  0.00           C 0
+ATOM   5070  CD2 LEU A 663     -20.778 -33.710  42.646  0.00  0.00           C 0
+ATOM   5090  CG1 VAL A 666     -20.862 -30.261  38.065  0.00  0.00           C 0
+ATOM   5057    C LEU A 662     -23.657 -35.320  38.355  0.00  0.00           C 0
+ATOM   5058   CB LEU A 662     -26.192 -35.281  38.318  0.00  0.00           C 0
+ATOM   5040    O VAL A 659     -24.949 -36.966  41.449  0.58  1.07           O 0
+ATOM   5041  CG1 VAL A 659     -26.681 -36.129  43.990  0.00  0.00           C 0
+ATOM   5042  CG2 VAL A 659     -29.029 -36.423  43.301  0.00  0.00           C 0
+ATOM   5061  CD1 LEU A 662     -28.641 -34.913  37.842  0.00  0.00           C 0
+ATOM   5037   CA VAL A 659     -27.236 -37.468  41.864  0.00  0.00           C 0
+TER
+END

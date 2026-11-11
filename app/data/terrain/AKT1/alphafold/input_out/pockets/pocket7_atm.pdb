@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : 0.1503
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    29
+HEADER 3  - Mean alpha-sphere radius          : 3.9287
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4452
+HEADER 5  - Mean B-factor of pocket residues  : 0.9041
+HEADER 6  - Hydrophobicity Score              : 19.3333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 277.4503
+HEADER 10 - Pocket volume (convex hull)       : 10.3662
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0345
+ATOM   3503  OE1 GLN A 428      -5.484 -27.287  -4.954  0.00  0.00           O 0
+ATOM   3501   CD GLN A 428      -5.835 -26.600  -5.901  0.00  0.00           C 0
+ATOM   1982  NH2 ARG A 241       1.361 -25.489  -2.409  0.00  0.00           N 0
+ATOM   3502  NE2 GLN A 428      -5.410 -26.915  -7.104  0.00  0.00           N 0
+ATOM   1989   CG GLU A 242       3.684 -20.448  -7.434  0.00  0.00           C 0
+ATOM   1977    O ARG A 241       6.872 -22.014  -4.718  0.00  0.00           O 0
+ATOM   1980   NE ARG A 241       2.377 -23.538  -1.820  0.00  0.00           N 0
+ATOM   1976   CB ARG A 241       4.271 -21.398  -2.823  0.00  0.00           C 0
+ATOM   1981  NH1 ARG A 241       0.158 -23.893  -1.407  0.54  2.19           N 0
+ATOM   3576   OH TYR A 437      -5.297 -22.719  -2.609  0.79  2.14           O 0
+ATOM   3574  CE1 TYR A 437      -3.782 -21.765  -1.034  0.00  0.00           C 0
+ATOM   3478   CZ PHE A 425      -3.478 -20.109  -5.948  0.00  0.00           C 0
+ATOM   1983   CZ ARG A 241       1.302 -24.298  -1.881  0.00  0.00           C 0
+ATOM   3477  CE2 PHE A 425      -3.083 -20.740  -7.140  0.00  0.00           C 0
+ATOM   3500   CG GLN A 428      -6.738 -25.380  -5.752  0.00  0.00           C 0
+ATOM   1991  OE1 GLU A 242       1.446 -19.596  -7.477  0.00  0.00           O 0
+ATOM   1979   CD ARG A 241       2.459 -22.179  -1.241  0.00  0.00           C 0
+ATOM   1956  ND1 HIS A 238      -1.370 -18.646  -3.435  0.00  0.00           N 0
+ATOM   1953    O HIS A 238       3.499 -18.197  -4.398  0.00  0.00           O 0
+TER
+END

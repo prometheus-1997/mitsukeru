@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : -0.1155
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 4.0247
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5733
+HEADER 5  - Mean B-factor of pocket residues  : 0.1830
+HEADER 6  - Hydrophobicity Score              : -2.2000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.1000
+HEADER 9  - Pocket volume (Monte Carlo)       : 314.2203
+HEADER 10 - Pocket volume (convex hull)       : 17.5772
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3158
+ATOM    627   CG GLU A  76      20.122   7.715 -15.040  0.00  0.00           C 0
+ATOM    614    O THR A  74      16.184   8.447 -16.890  0.62  4.29           O 0
+ATOM    603    O ARG A  73      13.599   5.711 -16.318  0.22  8.57           O 0
+ATOM    869   NZ LYS A 104      14.536   5.235 -13.573  0.52  5.47           N 0
+ATOM    882   CB SER A 106      14.757   0.275  -8.776  0.00  0.00           C 0
+ATOM   1363  CE1 HIS A 166      20.166   0.930  -9.763  0.00  0.00           C 0
+ATOM    864    O LYS A 104      12.434   0.118 -11.811  0.32  8.57           O 0
+ATOM    868   CE LYS A 104      14.820   4.910 -12.129  0.00  0.00           C 0
+ATOM    883   OG SER A 106      15.945   0.698  -8.125  0.53  5.36           O 0
+ATOM   1361  ND1 HIS A 166      21.239   1.696  -9.883  0.55  4.37           N 0
+ATOM    626   CB GLU A  76      20.060   8.094 -13.574  0.00  0.00           C 0
+ATOM    625    O GLU A  76      18.917   7.188 -10.736  0.56  3.21           O 0
+ATOM    629  OE1 GLU A  76      22.295   6.915 -15.554  0.66  5.36           O 0
+ATOM    623   CA GLU A  76      18.655   7.997 -12.971  0.00  0.00           C 0
+ATOM    914   CD PRO A 110      19.325   5.018  -8.167  0.00  0.00           C 0
+ATOM   1333  CG2 ILE A 163      23.641   7.181 -11.752  0.00  0.00           C 0
+ATOM   1370   CG LYS A 167      25.013   3.272 -13.186  0.00  0.00           C 0
+ATOM    913   CG PRO A 110      20.716   5.565  -8.265  0.00  0.00           C 0
+ATOM    621    O GLY A  75      15.968   7.614 -13.541  0.00  0.00           O 0
+TER
+END

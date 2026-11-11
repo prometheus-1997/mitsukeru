@@ -1,0 +1,23 @@
+{
+  "targets": 10,
+  "source_structure_bytes": 250452,
+  "geometry_residues": 320,
+  "mapped_residues": 300,
+  "pockets": 20,
+  "electrostatics_status": "complete",
+  "study_id": "dac8bf30c6e1427f90615d0c0010f525",
+  "candidate_id": "d7e2ec948b3245719fe74c281272f04d",
+  "evaluation": {
+    "status": "complete",
+    "error": null
+  },
+  "pten": {
+    "status": "complete",
+    "error": null
+  },
+  "docking": {
+    "status": "complete",
+    "error": null,
+    "poses": 40
+  }
+}

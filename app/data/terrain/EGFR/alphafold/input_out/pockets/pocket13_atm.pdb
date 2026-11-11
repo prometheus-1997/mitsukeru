@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : -0.0268
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.7620
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5833
+HEADER 5  - Mean B-factor of pocket residues  : 0.4849
+HEADER 6  - Hydrophobicity Score              : 35.7143
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 223.6423
+HEADER 10 - Pocket volume (convex hull)       : 7.7545
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1875
+ATOM   8264    O LEU A1066     -11.244  47.080  13.661  0.58  9.64           O 0
+ATOM   5512    N GLY A 719      -9.989  41.309  11.159  0.00  0.00           N 0
+ATOM   5502  CG1 VAL A 717     -10.276  42.811   7.806  0.00  0.00           C 0
+ATOM   5513   CA GLY A 719      -8.690  41.762  11.649  0.00  0.00           C 0
+ATOM   8269   CA GLN A1067     -11.187  45.431  15.941  0.00  0.00           C 0
+ATOM   8311   OG SER A1071      -5.950  44.691  15.229  0.00  0.00           O 0
+ATOM   5516    N SER A 720      -6.419  42.178  10.865  0.68  3.28           N 0
+ATOM   5519   CB SER A 720      -5.182  43.042   8.902  0.00  0.00           C 0
+ATOM   5520    O SER A 720      -3.928  43.102  11.751  0.48  5.36           O 0
+ATOM   5521   OG SER A 720      -6.150  42.686   7.936  0.81  2.14           O 0
+ATOM   8273   CG GLN A1067      -9.111  46.963  16.083  0.00  0.00           C 0
+ATOM   8275  NE2 GLN A1067      -7.592  48.869  15.931  0.43  2.19           N 0
+ATOM   5508    O LEU A 718     -11.204  41.864  12.978  0.75  1.07           O 0
+ATOM   5514    C GLY A 719      -7.588  41.603  10.601  0.00  0.00           C 0
+ATOM   5506    C LEU A 718     -11.131  41.385  11.845  0.00  0.00           C 0
+ATOM   8267  CD2 LEU A1066     -13.993  46.610  10.264  0.00  0.00           C 0
+ATOM   5501    O VAL A 717     -13.548  42.783   9.430  0.68  2.14           O 0
+TER
+END

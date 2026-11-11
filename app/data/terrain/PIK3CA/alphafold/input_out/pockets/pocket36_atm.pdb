@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    36:
+HEADER 0  - Pocket Score                      : -0.0188
+HEADER 1  - Drug Score                        : 0.0044
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.7414
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6071
+HEADER 5  - Mean B-factor of pocket residues  : 0.3240
+HEADER 6  - Hydrophobicity Score              : 10.6000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 198.2048
+HEADER 10 - Pocket volume (convex hull)       : 6.5126
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 15.0000
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.8000
+ATOM   8609    C ASP A1056     -23.331 -37.001  -6.098  0.00  0.00           C 0
+ATOM   8616   CA TRP A1057     -24.586 -36.535  -4.023  0.00  0.00           C 0
+ATOM   8621  CD1 TRP A1057     -24.367 -39.649  -3.079  0.00  0.00           C 0
+ATOM   8615    N TRP A1057     -23.480 -37.130  -4.776  0.00  0.00           N 0
+ATOM   8611    O ASP A1056     -24.097 -36.306  -6.768  0.71  1.07           O 0
+ATOM   8654  CD2 HIS A1060     -26.527 -36.948  -8.949  0.00  0.00           C 0
+ATOM   8620   CG TRP A1057     -25.064 -38.603  -2.576  0.00  0.00           C 0
+ATOM   8625  NE1 TRP A1057     -25.082 -40.816  -2.902  0.77  5.47           N 0
+ATOM   8624  CE3 TRP A1057     -27.435 -38.647  -1.385  0.00  0.00           C 0
+ATOM   8651   CB HIS A1060     -27.228 -35.017  -7.383  0.00  0.00           C 0
+ATOM   8619    O TRP A1057     -25.436 -34.289  -4.092  0.00  0.00           O 0
+ATOM   8664  OG1 THR A1061     -27.377 -32.772  -2.964  0.67  7.50           O 0
+ATOM   8658    N THR A1061     -26.939 -32.281  -5.701  0.00  0.00           N 0
+ATOM   8690  OE1 GLN A1064     -32.380 -31.907  -5.557  0.91  7.50           O 0
+ATOM   8650    C HIS A1060     -27.355 -32.515  -6.949  0.00  0.00           C 0
+ATOM   8610   CB ASP A1056     -22.457 -39.184  -6.953  0.00  0.00           C 0
+ATOM   8622  CD2 TRP A1057     -26.296 -39.176  -2.033  0.00  0.00           C 0
+ATOM   8623  CE2 TRP A1057     -26.279 -40.586  -2.260  0.00  0.00           C 0
+ATOM   8653   CG HIS A1060     -27.348 -35.911  -8.590  0.00  0.00           C 0
+ATOM   8688   CD GLN A1064     -32.413 -32.012  -6.770  0.00  0.00           C 0
+ATOM   8689  NE2 GLN A1064     -33.123 -32.988  -7.290  0.79  8.75           N 0
+TER
+END

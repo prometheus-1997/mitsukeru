@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : -0.1089
+HEADER 1  - Drug Score                        : 0.0092
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.8450
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6647
+HEADER 5  - Mean B-factor of pocket residues  : 0.8725
+HEADER 6  - Hydrophobicity Score              : 10.6000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 286.5135
+HEADER 10 - Pocket volume (convex hull)       : 5.0599
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 15.0000
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.8889
+ATOM    152  CH2 TRP A  22      12.836  32.256  27.252  0.00  0.00           C 0
+ATOM    441   CB PRO A  68      11.640  36.138  30.635  0.00  0.00           C 0
+ATOM    440    O PRO A  68      10.540  35.046  33.488  0.00  0.00           O 0
+ATOM    448   CB ARG A  69      13.531  32.408  33.429  0.00  0.00           C 0
+ATOM    148  CE2 TRP A  22      14.907  31.611  28.228  0.00  0.00           C 0
+ATOM    151  CZ3 TRP A  22      12.673  30.950  26.747  0.00  0.00           C 0
+ATOM    149  CE3 TRP A  22      13.634  29.959  26.986  0.00  0.00           C 0
+ATOM    146  CD2 TRP A  22      14.773  30.290  27.737  0.00  0.00           C 0
+ATOM    147  NE1 TRP A  22      16.089  31.673  28.921  0.60  9.84           N 0
+ATOM    621  CE1 HIS A  89      16.115  27.995  34.122  0.00  0.00           C 0
+ATOM    144   CG TRP A  22      15.929  29.558  28.170  0.00  0.00           C 0
+ATOM    619  ND1 HIS A  89      16.948  28.590  33.286  0.00  0.00           N 0
+ATOM    143   CB TRP A  22      16.241  28.123  27.888  0.00  0.00           C 0
+ATOM     76  ND1 HIS A  13      18.188  25.247  30.824  0.00  0.00           N 0
+ATOM     78  CE1 HIS A  13      17.941  24.137  31.497  0.00  0.00           C 0
+ATOM    142    O TRP A  22      17.093  25.551  26.986  0.67  6.43           O 0
+ATOM    150  CZ2 TRP A  22      13.943  32.605  27.993  0.00  0.00           C 0
+ATOM    145  CD1 TRP A  22      16.698  30.440  28.879  0.00  0.00           C 0
+ATOM    439    C PRO A  68      11.639  35.364  33.032  0.00  0.00           C 0
+TER
+END

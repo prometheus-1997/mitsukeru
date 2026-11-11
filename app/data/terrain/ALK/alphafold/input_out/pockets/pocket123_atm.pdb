@@ -1,0 +1,61 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   123:
+HEADER 0  - Pocket Score                      : -0.3021
+HEADER 1  - Drug Score                        : 0.2684
+HEADER 2  - Number of alpha spheres           :    62
+HEADER 3  - Mean alpha-sphere radius          : 4.0333
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4906
+HEADER 5  - Mean B-factor of pocket residues  : 0.4465
+HEADER 6  - Hydrophobicity Score              : 27.3333
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 671.8900
+HEADER 10 - Pocket volume (convex hull)       : 93.6603
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 33.5897
+HEADER 13 - Number of apolar alpha sphere     :    39
+HEADER 14 - Proportion of apolar alpha sphere : 0.6290
+ATOM    758    N PRO A 104     -46.368 -44.732 -21.441  0.00  0.00           N 0
+ATOM    728   CA ARG A 100     -44.401 -38.532 -22.326  0.00  0.00           C 0
+ATOM    756    C GLY A 103     -45.765 -43.922 -20.553  0.00  0.00           C 0
+ATOM    755   CA GLY A 103     -44.311 -43.498 -20.818  0.00  0.00           C 0
+ATOM    764   CD PRO A 104     -45.817 -45.238 -22.690  0.00  0.00           C 0
+ATOM    703    O ALA A  96     -46.336 -35.219 -22.527  0.65  2.14           O 0
+ATOM    702   CB ALA A  96     -48.701 -33.144 -23.596  0.00  0.00           C 0
+ATOM    805  CH2 TRP A 110     -52.397 -39.567 -21.855  0.00  0.00           C 0
+ATOM    700   CA ALA A  96     -48.112 -33.631 -22.264  0.00  0.00           C 0
+ATOM    804  NE1 TRP A 110     -50.672 -42.701 -23.018  0.85  1.09           N 0
+ATOM    732   CG ARG A 100     -45.167 -37.508 -24.541  0.00  0.00           C 0
+ATOM    731    O ARG A 100     -42.567 -40.032 -22.196  0.36  7.50           O 0
+ATOM    807  CZ3 TRP A 110     -53.170 -39.403 -23.019  0.00  0.00           C 0
+ATOM    802  CE2 TRP A 110     -51.414 -41.557 -22.821  0.00  0.00           C 0
+ATOM    734   NE ARG A 100     -45.866 -36.267 -26.585  0.53  7.66           N 0
+ATOM    806  CZ2 TRP A 110     -51.509 -40.652 -21.753  0.00  0.00           C 0
+ATOM    727    N ARG A 100     -45.296 -37.833 -21.380  0.00  0.00           N 0
+ATOM    721    C LEU A  99     -45.840 -38.430 -20.307  0.00  0.00           C 0
+ATOM    841    O ALA A 116     -61.159 -31.494 -23.929  0.75  1.07           O 0
+ATOM    833   CB PRO A 115     -60.668 -35.037 -25.229  0.00  0.00           C 0
+ATOM    835   CG PRO A 115     -59.414 -35.749 -25.751  0.00  0.00           C 0
+ATOM    852   CB ALA A 118     -59.231 -31.904 -20.110  0.00  0.00           C 0
+ATOM    801  CD2 TRP A 110     -52.179 -41.417 -24.018  0.00  0.00           C 0
+ATOM    799   CG TRP A 110     -51.839 -42.523 -24.916  0.00  0.00           C 0
+ATOM   1186    N GLY A 164     -54.476 -32.290 -19.197  0.74  3.28           N 0
+ATOM   1187   CA GLY A 164     -53.674 -31.581 -20.204  0.00  0.00           C 0
+ATOM   1178    O ALA A 162     -55.462 -36.169 -18.243  0.43  7.50           O 0
+ATOM    723    O LEU A  99     -45.660 -39.626 -20.084  0.79  4.29           O 0
+ATOM    834    O PRO A 115     -60.706 -32.286 -26.960  0.35  4.29           O 0
+ATOM    836   CD PRO A 115     -59.227 -35.139 -27.136  0.00  0.00           C 0
+ATOM    800  CD1 TRP A 110     -50.929 -43.270 -24.250  0.00  0.00           C 0
+ATOM    803  CE3 TRP A 110     -53.062 -40.316 -24.087  0.00  0.00           C 0
+ATOM    722   CB LEU A  99     -48.058 -37.310 -19.710  0.00  0.00           C 0
+ATOM    736  NH2 ARG A 100     -46.924 -35.241 -28.323  0.00  0.00           N 0
+ATOM    797   CB TRP A 110     -52.380 -42.812 -26.285  0.00  0.00           C 0
+ATOM    725  CD1 LEU A  99     -50.270 -36.212 -19.226  0.00  0.00           C 0
+ATOM    699    N ALA A  96     -48.400 -32.646 -21.219  0.65  1.09           N 0
+ATOM   1183    O VAL A 163     -52.713 -33.053 -18.044  0.00  0.00           O 0
+ATOM   1181    C VAL A 163     -53.926 -32.970 -18.185  0.00  0.00           C 0
+TER
+END

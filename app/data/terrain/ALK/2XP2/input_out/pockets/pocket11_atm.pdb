@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : 0.0056
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0587
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5845
+HEADER 5  - Mean B-factor of pocket residues  : 0.7606
+HEADER 6  - Hydrophobicity Score              : -28.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 178.0276
+HEADER 10 - Pocket volume (convex hull)       : 3.3295
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM    873   CB ARG A1214      27.755  70.081  10.148  0.00  0.00           C 0
+ATOM    878  NH1 ARG A1214      26.013  66.841   7.801  0.04  4.37           N 0
+ATOM    877   CZ ARG A1214      25.922  68.106   8.192  0.00  0.00           C 0
+ATOM    879  NH2 ARG A1214      26.345  69.074   7.390  0.00  0.00           N 0
+ATOM    886   CD PRO A1215      30.162  72.392   9.265  0.00  0.00           C 0
+ATOM   2260  OE1 GLU A1400      34.958  67.424   9.024  0.00  0.00           O 0
+ATOM    827    O ARG A1209      32.961  63.002   9.351  0.00  0.00           O 0
+ATOM    854    O ARG A1212      29.935  66.685  12.095  0.42  7.50           O 0
+ATOM    855   CB ARG A1212      32.917  65.727  12.242  0.00  0.00           C 0
+ATOM    838    O GLU A1210      28.947  62.864   9.419  0.60  7.50           O 0
+ATOM   2258   CG GLU A1400      34.993  69.531  10.138  0.00  0.00           C 0
+ATOM   2256    O GLU A1400      34.264  72.003   8.772  0.52  5.36           O 0
+ATOM    870   CA ARG A1214      28.935  70.476  11.041  0.00  0.00           C 0
+ATOM    865    O PRO A1213      31.147  69.767  12.579  0.00  0.00           O 0
+TER
+END

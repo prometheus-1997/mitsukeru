@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    16:
+HEADER 0  - Pocket Score                      : 0.0091
+HEADER 1  - Drug Score                        : 0.0490
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.8952
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5382
+HEADER 5  - Mean B-factor of pocket residues  : 0.1462
+HEADER 6  - Hydrophobicity Score              : 20.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.1818
+HEADER 9  - Pocket volume (Monte Carlo)       : 335.1011
+HEADER 10 - Pocket volume (convex hull)       : 20.3968
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 20.0909
+HEADER 13 - Number of apolar alpha sphere     :    22
+HEADER 14 - Proportion of apolar alpha sphere : 0.8800
+ATOM   1612    O THR A 909     -55.180 -18.410 -10.581  0.00  0.00           O 0
+ATOM   1636   OG SER A 912     -52.345 -20.489 -11.690  0.00  0.00           O 0
+ATOM   1826   CG PRO A 937     -58.199 -24.369  -7.093  0.00  0.00           C 0
+ATOM   1827   CD PRO A 937     -58.328 -24.367  -8.597  0.00  0.00           C 0
+ATOM   1613   CB THR A 909     -56.168 -20.308 -12.396  0.00  0.00           C 0
+ATOM   1803   CG PRO A 934     -55.253 -27.728 -14.209  0.00  0.00           C 0
+ATOM   1581  CZ2 TRP A 905     -54.828 -23.429 -15.293  0.00  0.00           C 0
+ATOM   1815   CA PRO A 936     -59.427 -24.481 -11.195  0.00  0.00           C 0
+ATOM   1808    O GLN A 935     -59.189 -27.207 -11.441  0.62  6.43           O 0
+ATOM   1615  CG2 THR A 909     -56.920 -21.474 -13.067  0.00  0.00           C 0
+ATOM   1623  CD2 PHE A 910     -58.055 -16.808  -7.756  0.00  0.00           C 0
+ATOM   1825   CB PRO A 937     -59.491 -24.065  -6.539  0.00  0.00           C 0
+ATOM   1604    O MET A 908     -59.647 -19.321 -10.672  0.42  2.14           O 0
+ATOM   1625  CE2 PHE A 910     -59.283 -16.864  -7.188  0.00  0.00           C 0
+ATOM   1833  CG1 ILE A 938     -62.123 -20.004  -8.628  0.00  0.00           C 0
+ATOM   1828    N ILE A 938     -61.800 -22.724  -7.576  0.00  0.00           N 0
+ATOM   1801    O PRO A 934     -58.169 -26.434 -14.782  0.00  0.00           O 0
+ATOM   1610   CA THR A 909     -57.098 -19.412 -11.557  0.00  0.00           C 0
+ATOM   1611    C THR A 909     -56.322 -18.253 -10.979  0.00  0.00           C 0
+ATOM   1834  CG2 ILE A 938     -62.319 -20.040  -6.193  0.00  0.00           C 0
+ATOM   2205  OE1 GLN A 982     -61.055 -19.690  -2.066  0.75  8.57           O 0
+TER
+END

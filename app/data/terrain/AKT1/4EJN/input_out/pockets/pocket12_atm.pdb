@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : -0.0863
+HEADER 1  - Drug Score                        : 0.0055
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.6322
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5429
+HEADER 5  - Mean B-factor of pocket residues  : 0.2186
+HEADER 6  - Hydrophobicity Score              : -17.6000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 195.0106
+HEADER 10 - Pocket volume (convex hull)       : 4.8335
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.5714
+ATOM   2669  CE1 HIS A 405      41.888  26.928  -2.566  0.00  0.00           C 0
+ATOM   2675   CB ARG A 406      45.712  27.653  -5.671  0.00  0.00           C 0
+ATOM   2469   OG SER A 378      40.311  24.700  -3.817  0.43  6.43           O 0
+ATOM   2670  NE2 HIS A 405      42.032  27.861  -3.489  0.00  0.00           N 0
+ATOM   2677   CD ARG A 406      45.932  26.192  -7.644  0.00  0.00           C 0
+ATOM   2468   CB SER A 378      39.617  25.253  -4.924  0.00  0.00           C 0
+ATOM   2667  ND1 HIS A 405      42.617  27.266  -1.518  0.63  3.28           N 0
+ATOM   2671    N ARG A 406      45.771  28.653  -3.472  0.19  2.19           N 0
+ATOM   2678   NE ARG A 406      46.431  26.027  -9.008  0.00  0.00           N 0
+ATOM   2438   CB PRO A 374      39.522  25.252 -11.235  0.00  0.00           C 0
+ATOM   2446   CG GLU A 375      42.958  28.888  -9.221  0.00  0.00           C 0
+ATOM   2441    N GLU A 375      40.075  27.780  -9.260  0.00  0.00           N 0
+ATOM   2439   CG PRO A 374      40.111  26.028 -12.359  0.00  0.00           C 0
+ATOM   2449  OE2 GLU A 375      43.690  28.487 -11.436  0.57  7.50           O 0
+ATOM   2681  NH2 ARG A 406      47.960  25.328 -10.579  0.00  0.00           N 0
+ATOM   2447   CD GLU A 375      42.725  28.814 -10.723  0.00  0.00           C 0
+ATOM   2436    C PRO A 374      39.275  26.715  -9.197  0.00  0.00           C 0
+ATOM   2437    O PRO A 374      39.075  26.091  -8.160  0.76  2.14           O 0
+ATOM   2442   CA GLU A 375      40.718  28.347  -8.057  0.00  0.00           C 0
+TER
+END

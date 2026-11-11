@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     8:
+HEADER 0  - Pocket Score                      : -0.0730
+HEADER 1  - Drug Score                        : 0.0023
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 4.0723
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6363
+HEADER 5  - Mean B-factor of pocket residues  : 0.2682
+HEADER 6  - Hydrophobicity Score              : -22.3333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 269.6273
+HEADER 10 - Pocket volume (convex hull)       : 9.6334
+HEADER 11 - Charge Score                      :    -3
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM    219    C GLU A  31      13.048 -10.896 -15.673  0.00  0.00           C 0
+ATOM    234    N ASP A  33      11.472  -9.804 -19.365  0.64  2.19           N 0
+ATOM    221   CB GLU A  31      15.564 -10.980 -15.544  0.00  0.00           C 0
+ATOM    220    O GLU A  31      12.796 -12.101 -15.807  0.00  0.00           O 0
+HETATM 1360  O3' GDP A 201      14.837  -4.982 -11.948  0.00  0.00           O 0
+ATOM    215    O ASP A  30      13.970  -8.654 -12.790  0.65  5.36           O 0
+ATOM    218   CA GLU A  31      14.279 -10.422 -14.922  0.00  0.00           C 0
+ATOM    248   CD PRO A  34      13.256  -6.478 -20.458  0.00  0.00           C 0
+ATOM    246   CB PRO A  34      12.253  -4.290 -20.157  0.00  0.00           C 0
+ATOM    225    O TYR A  32      11.488  -8.061 -17.965  0.47  2.14           O 0
+ATOM    247   CG PRO A  34      13.455  -5.010 -20.646  0.00  0.00           C 0
+ATOM    224    C TYR A  32      11.385  -9.282 -18.164  0.00  0.00           C 0
+ATOM    235   CA ASP A  33      11.789  -9.050 -20.553  0.00  0.00           C 0
+HETATM 1353  O1A GDP A 201      10.473  -5.218 -15.342  0.27  5.36           O 0
+ATOM    222    N TYR A  32      12.246  -9.951 -16.085  0.00  0.00           N 0
+HETATM 1356  C5' GDP A 201      11.758  -3.338 -13.271  0.00  0.00           C 0
+HETATM 1359  C3' GDP A 201      13.420  -5.017 -12.227  0.00  0.00           C 0
+HETATM 1357  C4' GDP A 201      12.906  -3.585 -12.325  0.00  0.00           C 0
+TER
+END

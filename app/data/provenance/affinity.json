@@ -1,0 +1,12 @@
+{
+  "schema": "mitsukeru.packaged-model-provenance.v1",
+  "model_path": "models/phase4/affinity.json",
+  "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+  "historical_training_artifact_sha256": {
+    "data/phase4/cohort.json": "d60950b6d34f79546a256ae593bfbafa1b33e5a396fa3b9055ab9cc33e46b575",
+    "data/phase4/protocol-locked.json": "c6c51a82624fd54fe79cc45abd81abace436041942888e7f583c6822bff09802",
+    "data/phase4/selection-locked.json": "5024ec1bbb3b2ff4eadd50012edf332eeb202fd0ec910aa412b86a885211ef62",
+    "data/phase4/chembl-source-manifest.json": "2856d79ff6840c9cef31a8e81a7747f5d7a8e9208365b996c1ea1888a171f3ea"
+  },
+  "scope": "Immutable historical training provenance; raw training/evaluation files are not required for inference and are not packaged."
+}

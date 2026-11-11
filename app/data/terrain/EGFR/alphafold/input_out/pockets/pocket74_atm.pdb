@@ -1,0 +1,34 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    74:
+HEADER 0  - Pocket Score                      : -0.2121
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.3690
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4964
+HEADER 5  - Mean B-factor of pocket residues  : 0.8542
+HEADER 6  - Hydrophobicity Score              : 50.1250
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.2500
+HEADER 9  - Pocket volume (Monte Carlo)       : 155.1712
+HEADER 10 - Pocket volume (convex hull)       : 1.1773
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.6875
+ATOM   3350  CE1 HIS A 433      35.843  10.414  -9.374  0.00  0.00           C 0
+ATOM   3349  ND1 HIS A 433      35.188  11.398 -10.012  0.70  5.47           N 0
+ATOM   3136  NE2 GLN A 408      34.952   4.539 -11.007  0.25  9.84           N 0
+ATOM   3338   CG GLN A 432      31.896   9.687 -10.566  0.00  0.00           C 0
+ATOM   3374  CE2 PHE A 436      34.397  13.420 -15.137  0.00  0.00           C 0
+ATOM   3563  CD1 ILE A 462      36.051   9.910 -17.862  0.00  0.00           C 0
+ATOM   3372  CD2 PHE A 436      33.201  12.845 -14.670  0.00  0.00           C 0
+ATOM   3340  NE2 GLN A 432      32.974   8.393  -8.782  0.24  7.66           N 0
+ATOM   3408  CG2 VAL A 441      34.828   5.166 -16.750  0.00  0.00           C 0
+ATOM   3562  CG2 ILE A 462      33.042   9.517 -17.364  0.00  0.00           C 0
+ATOM   3393   CB ALA A 439      31.018   7.452 -15.299  0.00  0.00           C 0
+ATOM   3119  CD1 LEU A 406      31.568   5.628 -12.269  0.00  0.00           C 0
+TER
+END

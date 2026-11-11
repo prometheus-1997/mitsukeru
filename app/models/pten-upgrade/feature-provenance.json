@@ -1,0 +1,14 @@
+{
+  "model": "SaProt_35M_AF2",
+  "parameters": 34192527,
+  "pretrained_revision": "316cd4017d29f4657b959365f24b57f1ee278912",
+  "weights_sha256": "612d676d22c52953e27e923f8d402cd412548965539516d0c3ec98248e612f7f",
+  "features_sha256": "f5da27e79310988c3a85f74c551c4de401be94bf7ea1705196c5078e3f6af6a2",
+  "forwards": 403,
+  "device": "cpu",
+  "threads": 4,
+  "inference_seconds": 277.7492597103119,
+  "upstream_prior_1000_parity_max_abs": 9.536743181826068e-07,
+  "geometry_low_confidence_masked": 90,
+  "labels_used": false
+}

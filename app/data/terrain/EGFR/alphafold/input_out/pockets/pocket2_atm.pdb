@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : 0.0345
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.7748
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4087
+HEADER 5  - Mean B-factor of pocket residues  : 0.6005
+HEADER 6  - Hydrophobicity Score              : 48.7500
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 236.5095
+HEADER 10 - Pocket volume (convex hull)       : 15.0884
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.6000
+ATOM   5793    O ASN A 756       3.637  24.362   2.056  0.61  1.07           O 0
+ATOM   6023  CG2 VAL A 786      -0.892  28.906   0.752  0.00  0.00           C 0
+ATOM   5828   CG LEU A 760       0.984  22.513   2.369  0.00  0.00           C 0
+ATOM   5821  CG2 ILE A 759       0.728  27.412   4.851  0.00  0.00           C 0
+ATOM   5753   CB ALA A 750       1.723  31.814  -0.658  0.00  0.00           C 0
+ATOM   5754    O ALA A 750       3.882  30.806  -2.367  0.31  7.50           O 0
+ATOM   6001    O THR A 783      -2.859  30.011  -4.402  0.00  0.00           O 0
+ATOM   6008    O SER A 784      -1.367  33.550  -3.755  0.50  4.29           O 0
+ATOM   5795  ND2 ASN A 756       4.095  27.898  -2.169  0.00  0.00           N 0
+ATOM   5792   CB ASN A 756       4.474  26.326  -0.344  0.00  0.00           C 0
+ATOM   5996  CD2 LEU A 782      -2.769  25.386  -0.054  0.00  0.00           C 0
+ATOM   5829  CD1 LEU A 760       1.561  21.874   1.103  0.00  0.00           C 0
+ATOM   5992   CB LEU A 782      -4.224  25.378  -2.144  0.00  0.00           C 0
+ATOM   5991    C LEU A 782      -5.133  27.475  -3.302  0.00  0.00           C 0
+ATOM   5993    O LEU A 782      -5.409  26.827  -4.311  0.00  0.00           O 0
+ATOM   5794   CG ASN A 756       4.064  27.692  -0.875  0.00  0.00           C 0
+TER
+END

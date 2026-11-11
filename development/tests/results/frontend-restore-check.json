@@ -1,0 +1,38 @@
+{
+  "desktop": {
+    "hero": {
+      "fit": "contain",
+      "width": 1440,
+      "height": 623.140625,
+      "videoWidth": 736,
+      "videoHeight": 414
+    },
+    "button": {
+      "fg": "rgb(20, 47, 69)",
+      "bg": "rgb(244, 196, 167)"
+    },
+    "overflow": {
+      "document": 1440,
+      "viewport": 1440
+    },
+    "errors": []
+  },
+  "narrow": {
+    "hero": {
+      "fit": "contain",
+      "width": 390,
+      "height": 759.9375,
+      "videoWidth": 736,
+      "videoHeight": 414
+    },
+    "button": {
+      "fg": "rgb(20, 47, 69)",
+      "bg": "rgb(244, 196, 167)"
+    },
+    "overflow": {
+      "document": 390,
+      "viewport": 390
+    },
+    "errors": []
+  }
+}

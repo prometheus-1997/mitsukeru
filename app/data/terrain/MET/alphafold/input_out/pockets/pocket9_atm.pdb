@@ -1,0 +1,48 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : -0.0009
+HEADER 1  - Drug Score                        : 0.0044
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.9254
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6090
+HEADER 5  - Mean B-factor of pocket residues  : 0.8842
+HEADER 6  - Hydrophobicity Score              : 19.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 382.6747
+HEADER 10 - Pocket volume (convex hull)       : 26.3329
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3636
+ATOM   6328   CD GLN A 808     -37.691 -39.167  12.475  0.00  0.00           C 0
+ATOM   6303    O SER A 805     -36.620 -37.149  17.935  0.53  7.50           O 0
+ATOM   6330  OE1 GLN A 808     -37.179 -38.124  12.103  0.64  6.43           O 0
+ATOM   6329  NE2 GLN A 808     -38.988 -39.319  12.321  0.00  0.00           N 0
+ATOM   7180  CD1 ILE A 915     -43.326 -40.469  16.209  0.00  0.00           C 0
+ATOM   6304   OG SER A 805     -38.410 -40.169  18.477  0.66  3.21           O 0
+ATOM   6327   CG GLN A 808     -36.902 -40.301  13.126  0.00  0.00           C 0
+ATOM   6321  OE1 GLN A 807     -38.526 -44.547  18.533  0.52  9.64           O 0
+ATOM   6316   CB GLN A 807     -36.336 -42.949  17.773  0.00  0.00           C 0
+ATOM   6319   CD GLN A 807     -37.615 -45.147  17.983  0.00  0.00           C 0
+ATOM   6318   CG GLN A 807     -36.329 -44.463  17.518  0.00  0.00           C 0
+ATOM   6315    C GLN A 807     -34.622 -42.319  15.986  0.00  0.00           C 0
+ATOM   6317    O GLN A 807     -33.995 -43.276  15.552  0.52  3.21           O 0
+ATOM   6322    N GLN A 808     -34.938 -41.278  15.209  0.00  0.00           N 0
+ATOM   6323   CA GLN A 808     -34.583 -41.179  13.786  0.00  0.00           C 0
+ATOM   6293   CA PRO A 804     -38.535 -34.594  21.101  0.00  0.00           C 0
+ATOM   6289    O THR A 803     -40.008 -35.191  23.412  0.88  3.21           O 0
+ATOM   7172    O ALA A 914     -44.699 -36.356  20.576  0.00  0.00           O 0
+ATOM   7171   CB ALA A 914     -41.741 -37.290  21.184  0.00  0.00           C 0
+ATOM   7179  CG2 ILE A 915     -43.780 -37.567  17.255  0.00  0.00           C 0
+ATOM   6299    N SER A 805     -38.582 -36.788  20.001  0.63  3.28           N 0
+ATOM   6295   CB PRO A 804     -37.729 -33.672  20.180  0.00  0.00           C 0
+ATOM   6302   CB SER A 805     -38.977 -38.906  18.768  0.00  0.00           C 0
+ATOM   6282    O THR A 802     -40.165 -31.749  24.598  0.71  4.29           O 0
+ATOM   6178  CG1 VAL A 788     -38.930 -29.855  21.697  0.00  0.00           C 0
+ATOM   6283  CG2 THR A 802     -43.008 -34.007  25.317  0.00  0.00           C 0
+TER
+END

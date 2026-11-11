@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     6:
+HEADER 0  - Pocket Score                      : 0.0755
+HEADER 1  - Drug Score                        : 0.0011
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 4.0829
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6156
+HEADER 5  - Mean B-factor of pocket residues  : 0.9547
+HEADER 6  - Hydrophobicity Score              : 30.3333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 256.4974
+HEADER 10 - Pocket volume (convex hull)       : 5.3689
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3158
+ATOM    538    N LEU A  71      35.090  13.931 -42.886  0.55  5.47           N 0
+ATOM    531   CA ILE A  70      36.643  14.738 -44.612  0.00  0.00           C 0
+ATOM    537  CD1 ILE A  70      35.533  12.229 -46.075  0.00  0.00           C 0
+ATOM   1309    O LYS A 167      30.819  12.989 -47.909  0.69  7.50           O 0
+ATOM    728   CD LYS A  94      32.924  20.121 -50.345  0.00  0.00           C 0
+ATOM   1308   CB LYS A 167      29.621  13.526 -50.683  0.00  0.00           C 0
+ATOM    839  CE2 TYR A 108      32.996  14.853 -50.559  0.00  0.00           C 0
+ATOM    725   CB LYS A  94      34.781  18.495 -49.942  0.00  0.00           C 0
+ATOM   1311   CD LYS A 167      29.616  14.727 -52.922  0.00  0.00           C 0
+ATOM    837  CD2 TYR A 108      33.091  15.585 -51.760  0.00  0.00           C 0
+ATOM    525    O GLU A  69      36.658  16.603 -46.779  0.60  1.07           O 0
+ATOM    840   OH TYR A 108      33.313  12.779 -49.379  0.00  0.00           O 0
+ATOM    523    C GLU A  69      37.154  16.922 -45.689  0.00  0.00           C 0
+ATOM    530    N ILE A  70      37.263  16.067 -44.668  0.81  1.09           N 0
+ATOM    528  OE1 GLU A  69      34.006  21.104 -47.384  0.51  2.14           O 0
+ATOM    526   CG GLU A  69      35.586  19.564 -46.422  0.00  0.00           C 0
+ATOM    527   CD GLU A  69      34.568  20.717 -46.320  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,27 @@
+{
+  "390": {
+    "gallery": 11,
+    "distinctImages": 11,
+    "engines": 4,
+    "comparisons": 4,
+    "capabilityFlows": 4
+  },
+  "1366": {
+    "gallery": 11,
+    "distinctImages": 11,
+    "engines": 4,
+    "comparisons": 4,
+    "capabilityFlows": 4
+  },
+  "pten": {
+    "rows": [
+      "VariantEstimated activity-loss probabilityModel callTraining overlap",
+      "R130Q68.5%Predicted reduced activityTraining variant",
+      "C124S45.7%Predicted retained activityReview catalytic-site substitution. This model call conflicts with published functional evidence.Training variant",
+      "G129E84.6%Predicted reduced activityTraining variant"
+    ],
+    "browserMs": 3568,
+    "time": "0.24 s compute",
+    "invalid": "Substitution does not match the canonical PTEN sequence"
+  }
+}

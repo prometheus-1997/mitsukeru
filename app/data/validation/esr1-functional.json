@@ -1,0 +1,81 @@
+{
+  "scope": "Predeclared scaffold-held-out retrospective public single-assay functional antagonist classification; test labels excluded from training, selection and calibration. Not biochemical Kd, a fresh wet-lab study or promotion. AVE-unbiased curated subset, after listed old-chemistry exclusions; prevalence not population/full assay rate. Archive contains labels in active/inactive-named files; program withheld test labels from fit but this is not an external sealed blind set.",
+  "prediction_sha256": "3d11aed19953675ab444dcef8768a0fed864f0fdfad3ca8480c0b7a9fc75e814",
+  "archive_sha256": "1f50ef6bf66b8e987f056a2d2528f1d5a9031ad542ddc97f8ee2fbfd651c8de3",
+  "scored_unique_compounds": 482,
+  "excluded_missing_or_conflicting_label": 0,
+  "model_metrics": {
+    "classifier": {
+      "n": 482,
+      "active": 16,
+      "prevalence": 0.03319502074688797,
+      "auroc": 0.7133181330472103,
+      "average_precision": 0.15244950064280602,
+      "top_1pct": {
+        "n": 5,
+        "hits": 2,
+        "enrichment": 12.05
+      },
+      "top_5pct": {
+        "n": 25,
+        "hits": 4,
+        "enrichment": 4.82
+      },
+      "brier": 0.031343830267860785,
+      "mean_predicted_probability": 0.03239494072926675,
+      "balanced_accuracy_at_0_5": 0.4989270386266094,
+      "calls_at_0_5": 1
+    },
+    "affinity_root_candidate": {
+      "n": 482,
+      "active": 16,
+      "prevalence": 0.03319502074688797,
+      "auroc": 0.677776287553648,
+      "average_precision": 0.05608109166741017,
+      "top_1pct": {
+        "n": 5,
+        "hits": 0,
+        "enrichment": 0.0
+      },
+      "top_5pct": {
+        "n": 25,
+        "hits": 0,
+        "enrichment": 0.0
+      }
+    },
+    "affinity_build2_ridge": {
+      "n": 482,
+      "active": 16,
+      "prevalence": 0.03319502074688797,
+      "auroc": 0.5063707081545065,
+      "average_precision": 0.03414548911026391,
+      "top_1pct": {
+        "n": 5,
+        "hits": 0,
+        "enrichment": 0.0
+      },
+      "top_5pct": {
+        "n": 25,
+        "hits": 0,
+        "enrichment": 0.0
+      }
+    },
+    "prevalence_only_brier_reference": 0.03209311134450164
+  },
+  "classifier_scaffold_bootstrap": {
+    "scaffold_groups": 271,
+    "valid_bootstraps": 500,
+    "auroc_95_percentile": [
+      0.5197857637124329,
+      0.8574568558629806
+    ],
+    "average_precision_95_percentile": [
+      0.03305524349153757,
+      0.4046903401276581
+    ]
+  },
+  "production_esr1": {
+    "status": "unavailable",
+    "coverage_n": 0
+  }
+}

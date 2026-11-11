@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    53:
+HEADER 0  - Pocket Score                      : -0.1004
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.0131
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6365
+HEADER 5  - Mean B-factor of pocket residues  : 0.0444
+HEADER 6  - Hydrophobicity Score              : 22.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 309.1129
+HEADER 10 - Pocket volume (convex hull)       : 16.3758
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2778
+ATOM   5224    O ARG A 672      -9.740  46.081 -21.911  0.67  7.50           O 0
+ATOM   5240    N THR A 674      -7.954  42.419 -19.854  0.59  2.19           N 0
+ATOM   5223   CB ARG A 672      -7.397  46.801 -23.217  0.00  0.00           C 0
+ATOM   5245  CG2 THR A 674      -5.320  43.098 -18.186  0.00  0.00           C 0
+ATOM   5234   CB GLN A 673     -10.981  42.504 -21.346  0.00  0.00           C 0
+ATOM   5239  OE1 GLN A 673     -13.670  41.571 -21.629  0.00  0.00           O 0
+ATOM   5244    O THR A 674      -8.483  39.928 -18.701  0.23  7.50           O 0
+ATOM   5237   CD GLN A 673     -13.532  42.708 -21.218  0.00  0.00           C 0
+ATOM   5232   CA GLN A 673      -9.669  43.302 -21.367  0.00  0.00           C 0
+ATOM   5236   CG GLN A 673     -12.196  43.445 -21.247  0.00  0.00           C 0
+ATOM   5246  OG1 THR A 674      -7.368  42.435 -17.215  0.00  0.00           O 0
+ATOM   5261  CD1 ILE A 676     -11.573  38.223 -15.003  0.00  0.00           C 0
+ATOM   5238  NE2 GLN A 673     -14.586  43.335 -20.744  0.00  0.00           N 0
+ATOM   5259  CG1 ILE A 676     -10.066  38.009 -15.189  0.00  0.00           C 0
+TER
+END

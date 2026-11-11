@@ -1,0 +1,53 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    33:
+HEADER 0  - Pocket Score                      : -0.0084
+HEADER 1  - Drug Score                        : 0.0057
+HEADER 2  - Number of alpha spheres           :    41
+HEADER 3  - Mean alpha-sphere radius          : 3.7276
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5011
+HEADER 5  - Mean B-factor of pocket residues  : 0.3860
+HEADER 6  - Hydrophobicity Score              : 24.5000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 384.2856
+HEADER 10 - Pocket volume (convex hull)       : 61.5356
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 14.8750
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.3902
+ATOM   8007  CD1 PHE A1031     -11.259 -23.285  19.646  0.00  0.00           C 0
+ATOM   5164   CE LYS A 676     -13.425 -25.583  24.519  0.00  0.00           C 0
+ATOM   7994    O PHE A1030     -10.338 -26.692  18.317  0.00  0.00           O 0
+ATOM   8009  CE1 PHE A1031     -10.176 -22.808  20.409  0.00  0.00           C 0
+ATOM   8002   CA PHE A1031     -12.702 -25.318  17.531  0.00  0.00           C 0
+ATOM   8021   CB PRO A1033     -16.229 -28.242  22.213  0.00  0.00           C 0
+ATOM   5204  NE2 GLN A 680     -10.920 -21.485  25.005  0.00  0.00           N 0
+ATOM   5162   CG LYS A 676     -11.639 -25.984  26.296  0.00  0.00           C 0
+ATOM   5165   NZ LYS A 676     -14.847 -25.797  24.131  0.60  4.37           N 0
+ATOM   5231  NH1 ARG A 683      -7.363 -25.221  20.316  0.00  0.00           N 0
+ATOM   5196  OE1 GLN A 679      -7.593 -29.119  25.190  0.73  7.50           O 0
+ATOM   5163   CD LYS A 676     -13.124 -26.142  25.918  0.00  0.00           C 0
+ATOM   8003    C PHE A1031     -14.196 -25.626  17.303  0.00  0.00           C 0
+ATOM   8024   CD PRO A1033     -17.119 -27.074  20.298  0.00  0.00           C 0
+ATOM   8018    N PRO A1033     -16.376 -28.254  19.871  0.00  0.00           N 0
+ATOM   8014    C CYS A1032     -15.721 -28.415  18.704  0.00  0.00           C 0
+ATOM   5232  NH2 ARG A 683      -6.142 -26.938  19.634  0.10  2.19           N 0
+ATOM   5160   CB LYS A 676     -11.356 -26.708  27.623  0.00  0.00           C 0
+ATOM   5132    O GLY A 672     -12.137 -28.927  29.698  0.46  3.21           O 0
+ATOM   5155  CG2 ILE A 675      -8.109 -30.930  28.851  0.00  0.00           C 0
+ATOM   8016    O CYS A1032     -14.905 -29.326  18.559  0.37  7.50           O 0
+ATOM   5157    N LYS A 676      -9.697 -27.754  29.091  0.00  0.00           N 0
+ATOM   8019   CA PRO A1033     -16.223 -29.168  20.996  0.00  0.00           C 0
+ATOM   8005    O PHE A1031     -15.027 -24.727  17.375  0.50  6.43           O 0
+ATOM   7996  CD1 PHE A1030      -8.993 -30.709  16.516  0.00  0.00           C 0
+ATOM   7993   CB PHE A1030      -8.609 -28.215  16.620  0.00  0.00           C 0
+ATOM   5202   CG GLN A 680      -8.666 -22.234  25.600  0.00  0.00           C 0
+ATOM   5229   CD ARG A 683      -5.024 -24.142  21.787  0.00  0.00           C 0
+ATOM   5191   CB GLN A 679      -5.951 -27.090  26.187  0.00  0.00           C 0
+ATOM   5197    N GLN A 680      -6.150 -23.888  26.752  0.00  0.00           N 0
+ATOM   5161    O LYS A 676      -8.663 -24.756  27.577  0.00  0.00           O 0
+TER
+END

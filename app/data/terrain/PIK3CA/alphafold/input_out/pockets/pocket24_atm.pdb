@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    24:
+HEADER 0  - Pocket Score                      : 0.0205
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.7664
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5926
+HEADER 5  - Mean B-factor of pocket residues  : 0.9848
+HEADER 6  - Hydrophobicity Score              : 42.5000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 136.5269
+HEADER 10 - Pocket volume (convex hull)       : 1.1393
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.5294
+ATOM   3576    N ALA A 442      20.616  11.992 -20.011  0.00  0.00           N 0
+ATOM   3563    O LYS A 440      19.967  14.155 -24.196  0.00  0.00           O 0
+ATOM   3579   CB ALA A 442      22.059  12.637 -18.165  0.00  0.00           C 0
+ATOM   3562   CB LYS A 440      22.869  13.838 -25.309  0.00  0.00           C 0
+ATOM   2759  CD1 LEU A 339      26.682   9.887 -24.621  0.00  0.00           C 0
+ATOM   3823  OE2 GLU A 474      27.653  11.750 -21.015  0.64  7.50           O 0
+ATOM   3565   CD LYS A 440      25.294  14.102 -25.905  0.00  0.00           C 0
+ATOM   3828    O LEU A 475      22.526  10.067 -24.511  0.00  0.00           O 0
+ATOM   3820   CG GLU A 474      26.033  10.701 -19.569  0.00  0.00           C 0
+ATOM   3570    C MET A 441      20.777  11.457 -21.220  0.00  0.00           C 0
+ATOM   3561    C LYS A 440      20.624  13.142 -24.416  0.00  0.00           C 0
+ATOM   3568    N MET A 441      20.649  12.097 -23.592  0.00  0.00           N 0
+ATOM   3821   CD GLU A 474      27.285  11.560 -19.829  0.00  0.00           C 0
+ATOM   3572    O MET A 441      21.580  10.553 -21.434  0.65  1.07           O 0
+ATOM   3818   CB GLU A 474      25.854   9.598 -20.623  0.00  0.00           C 0
+TER
+END

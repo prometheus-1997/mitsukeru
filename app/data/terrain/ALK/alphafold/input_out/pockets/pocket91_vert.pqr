@@ -1,0 +1,69 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    91:
+HEADER 0  - Pocket Score                      : -0.1696
+HEADER 1  - Drug Score                        : 0.0203
+HEADER 2  - Number of V. Vertices             :    47
+HEADER 3  - Mean alpha-sphere radius          : 3.9258
+HEADER 4  - Mean alpha-sphere SA              : 0.5110
+HEADER 5  - Mean B-factor                     : 0.6726
+HEADER 6  - Hydrophobicity Score              : 27.5833
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Volume Score                      : 4.0833
+HEADER 9  - Real volume (approximation)       : 624.2135
+HEADER 10 - Charge Score                      :     2
+HEADER 11 - Local hydrophobic density Score   : 15.7273
+HEADER 12 - Number of apolar alpha sphere     :    22
+HEADER 13 - Proportion of apolar alpha sphere : 0.4681
+ATOM      1    C STP    91     -22.526 -25.432  27.719    0.00     4.05
+ATOM      2    C STP    91     -21.990 -25.601  26.931    0.00     3.98
+ATOM      3    O STP    91     -25.403 -21.876  28.205    0.00     4.45
+ATOM      4    O STP    91     -25.305 -20.957  25.652    0.00     3.84
+ATOM      5    C STP    91     -22.986 -23.219  26.999    0.00     3.47
+ATOM      6    C STP    91     -24.206 -21.503  27.105    0.00     4.08
+ATOM      7    C STP    91     -24.147 -21.474  27.020    0.00     4.07
+ATOM      8    C STP    91     -18.715 -26.673  24.080    0.00     4.30
+ATOM      9    C STP    91     -17.249 -27.986  23.617    0.00     4.55
+ATOM     10    C STP    91     -15.648 -30.219  21.148    0.00     3.59
+ATOM     11    O STP    91     -15.646 -28.423  22.726    0.00     3.70
+ATOM     12    C STP    91     -22.957 -22.754  26.637    0.00     3.51
+ATOM     13    O STP    91     -23.544 -22.023  26.755    0.00     3.72
+ATOM     14    C STP    91     -19.285 -24.268  23.996    0.00     3.98
+ATOM     15    O STP    91     -23.744 -21.054  26.989    0.00     3.79
+ATOM     16    O STP    91     -19.820 -23.797  23.369    0.00     3.84
+ATOM     17    C STP    91     -19.590 -23.680  23.404    0.00     3.75
+ATOM     18    O STP    91     -25.324 -20.964  25.575    0.00     3.82
+ATOM     19    C STP    91     -19.946 -23.862  23.264    0.00     3.83
+ATOM     20    O STP    91     -20.127 -24.342  23.607    0.00     4.13
+ATOM     21    C STP    91     -19.890 -25.720  23.938    0.00     4.36
+ATOM     22    C STP    91     -20.210 -25.697  22.687    0.00     3.69
+ATOM     23    O STP    91     -21.344 -24.347  24.678    0.00     3.88
+ATOM     24    O STP    91     -20.215 -24.455  23.678    0.00     4.19
+ATOM     25    O STP    91     -20.081 -24.720  23.908    0.00     4.32
+ATOM     26    O STP    91     -20.178 -24.491  23.689    0.00     4.22
+ATOM     27    C STP    91     -21.147 -24.815  24.982    0.00     4.06
+ATOM     28    O STP    91     -21.167 -24.631  24.892    0.00     4.04
+ATOM     29    O STP    91     -21.002 -24.695  24.813    0.00     4.08
+ATOM     30    C STP    91     -26.041 -20.008  24.715    0.00     3.47
+ATOM     31    O STP    91     -26.013 -20.301  24.888    0.00     3.58
+ATOM     32    O STP    91     -25.976 -20.577  24.764    0.00     3.48
+ATOM     33    O STP    91     -25.347 -20.918  25.531    0.00     3.82
+ATOM     34    C STP    91     -26.027 -19.947  24.691    0.00     3.45
+ATOM     35    C STP    91     -25.469 -20.795  25.566    0.00     3.75
+ATOM     36    O STP    91     -25.646 -20.607  25.266    0.00     3.69
+ATOM     37    O STP    91     -25.322 -20.929  25.614    0.00     3.84
+ATOM     38    O STP    91     -25.350 -20.897  25.542    0.00     3.82
+ATOM     39    O STP    91     -23.695 -20.993  27.012    0.00     3.75
+ATOM     40    O STP    91     -23.906 -20.949  27.696    0.00     3.63
+ATOM     41    O STP    91     -23.909 -20.905  27.781    0.00     3.60
+ATOM     42    C STP    91     -26.379 -19.895  31.173    0.00     4.68
+ATOM     43    O STP    91     -25.260 -20.855  29.910    0.00     4.20
+ATOM     44    O STP    91     -16.434 -28.067  23.680    0.00     4.51
+ATOM     45    C STP    91     -17.181 -27.954  23.619    0.00     4.53
+ATOM     46    C STP    91     -19.180 -24.102  24.203    0.00     3.77
+ATOM     47    C STP    91     -20.080 -23.693  23.101    0.00     3.63
+TER
+END

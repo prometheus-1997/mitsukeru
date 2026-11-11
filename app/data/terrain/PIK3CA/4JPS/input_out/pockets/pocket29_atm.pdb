@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    29:
+HEADER 0  - Pocket Score                      : 0.0226
+HEADER 1  - Drug Score                        : 0.0078
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 4.2005
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7326
+HEADER 5  - Mean B-factor of pocket residues  : 0.6837
+HEADER 6  - Hydrophobicity Score              : 61.1667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 407.9843
+HEADER 10 - Pocket volume (convex hull)       : 36.0133
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 18.0000
+HEADER 13 - Number of apolar alpha sphere     :    19
+HEADER 14 - Proportion of apolar alpha sphere : 0.8636
+ATOM   8146   CZ TYR B 334     -47.872  -6.458  38.398  0.00  0.00           C 0
+ATOM   8145  CE2 TYR B 334     -47.981  -5.383  39.263  0.00  0.00           C 0
+ATOM   8147   OH TYR B 334     -47.876  -6.233  37.044  0.66  3.21           O 0
+ATOM   8391   OH TYR B 368     -50.866  -8.010  34.683  0.00  0.00           O 0
+ATOM   8135  CH2 TRP B 333     -51.295 -10.179  44.826  0.00  0.00           C 0
+ATOM   8134  CZ3 TRP B 333     -50.032 -10.303  44.231  0.00  0.00           C 0
+ATOM   8329  CG2 VAL B 357     -48.087 -13.422  43.265  0.00  0.00           C 0
+ATOM   8504  CD1 ILE B 383     -50.016 -15.771  39.948  0.00  0.00           C 0
+ATOM   8133  CZ2 TRP B 333     -51.438 -10.022  46.186  0.00  0.00           C 0
+ATOM   8120  OE1 GLU B 332     -50.412  -4.273  45.959  0.57  9.64           O 0
+ATOM   8121  OE2 GLU B 332     -49.748  -6.251  46.670  0.62  1.07           O 0
+ATOM   8140   CB TYR B 334     -47.892  -7.104  42.670  0.00  0.00           C 0
+ATOM   8142  CD1 TYR B 334     -47.787  -7.950  40.283  0.00  0.00           C 0
+ATOM   8141   CG TYR B 334     -47.877  -6.879  41.171  0.00  0.00           C 0
+ATOM   8390   CZ TYR B 368     -50.491  -9.218  35.226  0.00  0.00           C 0
+ATOM   8144  CE1 TYR B 334     -47.771  -7.745  38.902  0.00  0.00           C 0
+ATOM   8389  CE2 TYR B 368     -51.356 -10.298  35.174  0.00  0.00           C 0
+ATOM   8328  CG1 VAL B 357     -48.194 -12.561  40.911  0.00  0.00           C 0
+ATOM   8385   CG TYR B 368     -49.732 -11.677  36.342  0.00  0.00           C 0
+ATOM   8386  CD1 TYR B 368     -48.878 -10.579  36.379  0.00  0.00           C 0
+ATOM   8388  CE1 TYR B 368     -49.249  -9.354  35.826  0.00  0.00           C 0
+ATOM   8384   CB TYR B 368     -49.310 -13.014  36.918  0.00  0.00           C 0
+ATOM   8387  CD2 TYR B 368     -50.974 -11.519  35.733  0.00  0.00           C 0
+ATOM   8503  CG2 ILE B 383     -52.885 -16.657  38.512  0.00  0.00           C 0
+TER
+END

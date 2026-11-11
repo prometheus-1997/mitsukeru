@@ -1,0 +1,34 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    97:
+HEADER 0  - Pocket Score                      : -0.2129
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.3128
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4884
+HEADER 5  - Mean B-factor of pocket residues  : 0.9039
+HEADER 6  - Hydrophobicity Score              : 16.1429
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 191.2353
+HEADER 10 - Pocket volume (convex hull)       : 1.9376
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1250
+ATOM   1365   CD LYS A 175      21.262   9.257 -16.097  0.00  0.00           C 0
+ATOM   1367   NZ LYS A 175      22.908   7.505 -15.449  0.00  0.00           N 0
+ATOM   1730   CB ALA A 225      21.734  13.574 -12.791  0.00  0.00           C 0
+ATOM   1828  OE1 GLU A 238      23.974   9.490  -8.015  0.00  0.00           O 0
+ATOM   1826   CG GLU A 238      22.749  11.422  -7.350  0.00  0.00           C 0
+ATOM   1358  NE2 HIS A 174      16.868  11.558 -12.971  0.80  2.19           N 0
+ATOM   1825    O GLU A 238      20.116  13.427  -7.676  0.00  0.00           O 0
+ATOM   1843    O CYS A 240      18.294  16.590  -9.589  0.52  5.36           O 0
+ATOM   1948  CD2 LEU A 256      16.943  11.453  -8.311  0.00  0.00           C 0
+ATOM   1374  ND2 ASN A 176      17.593   6.393 -13.110  0.00  0.00           N 0
+ATOM   1357  CE1 HIS A 174      16.333  10.328 -13.007  0.00  0.00           C 0
+ATOM   1375  OD1 ASN A 176      18.384   7.168 -15.007  0.72  7.50           O 0
+TER
+END

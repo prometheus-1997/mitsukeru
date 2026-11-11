@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    32:
+HEADER 0  - Pocket Score                      : -0.0934
+HEADER 1  - Drug Score                        : 0.0250
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 4.0002
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5514
+HEADER 5  - Mean B-factor of pocket residues  : 0.0733
+HEADER 6  - Hydrophobicity Score              : -12.3333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 433.2948
+HEADER 10 - Pocket volume (convex hull)       : 20.9104
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 16.0000
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.7826
+ATOM   9158   CD LYS A1179      -8.205 -24.317 -20.286  0.00  0.00           C 0
+ATOM   9168  OE1 GLU A1180      -3.613 -25.876 -22.175  0.00  0.00           O 0
+ATOM   9159   CE LYS A1179      -8.982 -24.951 -19.132  0.00  0.00           C 0
+ATOM   9160   NZ LYS A1179      -9.593 -26.229 -19.568  0.00  0.00           N 0
+ATOM   9166   CG GLU A1180      -3.091 -23.935 -20.933  0.00  0.00           C 0
+ATOM   9157   CG LYS A1179      -7.650 -22.941 -19.899  0.00  0.00           C 0
+ATOM   9182   CE LYS A1182       1.507 -25.700 -14.923  0.00  0.00           C 0
+ATOM   9173   CB ALA A1181       0.505 -22.496 -18.852  0.00  0.00           C 0
+ATOM   9162   CA GLU A1180      -2.736 -21.622 -19.877  0.00  0.00           C 0
+ATOM   9022  NE2 HIS A1163      -4.428 -21.409 -13.375  0.00  0.00           N 0
+ATOM   9161    N GLU A1180      -4.217 -21.370 -19.919  0.00  0.00           N 0
+ATOM   9163    C GLU A1180      -1.826 -20.356 -19.844  0.00  0.00           C 0
+ATOM   9170    N ALA A1181      -0.545 -20.323 -19.415  0.00  0.00           N 0
+ATOM   9165    O GLU A1180      -2.270 -19.291 -20.246  0.46  7.50           O 0
+ATOM   9021  CE1 HIS A1163      -3.582 -20.367 -13.346  0.00  0.00           C 0
+ATOM   9177    C LYS A1182       3.931 -20.128 -15.283  0.00  0.00           C 0
+ATOM   9176   CA LYS A1182       2.767 -20.885 -16.022  0.00  0.00           C 0
+ATOM   9190   CD PRO A1183       3.042 -20.600 -12.992  0.00  0.00           C 0
+ATOM   9187   CB PRO A1183       4.009 -18.509 -12.260  0.00  0.00           C 0
+ATOM   9180   CG LYS A1182       2.099 -23.290 -15.405  0.00  0.00           C 0
+ATOM   9175    N LYS A1182       2.631 -20.341 -17.403  0.00  0.00           N 0
+ATOM   9172    C ALA A1181       1.700 -20.295 -18.384  0.00  0.00           C 0
+ATOM   9171   CA ALA A1181       0.312 -21.034 -18.424  0.00  0.00           C 0
+TER
+END

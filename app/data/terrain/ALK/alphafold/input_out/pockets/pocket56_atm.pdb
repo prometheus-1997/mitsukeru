@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    56:
+HEADER 0  - Pocket Score                      : -0.1065
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 4.0271
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6289
+HEADER 5  - Mean B-factor of pocket residues  : 0.1942
+HEADER 6  - Hydrophobicity Score              : -11.4000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 2.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 188.0519
+HEADER 10 - Pocket volume (convex hull)       : 2.2866
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.4211
+ATOM   1670    O GLY A 223     -65.057   4.021 -14.742  0.57  1.07           O 0
+ATOM   1779    N ASP A 239     -65.075   3.060 -18.286  0.65  2.19           N 0
+ATOM   1686   OG SER A 225     -65.624   9.572 -17.290  0.09  7.50           O 0
+ATOM   1786  OD2 ASP A 239     -62.676   5.060 -20.628  0.00  0.00           O 0
+ATOM   1782   CB ASP A 239     -62.745   3.248 -19.089  0.00  0.00           C 0
+ATOM   1684   CB SER A 225     -64.687  10.106 -16.377  0.00  0.00           C 0
+ATOM   1681    N SER A 225     -65.431   8.472 -14.711  0.43  3.28           N 0
+ATOM   1675    O HIS A 224     -64.588   8.374 -12.630  0.56  4.29           O 0
+ATOM   1682   CA SER A 225     -65.173   9.892 -14.939  0.00  0.00           C 0
+ATOM   1668   CA GLY A 223     -62.943   3.803 -13.628  0.00  0.00           C 0
+ATOM   1673    C HIS A 224     -65.190   7.844 -13.562  0.00  0.00           C 0
+ATOM   1669    C GLY A 223     -64.311   4.448 -13.867  0.00  0.00           C 0
+ATOM   1671    N HIS A 224     -64.623   5.510 -13.121  0.62  4.37           N 0
+ATOM   1770    O SER A 237     -67.422   4.858 -20.387  0.47  3.21           O 0
+TER
+END

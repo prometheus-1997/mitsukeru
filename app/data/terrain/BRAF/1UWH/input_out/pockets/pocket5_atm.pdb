@@ -1,0 +1,61 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : 0.0654
+HEADER 1  - Drug Score                        : 0.0129
+HEADER 2  - Number of alpha spheres           :    62
+HEADER 3  - Mean alpha-sphere radius          : 3.8178
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4439
+HEADER 5  - Mean B-factor of pocket residues  : 0.1392
+HEADER 6  - Hydrophobicity Score              : 33.4000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 400.4518
+HEADER 10 - Pocket volume (convex hull)       : 64.0543
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 9.5000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.1935
+ATOM   1098  ND1 HIS A 584      77.161  32.632  65.837  0.31  3.28           N 0
+ATOM   1131   CB THR A 588      77.242  31.733  71.057  0.00  0.00           C 0
+ATOM   1132  OG1 THR A 588      77.841  30.470  71.350  0.63  6.43           O 0
+ATOM   1133  CG2 THR A 588      78.282  32.819  71.251  0.00  0.00           C 0
+ATOM   1126  CD2 LEU A 587      76.772  27.480  70.448  0.00  0.00           C 0
+ATOM   3229  OG1 THR B 588      80.607  27.823  64.186  0.60  6.43           O 0
+ATOM   3223  CD2 LEU B 587      77.914  25.682  65.386  0.00  0.00           C 0
+ATOM   1100  CE1 HIS A 584      77.599  32.441  64.607  0.00  0.00           C 0
+ATOM   3230  CG2 THR B 588      82.786  28.803  64.016  0.00  0.00           C 0
+ATOM   3246   NZ LYS B 590      85.031  31.879  65.972  0.00  0.00           N 0
+ATOM   2593   CB VAL B 510      83.079  34.016  61.998  0.00  0.00           C 0
+ATOM   1149   NZ LYS A 590      80.167  35.643  68.299  0.00  0.00           N 0
+ATOM   1106   CB GLU A 585      74.666  28.958  65.990  0.00  0.00           C 0
+ATOM    643  NE2 GLN A 529      79.915  36.185  64.125  0.56  2.19           N 0
+ATOM   2594  CG1 VAL B 510      82.326  35.295  62.215  0.00  0.00           C 0
+ATOM    527   CB LEU A 514      82.747  39.535  64.963  0.00  0.00           C 0
+ATOM    510    O ILE A 512      80.961  40.292  69.166  0.00  0.00           O 0
+ATOM    485    O HIS A 509      82.797  38.946  71.258  0.48  2.14           O 0
+ATOM   3197  CE1 HIS B 584      83.205  28.860  70.209  0.00  0.00           C 0
+ATOM    496   CB VAL A 510      82.978  34.836  72.226  0.00  0.00           C 0
+ATOM   1148   CE LYS A 590      78.695  35.501  68.359  0.00  0.00           C 0
+ATOM    530  CD2 LEU A 514      84.420  38.200  63.780  0.00  0.00           C 0
+ATOM    642  OE1 GLN A 529      80.103  37.755  65.721  0.00  0.00           O 0
+ATOM   2624   CB LEU B 514      88.324  35.707  68.641  0.00  0.00           C 0
+ATOM   2582    O HIS B 509      87.160  35.041  62.465  0.47  2.14           O 0
+ATOM   3195  ND1 HIS B 584      83.375  28.482  68.956  0.38  4.37           N 0
+ATOM   2740  NE2 GLN B 529      86.005  32.134  70.031  0.63  3.28           N 0
+ATOM    497  CG1 VAL A 510      84.410  34.424  71.960  0.00  0.00           C 0
+ATOM   1122    O LEU A 587      75.580  30.198  69.895  0.47  1.07           O 0
+ATOM   1109  OE1 GLU A 585      76.244  29.671  63.655  0.52  8.57           O 0
+ATOM   2607    O ILE B 512      89.159  33.831  64.493  0.31  3.21           O 0
+ATOM   2590   CA VAL B 510      84.558  34.247  62.348  0.00  0.00           C 0
+ATOM   3206  OE1 GLU B 585      79.917  27.039  70.877  0.89  2.14           O 0
+ATOM   3219    O LEU B 587      80.919  25.500  65.390  0.41  1.07           O 0
+ATOM   2626  CD1 LEU B 514      87.945  38.105  67.998  0.00  0.00           C 0
+ATOM   2627  CD2 LEU B 514      86.688  37.062  69.871  0.00  0.00           C 0
+ATOM    493   CA VAL A 510      82.764  36.266  71.718  0.00  0.00           C 0
+ATOM   2739  OE1 GLN B 529      87.285  32.633  68.258  0.00  0.00           O 0
+ATOM    529  CD1 LEU A 514      85.188  39.894  65.413  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : 0.0039
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8827
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6626
+HEADER 5  - Mean B-factor of pocket residues  : 0.3088
+HEADER 6  - Hydrophobicity Score              : 3.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 155.5101
+HEADER 10 - Pocket volume (convex hull)       : 2.0504
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM    899   OG SER A1220      24.747  67.440  18.052  0.70  8.57           O 0
+ATOM    897    O SER A1220      25.862  63.897  16.636  0.00  0.00           O 0
+ATOM   1224   CG PRO A1262      20.389  60.065  20.170  0.00  0.00           C 0
+ATOM    898   CB SER A1220      24.310  66.864  16.833  0.00  0.00           C 0
+ATOM    900    N LEU A1221      26.748  65.452  18.003  0.00  0.00           N 0
+ATOM    901   CA LEU A1221      27.449  64.493  18.844  0.00  0.00           C 0
+ATOM    902    C LEU A1221      28.102  65.264  19.988  0.00  0.00           C 0
+ATOM    935  OD1 ASP A1225      26.624  62.535  22.519  0.75  5.36           O 0
+ATOM    936  OD2 ASP A1225      25.661  60.590  22.192  0.49  6.43           O 0
+ATOM    906  CD1 LEU A1221      27.775  61.442  18.533  0.00  0.00           C 0
+ATOM   1240  NH2 ARG A1264      24.771  59.246  18.433  0.68  8.75           N 0
+ATOM    908    N ALA A1222      28.165  64.653  21.164  0.00  0.00           N 0
+ATOM    912   CB ALA A1222      27.612  65.655  23.324  0.00  0.00           C 0
+ATOM    896    C SER A1220      26.049  65.077  16.937  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : -0.0247
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.7485
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4762
+HEADER 5  - Mean B-factor of pocket residues  : 0.3977
+HEADER 6  - Hydrophobicity Score              : 51.2857
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 4.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 157.0438
+HEADER 10 - Pocket volume (convex hull)       : 4.6237
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.8000
+ATOM   2420    O LEU B1076      34.051  -0.714  56.101  0.57  5.36           O 0
+ATOM   3023  CD1 LEU B1154      35.756   2.179  49.864  0.00  0.00           C 0
+ATOM   2401    O PRO B1073      33.222   2.051  56.844  0.58  5.36           O 0
+ATOM   2980   CD ARG B1148      37.255   5.096  51.986  0.00  0.00           C 0
+ATOM   2439  CG2 VAL B1078      36.464  -1.364  51.870  0.00  0.00           C 0
+ATOM   2965   SG CYS B1146      32.236   3.542  52.108  0.00  0.00           S 0
+ATOM   2424  CD2 LEU B1076      32.664  -0.600  51.618  0.00  0.00           C 0
+ATOM   2459  CE2 PHE B1080      40.695   0.196  52.186  0.00  0.00           C 0
+ATOM   2433    N VAL B1078      36.986  -3.103  54.141  0.48  3.28           N 0
+ATOM   2437   CB VAL B1078      37.775  -2.142  51.964  0.00  0.00           C 0
+ATOM   2979   CG ARG B1148      35.927   5.830  52.127  0.00  0.00           C 0
+ATOM   2402   CB PRO B1073      32.814   5.140  55.876  0.00  0.00           C 0
+ATOM   2460   CZ PHE B1080      40.142   0.495  50.940  0.00  0.00           C 0
+TER
+END

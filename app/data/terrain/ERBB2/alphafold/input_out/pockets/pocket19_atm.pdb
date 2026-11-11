@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    19:
+HEADER 0  - Pocket Score                      : 0.0296
+HEADER 1  - Drug Score                        : 0.0167
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.9579
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5729
+HEADER 5  - Mean B-factor of pocket residues  : 0.9315
+HEADER 6  - Hydrophobicity Score              : 29.5455
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 344.7227
+HEADER 10 - Pocket volume (convex hull)       : 10.6765
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 12.5714
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.6364
+ATOM   7125    N TYR A 923      18.945 -31.317 -26.286  0.00  0.00           N 0
+ATOM   7055  CZ2 TRP A 913      13.828 -33.805 -26.720  0.00  0.00           C 0
+ATOM   7284   CD PRO A 942      13.997 -32.323 -30.679  0.00  0.00           C 0
+ATOM   7054  CH2 TRP A 913      14.753 -34.072 -25.694  0.00  0.00           C 0
+ATOM   7137    N ASP A 924      20.724 -33.572 -26.760  0.00  0.00           N 0
+ATOM   7283   CG PRO A 942      13.553 -33.701 -31.166  0.00  0.00           C 0
+ATOM   7253   CB GLU A 939      18.059 -25.811 -34.829  0.00  0.00           C 0
+ATOM   7258  OE2 GLU A 939      17.086 -27.855 -36.438  0.32  3.21           O 0
+ATOM   7218  CD1 LEU A 934      21.574 -27.539 -32.470  0.00  0.00           C 0
+ATOM   7263    O ARG A 940      14.930 -28.743 -32.132  0.61  6.43           O 0
+ATOM   7126   CA TYR A 923      20.037 -31.252 -27.268  0.00  0.00           C 0
+ATOM   7109    N LYS A 921      17.597 -35.939 -22.336  0.78  8.75           N 0
+ATOM   7140   CB ASP A 924      20.962 -35.946 -26.035  0.00  0.00           C 0
+ATOM   7144  OD2 ASP A 924      21.489 -38.053 -25.039  0.00  0.00           O 0
+ATOM   7107   CB ALA A 920      14.961 -37.341 -23.513  0.00  0.00           C 0
+ATOM   7156  CD1 ILE A 926      22.455 -30.551 -31.140  0.00  0.00           C 0
+ATOM   7131  CD1 TYR A 923      19.007 -28.564 -28.847  0.00  0.00           C 0
+ATOM   7113    O LYS A 921      18.252 -34.167 -24.521  0.60  2.14           O 0
+ATOM   7277  CD2 LEU A 941      15.917 -30.151 -27.292  0.00  0.00           C 0
+ATOM   7219  CD2 LEU A 934      19.779 -25.988 -31.855  0.00  0.00           C 0
+TER
+END

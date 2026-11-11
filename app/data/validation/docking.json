@@ -1,0 +1,32 @@
+{
+  "planned": 6,
+  "scope": "Post-evaluation descriptive ablations of already locked predictions; no retuning. Known-site cross-docking and genotype caveat retained.",
+  "comparison_sha256": "356d71087feb645579afaf11c83cd698b8ee10285f5810a770fd630a15e8096f",
+  "successes": {
+    "legacy_vina_e8": 4,
+    "vina_e16_single": 4,
+    "stronger_empirical_vina": 4,
+    "global_cnn": 4,
+    "template_cnn": 5,
+    "primary_geometry_gate": 5,
+    "learned_ranker": 5
+  },
+  "sampling_successes": {
+    "legacy_e8_sampling": 5,
+    "e16_first_arm_sampling": 5,
+    "e16_first_receiver_sampling": 5,
+    "e16_all_receivers_sampling": 5,
+    "template_augmented_sampling": 5,
+    "global_cnn_top3": 5,
+    "template_cnn_top3": 5
+  },
+  "known_genotype_mismatch_selection_counts": {
+    "legacy_vina_e8": 0,
+    "vina_e16_single": 0,
+    "stronger_empirical_vina": 0,
+    "global_cnn": 0,
+    "template_cnn": 0,
+    "primary_geometry_gate": 0,
+    "learned_ranker": 0
+  }
+}

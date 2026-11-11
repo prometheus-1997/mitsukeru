@@ -1,0 +1,59 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    21:
+HEADER 0  - Pocket Score                      : 0.0287
+HEADER 1  - Drug Score                        : 0.0032
+HEADER 2  - Number of alpha spheres           :    50
+HEADER 3  - Mean alpha-sphere radius          : 3.9989
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4829
+HEADER 5  - Mean B-factor of pocket residues  : 0.8496
+HEADER 6  - Hydrophobicity Score              : 26.4286
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 4.7857
+HEADER 9  - Pocket volume (Monte Carlo)       : 786.8652
+HEADER 10 - Pocket volume (convex hull)       : 193.3452
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 15.4444
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.3600
+ATOM   1947  CE2 PHE A 237       0.936 -20.451   2.584  0.00  0.00           C 0
+ATOM   3602   CG GLU A 440      -0.925 -24.211   9.289  0.00  0.00           C 0
+ATOM   3604  OE1 GLU A 440      -0.870 -26.206   7.974  0.00  0.00           O 0
+ATOM   3603   CD GLU A 440      -0.410 -25.632   8.990  0.00  0.00           C 0
+ATOM   3595  OD1 ASP A 439       1.670 -19.598  10.599  0.00  0.00           O 0
+ATOM   3594   CG ASP A 439       1.617 -18.424  10.165  0.00  0.00           C 0
+ATOM   3596  OD2 ASP A 439       2.580 -17.643  10.054  0.00  0.00           O 0
+ATOM   3624  CE2 PHE A 442       0.170 -14.914  12.064  0.00  0.00           C 0
+ATOM   3592   CB ASP A 439       0.255 -17.921   9.696  0.00  0.00           C 0
+ATOM   1917  OE1 GLU A 234      -1.039 -12.068   5.526  0.00  0.00           O 0
+ATOM   3590   CA ASP A 439      -0.549 -19.011   8.981  0.00  0.00           C 0
+ATOM   3559    O ARG A 436      -3.097 -22.589   3.695  0.65  6.43           O 0
+ATOM   1948   CZ PHE A 237       0.338 -21.174   1.538  0.00  0.00           C 0
+ATOM   3582    O PHE A 438      -2.308 -20.343   7.274  0.00  0.00           O 0
+ATOM   1918  OE2 GLU A 234       0.668 -12.317   4.121  0.00  0.00           O 0
+ATOM   3579   CA PHE A 438      -3.396 -18.339   6.545  0.00  0.00           C 0
+ATOM   3570    O TYR A 437      -2.733 -17.866   3.821  0.75  3.21           O 0
+ATOM   3584  CD1 PHE A 438      -5.583 -15.738   7.063  0.00  0.00           C 0
+ATOM   3589    N ASP A 439      -1.564 -18.395   8.134  0.45  2.19           N 0
+ATOM   1290    O LEU A 156      -4.362 -14.792  10.444  0.68  6.43           O 0
+ATOM   3597    N GLU A 440      -0.639 -21.227   9.998  0.00  0.00           N 0
+ATOM   3600   CB GLU A 440      -0.370 -23.609  10.593  0.00  0.00           C 0
+ATOM   1916   CD GLU A 234      -0.552 -12.189   4.379  0.00  0.00           C 0
+ATOM   1915   CG GLU A 234      -1.546 -12.305   3.214  0.00  0.00           C 0
+ATOM   1910    N GLU A 234      -2.748 -14.151   1.227  0.00  0.00           N 0
+ATOM   3586  CE1 PHE A 438      -6.467 -14.862   6.413  0.00  0.00           C 0
+ATOM   1945  CD2 PHE A 237       1.095 -19.058   2.478  0.00  0.00           C 0
+ATOM   1941   CB PHE A 237       0.825 -16.882   1.213  0.00  0.00           C 0
+ATOM   1935  CE1 PHE A 236       5.989 -13.784   3.225  0.00  0.00           C 0
+ATOM   1939   CA PHE A 237       2.140 -16.495   0.522  0.00  0.00           C 0
+ATOM   1972   OG SER A 240       5.485 -18.256   0.298  0.00  0.00           O 0
+ATOM   3622  CD2 PHE A 442      -1.027 -15.648  12.094  0.00  0.00           C 0
+ATOM   1295   CA GLY A 157      -3.823 -12.907  12.427  0.00  0.00           C 0
+ATOM   1302    O LYS A 158      -0.304  -9.913  14.557  0.00  0.00           O 0
+ATOM   1298    N LYS A 158      -2.612 -11.677  14.118  0.53  1.09           N 0
+ATOM   1933  CD1 PHE A 236       4.744 -13.436   2.672  0.00  0.00           C 0
+ATOM   2292   CG GLU A 278       3.274  -9.405   3.948  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,60 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    31:
+HEADER 0  - Pocket Score                      : -0.0893
+HEADER 1  - Drug Score                        : 0.0025
+HEADER 2  - Number of alpha spheres           :    50
+HEADER 3  - Mean alpha-sphere radius          : 3.9483
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5299
+HEADER 5  - Mean B-factor of pocket residues  : 0.2068
+HEADER 6  - Hydrophobicity Score              : 8.6471
+HEADER 7  - Polarity Score                    :    13
+HEADER 8  - Amino Acid based volume Score     : 4.1176
+HEADER 9  - Pocket volume (Monte Carlo)       : 566.4496
+HEADER 10 - Pocket volume (convex hull)       : 106.5959
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.2222
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.1800
+ATOM    888  OE1 GLN A 558      76.883  32.854  74.738  0.52  3.21           O 0
+ATOM    498  CG2 VAL A 510      82.651  34.740  73.707  0.00  0.00           C 0
+ATOM   1132  OG1 THR A 588      77.841  30.470  71.350  0.63  6.43           O 0
+ATOM   1133  CG2 THR A 588      78.282  32.819  71.251  0.00  0.00           C 0
+ATOM   3207  OE2 GLU B 585      81.310  26.187  72.372  0.00  0.00           O 0
+ATOM   3204   CG GLU B 585      80.071  24.680  71.015  0.00  0.00           C 0
+ATOM   1125  CD1 LEU A 587      75.492  25.823  71.862  0.00  0.00           C 0
+ATOM   3205   CD GLU B 585      80.460  26.069  71.456  0.00  0.00           C 0
+ATOM   2327    O HIS B 476      84.721  37.035  79.067  0.81  2.14           O 0
+ATOM   2341    O ASP B 478      87.101  32.661  77.225  0.35  4.29           O 0
+ATOM    491  NE2 HIS A 509      83.764  38.273  76.906  0.00  0.00           N 0
+ATOM   2335   CA GLY B 477      84.703  34.636  80.432  0.00  0.00           C 0
+ATOM   1124   CG LEU A 587      75.593  27.272  71.405  0.00  0.00           C 0
+ATOM    889  NE2 GLN A 558      75.400  31.417  75.600  0.54  3.28           N 0
+ATOM    856  OD2 ASP A 554      73.861  29.189  77.032  0.58  9.64           O 0
+ATOM    909  OE1 GLN A 561      80.463  34.211  79.415  0.54  8.57           O 0
+ATOM    490  CE1 HIS A 509      82.708  37.895  76.210  0.00  0.00           C 0
+ATOM   2646   CE MET B 516      88.519  37.363  75.677  0.00  0.00           C 0
+ATOM   3197  CE1 HIS B 584      83.205  28.860  70.209  0.00  0.00           C 0
+ATOM    496   CB VAL A 510      82.978  34.836  72.226  0.00  0.00           C 0
+ATOM    497  CG1 VAL A 510      84.410  34.424  71.960  0.00  0.00           C 0
+ATOM   2338    N ASP B 478      85.675  32.550  79.700  0.58  3.28           N 0
+ATOM    880  NH2 ARG A 557      77.996  30.649  79.238  0.48  8.75           N 0
+ATOM    887   CD GLN A 558      76.245  32.430  75.695  0.00  0.00           C 0
+ATOM    505  OD1 ASN A 511      80.041  36.046  76.141  0.64  2.14           O 0
+ATOM    506  ND2 ASN A 511      78.613  35.561  74.473  0.74  1.09           N 0
+ATOM   3198  NE2 HIS B 584      83.817  27.990  70.995  0.00  0.00           N 0
+ATOM   2345  OD2 ASP B 478      84.720  28.725  79.907  0.00  0.00           O 0
+ATOM    886   CG GLN A 558      76.388  33.072  77.047  0.00  0.00           C 0
+ATOM   2645   SD MET B 516      88.701  37.069  73.975  0.00  0.00           S 0
+ATOM   3206  OE1 GLU B 585      79.917  27.039  70.877  0.89  2.14           O 0
+ATOM   2744    O TRP B 530      86.514  29.079  73.491  0.43  7.50           O 0
+ATOM   2741    N TRP B 530      88.421  31.217  73.951  0.00  0.00           N 0
+ATOM   2765   CB GLU B 532      84.000  24.664  73.762  0.00  0.00           C 0
+ATOM   2768  OE1 GLU B 532      84.676  24.567  76.778  0.00  0.00           O 0
+ATOM   2766   CG GLU B 532      83.662  23.621  74.814  0.00  0.00           C 0
+ATOM   2342   CB ASP B 478      86.179  30.286  78.904  0.00  0.00           C 0
+ATOM   2747  CD1 TRP B 530      87.209  27.281  76.268  0.00  0.00           C 0
+TER
+END

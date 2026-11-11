@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    42:
+HEADER 0  - Pocket Score                      : -0.0285
+HEADER 1  - Drug Score                        : 0.0046
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9177
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5060
+HEADER 5  - Mean B-factor of pocket residues  : 0.7551
+HEADER 6  - Hydrophobicity Score              : 70.5000
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 5.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 188.7923
+HEADER 10 - Pocket volume (convex hull)       : 5.7622
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 15.0000
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.8889
+ATOM   5187   CZ ARG A 678      -2.683 -28.780  35.441  0.00  0.00           C 0
+ATOM   5127  CE2 PHE A 671      -8.711 -33.365  35.841  0.00  0.00           C 0
+ATOM   5147  CD1 LEU A 674     -10.856 -28.017  37.192  0.00  0.00           C 0
+ATOM   5144   CB LEU A 674     -10.122 -27.834  34.808  0.00  0.00           C 0
+ATOM   5185  NH1 ARG A 678      -2.748 -30.033  35.087  0.00  0.00           N 0
+ATOM   5128   CZ PHE A 671      -8.347 -34.350  34.906  0.00  0.00           C 0
+ATOM   5154  CG1 ILE A 675      -8.266 -31.618  31.280  0.00  0.00           C 0
+ATOM   5125  CD2 PHE A 671     -10.011 -32.828  35.822  0.00  0.00           C 0
+ATOM   5184   NE ARG A 678      -3.317 -27.824  34.777  0.00  0.00           N 0
+ATOM   5143    C LEU A 674      -9.121 -27.623  32.491  0.00  0.00           C 0
+ATOM   5149    N ILE A 675      -9.310 -28.734  31.774  0.00  0.00           N 0
+ATOM   5183   CD ARG A 678      -4.088 -27.995  33.524  0.00  0.00           C 0
+ATOM   5148  CD2 LEU A 674     -10.269 -25.776  36.310  0.00  0.00           C 0
+ATOM   5182   CG ARG A 678      -4.531 -26.651  32.919  0.00  0.00           C 0
+ATOM   5145    O LEU A 674      -8.118 -26.924  32.367  0.60  3.21           O 0
+TER
+END

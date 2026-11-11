@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : -0.0014
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8673
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5570
+HEADER 5  - Mean B-factor of pocket residues  : 0.7722
+HEADER 6  - Hydrophobicity Score              : 14.7500
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.1250
+HEADER 9  - Pocket volume (Monte Carlo)       : 215.7217
+HEADER 10 - Pocket volume (convex hull)       : 4.6303
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2500
+ATOM   6980   CG GLU A 890     -35.853 -57.462  36.133  0.00  0.00           C 0
+ATOM   6982  OE1 GLU A 890     -34.758 -59.381  35.238  0.63  9.64           O 0
+ATOM   6777  OD1 ASN A 863     -37.231 -57.435  31.204  0.83  1.07           O 0
+ATOM   6775   CG ASN A 863     -36.479 -57.090  30.307  0.00  0.00           C 0
+ATOM   6773   CB ASN A 863     -36.229 -55.642  29.895  0.00  0.00           C 0
+ATOM   6973    O SER A 889     -34.977 -54.056  37.836  0.76  5.36           O 0
+ATOM   6769    O GLY A 862     -38.283 -54.300  33.232  0.45  1.07           O 0
+ATOM   6976   CA GLU A 890     -37.309 -55.418  36.804  0.00  0.00           C 0
+ATOM   6771   CA ASN A 863     -36.734 -54.578  30.886  0.00  0.00           C 0
+ATOM   6778    N ASP A 864     -35.073 -52.783  30.670  0.58  4.37           N 0
+ATOM   6786    N ILE A 865     -35.858 -50.403  32.007  0.00  0.00           N 0
+ATOM   6789   CB ILE A 865     -37.677 -49.805  33.602  0.00  0.00           C 0
+ATOM   6790    O ILE A 865     -35.029 -48.896  34.553  0.61  6.43           O 0
+ATOM   6984    N ALA A 891     -39.158 -54.102  37.756  0.00  0.00           N 0
+ATOM   6958  CD2 LEU A 887     -35.779 -49.047  37.945  0.00  0.00           C 0
+ATOM   6779   CA ASP A 864     -34.481 -51.487  30.282  0.00  0.00           C 0
+TER
+END

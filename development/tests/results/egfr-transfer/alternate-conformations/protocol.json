@@ -1,0 +1,21 @@
+{
+  "stage": "Development after opening the first two transfer outcomes",
+  "change": "Use a different independently deposited same-WT-target receptor and its different ligand as the scaffold prior",
+  "cases": [
+    [
+      "TAK-285",
+      "3POZ",
+      "03P",
+      "1XKK",
+      "FMM"
+    ],
+    [
+      "Lapatinib",
+      "1XKK",
+      "FMM",
+      "3POZ",
+      "03P"
+    ]
+  ],
+  "limits": "No independent test remains after tuning to these outcomes. No automatic production promotion."
+}

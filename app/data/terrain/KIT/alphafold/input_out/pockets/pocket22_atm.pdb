@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    22:
+HEADER 0  - Pocket Score                      : -0.0199
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    30
+HEADER 3  - Mean alpha-sphere radius          : 4.1111
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6050
+HEADER 5  - Mean B-factor of pocket residues  : 0.0608
+HEADER 6  - Hydrophobicity Score              : -2.2222
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 504.2361
+HEADER 10 - Pocket volume (convex hull)       : 52.5427
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 3.2000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.1667
+ATOM   7511  OE1 GLN A 947     -28.883  10.489 -15.725  0.00  0.00           O 0
+ATOM   7478   CA PRO A 944     -24.431   3.666 -13.914  0.00  0.00           C 0
+ATOM   7479    C PRO A 944     -25.596   3.689 -12.923  0.00  0.00           C 0
+ATOM   7480   CB PRO A 944     -24.682   2.792 -15.152  0.00  0.00           C 0
+ATOM   7506   CB GLN A 947     -28.850  10.176 -12.896  0.00  0.00           C 0
+ATOM   7507    O GLN A 947     -30.311   8.613 -10.813  0.33  1.07           O 0
+ATOM   7491  OD1 ASN A 945     -29.189   3.649 -11.939  0.00  9.64           O 0
+ATOM   7485   CA ASN A 945     -26.787   4.978 -11.165  0.00  0.00           C 0
+ATOM   7481    O PRO A 944     -26.451   2.823 -12.989  0.63  1.07           O 0
+ATOM   7522   CA PRO A 949     -34.471   9.239 -11.064  0.00  0.00           C 0
+ATOM   7516    O LYS A 948     -32.597  11.233 -10.897  0.47  4.29           O 0
+ATOM   7541  CG2 VAL A 951     -37.617   9.777 -14.524  0.00  0.00           C 0
+ATOM   7532    O VAL A 950     -37.241  12.612 -12.914  0.46  6.43           O 0
+ATOM   7524   CB PRO A 949     -34.872   7.775 -11.251  0.00  0.00           C 0
+ATOM   7484    N ASN A 945     -25.592   4.613 -11.953  0.00  0.00           N 0
+ATOM   7475    O SER A 943     -22.761   4.906 -12.068  0.00  0.00           O 0
+ATOM   7492    N ARG A 946     -25.633   7.099 -10.473  0.00  0.00           N 0
+ATOM   7509   CD GLN A 947     -28.079  11.180 -15.128  0.00  0.00           C 0
+ATOM   7503    N GLN A 947     -27.409   9.222 -11.124  0.46  1.09           N 0
+ATOM   7528    N VAL A 950     -35.445  11.433 -10.678  0.58  1.09           N 0
+ATOM   7508   CG GLN A 947     -27.836  11.075 -13.625  0.00  0.00           C 0
+ATOM   7495   CB ARG A 946     -24.083   8.847  -9.567  0.00  0.00           C 0
+ATOM   7494    C ARG A 946     -26.508   9.482 -10.176  0.00  0.00           C 0
+ATOM   7496    O ARG A 946     -26.479  10.574  -9.613  0.00  0.00           O 0
+TER
+END

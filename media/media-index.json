@@ -1,0 +1,121 @@
+{
+  "schema": "mitsukeru.release-media.v2",
+  "figures": [
+    {
+      "image": "01_docking_progress.png",
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "sha256": "a3969deb6daacdecf905028d86ef5b219c32472bd9c6185e9a20a162f99b79ce",
+      "source_metrics": "01_docking_progress.source.json",
+      "svg": "01_docking_progress.svg"
+    },
+    {
+      "image": "02_functional_hit_ranking.png",
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "sha256": "786b621de767a125c54c8bb67a5e0e4572e50291a0c5bd7984f4eb06a1a88d70",
+      "source_metrics": "02_functional_hit_ranking.source.json",
+      "svg": "02_functional_hit_ranking.svg"
+    },
+    {
+      "image": "03_adaptive_compute.png",
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "sha256": "139c6a52d31f1fd38bc2edbd1df5724b8d5f3488231530f639d22884dc39b948",
+      "source_metrics": "03_adaptive_compute.source.json",
+      "svg": "03_adaptive_compute.svg"
+    },
+    {
+      "image": "04_real_onco_architecture.png",
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "sha256": "443c858c333936773e863ba5a96f1ab2ba9bdaa512ed8f6c29ef9ee34df1e308",
+      "source_metrics": "04_real_onco_architecture.source.json",
+      "svg": "04_real_onco_architecture.svg"
+    },
+    {
+      "image": "05_research_capabilities.png",
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "sha256": "1221e809790cd2617da605a50608be430e78fd1ad6e090a7243fead9a2fd5851",
+      "source_metrics": "05_research_capabilities.source.json",
+      "svg": "05_research_capabilities.svg"
+    },
+    {
+      "image": "06_v1_v2_capabilities.png",
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "sha256": "fbebfff545b6da9a7d3cfca1890d08682a15a344ed2ebe46021d1c1ff94f916d",
+      "source_metrics": "06_v1_v2_capabilities.source.json",
+      "svg": "06_v1_v2_capabilities.svg"
+    },
+    {
+      "image": "07_matched_docking_baselines.png",
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "sha256": "59243b887a0273068dbe46a9d1d25c1079db9611e26ad650fcda8cb473bd0811",
+      "source_metrics": "07_matched_docking_baselines.source.json",
+      "svg": "07_matched_docking_baselines.svg"
+    },
+    {
+      "image": "08_neural_training_history.png",
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "sha256": "71ba1d3d9e8be3125226675ce26044e696f0f242ae1f8c7ed2e9dc090f848382",
+      "source_metrics": "08_neural_training_history.source.json",
+      "svg": "08_neural_training_history.svg"
+    },
+    {
+      "image": "09_unknown_pocket_docking.png",
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "sha256": "1e70635ab530cefb8d1203bdedaa74d863cdee259c768ade7bd636f68463b26c",
+      "source_metrics": "09_unknown_pocket_docking.source.json",
+      "svg": "09_unknown_pocket_docking.svg"
+    },
+    {
+      "image": "10_mapk1_scaffold_screening.png",
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "sha256": "c44628fe93512baf361860b9088aca55f86c88c41e32e337d1fb748b5cbe1e52",
+      "source_metrics": "10_mapk1_scaffold_screening.source.json",
+      "svg": "10_mapk1_scaffold_screening.svg"
+    },
+    {
+      "image": "11_egfr_erlotinib_transfer.png",
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "sha256": "6c5f5aa69d9db83b8be595d0da2b41468e322ba936d3d1e6c565a897a2e4ab22",
+      "source_metrics": "11_egfr_erlotinib_transfer.source.json",
+      "svg": "11_egfr_erlotinib_transfer.svg"
+    }
+  ],
+  "post_copy": [
+    "linkedin-posts.json",
+    "linkedin-posts.txt"
+  ],
+  "method": "Matplotlib from recorded artifacts; factual titles; no generated protein imagery; matched comparator status explicit",
+  "visual_review": "Current figures retain their experiment source hashes and qualification scope."
+}

@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    34:
+HEADER 0  - Pocket Score                      : -0.0701
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    33
+HEADER 3  - Mean alpha-sphere radius          : 3.9500
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5261
+HEADER 5  - Mean B-factor of pocket residues  : 0.6088
+HEADER 6  - Hydrophobicity Score              : 23.7000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.9000
+HEADER 9  - Pocket volume (Monte Carlo)       : 313.2047
+HEADER 10 - Pocket volume (convex hull)       : 25.8757
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.1515
+ATOM   6105  CD1 ILE A 790      21.290 -10.815 -29.345  0.00  0.00           C 0
+ATOM   6072  OG1 THR A 786      15.604  -8.830 -33.336  0.00  0.00           O 0
+ATOM   6076   CB ASN A 787      18.601 -12.645 -31.783  0.00  0.00           C 0
+ATOM   6073    N ASN A 787      16.255 -12.020 -31.787  0.80  1.09           N 0
+ATOM   6079  ND2 ASN A 787      20.909 -13.337 -32.055  0.17  3.28           N 0
+ATOM   6978    O TRP A 913      23.955 -10.306 -31.723  0.50  4.29           O 0
+ATOM   6991    O GLY A 914      22.307  -6.808 -31.396  0.00  0.00           O 0
+ATOM   6057    O PRO A 784      15.374  -8.110 -28.028  0.50  3.21           O 0
+ATOM   6066    N THR A 786      14.399  -9.957 -31.112  0.48  1.09           N 0
+ATOM   6056   CB PRO A 784      14.671  -4.888 -27.408  0.00  0.00           C 0
+ATOM   6055    C PRO A 784      14.387  -7.388 -27.881  0.00  0.00           C 0
+ATOM   6064    O SER A 785      13.457  -7.980 -31.624  0.00  0.00           O 0
+ATOM   6104  CG2 ILE A 790      19.462 -11.110 -26.896  0.00  0.00           C 0
+ATOM   7002  NE1 TRP A 915      21.588  -7.183 -24.810  0.00  0.00           N 0
+ATOM   6998  CD1 TRP A 915      22.365  -6.652 -25.816  0.00  0.00           C 0
+ATOM   6046    O ALA A 782      18.915  -7.259 -24.000  0.55  1.07           O 0
+ATOM   6059   CD PRO A 784      16.428  -5.645 -26.001  0.00  0.00           C 0
+ATOM   6058   CG PRO A 784      15.804  -4.359 -26.527  0.00  0.00           C 0
+ATOM   7010    O GLU A 916      20.011  -3.242 -27.332  0.83  3.21           O 0
+ATOM   7006    N GLU A 916      22.146  -4.636 -28.859  0.00  0.00           N 0
+ATOM   6993   CA TRP A 915      23.334  -6.764 -28.781  0.00  0.00           C 0
+ATOM   7009   CB GLU A 916      21.288  -2.707 -30.118  0.00  0.00           C 0
+ATOM   7014  OE2 GLU A 916      20.693  -1.276 -32.588  0.00  0.00           O 0
+TER
+END

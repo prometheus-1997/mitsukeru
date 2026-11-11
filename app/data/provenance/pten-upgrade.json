@@ -1,0 +1,11 @@
+{
+  "schema": "mitsukeru.packaged-model-provenance.v1",
+  "model_path": "models/pten-upgrade/PTEN-activity.json",
+  "model_sha256": "3c944cc0789f3dd3cdbedb34d0131c619593bde418fd6e0692ca34ba6b93e877",
+  "historical_training_artifact_sha256": {
+    "models/pten-upgrade/protocol.json": "b2b535300966445febbfa0ed82a9168619bb19e6e9f4beef2a066a12c6e9b617",
+    "models/pten-upgrade/selection-locked.json": "acf29f225ac4ee32bcad60ba54033b18681378f6b48ca532108931d42bb44f61",
+    "models/pten-upgrade/training-lineage.json": "fe96545a2f8592beb2d3e5ae38f8cfcdecbba3edc6dacf308eb539d59742b422"
+  },
+  "scope": "Immutable historical training provenance; raw training/evaluation files are not required for inference and are not packaged."
+}

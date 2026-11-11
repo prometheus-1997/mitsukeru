@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    36:
+HEADER 0  - Pocket Score                      : -0.0996
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8323
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5151
+HEADER 5  - Mean B-factor of pocket residues  : 0.8969
+HEADER 6  - Hydrophobicity Score              : -8.8000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 112.6747
+HEADER 10 - Pocket volume (convex hull)       : 1.9571
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.6875
+ATOM   1006   CE LYS A 129      -8.286 -32.087  26.864  0.00  0.00           C 0
+ATOM   1007   NZ LYS A 129      -8.692 -33.448  26.411  0.68  2.19           N 0
+ATOM   1202   CB PRO A 154     -12.439 -29.683  24.371  0.00  0.00           C 0
+ATOM   1422  OE1 GLN A 181     -10.178 -33.952  21.309  0.78  4.29           O 0
+ATOM   1184   CA ASN A 152     -10.237 -28.754  18.763  0.00  0.00           C 0
+ATOM   1189  ND2 ASN A 152      -6.879 -29.887  18.690  0.61  4.37           N 0
+ATOM   1186   CB ASN A 152      -8.748 -28.334  18.736  0.00  0.00           C 0
+ATOM    977   CZ TYR A 125      -6.676 -26.989  22.919  0.00  0.00           C 0
+ATOM    976   OH TYR A 125      -5.552 -27.525  22.374  0.00  0.00           O 0
+ATOM    975  CE2 TYR A 125      -6.857 -26.986  24.318  0.00  0.00           C 0
+ATOM   1204   CG PRO A 154     -11.675 -28.362  24.314  0.00  0.00           C 0
+ATOM   1205   CD PRO A 154     -11.914 -27.937  22.871  0.00  0.00           C 0
+ATOM    974  CE1 TYR A 125      -7.668 -26.443  22.083  0.00  0.00           C 0
+TER
+END

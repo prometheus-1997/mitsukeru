@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    33:
+HEADER 0  - Pocket Score                      : -0.0565
+HEADER 1  - Drug Score                        : 0.0018
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.6708
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4667
+HEADER 5  - Mean B-factor of pocket residues  : 0.8835
+HEADER 6  - Hydrophobicity Score              : 18.2857
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 205.1765
+HEADER 10 - Pocket volume (convex hull)       : 5.7415
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.5882
+ATOM   3101  CE2 PHE A 389      33.860   4.946 -23.061  0.00  0.00           C 0
+ATOM   1848    N ASP A 236      30.915   2.046 -24.211  0.62  1.09           N 0
+ATOM   1835  CD2 TYR A 234      33.847   1.764 -28.683  0.00  0.00           C 0
+ATOM   1851   CB ASP A 236      31.670  -0.297 -24.056  0.00  0.00           C 0
+ATOM   1837  CE2 TYR A 234      35.225   1.492 -28.766  0.00  0.00           C 0
+ATOM   1832    O TYR A 234      32.583   4.771 -27.667  0.63  4.29           O 0
+ATOM   1809    O ASP A 231      35.986   4.708 -29.829  0.60  5.36           O 0
+ATOM   1855  OD2 ASP A 236      32.483  -1.253 -26.095  0.78  4.29           O 0
+ATOM   3102   CZ PHE A 389      34.391   6.242 -23.181  0.00  0.00           C 0
+ATOM   1818   CG GLN A 232      37.075   9.100 -29.331  0.00  0.00           C 0
+ATOM   1812  OD2 ASP A 231      40.318   6.475 -29.490  0.00  0.00           O 0
+ATOM   1814   CA GLN A 232      35.325   7.412 -30.136  0.00  0.00           C 0
+ATOM   3337  NH2 ARG A 417      33.918  10.918 -27.353  0.00  0.00           N 0
+ATOM   1845  CG1 ILE A 235      30.546   6.516 -25.618  0.00  0.00           C 0
+ATOM   3338   CZ ARG A 417      33.941  11.103 -26.072  0.00  0.00           C 0
+ATOM   3335   NE ARG A 417      32.844  10.896 -25.372  0.00  0.00           N 0
+ATOM   3336  NH1 ARG A 417      35.051  11.509 -25.530  0.68  6.56           N 0
+TER
+END

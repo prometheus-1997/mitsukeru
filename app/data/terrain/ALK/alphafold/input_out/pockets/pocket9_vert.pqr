@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : -0.0309
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of V. Vertices             :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9655
+HEADER 4  - Mean alpha-sphere SA              : 0.6735
+HEADER 5  - Mean B-factor                     : 0.4751
+HEADER 6  - Hydrophobicity Score              : -7.7000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Volume Score                      : 3.7000
+HEADER 9  - Real volume (approximation)       : 416.3075
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 3.0000
+HEADER 12 - Number of apolar alpha sphere     :     4
+HEADER 13 - Proportion of apolar alpha sphere : 0.1905
+ATOM      1    O STP     9       1.659 -25.465 -39.649    0.00     4.50
+ATOM      2    O STP     9       3.131 -34.803 -44.029    0.00     4.00
+ATOM      3    O STP     9       3.031 -33.881 -43.879    0.00     4.18
+ATOM      4    O STP     9       0.921 -27.974 -39.696    0.00     3.71
+ATOM      5    O STP     9       1.801 -28.595 -40.023    0.00     4.03
+ATOM      6    O STP     9       0.902 -27.974 -39.664    0.00     3.68
+ATOM      7    O STP     9       0.921 -28.000 -39.672    0.00     3.68
+ATOM      8    O STP     9       1.085 -28.376 -39.495    0.00     3.49
+ATOM      9    O STP     9      -0.697 -25.544 -41.197    0.00     3.54
+ATOM     10    O STP     9       0.185 -25.890 -41.397    0.00     4.08
+ATOM     11    C STP     9       2.332 -32.465 -44.339    0.00     4.22
+ATOM     12    O STP     9       1.674 -32.166 -44.534    0.00     3.98
+ATOM     13    C STP     9       1.905 -32.143 -44.348    0.00     4.17
+ATOM     14    O STP     9       2.755 -29.953 -45.220    0.00     4.16
+ATOM     15    O STP     9       2.195 -30.185 -44.665    0.00     4.40
+ATOM     16    C STP     9       1.741 -29.162 -42.620    0.00     4.43
+ATOM     17    C STP     9       0.397 -29.699 -41.748    0.00     3.55
+ATOM     18    O STP     9      -0.200 -28.154 -40.734    0.00     3.41
+ATOM     19    O STP     9       1.735 -28.411 -41.407    0.00     4.66
+ATOM     20    O STP     9      -0.792 -25.982 -41.369    0.00     3.49
+ATOM     21    O STP     9      -0.045 -25.949 -41.406    0.00     3.93
+TER
+END

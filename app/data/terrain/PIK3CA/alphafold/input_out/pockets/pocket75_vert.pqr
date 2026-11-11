@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    75:
+HEADER 0  - Pocket Score                      : -0.1177
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of V. Vertices             :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8129
+HEADER 4  - Mean alpha-sphere SA              : 0.5435
+HEADER 5  - Mean B-factor                     : 0.3456
+HEADER 6  - Hydrophobicity Score              : 7.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Volume Score                      : 4.7500
+HEADER 9  - Real volume (approximation)       : 202.6189
+HEADER 10 - Charge Score                      :     1
+HEADER 11 - Local hydrophobic density Score   : 10.0000
+HEADER 12 - Number of apolar alpha sphere     :    11
+HEADER 13 - Proportion of apolar alpha sphere : 0.6471
+ATOM      1    O STP    75     -25.491 -34.821 -12.174    0.00     3.68
+ATOM      2    C STP    75     -25.307 -34.356 -11.031    0.00     3.54
+ATOM      3    C STP    75     -22.841 -36.717 -10.585    0.00     4.04
+ATOM      4    C STP    75     -25.537 -34.461 -11.252    0.00     3.53
+ATOM      5    C STP    75     -24.562 -34.573 -11.219    0.00     3.83
+ATOM      6    C STP    75     -22.765 -36.792 -10.762    0.00     4.18
+ATOM      7    O STP    75     -22.706 -36.799 -11.397    0.00     4.54
+ATOM      8    C STP    75     -25.538 -34.472 -11.271    0.00     3.54
+ATOM      9    C STP    75     -25.533 -34.476 -11.276    0.00     3.54
+ATOM     10    C STP    75     -24.421 -34.722 -11.429    0.00     3.94
+ATOM     11    O STP    75     -24.590 -34.763 -11.533    0.00     3.90
+ATOM     12    O STP    75     -24.155 -35.027 -11.594    0.00     4.04
+ATOM     13    C STP    75     -23.208 -37.738 -10.200    0.00     3.63
+ATOM     14    O STP    75     -23.784 -39.750 -10.665    0.00     3.98
+ATOM     15    O STP    75     -23.434 -38.338 -10.412    0.00     3.69
+ATOM     16    C STP    75     -25.535 -34.190 -10.924    0.00     3.42
+ATOM     17    C STP    75     -24.560 -34.536 -11.200    0.00     3.80
+TER
+END

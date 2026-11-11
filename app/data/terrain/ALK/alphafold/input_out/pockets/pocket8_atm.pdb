@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     8:
+HEADER 0  - Pocket Score                      : -0.0240
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.7677
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5765
+HEADER 5  - Mean B-factor of pocket residues  : 0.7982
+HEADER 6  - Hydrophobicity Score              : -21.3750
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 169.4137
+HEADER 10 - Pocket volume (convex hull)       : 1.4747
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM   3465   CB GLN A 450     -28.788   6.051 -22.151  0.00  0.00           C 0
+ATOM   3491  OE1 GLN A 453     -28.449   7.601 -25.215  0.68  5.36           O 0
+ATOM   3488   CG GLN A 453     -30.194   9.201 -24.752  0.00  0.00           C 0
+ATOM   3467   CG GLN A 450     -27.273   5.848 -22.301  0.00  0.00           C 0
+ATOM   3481    C GLY A 452     -32.728   9.242 -21.814  0.00  0.00           C 0
+ATOM   3482    O GLY A 452     -32.658  10.464 -21.836  0.38  2.14           O 0
+ATOM   3480   CA GLY A 452     -32.901   8.560 -20.448  0.00  0.00           C 0
+ATOM   4918  OD2 ASP A 633     -31.479   7.154 -17.901  0.77  7.50           O 0
+ATOM   4252  NH2 ARG A 551     -32.334  12.758 -20.222  0.46  4.37           N 0
+ATOM   4217    O PRO A 547     -31.822  10.100 -14.197  0.00  0.00           O 0
+ATOM   4900   CB SER A 631     -34.965  10.869 -17.310  0.00  0.00           C 0
+ATOM   4902   OG SER A 631     -34.581  10.689 -15.955  0.00  0.00           O 0
+ATOM   4233  OE1 GLU A 549     -29.769  14.332 -16.766  0.46  7.50           O 0
+ATOM   4232   CD GLU A 549     -30.995  14.146 -16.898  0.00  0.00           C 0
+ATOM   4216   CB PRO A 547     -29.062   9.507 -13.589  0.00  0.00           C 0
+ATOM   4234  OE2 GLU A 549     -31.587  14.082 -18.005  0.50  2.14           O 0
+TER
+END

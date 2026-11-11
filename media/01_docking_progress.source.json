@@ -1,0 +1,61 @@
+{
+  "figure": "01_docking_progress",
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "metrics": {
+    "case": "BRAF-5fd2",
+    "receptor_frame": "4MBJ chain A",
+    "nearby_atom_cutoff_A": 5,
+    "projection": "reference ligand principal axes",
+    "case_methods": {
+      "legacy_vina_e8": {
+        "pose_id": "r1:p1:c1:vina:m1",
+        "recomputed_rmsd_A": 8.550579940735204,
+        "valid_first_pose": false
+      },
+      "primary_geometry_gate": {
+        "pose_id": "r1:p1:c1:vina:m3",
+        "recomputed_rmsd_A": 0.5832163049736323,
+        "valid_first_pose": true
+      }
+    },
+    "panel_n": 6,
+    "panel_successes": {
+      "legacy_vina_e8": 4,
+      "vina_e16_single": 4,
+      "stronger_empirical_vina": 4,
+      "global_cnn": 4,
+      "template_cnn": 5,
+      "primary_geometry_gate": 5,
+      "learned_ranker": 5
+    }
+  },
+  "sources": [
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\outputs\\build2-validation-acceleration\\docking\\comparison.json",
+      "sha256": "356d71087feb645579afaf11c83cd698b8ee10285f5810a770fd630a15e8096f"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\outputs\\build2-validation-acceleration\\docking\\legacy\\runs\\BRAF-5fd2\\query-evaluation\\reference-4mbj-A.sdf",
+      "sha256": "5e4c3e4c55dd3c5ff2647c43f36dba800cd6230997be0351849c8855c7cae108"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\outputs\\build2-validation-acceleration\\docking\\legacy\\runs\\BRAF-5fd2\\query-evaluation\\poses-4mbj-A.sdf",
+      "sha256": "04621943bbd91ae01f3565178eaebdc749f967c7a693e9c93a85fac56d3ec9ab"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\outputs\\build2-validation-acceleration\\docking\\template\\runs\\BRAF-5fd2\\query-evaluation\\poses-4mbj-A.sdf",
+      "sha256": "36d6a52dca806063b9eae08061372dc79c4b1d7923ac3e73fcbdda37b77e626d"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\outputs\\build2-validation-acceleration\\docking\\receptors\\BRAF-5fd2\\4mbj-A\\protein-docking.pdb",
+      "sha256": "cfa9fb4a24b9f31428af4f88a95b3fa86d524512e300722b59c697c5ca11497d"
+    }
+  ],
+  "renderer_sha256": "b48dcfe60b507bb5bf4c9c557370e9d641a9f5d79a871193bfd14844835f83ff",
+  "visual_method": "Matplotlib drawing from actual recorded data; neural topology verified against saved tensor shapes.",
+  "template_renderer_sha256": "cf7be4276ad1f126dca5508618c7559fc77ad85eb65f6d1db1df6c0caee7a3b0",
+  "pose_renderer_sha256": "400cb0d9a10e6d4d0eadc71968792fb04ea2fb382b7644324d86984ab53595f7"
+}

@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    16:
+HEADER 0  - Pocket Score                      : 0.0801
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9208
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7130
+HEADER 5  - Mean B-factor of pocket residues  : 0.3873
+HEADER 6  - Hydrophobicity Score              : 22.4286
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 285.9803
+HEADER 10 - Pocket volume (convex hull)       : 10.5523
+HEADER 11 - Charge Score                      :    -3
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0556
+ATOM   1253   CB ASP A 155      -0.321 -53.070  17.976  0.00  0.00           C 0
+ATOM   1223   CA ASP A 152      -3.882 -53.291  21.462  0.00  0.00           C 0
+ATOM   1225    O ASP A 152      -4.104 -53.343  19.084  0.49  2.14           O 0
+ATOM   1256  OD2 ASP A 155       1.091 -54.978  17.760  0.00  0.00           O 0
+ATOM   2276   CA CYS A 301       4.859 -50.465  23.359  0.00  0.00           C 0
+ATOM   2284    O PHE A 302       3.425 -52.446  27.197  0.41  6.43           O 0
+ATOM   2279   CB CYS A 301       6.163 -51.253  23.448  0.00  0.00           C 0
+ATOM   2281    N PHE A 302       3.469 -50.498  25.324  0.76  3.28           N 0
+ATOM   2280   SG CYS A 301       6.551 -52.215  21.962  0.00  0.00           S 0
+ATOM   2270    O ASP A 300       3.451 -50.457  20.929  0.63  1.07           O 0
+ATOM   1254   CG ASP A 155       0.905 -53.786  17.427  0.00  0.00           C 0
+ATOM   1251    C ASP A 155      -2.053 -53.587  16.141  0.00  0.00           C 0
+ATOM   1258   CA LEU A 156      -4.352 -54.589  15.684  0.00  0.00           C 0
+ATOM   1257    N LEU A 156      -3.414 -53.608  16.259  0.00  0.00           N 0
+ATOM   1228  OD1 ASP A 152      -2.842 -54.664  23.710  0.00  0.00           O 0
+ATOM   1218    O VAL A 151      -2.219 -51.104  20.781  0.00  0.00           O 0
+ATOM   1226   CB ASP A 152      -4.709 -54.335  22.244  0.00  0.00           C 0
+ATOM   1252    O ASP A 155      -1.417 -54.380  15.438  0.47  5.36           O 0
+ATOM   1220  CG1 VAL A 151      -0.275 -50.473  23.257  0.00  0.00           C 0
+TER
+END

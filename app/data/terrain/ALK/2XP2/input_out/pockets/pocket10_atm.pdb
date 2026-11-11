@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : 0.0147
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.7194
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4758
+HEADER 5  - Mean B-factor of pocket residues  : 0.3037
+HEADER 6  - Hydrophobicity Score              : 3.7143
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 169.5542
+HEADER 10 - Pocket volume (convex hull)       : 2.5070
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM    391   CA GLU A1154      36.117  31.842  -4.743  0.00  0.00           C 0
+ATOM    682  CD2 LEU A1190      33.052  27.003  -2.461  0.00  0.00           C 0
+ATOM    393    O GLU A1154      38.059  30.509  -5.220  0.00  0.00           O 0
+ATOM    451  OE1 GLU A1161      37.821  27.571  -0.339  0.53  6.43           O 0
+ATOM    700  NH2 ARG A1192      35.503  25.559   0.097  0.52  4.37           N 0
+ATOM    681  CD1 LEU A1190      32.635  26.252  -4.798  0.00  0.00           C 0
+ATOM    397  OE1 GLU A1154      33.111  29.697  -6.606  0.65  4.29           O 0
+ATOM    382  CD2 LEU A1152      36.867  31.030   1.588  0.00  0.00           C 0
+ATOM    697   NE ARG A1192      35.057  27.459   1.318  0.00  0.00           N 0
+ATOM    386    O PRO A1153      37.539  32.819  -2.604  0.00  0.00           O 0
+ATOM    378    O LEU A1152      34.474  33.871  -1.389  0.56  1.07           O 0
+ATOM    684   CA PRO A1191      31.226  31.599  -2.302  0.00  0.00           C 0
+ATOM    690    N ARG A1192      31.754  31.170   0.028  0.00  0.00           N 0
+ATOM    695   CG ARG A1192      33.079  28.928   1.477  0.00  0.00           C 0
+TER
+END

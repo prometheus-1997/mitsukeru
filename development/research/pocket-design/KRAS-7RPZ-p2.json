@@ -1,0 +1,4793 @@
+{
+  "scaffold": "c1ccc([*:1])cc1",
+  "candidates": [
+    {
+      "smiles": "Cc1ccccc1",
+      "name": "Designed compound 1",
+      "fragment": "C[*:1]",
+      "molecular_weight_Da": 92.14099999999998,
+      "logP": 1.99502,
+      "TPSA_A2": 0.0,
+      "rule_of_five_violations": 0,
+      "pains_alerts": [],
+      "pocket_pose": {
+        "status": "accepted",
+        "reason": "Passed declared geometry screen",
+        "placements_tested": 1152,
+        "conformers": [
+          {
+            "id": 0,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 18.417429853703414,
+            "energy_above_sample_minimum_kcal_mol": 5.9836615662334225e-09,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 1,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 18.4174298507792,
+            "energy_above_sample_minimum_kcal_mol": 3.0594478062084818e-09,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 2,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 18.41742985070362,
+            "energy_above_sample_minimum_kcal_mol": 2.98386737540568e-09,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 3,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 18.417429847719752,
+            "energy_above_sample_minimum_kcal_mol": 0.0,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          }
+        ],
+        "selected_conformer": 0,
+        "screening": {
+          "severe_clash_atom_pairs": 0,
+          "minimum_vdw_distance_ratio": 1.0500153165821937,
+          "contained_heavy_atom_fraction": 1.0,
+          "receptor_heavy_atoms_within_4_5_angstrom": 12,
+          "passed": true
+        },
+        "atom_coordinates_angstrom": [
+          {
+            "atom_index": 0,
+            "element": "C",
+            "xyz": [
+              -6.424013631934349,
+              7.990932226326144,
+              -0.1564674518134057
+            ]
+          },
+          {
+            "atom_index": 1,
+            "element": "C",
+            "xyz": [
+              -7.914901445214717,
+              8.154315543812062,
+              -0.15570113626904267
+            ]
+          },
+          {
+            "atom_index": 2,
+            "element": "C",
+            "xyz": [
+              -8.488597908485696,
+              9.431397978813541,
+              -0.1873098883221089
+            ]
+          },
+          {
+            "atom_index": 3,
+            "element": "C",
+            "xyz": [
+              -9.875782564363417,
+              9.584378169957604,
+              -0.1547941182865869
+            ]
+          },
+          {
+            "atom_index": 4,
+            "element": "C",
+            "xyz": [
+              -10.700281722130265,
+              8.463338297963658,
+              -0.07991274874451607
+            ]
+          },
+          {
+            "atom_index": 5,
+            "element": "C",
+            "xyz": [
+              -10.138233122237011,
+              7.188954461878725,
+              -0.03318081640900715
+            ]
+          },
+          {
+            "atom_index": 6,
+            "element": "C",
+            "xyz": [
+              -8.751189605634536,
+              7.03468332124826,
+              -0.06563384015533259
+            ]
+          }
+        ],
+        "sdf": "\n     RDKit          3D\n\n  7  7  0  0  0  0  0  0  0  0999 V2000\n   -6.4240    7.9909   -0.1565 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.9149    8.1543   -0.1557 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.4886    9.4314   -0.1873 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.8758    9.5844   -0.1548 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.7003    8.4633   -0.0799 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.1382    7.1890   -0.0332 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.7512    7.0347   -0.0656 C   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  1  0\n  2  3  2  0\n  3  4  1  0\n  4  5  2  0\n  5  6  1  0\n  6  7  2  0\n  7  2  1  0\nM  END\n\n$$$$\n",
+        "residue_contacts": [
+          {
+            "id": "polymer:A:128:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 128,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 128,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.723635054420113,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:130:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 130,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 130,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.8106395816182514,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:131:_:GLN",
+            "residue_name": "GLN",
+            "author_chain_id": "A",
+            "author_residue_number": 131,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 131,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.9356947967214904,
+            "contact_atom_pairs": 5,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:132:_:ASP",
+            "residue_name": "ASP",
+            "author_chain_id": "A",
+            "author_residue_number": 132,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 132,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.789075984560859,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:134:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 134,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 134,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.643898951708611,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:135:_:ARG",
+            "residue_name": "ARG",
+            "author_chain_id": "A",
+            "author_residue_number": 135,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 135,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.523100264410317,
+            "contact_atom_pairs": 15,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:136:_:SER",
+            "residue_name": "SER",
+            "author_chain_id": "A",
+            "author_residue_number": 136,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 136,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.264774665322939,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:137:_:TYR",
+            "residue_name": "TYR",
+            "author_chain_id": "A",
+            "author_residue_number": 137,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 137,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.913885450607846,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:138:_:GLY",
+            "residue_name": "GLY",
+            "author_chain_id": "A",
+            "author_residue_number": 138,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 138,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.338111954778177,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:139:_:ILE",
+            "residue_name": "ILE",
+            "author_chain_id": "A",
+            "author_residue_number": 139,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 139,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.520108847779194,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:140:_:PRO",
+            "residue_name": "PRO",
+            "author_chain_id": "A",
+            "author_residue_number": 140,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 140,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.965352020369274,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:141:_:PHE",
+            "residue_name": "PHE",
+            "author_chain_id": "A",
+            "author_residue_number": 141,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 141,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.6569714382321195,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:162:_:GLU",
+            "residue_name": "GLU",
+            "author_chain_id": "A",
+            "author_residue_number": 162,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 162,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.457846589713798,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:165:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 165,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 165,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.39932682312492,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          }
+        ],
+        "pose_sha256": "28ed87aaf91e90c52158453bbfb9dc106db9fc72c6b5fcd871079cf6585ca6e9"
+      }
+    },
+    {
+      "smiles": "CCc1ccccc1",
+      "name": "Designed compound 2",
+      "fragment": "CC[*:1]",
+      "molecular_weight_Da": 106.16799999999998,
+      "logP": 2.2490000000000006,
+      "TPSA_A2": 0.0,
+      "rule_of_five_violations": 0,
+      "pains_alerts": [],
+      "pocket_pose": {
+        "status": "accepted",
+        "reason": "Passed declared geometry screen",
+        "placements_tested": 1152,
+        "conformers": [
+          {
+            "id": 0,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 18.057256156390785,
+            "energy_above_sample_minimum_kcal_mol": 6.800178198318463e-10,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 1,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 18.057256155710768,
+            "energy_above_sample_minimum_kcal_mol": 0.0,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 2,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 18.057256157338884,
+            "energy_above_sample_minimum_kcal_mol": 1.6281163084386208e-09,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 3,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 18.05725615791965,
+            "energy_above_sample_minimum_kcal_mol": 2.2088819662258175e-09,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          }
+        ],
+        "selected_conformer": 0,
+        "screening": {
+          "severe_clash_atom_pairs": 0,
+          "minimum_vdw_distance_ratio": 1.0137865581594943,
+          "contained_heavy_atom_fraction": 1.0,
+          "receptor_heavy_atoms_within_4_5_angstrom": 14,
+          "passed": true
+        },
+        "atom_coordinates_angstrom": [
+          {
+            "atom_index": 0,
+            "element": "C",
+            "xyz": [
+              -11.768195838202546,
+              7.890632780435826,
+              -0.6663549394528555
+            ]
+          },
+          {
+            "atom_index": 1,
+            "element": "C",
+            "xyz": [
+              -10.931990958061384,
+              8.689267635142622,
+              0.3217666979424846
+            ]
+          },
+          {
+            "atom_index": 2,
+            "element": "C",
+            "xyz": [
+              -9.455600557541777,
+              8.471578161107423,
+              0.1111584768117336
+            ]
+          },
+          {
+            "atom_index": 3,
+            "element": "C",
+            "xyz": [
+              -8.788642894986353,
+              7.432402570528292,
+              0.7735508760145037
+            ]
+          },
+          {
+            "atom_index": 4,
+            "element": "C",
+            "xyz": [
+              -7.424580394669832,
+              7.221412000533448,
+              0.5656687660591276
+            ]
+          },
+          {
+            "atom_index": 5,
+            "element": "C",
+            "xyz": [
+              -6.716204877389739,
+              8.043322815972326,
+              -0.3088535965732446
+            ]
+          },
+          {
+            "atom_index": 6,
+            "element": "C",
+            "xyz": [
+              -7.371381191474212,
+              9.075484270544065,
+              -0.9778153398267065
+            ]
+          },
+          {
+            "atom_index": 7,
+            "element": "C",
+            "xyz": [
+              -8.735403287674151,
+              9.287899765735993,
+              -0.7711209409750429
+            ]
+          }
+        ],
+        "sdf": "\n     RDKit          3D\n\n  8  8  0  0  0  0  0  0  0  0999 V2000\n  -11.7682    7.8906   -0.6664 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.9320    8.6893    0.3218 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.4556    8.4716    0.1112 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.7886    7.4324    0.7736 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.4246    7.2214    0.5657 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.7162    8.0433   -0.3089 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.3714    9.0755   -0.9778 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.7354    9.2879   -0.7711 C   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  1  0\n  2  3  1  0\n  3  4  2  0\n  4  5  1  0\n  5  6  2  0\n  6  7  1  0\n  7  8  2  0\n  8  3  1  0\nM  END\n\n$$$$\n",
+        "residue_contacts": [
+          {
+            "id": "polymer:A:128:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 128,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 128,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.916307203062285,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:130:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 130,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 130,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.9080063200026425,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:131:_:GLN",
+            "residue_name": "GLN",
+            "author_chain_id": "A",
+            "author_residue_number": 131,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 131,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.441468128316951,
+            "contact_atom_pairs": 4,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:132:_:ASP",
+            "residue_name": "ASP",
+            "author_chain_id": "A",
+            "author_residue_number": 132,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 132,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.563773430127694,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:134:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 134,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 134,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.114902891380125,
+            "contact_atom_pairs": 2,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:135:_:ARG",
+            "residue_name": "ARG",
+            "author_chain_id": "A",
+            "author_residue_number": 135,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 135,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.410403157841278,
+            "contact_atom_pairs": 16,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:136:_:SER",
+            "residue_name": "SER",
+            "author_chain_id": "A",
+            "author_residue_number": 136,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 136,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.858054298870543,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:137:_:TYR",
+            "residue_name": "TYR",
+            "author_chain_id": "A",
+            "author_residue_number": 137,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 137,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.389736945712948,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:138:_:GLY",
+            "residue_name": "GLY",
+            "author_chain_id": "A",
+            "author_residue_number": 138,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 138,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.715973654185986,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:139:_:ILE",
+            "residue_name": "ILE",
+            "author_chain_id": "A",
+            "author_residue_number": 139,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 139,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.471829376512891,
+            "contact_atom_pairs": 1,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:140:_:PRO",
+            "residue_name": "PRO",
+            "author_chain_id": "A",
+            "author_residue_number": 140,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 140,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.5334744011113015,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:141:_:PHE",
+            "residue_name": "PHE",
+            "author_chain_id": "A",
+            "author_residue_number": 141,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 141,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.7940502958865245,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:162:_:GLU",
+            "residue_name": "GLU",
+            "author_chain_id": "A",
+            "author_residue_number": 162,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 162,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.201013559525398,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:165:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 165,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 165,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.6666909863545545,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          }
+        ],
+        "pose_sha256": "45628fa6803b0ea8f9f1f48ec0e728fa5ea875770cebc4d9bbcea286b6472c03"
+      }
+    },
+    {
+      "smiles": "CCCc1ccccc1",
+      "name": "Designed compound 3",
+      "fragment": "CCC[*:1]",
+      "molecular_weight_Da": 120.19499999999998,
+      "logP": 2.639100000000001,
+      "TPSA_A2": 0.0,
+      "rule_of_five_violations": 0,
+      "pains_alerts": [],
+      "pocket_pose": {
+        "status": "accepted",
+        "reason": "Passed declared geometry screen",
+        "placements_tested": 1152,
+        "conformers": [
+          {
+            "id": 0,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 17.75750065105835,
+            "energy_above_sample_minimum_kcal_mol": 6.84991618982167e-10,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 1,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 17.75750065037336,
+            "energy_above_sample_minimum_kcal_mol": 0.0,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 2,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 17.830090349832698,
+            "energy_above_sample_minimum_kcal_mol": 0.07258969945933913,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 3,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 17.83009034514317,
+            "energy_above_sample_minimum_kcal_mol": 0.07258969476981036,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          }
+        ],
+        "selected_conformer": 0,
+        "screening": {
+          "severe_clash_atom_pairs": 0,
+          "minimum_vdw_distance_ratio": 1.0111116651717953,
+          "contained_heavy_atom_fraction": 1.0,
+          "receptor_heavy_atoms_within_4_5_angstrom": 15,
+          "passed": true
+        },
+        "atom_coordinates_angstrom": [
+          {
+            "atom_index": 0,
+            "element": "C",
+            "xyz": [
+              -12.77695190817548,
+              7.981013755840163,
+              -0.14108052628892742
+            ]
+          },
+          {
+            "atom_index": 1,
+            "element": "C",
+            "xyz": [
+              -11.315385587779728,
+              7.953646219761648,
+              0.27699960267409535
+            ]
+          },
+          {
+            "atom_index": 2,
+            "element": "C",
+            "xyz": [
+              -10.399676265755662,
+              8.395687644127042,
+              -0.8650100826321319
+            ]
+          },
+          {
+            "atom_index": 3,
+            "element": "C",
+            "xyz": [
+              -8.947950501702264,
+              8.370844706232809,
+              -0.45687939395752153
+            ]
+          },
+          {
+            "atom_index": 4,
+            "element": "C",
+            "xyz": [
+              -8.181898171638746,
+              7.209833827948588,
+              -0.6260758466272114
+            ]
+          },
+          {
+            "atom_index": 5,
+            "element": "C",
+            "xyz": [
+              -6.842827092601569,
+              7.182534099874786,
+              -0.23310359095510516
+            ]
+          },
+          {
+            "atom_index": 6,
+            "element": "C",
+            "xyz": [
+              -6.259036309812102,
+              8.31266838221072,
+              0.33625472447867216
+            ]
+          },
+          {
+            "atom_index": 7,
+            "element": "C",
+            "xyz": [
+              -7.0140333583475725,
+              9.470322716541597,
+              0.5151355214170157
+            ]
+          },
+          {
+            "atom_index": 8,
+            "element": "C",
+            "xyz": [
+              -8.353240804186868,
+              9.499448647462643,
+              0.12275959189111424
+            ]
+          }
+        ],
+        "sdf": "\n     RDKit          3D\n\n  9  9  0  0  0  0  0  0  0  0999 V2000\n  -12.7770    7.9810   -0.1411 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -11.3154    7.9536    0.2770 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.3997    8.3957   -0.8650 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.9480    8.3708   -0.4569 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.1819    7.2098   -0.6261 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.8428    7.1825   -0.2331 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.2590    8.3127    0.3363 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.0140    9.4703    0.5151 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.3532    9.4994    0.1228 C   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  1  0\n  2  3  1  0\n  3  4  1  0\n  4  5  2  0\n  5  6  1  0\n  6  7  2  0\n  7  8  1  0\n  8  9  2  0\n  9  4  1  0\nM  END\n\n$$$$\n",
+        "residue_contacts": [
+          {
+            "id": "polymer:A:128:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 128,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 128,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.443830560180771,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:130:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 130,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 130,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.95408163867614,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:131:_:GLN",
+            "residue_name": "GLN",
+            "author_chain_id": "A",
+            "author_residue_number": 131,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 131,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.78241925045686,
+            "contact_atom_pairs": 8,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:132:_:ASP",
+            "residue_name": "ASP",
+            "author_chain_id": "A",
+            "author_residue_number": 132,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 132,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.515732483419654,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:134:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 134,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 134,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.770622681316434,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:135:_:ARG",
+            "residue_name": "ARG",
+            "author_chain_id": "A",
+            "author_residue_number": 135,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 135,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.3768280868810225,
+            "contact_atom_pairs": 14,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:136:_:SER",
+            "residue_name": "SER",
+            "author_chain_id": "A",
+            "author_residue_number": 136,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 136,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.468077118821754,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:137:_:TYR",
+            "residue_name": "TYR",
+            "author_chain_id": "A",
+            "author_residue_number": 137,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 137,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.59109013043605,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:138:_:GLY",
+            "residue_name": "GLY",
+            "author_chain_id": "A",
+            "author_residue_number": 138,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 138,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.597588496943509,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:139:_:ILE",
+            "residue_name": "ILE",
+            "author_chain_id": "A",
+            "author_residue_number": 139,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 139,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.9666737604940105,
+            "contact_atom_pairs": 1,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:140:_:PRO",
+            "residue_name": "PRO",
+            "author_chain_id": "A",
+            "author_residue_number": 140,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 140,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.6128781335127975,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:141:_:PHE",
+            "residue_name": "PHE",
+            "author_chain_id": "A",
+            "author_residue_number": 141,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 141,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.4096208859701305,
+            "contact_atom_pairs": 1,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:162:_:GLU",
+            "residue_name": "GLU",
+            "author_chain_id": "A",
+            "author_residue_number": 162,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 162,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.447138263394683,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:165:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 165,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 165,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.54707604271697,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          }
+        ],
+        "pose_sha256": "9ec811bec49d62a97ddf17bbf356578520e7650f3d9b63f837f12a8978308c99"
+      }
+    },
+    {
+      "smiles": "CC(C)c1ccccc1",
+      "name": "Designed compound 4",
+      "fragment": "CC(C)[*:1]",
+      "molecular_weight_Da": 120.19499999999996,
+      "logP": 2.8100000000000014,
+      "TPSA_A2": 0.0,
+      "rule_of_five_violations": 0,
+      "pains_alerts": [],
+      "pocket_pose": {
+        "status": "accepted",
+        "reason": "Passed declared geometry screen",
+        "placements_tested": 1152,
+        "conformers": [
+          {
+            "id": 0,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 22.95295874841912,
+            "energy_above_sample_minimum_kcal_mol": 0.0,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 1,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 22.95295875629014,
+            "energy_above_sample_minimum_kcal_mol": 7.871019391814116e-09,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 2,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 22.95295874868063,
+            "energy_above_sample_minimum_kcal_mol": 2.6150814846914727e-10,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 3,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 22.952958764895147,
+            "energy_above_sample_minimum_kcal_mol": 1.6476025876954736e-08,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          }
+        ],
+        "selected_conformer": 0,
+        "screening": {
+          "severe_clash_atom_pairs": 0,
+          "minimum_vdw_distance_ratio": 1.011705130028558,
+          "contained_heavy_atom_fraction": 1.0,
+          "receptor_heavy_atoms_within_4_5_angstrom": 16,
+          "passed": true
+        },
+        "atom_coordinates_angstrom": [
+          {
+            "atom_index": 0,
+            "element": "C",
+            "xyz": [
+              -6.427458588687463,
+              7.1263647102578895,
+              -0.5506125780773466
+            ]
+          },
+          {
+            "atom_index": 1,
+            "element": "C",
+            "xyz": [
+              -7.135003056471619,
+              8.130467402699084,
+              0.3627599884469158
+            ]
+          },
+          {
+            "atom_index": 2,
+            "element": "C",
+            "xyz": [
+              -6.472842941848697,
+              9.507800227516354,
+              0.27564436628614397
+            ]
+          },
+          {
+            "atom_index": 3,
+            "element": "C",
+            "xyz": [
+              -8.621638928134182,
+              8.205981867047429,
+              0.06345509642713273
+            ]
+          },
+          {
+            "atom_index": 4,
+            "element": "C",
+            "xyz": [
+              -9.102201849139771,
+              8.63000588241751,
+              -1.185064720896672
+            ]
+          },
+          {
+            "atom_index": 5,
+            "element": "C",
+            "xyz": [
+              -10.474192350263515,
+              8.691609927301457,
+              -1.437981015208023
+            ]
+          },
+          {
+            "atom_index": 6,
+            "element": "C",
+            "xyz": [
+              -11.384005822332213,
+              8.33052969401777,
+              -0.4472488169413819
+            ]
+          },
+          {
+            "atom_index": 7,
+            "element": "C",
+            "xyz": [
+              -10.922707479918325,
+              7.90763667003039,
+              0.7969537678149609
+            ]
+          },
+          {
+            "atom_index": 8,
+            "element": "C",
+            "xyz": [
+              -9.550948983204208,
+              7.8456036187121105,
+              1.0510939121482699
+            ]
+          }
+        ],
+        "sdf": "\n     RDKit          3D\n\n  9  9  0  0  0  0  0  0  0  0999 V2000\n   -6.4275    7.1264   -0.5506 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.1350    8.1305    0.3628 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.4728    9.5078    0.2756 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.6216    8.2060    0.0635 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.1022    8.6300   -1.1851 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.4742    8.6916   -1.4380 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -11.3840    8.3305   -0.4472 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.9227    7.9076    0.7970 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.5509    7.8456    1.0511 C   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  1  0\n  2  3  1  0\n  2  4  1  0\n  4  5  2  0\n  5  6  1  0\n  6  7  2  0\n  7  8  1  0\n  8  9  2  0\n  9  4  1  0\nM  END\n\n$$$$\n",
+        "residue_contacts": [
+          {
+            "id": "polymer:A:128:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 128,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 128,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.976083010731793,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:130:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 130,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 130,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.867283089013604,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:131:_:GLN",
+            "residue_name": "GLN",
+            "author_chain_id": "A",
+            "author_residue_number": 131,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 131,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.288041672592813,
+            "contact_atom_pairs": 7,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:132:_:ASP",
+            "residue_name": "ASP",
+            "author_chain_id": "A",
+            "author_residue_number": 132,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 132,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.995106991968712,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:134:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 134,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 134,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.363865081044295,
+            "contact_atom_pairs": 1,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:135:_:ARG",
+            "residue_name": "ARG",
+            "author_chain_id": "A",
+            "author_residue_number": 135,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 135,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.683187865576164,
+            "contact_atom_pairs": 10,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:136:_:SER",
+            "residue_name": "SER",
+            "author_chain_id": "A",
+            "author_residue_number": 136,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 136,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.14577803085335,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:137:_:TYR",
+            "residue_name": "TYR",
+            "author_chain_id": "A",
+            "author_residue_number": 137,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 137,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.965353310793455,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:138:_:GLY",
+            "residue_name": "GLY",
+            "author_chain_id": "A",
+            "author_residue_number": 138,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 138,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.055810036911559,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:139:_:ILE",
+            "residue_name": "ILE",
+            "author_chain_id": "A",
+            "author_residue_number": 139,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 139,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.04448780863501,
+            "contact_atom_pairs": 3,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:140:_:PRO",
+            "residue_name": "PRO",
+            "author_chain_id": "A",
+            "author_residue_number": 140,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 140,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.7851403983306255,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:141:_:PHE",
+            "residue_name": "PHE",
+            "author_chain_id": "A",
+            "author_residue_number": 141,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 141,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.00818573660661,
+            "contact_atom_pairs": 2,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:162:_:GLU",
+            "residue_name": "GLU",
+            "author_chain_id": "A",
+            "author_residue_number": 162,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 162,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.654472480945127,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:165:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 165,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 165,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.28355316562564,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          }
+        ],
+        "pose_sha256": "59fbd0749d8cc2e927404acdb99df32f26081825f858eb6786bfeadc9bdd225c"
+      }
+    },
+    {
+      "smiles": "Oc1ccccc1",
+      "name": "Designed compound 5",
+      "fragment": "O[*:1]",
+      "molecular_weight_Da": 94.11299999999997,
+      "logP": 1.3921999999999997,
+      "TPSA_A2": 20.23,
+      "rule_of_five_violations": 0,
+      "pains_alerts": [],
+      "pocket_pose": {
+        "status": "accepted",
+        "reason": "Passed declared geometry screen",
+        "placements_tested": 1152,
+        "conformers": [
+          {
+            "id": 0,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 5.713261107458404,
+            "energy_above_sample_minimum_kcal_mol": 1.6619026155240135e-09,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 1,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 5.713261106106193,
+            "energy_above_sample_minimum_kcal_mol": 3.0969182773787907e-10,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 2,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 5.7132611057965015,
+            "energy_above_sample_minimum_kcal_mol": 0.0,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 3,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 5.713261106409957,
+            "energy_above_sample_minimum_kcal_mol": 6.134559527026795e-10,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          }
+        ],
+        "selected_conformer": 0,
+        "screening": {
+          "severe_clash_atom_pairs": 0,
+          "minimum_vdw_distance_ratio": 1.017460213474497,
+          "contained_heavy_atom_fraction": 1.0,
+          "receptor_heavy_atoms_within_4_5_angstrom": 9,
+          "passed": true
+        },
+        "atom_coordinates_angstrom": [
+          {
+            "atom_index": 0,
+            "element": "O",
+            "xyz": [
+              -11.208101602075768,
+              8.527389394851715,
+              -0.509439014581672
+            ]
+          },
+          {
+            "atom_index": 1,
+            "element": "C",
+            "xyz": [
+              -9.871082035405706,
+              8.39570134505018,
+              -0.27537122629130883
+            ]
+          },
+          {
+            "atom_index": 2,
+            "element": "C",
+            "xyz": [
+              -9.127073859201817,
+              9.432392098961666,
+              0.2810820723159467
+            ]
+          },
+          {
+            "atom_index": 3,
+            "element": "C",
+            "xyz": [
+              -7.7606220381186555,
+              9.252563580717679,
+              0.5029284472680149
+            ]
+          },
+          {
+            "atom_index": 4,
+            "element": "C",
+            "xyz": [
+              -7.1502127312947446,
+              8.042551765204575,
+              0.16826021026372467
+            ]
+          },
+          {
+            "atom_index": 5,
+            "element": "C",
+            "xyz": [
+              -7.905288423295354,
+              7.009892498230382,
+              -0.3890006573659449
+            ]
+          },
+          {
+            "atom_index": 6,
+            "element": "C",
+            "xyz": [
+              -9.270619310607948,
+              7.1875093169838,
+              -0.6114598316087605
+            ]
+          }
+        ],
+        "sdf": "\n     RDKit          3D\n\n  7  7  0  0  0  0  0  0  0  0999 V2000\n  -11.2081    8.5274   -0.5094 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.8711    8.3957   -0.2754 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.1271    9.4324    0.2811 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.7606    9.2526    0.5029 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.1502    8.0426    0.1683 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.9053    7.0099   -0.3890 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.2706    7.1875   -0.6115 C   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  1  0\n  2  3  2  0\n  3  4  1  0\n  4  5  2  0\n  5  6  1  0\n  6  7  2  0\n  7  2  1  0\nM  END\n\n$$$$\n",
+        "residue_contacts": [
+          {
+            "id": "polymer:A:128:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 128,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 128,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.260485336382951,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:130:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 130,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 130,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.536207620035716,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:131:_:GLN",
+            "residue_name": "GLN",
+            "author_chain_id": "A",
+            "author_residue_number": 131,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 131,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.350348961025992,
+            "contact_atom_pairs": 2,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:132:_:ASP",
+            "residue_name": "ASP",
+            "author_chain_id": "A",
+            "author_residue_number": 132,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 132,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.192528474365611,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:134:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 134,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 134,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.111877935791601,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:135:_:ARG",
+            "residue_name": "ARG",
+            "author_chain_id": "A",
+            "author_residue_number": 135,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 135,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.421391414204842,
+            "contact_atom_pairs": 12,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:136:_:SER",
+            "residue_name": "SER",
+            "author_chain_id": "A",
+            "author_residue_number": 136,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 136,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.743091376084898,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:137:_:TYR",
+            "residue_name": "TYR",
+            "author_chain_id": "A",
+            "author_residue_number": 137,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 137,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.9554891511265655,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:138:_:GLY",
+            "residue_name": "GLY",
+            "author_chain_id": "A",
+            "author_residue_number": 138,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 138,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.884500327911106,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:139:_:ILE",
+            "residue_name": "ILE",
+            "author_chain_id": "A",
+            "author_residue_number": 139,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 139,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.099410220860005,
+            "contact_atom_pairs": 2,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:140:_:PRO",
+            "residue_name": "PRO",
+            "author_chain_id": "A",
+            "author_residue_number": 140,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 140,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.638223013193191,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:141:_:PHE",
+            "residue_name": "PHE",
+            "author_chain_id": "A",
+            "author_residue_number": 141,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 141,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.605967575433815,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:162:_:GLU",
+            "residue_name": "GLU",
+            "author_chain_id": "A",
+            "author_residue_number": 162,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 162,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.50064927908999,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:165:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 165,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 165,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.496282450469451,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          }
+        ],
+        "pose_sha256": "09baafc7d7b89633749723362e674fd6303afcd7a59998dc3229dba10a59ec7a"
+      }
+    },
+    {
+      "smiles": "COc1ccccc1",
+      "name": "Designed compound 6",
+      "fragment": "CO[*:1]",
+      "molecular_weight_Da": 108.13999999999997,
+      "logP": 1.6951999999999996,
+      "TPSA_A2": 9.23,
+      "rule_of_five_violations": 0,
+      "pains_alerts": [],
+      "pocket_pose": {
+        "status": "accepted",
+        "reason": "Passed declared geometry screen",
+        "placements_tested": 1152,
+        "conformers": [
+          {
+            "id": 0,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 20.501137465152894,
+            "energy_above_sample_minimum_kcal_mol": 1.140290351031581e-08,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 1,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 20.50113745762647,
+            "energy_above_sample_minimum_kcal_mol": 3.876479581776948e-09,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 2,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 20.50113745684824,
+            "energy_above_sample_minimum_kcal_mol": 3.098250545008341e-09,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 3,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 20.50113745374999,
+            "energy_above_sample_minimum_kcal_mol": 0.0,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          }
+        ],
+        "selected_conformer": 0,
+        "screening": {
+          "severe_clash_atom_pairs": 0,
+          "minimum_vdw_distance_ratio": 1.0097192594622184,
+          "contained_heavy_atom_fraction": 1.0,
+          "receptor_heavy_atoms_within_4_5_angstrom": 14,
+          "passed": true
+        },
+        "atom_coordinates_angstrom": [
+          {
+            "atom_index": 0,
+            "element": "C",
+            "xyz": [
+              -6.072493606204636,
+              8.896945142621536,
+              0.06690697040135399
+            ]
+          },
+          {
+            "atom_index": 1,
+            "element": "O",
+            "xyz": [
+              -6.958081692999578,
+              7.852590941273611,
+              -0.3157269852966999
+            ]
+          },
+          {
+            "atom_index": 2,
+            "element": "C",
+            "xyz": [
+              -8.297291444642,
+              8.10283876925297,
+              -0.19287837800547028
+            ]
+          },
+          {
+            "atom_index": 3,
+            "element": "C",
+            "xyz": [
+              -9.126646193445369,
+              7.0470079195205475,
+              -0.5810240160134766
+            ]
+          },
+          {
+            "atom_index": 4,
+            "element": "C",
+            "xyz": [
+              -10.51537492407897,
+              7.167721049630921,
+              -0.5068434467212539
+            ]
+          },
+          {
+            "atom_index": 5,
+            "element": "C",
+            "xyz": [
+              -11.084664877270374,
+              8.350488022709651,
+              -0.041932444774769984
+            ]
+          },
+          {
+            "atom_index": 6,
+            "element": "C",
+            "xyz": [
+              -10.264423195158955,
+              9.40823963947739,
+              0.3471255293422821
+            ]
+          },
+          {
+            "atom_index": 7,
+            "element": "C",
+            "xyz": [
+              -8.873024066200113,
+              9.286168515513367,
+              0.2723727710680348
+            ]
+          }
+        ],
+        "sdf": "\n     RDKit          3D\n\n  8  8  0  0  0  0  0  0  0  0999 V2000\n   -6.0725    8.8969    0.0669 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.9581    7.8526   -0.3157 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.2973    8.1028   -0.1929 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.1266    7.0470   -0.5810 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.5154    7.1677   -0.5068 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -11.0847    8.3505   -0.0419 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.2644    9.4082    0.3471 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.8730    9.2862    0.2724 C   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  1  0\n  2  3  1  0\n  3  4  2  0\n  4  5  1  0\n  5  6  2  0\n  6  7  1  0\n  7  8  2  0\n  8  3  1  0\nM  END\n\n$$$$\n",
+        "residue_contacts": [
+          {
+            "id": "polymer:A:128:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 128,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 128,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.924826674702245,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:130:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 130,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 130,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.540009157555188,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:131:_:GLN",
+            "residue_name": "GLN",
+            "author_chain_id": "A",
+            "author_residue_number": 131,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 131,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.28158759325221,
+            "contact_atom_pairs": 6,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:132:_:ASP",
+            "residue_name": "ASP",
+            "author_chain_id": "A",
+            "author_residue_number": 132,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 132,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.008895942649312,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:134:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 134,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 134,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.6555859207772805,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:135:_:ARG",
+            "residue_name": "ARG",
+            "author_chain_id": "A",
+            "author_residue_number": 135,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 135,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.4921115368922084,
+            "contact_atom_pairs": 15,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:136:_:SER",
+            "residue_name": "SER",
+            "author_chain_id": "A",
+            "author_residue_number": 136,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 136,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.771502931361241,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:137:_:TYR",
+            "residue_name": "TYR",
+            "author_chain_id": "A",
+            "author_residue_number": 137,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 137,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.318525030483485,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:138:_:GLY",
+            "residue_name": "GLY",
+            "author_chain_id": "A",
+            "author_residue_number": 138,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 138,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.9717327556062365,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:139:_:ILE",
+            "residue_name": "ILE",
+            "author_chain_id": "A",
+            "author_residue_number": 139,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 139,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.075326686757365,
+            "contact_atom_pairs": 1,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:140:_:PRO",
+            "residue_name": "PRO",
+            "author_chain_id": "A",
+            "author_residue_number": 140,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 140,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.676284099417467,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:141:_:PHE",
+            "residue_name": "PHE",
+            "author_chain_id": "A",
+            "author_residue_number": 141,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 141,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.853917720160785,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:162:_:GLU",
+            "residue_name": "GLU",
+            "author_chain_id": "A",
+            "author_residue_number": 162,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 162,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.037688415475598,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:165:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 165,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 165,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.933609294704572,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          }
+        ],
+        "pose_sha256": "e7fd006d78af92443178c6b428e06a7c300eb2eb922d873cae9749fb795de528"
+      }
+    },
+    {
+      "smiles": "Nc1ccccc1",
+      "name": "Designed compound 7",
+      "fragment": "N[*:1]",
+      "molecular_weight_Da": 93.12899999999999,
+      "logP": 1.2687999999999997,
+      "TPSA_A2": 26.02,
+      "rule_of_five_violations": 0,
+      "pains_alerts": [],
+      "pocket_pose": {
+        "status": "accepted",
+        "reason": "Passed declared geometry screen",
+        "placements_tested": 1152,
+        "conformers": [
+          {
+            "id": 0,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 6.900380877517255,
+            "energy_above_sample_minimum_kcal_mol": 2.8104123472871834e-09,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 1,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 6.900380874861031,
+            "energy_above_sample_minimum_kcal_mol": 1.5418866183836144e-10,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 2,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 6.900380875094898,
+            "energy_above_sample_minimum_kcal_mol": 3.880558097080211e-10,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 3,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 6.900380874706842,
+            "energy_above_sample_minimum_kcal_mol": 0.0,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          }
+        ],
+        "selected_conformer": 0,
+        "screening": {
+          "severe_clash_atom_pairs": 0,
+          "minimum_vdw_distance_ratio": 1.0228381731972052,
+          "contained_heavy_atom_fraction": 1.0,
+          "receptor_heavy_atoms_within_4_5_angstrom": 10,
+          "passed": true
+        },
+        "atom_coordinates_angstrom": [
+          {
+            "atom_index": 0,
+            "element": "N",
+            "xyz": [
+              -11.282090649148488,
+              8.545771448162641,
+              -0.25811562963907864
+            ]
+          },
+          {
+            "atom_index": 1,
+            "element": "C",
+            "xyz": [
+              -9.902755254423536,
+              8.36462961552489,
+              -0.09888489002178827
+            ]
+          },
+          {
+            "atom_index": 2,
+            "element": "C",
+            "xyz": [
+              -9.315422847118693,
+              7.131748005913446,
+              -0.39478697599077056
+            ]
+          },
+          {
+            "atom_index": 3,
+            "element": "C",
+            "xyz": [
+              -7.927673243887723,
+              6.973292327681806,
+              -0.3518395776568397
+            ]
+          },
+          {
+            "atom_index": 4,
+            "element": "C",
+            "xyz": [
+              -7.111203968725054,
+              8.061387426155958,
+              -0.052883801769523175
+            ]
+          },
+          {
+            "atom_index": 5,
+            "element": "C",
+            "xyz": [
+              -7.682746753428172,
+              9.309273883815319,
+              0.18389815924597397
+            ]
+          },
+          {
+            "atom_index": 6,
+            "element": "C",
+            "xyz": [
+              -9.07110728326833,
+              9.461897292745935,
+              0.13961271583202634
+            ]
+          }
+        ],
+        "sdf": "\n     RDKit          3D\n\n  7  7  0  0  0  0  0  0  0  0999 V2000\n  -11.2821    8.5458   -0.2581 N   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.9028    8.3646   -0.0989 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.3154    7.1317   -0.3948 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.9277    6.9733   -0.3518 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.1112    8.0614   -0.0529 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.6827    9.3093    0.1839 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.0711    9.4619    0.1396 C   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  1  0\n  2  3  2  0\n  3  4  1  0\n  4  5  2  0\n  5  6  1  0\n  6  7  2  0\n  7  2  1  0\nM  END\n\n$$$$\n",
+        "residue_contacts": [
+          {
+            "id": "polymer:A:128:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 128,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 128,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.129272691957432,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:130:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 130,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 130,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.366830456903274,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:131:_:GLN",
+            "residue_name": "GLN",
+            "author_chain_id": "A",
+            "author_residue_number": 131,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 131,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.087945608134251,
+            "contact_atom_pairs": 2,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:132:_:ASP",
+            "residue_name": "ASP",
+            "author_chain_id": "A",
+            "author_residue_number": 132,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 132,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.987194083120893,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:134:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 134,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 134,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.951317608755926,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:135:_:ARG",
+            "residue_name": "ARG",
+            "author_chain_id": "A",
+            "author_residue_number": 135,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 135,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.4776497888704974,
+            "contact_atom_pairs": 15,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:136:_:SER",
+            "residue_name": "SER",
+            "author_chain_id": "A",
+            "author_residue_number": 136,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 136,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.60051084857288,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:137:_:TYR",
+            "residue_name": "TYR",
+            "author_chain_id": "A",
+            "author_residue_number": 137,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 137,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.203690830526734,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:138:_:GLY",
+            "residue_name": "GLY",
+            "author_chain_id": "A",
+            "author_residue_number": 138,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 138,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.135181045987564,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:139:_:ILE",
+            "residue_name": "ILE",
+            "author_chain_id": "A",
+            "author_residue_number": 139,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 139,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.217599330216722,
+            "contact_atom_pairs": 2,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:140:_:PRO",
+            "residue_name": "PRO",
+            "author_chain_id": "A",
+            "author_residue_number": 140,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 140,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.641430555750937,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:141:_:PHE",
+            "residue_name": "PHE",
+            "author_chain_id": "A",
+            "author_residue_number": 141,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 141,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.616437199240853,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:162:_:GLU",
+            "residue_name": "GLU",
+            "author_chain_id": "A",
+            "author_residue_number": 162,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 162,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.554142570079271,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:165:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 165,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 165,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.57727824426959,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          }
+        ],
+        "pose_sha256": "4fc541673da034af26186d591fbd5dca18918282ff4983746497e00509ea7e9c"
+      }
+    },
+    {
+      "smiles": "N#Cc1ccccc1",
+      "name": "Designed compound 8",
+      "fragment": "N#C[*:1]",
+      "molecular_weight_Da": 103.12399999999998,
+      "logP": 1.5582799999999999,
+      "TPSA_A2": 23.79,
+      "rule_of_five_violations": 0,
+      "pains_alerts": [],
+      "pocket_pose": {
+        "status": "accepted",
+        "reason": "Passed declared geometry screen",
+        "placements_tested": 1152,
+        "conformers": [
+          {
+            "id": 0,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 29.497996805466183,
+            "energy_above_sample_minimum_kcal_mol": 2.554049416403359e-09,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 1,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 29.497996802912134,
+            "energy_above_sample_minimum_kcal_mol": 0.0,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 2,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 29.497996978332694,
+            "energy_above_sample_minimum_kcal_mol": 1.7542055985586558e-07,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 3,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 29.497996820266454,
+            "energy_above_sample_minimum_kcal_mol": 1.735432064720044e-08,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          }
+        ],
+        "selected_conformer": 0,
+        "screening": {
+          "severe_clash_atom_pairs": 0,
+          "minimum_vdw_distance_ratio": 1.0622995043004306,
+          "contained_heavy_atom_fraction": 1.0,
+          "receptor_heavy_atoms_within_4_5_angstrom": 12,
+          "passed": true
+        },
+        "atom_coordinates_angstrom": [
+          {
+            "atom_index": 0,
+            "element": "N",
+            "xyz": [
+              -11.937824346616347,
+              8.960890962260576,
+              0.25716920637307156
+            ]
+          },
+          {
+            "atom_index": 1,
+            "element": "C",
+            "xyz": [
+              -10.814585162151982,
+              8.703298083607283,
+              0.1181312571009498
+            ]
+          },
+          {
+            "atom_index": 2,
+            "element": "C",
+            "xyz": [
+              -9.427388682934241,
+              8.385173987623023,
+              -0.053586321879330434
+            ]
+          },
+          {
+            "atom_index": 3,
+            "element": "C",
+            "xyz": [
+              -8.477775479671429,
+              9.409102476161419,
+              -0.14149400038479726
+            ]
+          },
+          {
+            "atom_index": 4,
+            "element": "C",
+            "xyz": [
+              -7.126998641494724,
+              9.097676887875028,
+              -0.3087499880116644
+            ]
+          },
+          {
+            "atom_index": 5,
+            "element": "C",
+            "xyz": [
+              -6.723035669404764,
+              7.764989289499173,
+              -0.38836679180801686
+            ]
+          },
+          {
+            "atom_index": 6,
+            "element": "C",
+            "xyz": [
+              -7.666447820088889,
+              6.741293178711052,
+              -0.30118536967962173
+            ]
+          },
+          {
+            "atom_index": 7,
+            "element": "C",
+            "xyz": [
+              -9.017944197637618,
+              7.049575134262439,
+              -0.13391799171059068
+            ]
+          }
+        ],
+        "sdf": "\n     RDKit          3D\n\n  8  8  0  0  0  0  0  0  0  0999 V2000\n  -11.9378    8.9609    0.2572 N   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.8146    8.7033    0.1181 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.4274    8.3852   -0.0536 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.4778    9.4091   -0.1415 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.1270    9.0977   -0.3087 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.7230    7.7650   -0.3884 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.6664    6.7413   -0.3012 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.0179    7.0496   -0.1339 C   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  3  0\n  2  3  1  0\n  3  4  2  0\n  4  5  1  0\n  5  6  2  0\n  6  7  1  0\n  7  8  2  0\n  8  3  1  0\nM  END\n\n$$$$\n",
+        "residue_contacts": [
+          {
+            "id": "polymer:A:128:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 128,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 128,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.695614376302381,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:130:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 130,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 130,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.951098863550721,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:131:_:GLN",
+            "residue_name": "GLN",
+            "author_chain_id": "A",
+            "author_residue_number": 131,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 131,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.5307133245607534,
+            "contact_atom_pairs": 3,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:132:_:ASP",
+            "residue_name": "ASP",
+            "author_chain_id": "A",
+            "author_residue_number": 132,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 132,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.506400776992663,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:134:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 134,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 134,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.513351918872725,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:135:_:ARG",
+            "residue_name": "ARG",
+            "author_chain_id": "A",
+            "author_residue_number": 135,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 135,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.611818314621464,
+            "contact_atom_pairs": 16,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:136:_:SER",
+            "residue_name": "SER",
+            "author_chain_id": "A",
+            "author_residue_number": 136,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 136,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.313599810800979,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:137:_:TYR",
+            "residue_name": "TYR",
+            "author_chain_id": "A",
+            "author_residue_number": 137,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 137,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.964450480354547,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:138:_:GLY",
+            "residue_name": "GLY",
+            "author_chain_id": "A",
+            "author_residue_number": 138,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 138,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.546793009795107,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:139:_:ILE",
+            "residue_name": "ILE",
+            "author_chain_id": "A",
+            "author_residue_number": 139,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 139,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.278188460085951,
+            "contact_atom_pairs": 2,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:140:_:PRO",
+            "residue_name": "PRO",
+            "author_chain_id": "A",
+            "author_residue_number": 140,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 140,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.538756483629324,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:141:_:PHE",
+            "residue_name": "PHE",
+            "author_chain_id": "A",
+            "author_residue_number": 141,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 141,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.380557508122817,
+            "contact_atom_pairs": 1,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:162:_:GLU",
+            "residue_name": "GLU",
+            "author_chain_id": "A",
+            "author_residue_number": 162,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 162,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.779345499495808,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:165:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 165,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 165,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.83307141108895,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          }
+        ],
+        "pose_sha256": "2f2d1ceaa116dc29594a7809424ee40a0954d4dfecdd63486bf003912d62cca2"
+      }
+    },
+    {
+      "smiles": "NC(=O)c1ccccc1",
+      "name": "Designed compound 9",
+      "fragment": "NC(=O)[*:1]",
+      "molecular_weight_Da": 121.13899999999998,
+      "logP": 0.7855000000000001,
+      "TPSA_A2": 43.09,
+      "rule_of_five_violations": 0,
+      "pains_alerts": [],
+      "pocket_pose": {
+        "status": "accepted",
+        "reason": "Passed declared geometry screen",
+        "placements_tested": 1152,
+        "conformers": [
+          {
+            "id": 0,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 4.51357133555449,
+            "energy_above_sample_minimum_kcal_mol": 0.0,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 1,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 4.5135713382118805,
+            "energy_above_sample_minimum_kcal_mol": 2.657390751892308e-09,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 2,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 4.513571335785832,
+            "energy_above_sample_minimum_kcal_mol": 2.3134205662245222e-10,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 3,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 4.513571336053716,
+            "energy_above_sample_minimum_kcal_mol": 4.992264379666267e-10,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          }
+        ],
+        "selected_conformer": 0,
+        "screening": {
+          "severe_clash_atom_pairs": 0,
+          "minimum_vdw_distance_ratio": 1.0170146204760062,
+          "contained_heavy_atom_fraction": 1.0,
+          "receptor_heavy_atoms_within_4_5_angstrom": 17,
+          "passed": true
+        },
+        "atom_coordinates_angstrom": [
+          {
+            "atom_index": 0,
+            "element": "N",
+            "xyz": [
+              -14.625608254691558,
+              9.23819457058425,
+              -2.1299486587800036
+            ]
+          },
+          {
+            "atom_index": 1,
+            "element": "C",
+            "xyz": [
+              -13.649044163164096,
+              10.100851493641171,
+              -1.7132426403051921
+            ]
+          },
+          {
+            "atom_index": 2,
+            "element": "O",
+            "xyz": [
+              -13.937523694049323,
+              11.213810677551534,
+              -1.2920628226316884
+            ]
+          },
+          {
+            "atom_index": 3,
+            "element": "C",
+            "xyz": [
+              -12.243054402038414,
+              9.616810074693646,
+              -1.7515474760993948
+            ]
+          },
+          {
+            "atom_index": 4,
+            "element": "C",
+            "xyz": [
+              -11.835645720607005,
+              8.575800047044229,
+              -2.5959600348614957
+            ]
+          },
+          {
+            "atom_index": 5,
+            "element": "C",
+            "xyz": [
+              -10.502416913207961,
+              8.15737102256127,
+              -2.5960813241032152
+            ]
+          },
+          {
+            "atom_index": 6,
+            "element": "C",
+            "xyz": [
+              -9.573591192976336,
+              8.778520683195964,
+              -1.7610682524923453
+            ]
+          },
+          {
+            "atom_index": 7,
+            "element": "C",
+            "xyz": [
+              -9.971193745407302,
+              9.824428052189456,
+              -0.9292186557060517
+            ]
+          },
+          {
+            "atom_index": 8,
+            "element": "C",
+            "xyz": [
+              -11.301921913858015,
+              10.246213378538485,
+              -0.926870135020613
+            ]
+          }
+        ],
+        "sdf": "\n     RDKit          3D\n\n  9  9  0  0  0  0  0  0  0  0999 V2000\n  -14.6256    9.2382   -2.1299 N   0  0  0  0  0  0  0  0  0  0  0  0\n  -13.6490   10.1009   -1.7132 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -13.9375   11.2138   -1.2921 O   0  0  0  0  0  0  0  0  0  0  0  0\n  -12.2431    9.6168   -1.7515 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -11.8356    8.5758   -2.5960 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.5024    8.1574   -2.5961 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.5736    8.7785   -1.7611 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.9712    9.8244   -0.9292 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -11.3019   10.2462   -0.9269 C   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  1  0\n  2  3  2  0\n  2  4  1  0\n  4  5  2  0\n  5  6  1  0\n  6  7  2  0\n  7  8  1  0\n  8  9  2  0\n  9  4  1  0\nM  END\n\n$$$$\n",
+        "residue_contacts": [
+          {
+            "id": "polymer:A:128:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 128,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 128,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 10.049411178243005,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:130:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 130,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 130,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.660887419056377,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:131:_:GLN",
+            "residue_name": "GLN",
+            "author_chain_id": "A",
+            "author_residue_number": 131,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 131,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.333994020767204,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:132:_:ASP",
+            "residue_name": "ASP",
+            "author_chain_id": "A",
+            "author_residue_number": 132,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 132,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.008625158232251,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:134:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 134,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 134,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.13750862769177,
+            "contact_atom_pairs": 3,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:135:_:ARG",
+            "residue_name": "ARG",
+            "author_chain_id": "A",
+            "author_residue_number": 135,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 135,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.4578497096184213,
+            "contact_atom_pairs": 18,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:136:_:SER",
+            "residue_name": "SER",
+            "author_chain_id": "A",
+            "author_residue_number": 136,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 136,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.7924308768403066,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:137:_:TYR",
+            "residue_name": "TYR",
+            "author_chain_id": "A",
+            "author_residue_number": 137,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 137,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.012686809412559,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:138:_:GLY",
+            "residue_name": "GLY",
+            "author_chain_id": "A",
+            "author_residue_number": 138,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 138,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.8497662202057694,
+            "contact_atom_pairs": 6,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:139:_:ILE",
+            "residue_name": "ILE",
+            "author_chain_id": "A",
+            "author_residue_number": 139,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 139,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.378505183911856,
+            "contact_atom_pairs": 6,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:140:_:PRO",
+            "residue_name": "PRO",
+            "author_chain_id": "A",
+            "author_residue_number": 140,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 140,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.740132167417143,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:141:_:PHE",
+            "residue_name": "PHE",
+            "author_chain_id": "A",
+            "author_residue_number": 141,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 141,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.269356251478004,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:162:_:GLU",
+            "residue_name": "GLU",
+            "author_chain_id": "A",
+            "author_residue_number": 162,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 162,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.56933075072768,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:165:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 165,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 165,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.453584217133514,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          }
+        ],
+        "pose_sha256": "d82aa0f91b4484441a4071d91087beb075607132eadce297fe23d99d086f4ef3"
+      }
+    },
+    {
+      "smiles": "FC(F)(F)c1ccccc1",
+      "name": "Designed compound 10",
+      "fragment": "FC(F)(F)[*:1]",
+      "molecular_weight_Da": 146.111,
+      "logP": 2.705400000000001,
+      "TPSA_A2": 0.0,
+      "rule_of_five_violations": 0,
+      "pains_alerts": [],
+      "pocket_pose": {
+        "status": "accepted",
+        "reason": "Passed declared geometry screen",
+        "placements_tested": 1152,
+        "conformers": [
+          {
+            "id": 0,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 42.53731284111259,
+            "energy_above_sample_minimum_kcal_mol": 0.0,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 1,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 42.53731288600606,
+            "energy_above_sample_minimum_kcal_mol": 4.489347560365786e-08,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 2,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 42.53731284180486,
+            "energy_above_sample_minimum_kcal_mol": 6.92274682023708e-10,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 3,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 42.537312841397664,
+            "energy_above_sample_minimum_kcal_mol": 2.850768510143098e-10,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          }
+        ],
+        "selected_conformer": 0,
+        "screening": {
+          "severe_clash_atom_pairs": 0,
+          "minimum_vdw_distance_ratio": 1.0361140849935278,
+          "contained_heavy_atom_fraction": 1.0,
+          "receptor_heavy_atoms_within_4_5_angstrom": 16,
+          "passed": true
+        },
+        "atom_coordinates_angstrom": [
+          {
+            "atom_index": 0,
+            "element": "F",
+            "xyz": [
+              -11.001575842733597,
+              9.318698259848519,
+              0.6453772560271981
+            ]
+          },
+          {
+            "atom_index": 1,
+            "element": "C",
+            "xyz": [
+              -10.486599605362551,
+              8.357126755762224,
+              -0.17172556778388917
+            ]
+          },
+          {
+            "atom_index": 2,
+            "element": "F",
+            "xyz": [
+              -11.110576986073,
+              7.198512951738505,
+              0.18287763344772984
+            ]
+          },
+          {
+            "atom_index": 3,
+            "element": "F",
+            "xyz": [
+              -10.933251301149745,
+              8.653177432781915,
+              -1.4236111949527006
+            ]
+          },
+          {
+            "atom_index": 4,
+            "element": "C",
+            "xyz": [
+              -8.982513081600139,
+              8.265299858056032,
+              -0.1052687800043681
+            ]
+          },
+          {
+            "atom_index": 5,
+            "element": "C",
+            "xyz": [
+              -8.209171631728564,
+              9.405271226905466,
+              0.1651206262389009
+            ]
+          },
+          {
+            "atom_index": 6,
+            "element": "C",
+            "xyz": [
+              -6.816313463472034,
+              9.323431274391995,
+              0.2054691537466945
+            ]
+          },
+          {
+            "atom_index": 7,
+            "element": "C",
+            "xyz": [
+              -6.182085735015114,
+              8.104926588107938,
+              -0.03013350097525913
+            ]
+          },
+          {
+            "atom_index": 8,
+            "element": "C",
+            "xyz": [
+              -6.9374573209778,
+              6.967214870456045,
+              -0.30858319346589336
+            ]
+          },
+          {
+            "atom_index": 9,
+            "element": "C",
+            "xyz": [
+              -8.330455031887444,
+              7.046340781951354,
+              -0.3495224322784128
+            ]
+          }
+        ],
+        "sdf": "\n     RDKit          3D\n\n 10 10  0  0  0  0  0  0  0  0999 V2000\n  -11.0016    9.3187    0.6454 F   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.4866    8.3571   -0.1717 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -11.1106    7.1985    0.1829 F   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.9333    8.6532   -1.4236 F   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.9825    8.2653   -0.1053 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.2092    9.4053    0.1651 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.8163    9.3234    0.2055 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.1821    8.1049   -0.0301 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.9375    6.9672   -0.3086 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.3305    7.0463   -0.3495 C   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  1  0\n  2  3  1  0\n  2  4  1  0\n  2  5  1  0\n  5  6  2  0\n  6  7  1  0\n  7  8  2  0\n  8  9  1  0\n  9 10  2  0\n 10  5  1  0\nM  END\n\n$$$$\n",
+        "residue_contacts": [
+          {
+            "id": "polymer:A:128:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 128,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 128,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.354758298406969,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:130:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 130,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 130,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.694404395324286,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:131:_:GLN",
+            "residue_name": "GLN",
+            "author_chain_id": "A",
+            "author_residue_number": 131,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 131,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.518054725187979,
+            "contact_atom_pairs": 10,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:132:_:ASP",
+            "residue_name": "ASP",
+            "author_chain_id": "A",
+            "author_residue_number": 132,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 132,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.317992340531112,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:134:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 134,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 134,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.71537376913769,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:135:_:ARG",
+            "residue_name": "ARG",
+            "author_chain_id": "A",
+            "author_residue_number": 135,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 135,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.509387321921882,
+            "contact_atom_pairs": 18,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:136:_:SER",
+            "residue_name": "SER",
+            "author_chain_id": "A",
+            "author_residue_number": 136,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 136,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.545122928386501,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:137:_:TYR",
+            "residue_name": "TYR",
+            "author_chain_id": "A",
+            "author_residue_number": 137,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 137,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.0136971971751905,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:138:_:GLY",
+            "residue_name": "GLY",
+            "author_chain_id": "A",
+            "author_residue_number": 138,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 138,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.0061250127879315,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:139:_:ILE",
+            "residue_name": "ILE",
+            "author_chain_id": "A",
+            "author_residue_number": 139,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 139,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.214753393094912,
+            "contact_atom_pairs": 2,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:140:_:PRO",
+            "residue_name": "PRO",
+            "author_chain_id": "A",
+            "author_residue_number": 140,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 140,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.708039883806174,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:141:_:PHE",
+            "residue_name": "PHE",
+            "author_chain_id": "A",
+            "author_residue_number": 141,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 141,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.238653088676896,
+            "contact_atom_pairs": 2,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:162:_:GLU",
+            "residue_name": "GLU",
+            "author_chain_id": "A",
+            "author_residue_number": 162,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 162,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.29134232242096,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:165:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 165,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 165,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.926358204467746,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          }
+        ],
+        "pose_sha256": "51c84740bb172ba1bc3f4d8f4f3482911541e6bb918a0b1739c753ffd24c3394"
+      }
+    },
+    {
+      "smiles": "c1ccc(-c2ccccc2)cc1",
+      "name": "Designed compound 11",
+      "fragment": "c1ccc([*:1])cc1",
+      "molecular_weight_Da": 154.21199999999996,
+      "logP": 3.353600000000002,
+      "TPSA_A2": 0.0,
+      "rule_of_five_violations": 0,
+      "pains_alerts": [],
+      "pocket_pose": {
+        "status": "accepted",
+        "reason": "Passed declared geometry screen",
+        "placements_tested": 1152,
+        "conformers": [
+          {
+            "id": 0,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 39.329228128019864,
+            "energy_above_sample_minimum_kcal_mol": 3.366073997312924e-08,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 1,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 39.329228095643494,
+            "energy_above_sample_minimum_kcal_mol": 1.2843699437325995e-09,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 2,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 39.329228116599964,
+            "energy_above_sample_minimum_kcal_mol": 2.2240840280574048e-08,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 3,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 39.329228094359124,
+            "energy_above_sample_minimum_kcal_mol": 0.0,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          }
+        ],
+        "selected_conformer": 2,
+        "screening": {
+          "severe_clash_atom_pairs": 0,
+          "minimum_vdw_distance_ratio": 0.9810306615170001,
+          "contained_heavy_atom_fraction": 1.0,
+          "receptor_heavy_atoms_within_4_5_angstrom": 19,
+          "passed": true
+        },
+        "atom_coordinates_angstrom": [
+          {
+            "atom_index": 0,
+            "element": "C",
+            "xyz": [
+              -5.350781501332632,
+              8.037682933665266,
+              -0.18075697410876476
+            ]
+          },
+          {
+            "atom_index": 1,
+            "element": "C",
+            "xyz": [
+              -6.124091973129492,
+              7.041520783734299,
+              -0.7712230942368902
+            ]
+          },
+          {
+            "atom_index": 2,
+            "element": "C",
+            "xyz": [
+              -7.518625966201705,
+              7.131026966792064,
+              -0.7459467928480162
+            ]
+          },
+          {
+            "atom_index": 3,
+            "element": "C",
+            "xyz": [
+              -8.164423056707392,
+              8.217158106004463,
+              -0.1317884430437691
+            ]
+          },
+          {
+            "atom_index": 4,
+            "element": "C",
+            "xyz": [
+              -9.6335759566997,
+              8.310859167520071,
+              -0.10621204389378941
+            ]
+          },
+          {
+            "atom_index": 5,
+            "element": "C",
+            "xyz": [
+              -10.294562003613471,
+              9.456166295238173,
+              -0.5808644217550065
+            ]
+          },
+          {
+            "atom_index": 6,
+            "element": "C",
+            "xyz": [
+              -11.689125091031787,
+              9.54575713134219,
+              -0.5575381572646245
+            ]
+          },
+          {
+            "atom_index": 7,
+            "element": "C",
+            "xyz": [
+              -12.44721899087005,
+              8.490295866445575,
+              -0.05724296804438413
+            ]
+          },
+          {
+            "atom_index": 8,
+            "element": "C",
+            "xyz": [
+              -11.812418335147742,
+              7.346007015675108,
+              0.41881588344622356
+            ]
+          },
+          {
+            "atom_index": 9,
+            "element": "C",
+            "xyz": [
+              -10.417805050450077,
+              7.257721431138888,
+              0.3936006753533635
+            ]
+          },
+          {
+            "atom_index": 10,
+            "element": "C",
+            "xyz": [
+              -7.365005847488662,
+              9.211106672657227,
+              0.45721224816900796
+            ]
+          },
+          {
+            "atom_index": 11,
+            "element": "C",
+            "xyz": [
+              -5.970366227327281,
+              9.122697629786666,
+              0.4339440882266501
+            ]
+          }
+        ],
+        "sdf": "\n     RDKit          3D\n\n 12 13  0  0  0  0  0  0  0  0999 V2000\n   -5.3508    8.0377   -0.1808 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.1241    7.0415   -0.7712 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.5186    7.1310   -0.7459 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.1644    8.2172   -0.1318 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.6336    8.3109   -0.1062 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.2946    9.4562   -0.5809 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -11.6891    9.5458   -0.5575 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -12.4472    8.4903   -0.0572 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -11.8124    7.3460    0.4188 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.4178    7.2577    0.3936 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.3650    9.2111    0.4572 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.9704    9.1227    0.4339 C   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  2  0\n  2  3  1  0\n  3  4  2  0\n  4  5  1  0\n  5  6  2  0\n  6  7  1  0\n  7  8  2  0\n  8  9  1  0\n  9 10  2  0\n  4 11  1  0\n 11 12  2  0\n 12  1  1  0\n 10  5  1  0\nM  END\n\n$$$$\n",
+        "residue_contacts": [
+          {
+            "id": "polymer:A:128:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 128,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 128,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.763055329801252,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:130:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 130,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 130,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.06409827474512,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:131:_:GLN",
+            "residue_name": "GLN",
+            "author_chain_id": "A",
+            "author_residue_number": 131,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 131,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.3355042491578004,
+            "contact_atom_pairs": 14,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:132:_:ASP",
+            "residue_name": "ASP",
+            "author_chain_id": "A",
+            "author_residue_number": 132,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 132,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.954449166242307,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:134:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 134,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 134,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.1053792831651315,
+            "contact_atom_pairs": 2,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:135:_:ARG",
+            "residue_name": "ARG",
+            "author_chain_id": "A",
+            "author_residue_number": 135,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 135,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.530528610389021,
+            "contact_atom_pairs": 13,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:136:_:SER",
+            "residue_name": "SER",
+            "author_chain_id": "A",
+            "author_residue_number": 136,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 136,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.3961214667172195,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:137:_:TYR",
+            "residue_name": "TYR",
+            "author_chain_id": "A",
+            "author_residue_number": 137,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 137,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.680904433969674,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:138:_:GLY",
+            "residue_name": "GLY",
+            "author_chain_id": "A",
+            "author_residue_number": 138,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 138,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.797217702560154,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:139:_:ILE",
+            "residue_name": "ILE",
+            "author_chain_id": "A",
+            "author_residue_number": 139,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 139,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.9076970441819725,
+            "contact_atom_pairs": 2,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:140:_:PRO",
+            "residue_name": "PRO",
+            "author_chain_id": "A",
+            "author_residue_number": 140,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 140,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.486476960939553,
+            "contact_atom_pairs": 1,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:141:_:PHE",
+            "residue_name": "PHE",
+            "author_chain_id": "A",
+            "author_residue_number": 141,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 141,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.635012131257624,
+            "contact_atom_pairs": 5,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:162:_:GLU",
+            "residue_name": "GLU",
+            "author_chain_id": "A",
+            "author_residue_number": 162,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 162,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.400449942988232,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:165:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 165,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 165,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.787266467857153,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          }
+        ],
+        "pose_sha256": "d62462ec46141d86db718e9a0c04c0fca3066472c69800ea2bd5c697a1649954"
+      }
+    },
+    {
+      "smiles": "c1ccc(-c2ccncc2)cc1",
+      "name": "Designed compound 12",
+      "fragment": "c1cc([*:1])ccn1",
+      "molecular_weight_Da": 155.19999999999996,
+      "logP": 2.7486000000000006,
+      "TPSA_A2": 12.89,
+      "rule_of_five_violations": 0,
+      "pains_alerts": [],
+      "pocket_pose": {
+        "status": "accepted",
+        "reason": "Passed declared geometry screen",
+        "placements_tested": 1152,
+        "conformers": [
+          {
+            "id": 0,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 30.86410673425005,
+            "energy_above_sample_minimum_kcal_mol": 1.291020623739314e-10,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 1,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 30.864106770287687,
+            "energy_above_sample_minimum_kcal_mol": 3.616673893702682e-08,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 2,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 30.864106761607772,
+            "energy_above_sample_minimum_kcal_mol": 2.7486823483968692e-08,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          },
+          {
+            "id": 3,
+            "optimization_converged": true,
+            "force_field": "MMFF94",
+            "isolated_energy_kcal_mol": 30.86410673412095,
+            "energy_above_sample_minimum_kcal_mol": 0.0,
+            "checks": {
+              "finite_coordinates": true,
+              "bond_lengths": true,
+              "aromatic_planarity": true,
+              "identity_and_stereochemistry": true
+            },
+            "valid": true
+          }
+        ],
+        "selected_conformer": 0,
+        "screening": {
+          "severe_clash_atom_pairs": 0,
+          "minimum_vdw_distance_ratio": 1.0090835429651124,
+          "contained_heavy_atom_fraction": 1.0,
+          "receptor_heavy_atoms_within_4_5_angstrom": 19,
+          "passed": true
+        },
+        "atom_coordinates_angstrom": [
+          {
+            "atom_index": 0,
+            "element": "C",
+            "xyz": [
+              -5.4028510850802345,
+              7.66881213332642,
+              0.10252983306163754
+            ]
+          },
+          {
+            "atom_index": 1,
+            "element": "C",
+            "xyz": [
+              -5.957056451467791,
+              8.80045872062955,
+              0.695014426938573
+            ]
+          },
+          {
+            "atom_index": 2,
+            "element": "C",
+            "xyz": [
+              -7.332141378350012,
+              9.034247136435278,
+              0.6069248344415358
+            ]
+          },
+          {
+            "atom_index": 3,
+            "element": "C",
+            "xyz": [
+              -8.176910556257067,
+              8.141068539089341,
+              -0.07323631959857663
+            ]
+          },
+          {
+            "atom_index": 4,
+            "element": "C",
+            "xyz": [
+              -9.624585385594454,
+              8.387525152904699,
+              -0.16497051302046106
+            ]
+          },
+          {
+            "atom_index": 5,
+            "element": "C",
+            "xyz": [
+              -10.123583628454877,
+              9.59854718416621,
+              -0.6587013983931032
+            ]
+          },
+          {
+            "atom_index": 6,
+            "element": "C",
+            "xyz": [
+              -11.495831917665999,
+              9.783870711541619,
+              -0.7276362664461276
+            ]
+          },
+          {
+            "atom_index": 7,
+            "element": "N",
+            "xyz": [
+              -12.39899770005587,
+              8.859845195747354,
+              -0.34079154140480106
+            ]
+          },
+          {
+            "atom_index": 8,
+            "element": "C",
+            "xyz": [
+              -11.905563533943134,
+              7.698061604959165,
+              0.13456014588179388
+            ]
+          },
+          {
+            "atom_index": 9,
+            "element": "C",
+            "xyz": [
+              -10.551443867032528,
+              7.419243752130226,
+              0.2384019593687871
+            ]
+          },
+          {
+            "atom_index": 10,
+            "element": "C",
+            "xyz": [
+              -7.5970680398084625,
+              7.0053622918951355,
+              -0.663129589345821
+            ]
+          },
+          {
+            "atom_index": 11,
+            "element": "C",
+            "xyz": [
+              -6.221966456289558,
+              6.770957577174995,
+              -0.5769655714834365
+            ]
+          }
+        ],
+        "sdf": "\n     RDKit          3D\n\n 12 13  0  0  0  0  0  0  0  0999 V2000\n   -5.4029    7.6688    0.1025 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.9571    8.8005    0.6950 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.3321    9.0342    0.6069 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -8.1769    8.1411   -0.0732 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -9.6246    8.3875   -0.1650 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.1236    9.5985   -0.6587 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -11.4958    9.7839   -0.7276 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -12.3990    8.8598   -0.3408 N   0  0  0  0  0  0  0  0  0  0  0  0\n  -11.9056    7.6981    0.1346 C   0  0  0  0  0  0  0  0  0  0  0  0\n  -10.5514    7.4192    0.2384 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.5971    7.0054   -0.6631 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.2220    6.7710   -0.5770 C   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  2  0\n  2  3  1  0\n  3  4  2  0\n  4  5  1  0\n  5  6  1  0\n  6  7  2  0\n  7  8  1  0\n  8  9  2  0\n  9 10  1  0\n  4 11  1  0\n 11 12  2  0\n 12  1  1  0\n 10  5  2  0\nM  END\n\n$$$$\n",
+        "residue_contacts": [
+          {
+            "id": "polymer:A:128:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 128,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 128,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.975101874378741,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:130:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 130,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 130,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.42220016871446,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:131:_:GLN",
+            "residue_name": "GLN",
+            "author_chain_id": "A",
+            "author_residue_number": 131,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 131,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.430884046081382,
+            "contact_atom_pairs": 13,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:132:_:ASP",
+            "residue_name": "ASP",
+            "author_chain_id": "A",
+            "author_residue_number": 132,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 132,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.276873152665984,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:134:_:ALA",
+            "residue_name": "ALA",
+            "author_chain_id": "A",
+            "author_residue_number": 134,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 134,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.381567664754874,
+            "contact_atom_pairs": 1,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:135:_:ARG",
+            "residue_name": "ARG",
+            "author_chain_id": "A",
+            "author_residue_number": 135,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 135,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.599408683557201,
+            "contact_atom_pairs": 13,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:136:_:SER",
+            "residue_name": "SER",
+            "author_chain_id": "A",
+            "author_residue_number": 136,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 136,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 6.194189883819546,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:137:_:TYR",
+            "residue_name": "TYR",
+            "author_chain_id": "A",
+            "author_residue_number": 137,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 137,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.58479187226072,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:138:_:GLY",
+            "residue_name": "GLY",
+            "author_chain_id": "A",
+            "author_residue_number": 138,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 138,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 5.636991360302935,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:139:_:ILE",
+            "residue_name": "ILE",
+            "author_chain_id": "A",
+            "author_residue_number": 139,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 139,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.956259775859192,
+            "contact_atom_pairs": 2,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:140:_:PRO",
+            "residue_name": "PRO",
+            "author_chain_id": "A",
+            "author_residue_number": 140,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 140,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 4.448589157375852,
+            "contact_atom_pairs": 1,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:141:_:PHE",
+            "residue_name": "PHE",
+            "author_chain_id": "A",
+            "author_residue_number": 141,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 141,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 3.6991976619812035,
+            "contact_atom_pairs": 5,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": true
+          },
+          {
+            "id": "polymer:A:162:_:GLU",
+            "residue_name": "GLU",
+            "author_chain_id": "A",
+            "author_residue_number": 162,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 162,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 8.476512742246396,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          },
+          {
+            "id": "polymer:A:165:_:LYS",
+            "residue_name": "LYS",
+            "author_chain_id": "A",
+            "author_residue_number": 165,
+            "insertion_code": "",
+            "selected_altloc": "",
+            "canonical_position": 165,
+            "mapping_status": "verified_sifts_residue",
+            "minimum_distance_angstrom": 7.836703719297807,
+            "contact_atom_pairs": 0,
+            "polar_proximity_atom_pairs": 0,
+            "within_contact_cutoff": false
+          }
+        ],
+        "pose_sha256": "1df34e9572b249a14946b49bae310c41074e83da9db69f610a3b2b07f7b2dfda"
+      }
+    }
+  ],
+  "scope": "One-site fragment assembly with structural alerts and physicochemical rules. Experimental ADMET and synthetic feasibility require separate evidence.",
+  "pocket_design": {
+    "method": "pocket-geometry-screen.v1",
+    "parameters": {
+      "version": "pocket-geometry-screen.v1",
+      "seed": 20261109,
+      "conformers": 4,
+      "orientations": 24,
+      "translation_centers": 12,
+      "minimum_vdw_distance_ratio": 0.75,
+      "minimum_contained_atom_fraction": 0.8,
+      "maximum_conformer_energy_above_sample_minimum_kcal_mol": 20.0,
+      "contact_cutoff_angstrom": 4.5,
+      "polar_proximity_cutoff_angstrom": 3.5,
+      "maximum_heavy_atoms": 60,
+      "maximum_conformer_radius_angstrom": 20.0,
+      "maximum_candidates": 24,
+      "maximum_pocket_spheres": 4096,
+      "maximum_pocket_span_angstrom": 60.0
+    },
+    "provenance": {
+      "selection": {
+        "target": "KRAS",
+        "structure_id": "7RPZ",
+        "pocket_id": 2
+      },
+      "structure_sha256": "6dae3273f94ab03890b77a28c5440416da6df9065eae8e69cb19b35a17333dff",
+      "geometry_sha256": "970372f23de525914e90dfe114cae584cc9f950e31592f659333afe3fe77def5",
+      "pocket_result_sha256": "4857000c960d53b079abc3f24e808db1403e4f606e5fcb6ba8203b03271ffa84",
+      "alpha_spheres_sha256": "5d13abe5c80c683dc617c72d8a92ee60d11bc5e1a7919e897d9b8bc0b19ea8c5",
+      "geometry_index_sha256": "b6eb101f5e7bce41327454281efa6544c93e31c1148b359cf2b8a0f719b88b74",
+      "mapping_index_sha256": "573b3e991bbf440b838c6485373318dcddcbac1b3eda4984471f812da9f5d8c8",
+      "residue_mapping": {
+        "method": "PDBe SIFTS author chain/residue/insertion code join",
+        "sifts_sha256": "0cac6d7d0c084a98048729f8de698d4cd79b23d28a0cffba8211ab5b7d507078",
+        "canonical_sequence_sha256": "1d5a9ab11f64cb886d8ffa08a153c412b2d190fcf70e5690cd4b4c7efcdee53a",
+        "source_url": "https://ftp.ebi.ac.uk/pub/databases/msd/sifts/xml/7rpz.xml.gz",
+        "coordinates_remodeled": false,
+        "artifact_sha256": "60dee9d9ba57ef9352a991bfd0dd88ba21b9bc6ade14404e1a6eb7d2c55d9225"
+      },
+      "parameters_sha256": "4671666f0d79ff5bf385f3bc743f6ef62366a79e7fdc4044ca6acc38e1c04836"
+    },
+    "pocket_residue_profile": [
+      {
+        "id": "polymer:A:128:_:LYS",
+        "residue_name": "LYS",
+        "author_chain_id": "A",
+        "author_residue_number": 128,
+        "insertion_code": "",
+        "selected_altloc": "",
+        "canonical_position": 128,
+        "mapping_status": "verified_sifts_residue",
+        "polymer": true,
+        "hydropathy": -3.9,
+        "coordinate_matches_canonical": true,
+        "construct_substitution": false,
+        "canonical_residue": "K",
+        "canonical_accession": "P01116",
+        "heavy_atom_count": 9,
+        "atom_ids": [
+          "polymer:A:128:_:LYS:N",
+          "polymer:A:128:_:LYS:CA",
+          "polymer:A:128:_:LYS:C",
+          "polymer:A:128:_:LYS:O",
+          "polymer:A:128:_:LYS:CB",
+          "polymer:A:128:_:LYS:CG",
+          "polymer:A:128:_:LYS:CD",
+          "polymer:A:128:_:LYS:CE",
+          "polymer:A:128:_:LYS:NZ"
+        ]
+      },
+      {
+        "id": "polymer:A:130:_:ALA",
+        "residue_name": "ALA",
+        "author_chain_id": "A",
+        "author_residue_number": 130,
+        "insertion_code": "",
+        "selected_altloc": "",
+        "canonical_position": 130,
+        "mapping_status": "verified_sifts_residue",
+        "polymer": true,
+        "hydropathy": 1.8,
+        "coordinate_matches_canonical": true,
+        "construct_substitution": false,
+        "canonical_residue": "A",
+        "canonical_accession": "P01116",
+        "heavy_atom_count": 5,
+        "atom_ids": [
+          "polymer:A:130:_:ALA:N",
+          "polymer:A:130:_:ALA:CA",
+          "polymer:A:130:_:ALA:C",
+          "polymer:A:130:_:ALA:O",
+          "polymer:A:130:_:ALA:CB"
+        ]
+      },
+      {
+        "id": "polymer:A:131:_:GLN",
+        "residue_name": "GLN",
+        "author_chain_id": "A",
+        "author_residue_number": 131,
+        "insertion_code": "",
+        "selected_altloc": "",
+        "canonical_position": 131,
+        "mapping_status": "verified_sifts_residue",
+        "polymer": true,
+        "hydropathy": -3.5,
+        "coordinate_matches_canonical": true,
+        "construct_substitution": false,
+        "canonical_residue": "Q",
+        "canonical_accession": "P01116",
+        "heavy_atom_count": 9,
+        "atom_ids": [
+          "polymer:A:131:_:GLN:N",
+          "polymer:A:131:_:GLN:CA",
+          "polymer:A:131:_:GLN:C",
+          "polymer:A:131:_:GLN:O",
+          "polymer:A:131:_:GLN:CB",
+          "polymer:A:131:_:GLN:CG",
+          "polymer:A:131:_:GLN:CD",
+          "polymer:A:131:_:GLN:OE1",
+          "polymer:A:131:_:GLN:NE2"
+        ]
+      },
+      {
+        "id": "polymer:A:132:_:ASP",
+        "residue_name": "ASP",
+        "author_chain_id": "A",
+        "author_residue_number": 132,
+        "insertion_code": "",
+        "selected_altloc": "",
+        "canonical_position": 132,
+        "mapping_status": "verified_sifts_residue",
+        "polymer": true,
+        "hydropathy": -3.5,
+        "coordinate_matches_canonical": true,
+        "construct_substitution": false,
+        "canonical_residue": "D",
+        "canonical_accession": "P01116",
+        "heavy_atom_count": 8,
+        "atom_ids": [
+          "polymer:A:132:_:ASP:N",
+          "polymer:A:132:_:ASP:CA",
+          "polymer:A:132:_:ASP:C",
+          "polymer:A:132:_:ASP:O",
+          "polymer:A:132:_:ASP:CB",
+          "polymer:A:132:_:ASP:CG",
+          "polymer:A:132:_:ASP:OD1",
+          "polymer:A:132:_:ASP:OD2"
+        ]
+      },
+      {
+        "id": "polymer:A:134:_:ALA",
+        "residue_name": "ALA",
+        "author_chain_id": "A",
+        "author_residue_number": 134,
+        "insertion_code": "",
+        "selected_altloc": "",
+        "canonical_position": 134,
+        "mapping_status": "verified_sifts_residue",
+        "polymer": true,
+        "hydropathy": 1.8,
+        "coordinate_matches_canonical": true,
+        "construct_substitution": false,
+        "canonical_residue": "A",
+        "canonical_accession": "P01116",
+        "heavy_atom_count": 5,
+        "atom_ids": [
+          "polymer:A:134:_:ALA:N",
+          "polymer:A:134:_:ALA:CA",
+          "polymer:A:134:_:ALA:C",
+          "polymer:A:134:_:ALA:O",
+          "polymer:A:134:_:ALA:CB"
+        ]
+      },
+      {
+        "id": "polymer:A:135:_:ARG",
+        "residue_name": "ARG",
+        "author_chain_id": "A",
+        "author_residue_number": 135,
+        "insertion_code": "",
+        "selected_altloc": "",
+        "canonical_position": 135,
+        "mapping_status": "verified_sifts_residue",
+        "polymer": true,
+        "hydropathy": -4.5,
+        "coordinate_matches_canonical": true,
+        "construct_substitution": false,
+        "canonical_residue": "R",
+        "canonical_accession": "P01116",
+        "heavy_atom_count": 11,
+        "atom_ids": [
+          "polymer:A:135:_:ARG:N",
+          "polymer:A:135:_:ARG:CA",
+          "polymer:A:135:_:ARG:C",
+          "polymer:A:135:_:ARG:O",
+          "polymer:A:135:_:ARG:CB",
+          "polymer:A:135:_:ARG:CG",
+          "polymer:A:135:_:ARG:CD",
+          "polymer:A:135:_:ARG:NE",
+          "polymer:A:135:_:ARG:CZ",
+          "polymer:A:135:_:ARG:NH1",
+          "polymer:A:135:_:ARG:NH2"
+        ]
+      },
+      {
+        "id": "polymer:A:136:_:SER",
+        "residue_name": "SER",
+        "author_chain_id": "A",
+        "author_residue_number": 136,
+        "insertion_code": "",
+        "selected_altloc": "",
+        "canonical_position": 136,
+        "mapping_status": "verified_sifts_residue",
+        "polymer": true,
+        "hydropathy": -0.8,
+        "coordinate_matches_canonical": true,
+        "construct_substitution": false,
+        "canonical_residue": "S",
+        "canonical_accession": "P01116",
+        "heavy_atom_count": 6,
+        "atom_ids": [
+          "polymer:A:136:_:SER:N",
+          "polymer:A:136:_:SER:CA",
+          "polymer:A:136:_:SER:C",
+          "polymer:A:136:_:SER:O",
+          "polymer:A:136:_:SER:CB",
+          "polymer:A:136:_:SER:OG"
+        ]
+      },
+      {
+        "id": "polymer:A:137:_:TYR",
+        "residue_name": "TYR",
+        "author_chain_id": "A",
+        "author_residue_number": 137,
+        "insertion_code": "",
+        "selected_altloc": "",
+        "canonical_position": 137,
+        "mapping_status": "verified_sifts_residue",
+        "polymer": true,
+        "hydropathy": -1.3,
+        "coordinate_matches_canonical": true,
+        "construct_substitution": false,
+        "canonical_residue": "Y",
+        "canonical_accession": "P01116",
+        "heavy_atom_count": 12,
+        "atom_ids": [
+          "polymer:A:137:_:TYR:N",
+          "polymer:A:137:_:TYR:CA",
+          "polymer:A:137:_:TYR:C",
+          "polymer:A:137:_:TYR:O",
+          "polymer:A:137:_:TYR:CB",
+          "polymer:A:137:_:TYR:CG",
+          "polymer:A:137:_:TYR:CD1",
+          "polymer:A:137:_:TYR:CD2",
+          "polymer:A:137:_:TYR:CE1",
+          "polymer:A:137:_:TYR:CE2",
+          "polymer:A:137:_:TYR:CZ",
+          "polymer:A:137:_:TYR:OH"
+        ]
+      },
+      {
+        "id": "polymer:A:138:_:GLY",
+        "residue_name": "GLY",
+        "author_chain_id": "A",
+        "author_residue_number": 138,
+        "insertion_code": "",
+        "selected_altloc": "",
+        "canonical_position": 138,
+        "mapping_status": "verified_sifts_residue",
+        "polymer": true,
+        "hydropathy": -0.4,
+        "coordinate_matches_canonical": true,
+        "construct_substitution": false,
+        "canonical_residue": "G",
+        "canonical_accession": "P01116",
+        "heavy_atom_count": 4,
+        "atom_ids": [
+          "polymer:A:138:_:GLY:N",
+          "polymer:A:138:_:GLY:CA",
+          "polymer:A:138:_:GLY:C",
+          "polymer:A:138:_:GLY:O"
+        ]
+      },
+      {
+        "id": "polymer:A:139:_:ILE",
+        "residue_name": "ILE",
+        "author_chain_id": "A",
+        "author_residue_number": 139,
+        "insertion_code": "",
+        "selected_altloc": "",
+        "canonical_position": 139,
+        "mapping_status": "verified_sifts_residue",
+        "polymer": true,
+        "hydropathy": 4.5,
+        "coordinate_matches_canonical": true,
+        "construct_substitution": false,
+        "canonical_residue": "I",
+        "canonical_accession": "P01116",
+        "heavy_atom_count": 8,
+        "atom_ids": [
+          "polymer:A:139:_:ILE:N",
+          "polymer:A:139:_:ILE:CA",
+          "polymer:A:139:_:ILE:C",
+          "polymer:A:139:_:ILE:O",
+          "polymer:A:139:_:ILE:CB",
+          "polymer:A:139:_:ILE:CG1",
+          "polymer:A:139:_:ILE:CG2",
+          "polymer:A:139:_:ILE:CD1"
+        ]
+      },
+      {
+        "id": "polymer:A:140:_:PRO",
+        "residue_name": "PRO",
+        "author_chain_id": "A",
+        "author_residue_number": 140,
+        "insertion_code": "",
+        "selected_altloc": "",
+        "canonical_position": 140,
+        "mapping_status": "verified_sifts_residue",
+        "polymer": true,
+        "hydropathy": -1.6,
+        "coordinate_matches_canonical": true,
+        "construct_substitution": false,
+        "canonical_residue": "P",
+        "canonical_accession": "P01116",
+        "heavy_atom_count": 7,
+        "atom_ids": [
+          "polymer:A:140:_:PRO:N",
+          "polymer:A:140:_:PRO:CA",
+          "polymer:A:140:_:PRO:C",
+          "polymer:A:140:_:PRO:O",
+          "polymer:A:140:_:PRO:CB",
+          "polymer:A:140:_:PRO:CG",
+          "polymer:A:140:_:PRO:CD"
+        ]
+      },
+      {
+        "id": "polymer:A:141:_:PHE",
+        "residue_name": "PHE",
+        "author_chain_id": "A",
+        "author_residue_number": 141,
+        "insertion_code": "",
+        "selected_altloc": "",
+        "canonical_position": 141,
+        "mapping_status": "verified_sifts_residue",
+        "polymer": true,
+        "hydropathy": 2.8,
+        "coordinate_matches_canonical": true,
+        "construct_substitution": false,
+        "canonical_residue": "F",
+        "canonical_accession": "P01116",
+        "heavy_atom_count": 11,
+        "atom_ids": [
+          "polymer:A:141:_:PHE:N",
+          "polymer:A:141:_:PHE:CA",
+          "polymer:A:141:_:PHE:C",
+          "polymer:A:141:_:PHE:O",
+          "polymer:A:141:_:PHE:CB",
+          "polymer:A:141:_:PHE:CG",
+          "polymer:A:141:_:PHE:CD1",
+          "polymer:A:141:_:PHE:CD2",
+          "polymer:A:141:_:PHE:CE1",
+          "polymer:A:141:_:PHE:CE2",
+          "polymer:A:141:_:PHE:CZ"
+        ]
+      },
+      {
+        "id": "polymer:A:162:_:GLU",
+        "residue_name": "GLU",
+        "author_chain_id": "A",
+        "author_residue_number": 162,
+        "insertion_code": "",
+        "selected_altloc": "",
+        "canonical_position": 162,
+        "mapping_status": "verified_sifts_residue",
+        "polymer": true,
+        "hydropathy": -3.5,
+        "coordinate_matches_canonical": true,
+        "construct_substitution": false,
+        "canonical_residue": "E",
+        "canonical_accession": "P01116",
+        "heavy_atom_count": 9,
+        "atom_ids": [
+          "polymer:A:162:_:GLU:N",
+          "polymer:A:162:_:GLU:CA",
+          "polymer:A:162:_:GLU:C",
+          "polymer:A:162:_:GLU:O",
+          "polymer:A:162:_:GLU:CB",
+          "polymer:A:162:_:GLU:CG",
+          "polymer:A:162:_:GLU:CD",
+          "polymer:A:162:_:GLU:OE1",
+          "polymer:A:162:_:GLU:OE2"
+        ]
+      },
+      {
+        "id": "polymer:A:165:_:LYS",
+        "residue_name": "LYS",
+        "author_chain_id": "A",
+        "author_residue_number": 165,
+        "insertion_code": "",
+        "selected_altloc": "",
+        "canonical_position": 165,
+        "mapping_status": "verified_sifts_residue",
+        "polymer": true,
+        "hydropathy": -3.9,
+        "coordinate_matches_canonical": false,
+        "construct_substitution": true,
+        "canonical_residue": "Q",
+        "canonical_accession": "P01116",
+        "heavy_atom_count": 9,
+        "atom_ids": [
+          "polymer:A:165:_:LYS:N",
+          "polymer:A:165:_:LYS:CA",
+          "polymer:A:165:_:LYS:C",
+          "polymer:A:165:_:LYS:O",
+          "polymer:A:165:_:LYS:CB",
+          "polymer:A:165:_:LYS:CG",
+          "polymer:A:165:_:LYS:CD",
+          "polymer:A:165:_:LYS:CE",
+          "polymer:A:165:_:LYS:NZ"
+        ]
+      }
+    ],
+    "counts": {
+      "accepted": 12,
+      "rejected": 0,
+      "unsupported": 0
+    },
+    "limitations": [
+      "Geometry-conditioned enumeration and rigid conformer placement; not a learned 3D generator, docking affinity, hit probability, or synthesis validation.",
+      "Only the selected finite conformer/orientation/translation search is tested; a rejection does not establish that a molecule cannot bind.",
+      "Protein heavy atoms and retained non-water cofactors are screened; the original bound organic ligands are excluded. Protein flexibility, waters, protonation and covalent chemistry are not modeled.",
+      "Polar distances are proximity evidence, not directional hydrogen bonds or interaction energies. Canonical residue mapping remains null when unresolved.",
+      "Packaged fpocket cavities were computed on deposited full complexes and can be ligand-influenced; this is not blind binding-site discovery.",
+      "Energy is an isolated-ligand force-field quantity relative to sampled conformers, not a binding free energy. These checks are not the full PoseBusters suite."
+    ],
+    "candidate_policy": "All original chemical candidates retained; only accepted poses pass the declared geometry filter."
+  }
+}

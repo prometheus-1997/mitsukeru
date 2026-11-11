@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    91:
+HEADER 0  - Pocket Score                      : -0.3083
+HEADER 1  - Drug Score                        : 0.0015
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.2007
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5497
+HEADER 5  - Mean B-factor of pocket residues  : 0.8280
+HEADER 6  - Hydrophobicity Score              : 4.4000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 393.6551
+HEADER 10 - Pocket volume (convex hull)       : 11.0294
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.7000
+ATOM   5689   CD LYS A 725     -36.147   9.157  13.198  0.00  0.00           C 0
+ATOM   8192  CD2 LEU A1046     -28.935   6.851  14.896  0.00  0.00           C 0
+ATOM   5423  ND1 HIS A 689     -34.428   4.699  15.322  0.81  1.09           N 0
+ATOM   5421   CG HIS A 689     -34.149   3.931  14.194  0.00  0.00           C 0
+ATOM   5424  CE1 HIS A 689     -33.379   4.548  16.137  0.00  0.00           C 0
+ATOM   5691   NZ LYS A 725     -34.753  11.204  12.857  0.00  0.00           N 0
+ATOM   5419   CB HIS A 689     -35.014   3.865  12.965  0.00  0.00           C 0
+ATOM   5422  CD2 HIS A 689     -32.938   3.324  14.358  0.00  0.00           C 0
+ATOM   8191  CD1 LEU A1046     -26.803   6.046  13.932  0.00  0.00           C 0
+ATOM   5404   OG SER A 687     -32.992   3.662   6.160  0.00  0.00           O 0
+ATOM   5402   CB SER A 687     -34.065   4.116   6.960  0.00  0.00           C 0
+ATOM   5688   CG LYS A 725     -37.330   8.419  12.567  0.00  0.00           C 0
+ATOM   5403    O SER A 687     -37.093   4.559   7.731  0.62  2.14           O 0
+ATOM   5687    O LYS A 725     -38.354   5.060  11.284  0.67  1.07           O 0
+ATOM   5704    O ASP A 727     -36.682  10.259   9.442  0.79  3.21           O 0
+ATOM   5690   CE LYS A 725     -35.785  10.319  12.273  0.00  0.00           C 0
+ATOM   5700    N ASP A 727     -37.865   7.829   7.968  0.71  1.09           N 0
+ATOM   5701   CA ASP A 727     -37.205   9.032   7.442  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    43:
+HEADER 0  - Pocket Score                      : -0.0821
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0455
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6449
+HEADER 5  - Mean B-factor of pocket residues  : 0.0949
+HEADER 6  - Hydrophobicity Score              : -27.3333
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 304.6022
+HEADER 10 - Pocket volume (convex hull)       : 5.9834
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.5333
+ATOM   1707   CD GLU A 228     -71.323  18.325 -10.235  0.00  0.00           C 0
+ATOM   1709  OE2 GLU A 228     -70.801  19.308  -9.663  0.00  0.00           O 0
+ATOM   1719   CB PRO A 230     -73.170  23.325 -15.699  0.00  0.00           C 0
+ATOM   1708  OE1 GLU A 228     -72.414  17.805  -9.909  0.00  0.00           O 0
+ATOM   1704   CB GLU A 228     -70.157  18.767 -12.452  0.00  0.00           C 0
+ATOM   1721   CG PRO A 230     -71.780  23.952 -15.796  0.00  0.00           C 0
+ATOM   1705    O GLU A 228     -68.547  20.230 -14.530  0.64  3.21           O 0
+ATOM   1722   CD PRO A 230     -70.885  22.752 -16.106  0.00  0.00           C 0
+ATOM   1716    N PRO A 230     -71.736  21.763 -16.759  0.75  1.09           N 0
+ATOM   1717   CA PRO A 230     -73.122  22.218 -16.761  0.00  0.00           C 0
+ATOM   1702   CA GLU A 228     -69.452  18.161 -13.677  0.00  0.00           C 0
+ATOM   1710    N SER A 229     -69.822  19.033 -15.937  0.72  3.28           N 0
+ATOM   1714    O SER A 229     -72.248  19.707 -17.481  0.00  0.00           O 0
+ATOM   1712    C SER A 229     -71.392  20.507 -17.101  0.00  0.00           C 0
+ATOM   1706   CG GLU A 228     -70.567  17.705 -11.419  0.00  0.00           C 0
+TER
+END

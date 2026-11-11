@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    66:
+HEADER 0  - Pocket Score                      : -0.0960
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.1011
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6177
+HEADER 5  - Mean B-factor of pocket residues  : 0.8108
+HEADER 6  - Hydrophobicity Score              : 26.2000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 181.9116
+HEADER 10 - Pocket volume (convex hull)       : 0.9615
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.5556
+ATOM   1922    O SER A 236     -55.111  14.073   4.063  0.39  1.07           O 0
+ATOM   1949  CD2 LEU A 239     -52.973  11.084   7.749  0.00  0.00           C 0
+ATOM   1923   OG SER A 236     -57.172  11.724   3.434  0.70  7.50           O 0
+ATOM   1842   NE ARG A 226     -49.085   8.368   5.455  0.35  4.37           N 0
+ATOM   1951   CA LYS A 240     -51.492  14.911   3.232  0.00  0.00           C 0
+ATOM   1953   CB LYS A 240     -52.489  14.805   2.067  0.00  0.00           C 0
+ATOM   1844  NH2 ARG A 226     -48.083   8.386   3.421  0.00  0.00           N 0
+ATOM   1955   CG LYS A 240     -51.796  14.655   0.704  0.00  0.00           C 0
+ATOM   1947   CG LEU A 239     -52.200  12.375   7.481  0.00  0.00           C 0
+ATOM   1950    N LYS A 240     -52.234  14.893   4.501  0.00  0.00           N 0
+ATOM   1979  CG2 VAL A 243     -47.867  12.600   5.901  0.00  0.00           C 0
+ATOM   1978  CG1 VAL A 243     -46.595  12.596   3.782  0.00  0.00           C 0
+ATOM   1946    O LEU A 239     -50.425  14.679   5.818  0.00  0.00           O 0
+ATOM   1976   CB VAL A 243     -47.465  13.465   4.695  0.00  0.00           C 0
+TER
+END

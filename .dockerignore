@@ -1,0 +1,13 @@
+# Copy this file to .dockerignore at the curated release build-context root.
+runtime/
+media/
+docs/
+tools/
+tests/
+**/__pycache__/
+**/*.pyc
+app/state/
+app/temp/
+app/runtime-userdata/
+app/deployment/docking/vina_1.2.7_win.exe
+*.md

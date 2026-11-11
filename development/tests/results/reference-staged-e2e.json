@@ -1,0 +1,23 @@
+{
+  "workflow": {
+    "library": [
+      "Choose a deposited ligand",
+      "Gefitinib · 2ITY",
+      "Erlotinib · 1M17",
+      "Lapatinib · 1XKK",
+      "TAK-285 · 3POZ"
+    ],
+    "screen": "2 predicted hits · 0 binding calls withheld · 2 probabilities withheld · 2 screened",
+    "screenContext": "EGFR · WT · 2ITY · Pocket 1 · Compute 3.1 s",
+    "template": {
+      "poseCount": 13,
+      "wallMs": 9295,
+      "seconds": 6.2634328082203865
+    },
+    "screenMs": 6185,
+    "screenSeconds": 3.114424344152212,
+    "poseCount": 40,
+    "dockMs": 43470,
+    "dockSeconds": 41.030185621231794
+  }
+}

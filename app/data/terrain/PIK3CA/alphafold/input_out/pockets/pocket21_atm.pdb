@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    21:
+HEADER 0  - Pocket Score                      : 0.0219
+HEADER 1  - Drug Score                        : 0.0017
+HEADER 2  - Number of alpha spheres           :    28
+HEADER 3  - Mean alpha-sphere radius          : 3.7177
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4310
+HEADER 5  - Mean B-factor of pocket residues  : 0.9089
+HEADER 6  - Hydrophobicity Score              : 10.0000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 5.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 155.1355
+HEADER 10 - Pocket volume (convex hull)       : 5.5913
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.3929
+ATOM    947   CD ARG A 115       0.542  26.335   6.507  0.00  0.00           C 0
+ATOM    679    N ASP A  84      -0.534  32.538   9.719  0.00  0.00           N 0
+ATOM    682   CB ASP A  84      -1.883  30.646  10.528  0.00  0.00           C 0
+ATOM    711  NH1 ARG A  87       2.538  27.124  10.083  0.59  1.09           N 0
+ATOM    668    N PHE A  83       1.669  33.278   8.142  0.00  0.00           N 0
+ATOM    959  OE1 GLU A 116      -6.052  26.880   5.859  0.53  6.43           O 0
+ATOM    949  NH1 ARG A 115      -0.890  24.784   8.471  0.00  0.00           N 0
+ATOM    686  OD2 ASP A  84      -2.958  28.846  11.621  0.73  6.43           O 0
+ATOM    652    O GLU A  81       3.729  31.794   6.212  0.66  3.21           O 0
+ATOM    944   CB ARG A 115       1.054  27.121   4.127  0.00  0.00           C 0
+ATOM    658   CA PHE A  82       3.736  32.259   8.963  0.00  0.00           C 0
+ATOM    923  CG2 ILE A 112      -4.152  30.170   4.778  0.00  0.00           C 0
+ATOM    957   CG GLU A 116      -4.223  25.520   5.090  0.00  0.00           C 0
+ATOM    922  CG1 ILE A 112      -2.721  32.246   4.666  0.00  0.00           C 0
+ATOM    946   CG ARG A 115       1.632  26.671   5.478  0.00  0.00           C 0
+ATOM    646  OE1 GLU A  80       3.928  26.998   7.789  0.00  0.00           O 0
+ATOM    671   CB PHE A  83      -0.191  34.122   6.786  0.00  0.00           C 0
+ATOM    918   CA ILE A 112      -2.124  30.246   3.223  0.00  0.00           C 0
+ATOM    912    O LYS A 111       0.206  29.563   1.797  0.47  2.14           O 0
+ATOM    675  CD2 PHE A  83       1.543  34.153   4.949  0.00  0.00           C 0
+TER
+END

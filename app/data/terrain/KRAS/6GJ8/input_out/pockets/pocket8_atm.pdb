@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     8:
+HEADER 0  - Pocket Score                      : 0.0037
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.1110
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5919
+HEADER 5  - Mean B-factor of pocket residues  : 0.3366
+HEADER 6  - Hydrophobicity Score              : -29.4000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 161.0276
+HEADER 10 - Pocket volume (convex hull)       : 0.4309
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0625
+ATOM   1356   CA HIS A 166      24.228   1.867  -8.208  0.00  0.00           C 0
+ATOM    900  OD2 ASP A 108      20.441  -1.176  -5.129  0.41  9.64           O 0
+ATOM   1349    O LYS A 165      26.833   1.033  -7.465  0.00  0.00           O 0
+ATOM    899  OD1 ASP A 108      19.870   0.182  -3.508  0.00  0.00           O 0
+ATOM   1355    N HIS A 166      25.348   2.716  -7.793  0.00  0.00           N 0
+ATOM   1362  CD2 HIS A 166      20.917   1.205  -7.734  0.00  0.00           C 0
+ATOM    896    O ASP A 108      18.914   2.447  -5.117  0.43  3.21           O 0
+ATOM   1359   CB HIS A 166      22.941   2.689  -8.325  0.00  0.00           C 0
+ATOM   1321    O GLU A 162      24.422   5.442  -6.786  0.00  0.00           O 0
+ATOM   1325  OE1 GLU A 162      23.380   6.416  -2.196  0.38  6.43           O 0
+ATOM    909   CA PRO A 110      19.755   6.515  -6.298  0.00  0.00           C 0
+ATOM   1350   CB LYS A 165      27.475   3.579  -5.552  0.00  0.00           C 0
+ATOM   1348    C LYS A 165      26.558   2.229  -7.455  0.00  0.00           C 0
+TER
+END

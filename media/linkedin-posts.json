@@ -1,0 +1,52 @@
+[
+  {
+    "image": "01_docking_progress.png",
+    "title": "What docking gets right in BRAF 5FD2",
+    "text": "Docking predicts how a molecule sits in a protein pocket. In BRAF 5FD2, Mitsukeruâ€™s first predicted pose was 0.58 Ã… RMSD from the experimental ligand after mapping it into the receptor frame. Vina E8 returned 8.55 Ã… on the same case. The figure overlays the actual coordinates. Across six known-pocket cases, Mitsukeru recovered 5 valid first poses and Vina E8 recovered 4. A valid result requires RMSD of 2 Ã… or less and passing all physical checks.\n\n#Mitsukeru #Oncology #DrugDiscovery"
+  },
+  {
+    "image": "02_functional_hit_ranking.png",
+    "title": "Measured ESR1 active recovery",
+    "text": "On a scaffold-held-out ESR1 antagonist subset, the assay-specific classifier recovered 4 measured actives in the first 25 compounds. Precision in that shortlist was 16%; the complete test set contained 16 actives among 482 compounds (3.32%). Enrichment was 4.82Ã—. Average precision was 0.152 versus 0.056 for the earlier affinity-based ranking on the same molecules. This is retrospective functional-assay ranking, not experimental confirmation of newly generated hits.\n\n#Mitsukeru #Oncology #DrugDiscovery"
+  },
+  {
+    "image": "03_adaptive_compute.png",
+    "title": "CPU timing under matched conditions",
+    "text": "The same 80 saved poses retained their complete ranking in CPU thread-comparison tests. Standalone one-thread scoring took 41.5 s versus 64.4 s with four threads. In the app-worker context, one thread was slower: 81.7 s versus 72.5 s. The application retains the measured adaptive configuration rather than applying the standalone setting everywhere. These are scoring-stage timings, not end-to-end docking or GPU throughput.\n\n#Mitsukeru #Oncology #DrugDiscovery"
+  },
+  {
+    "image": "04_real_onco_architecture.png",
+    "title": "Onco neural architecture",
+    "text": "The saved Onco affinity branch contains 744,449 learned parameters: 2,100 â†’ 320 â†’ 224 â†’ 1. Inputs combine 2,048 molecular fingerprint bits, 10 target-identity features and 42 mutation-context features. Training uses explicit backpropagation and Adam. Target-specific kernels and calibration form separate parts of the hybrid predictor. The diagram is generated from the saved tensor shapes.\n\n#Mitsukeru #Oncology #DrugDiscovery"
+  },
+  {
+    "image": "05_research_capabilities.png",
+    "title": "Internal prediction benchmarks",
+    "text": "Two separate internal tests describe current prediction performance. The biochemical binding classifier reached 83.1% balanced accuracy on 220 held-out compoundâ€“target pairs. The PTEN activity model reached 74.5% on 335 variants at held-out residue positions. The endpoints and cohorts differ, so the percentages are reported separately. External assay transfer and prospective confirmation remain validation work.\n\n#Mitsukeru #Oncology #DrugDiscovery"
+  },
+  {
+    "image": "06_v1_v2_capabilities.png",
+    "title": "V1 to V2 implementation comparison",
+    "text": "V2 now has a verified ten-family oncology panel, 23 source-bound protein structures, residue and pocket inspection, queued pocket-guided fragment placement, candidate profiling and native docking. A real 200-fragment request produced 30 distinct designs; cancellation published no partial scientific result, and a fresh run completed all 30. This figure compares the originally reported V1 gaps with verified V2 capabilities; it does not invent a controlled numeric V1 accuracy baseline.\n\n#Mitsukeru #Oncology #DrugDiscovery"
+  },
+  {
+    "image": "07_matched_docking_baselines.png",
+    "title": "First-pose recovery by case",
+    "text": "On six known-pocket cases, Mitsukeru and template CNN ranking each placed 5 valid poses first. The three tested Vina configurations each placed 4 first. The table shows the result for each protein structure, including MST3 4W8E, which every method missed. The methods share the test cases and success criterion, with different search budgets and receptor pools.\n\n#Mitsukeru #Oncology #DrugDiscovery"
+  },
+  {
+    "image": "08_neural_training_history.png",
+    "title": "Recorded Onco optimization history",
+    "text": "The training plot contains the saved validation-loss history, not a reconstructed illustration. Training recorded 44 epochs and retained epoch 26 with the lowest validation MSE (1.252 pKdÂ²). The complete cohort has 432 training, 142 validation, 186 calibration and 141 test pairs. Final affinity estimates are available only where per-row support requirements pass; the reported hybrid test covers 50 supported pairs.\n\n#Mitsukeru #Oncology #DrugDiscovery"
+  },
+  {
+    "image": "10_mapk1_scaffold_screening.png",
+    "title": "MAPK1 screening across held-out scaffolds",
+    "text": "A new MAPK1 functional-inhibition experiment trained on 38,114 compounds and evaluated 11,464 compounds on held-out molecular scaffolds. The selected model recovered 8 measured actives in its top 115, versus 6 for nearest-active similarity. Enrichment was 11.73�, with AUROC 0.683. The shortlist also contained 107 inactives. It is an assay-specific retrospective result and remains a research experiment."
+  },
+  {
+    "image": "11_egfr_erlotinib_transfer.png",
+    "title": "EGFR scaffold transfer across three ligands",
+    "text": "A Gefitinib scaffold prior moved predicted poses closer to the independently deposited ligand geometries in three EGFR cases. First-pose RMSDs changed from 9.33 to 1.24 � for Erlotinib, 8.46 to 2.77 � for Lapatinib and 9.51 to 3.69 � for TAK-285. Erlotinib passed the configured physical checks. The two follow-ups stayed above 2 � and retained protein-overlap issues. Compute was faster on these cases. This known-pocket result supports further receptor-conformation work and does not establish broad unseen-target accuracy."
+  }
+]

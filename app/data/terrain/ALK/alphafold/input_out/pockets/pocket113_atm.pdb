@@ -1,0 +1,56 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   113:
+HEADER 0  - Pocket Score                      : -0.2525
+HEADER 1  - Drug Score                        : 0.0019
+HEADER 2  - Number of alpha spheres           :    53
+HEADER 3  - Mean alpha-sphere radius          : 4.0907
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4909
+HEADER 5  - Mean B-factor of pocket residues  : 0.5472
+HEADER 6  - Hydrophobicity Score              : 14.0833
+HEADER 7  - Polarity Score                    :     9
+HEADER 8  - Amino Acid based volume Score     : 4.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 675.7581
+HEADER 10 - Pocket volume (convex hull)       : 97.5487
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 20.5455
+HEADER 13 - Number of apolar alpha sphere     :    22
+HEADER 14 - Proportion of apolar alpha sphere : 0.4151
+ATOM   9207   NE ARG A1209      -6.392  11.901  16.105  0.00  0.00           N 0
+ATOM   9236  NH2 ARG A1212      -2.314  13.519  14.094  0.35  1.09           N 0
+ATOM   9209  NH2 ARG A1209      -8.277  13.187  16.134  0.00  0.00           N 0
+ATOM   9235  NH1 ARG A1212      -2.434  15.573  14.943  0.00  0.00           N 0
+ATOM  10139  CD1 TYR A1327      -3.102  14.736   9.702  0.00  0.00           C 0
+ATOM   7679  CD2 HIS A1010     -14.695  18.373   9.550  0.00  0.00           C 0
+ATOM  11540  CE2 TYR A1507     -14.505  12.040   9.484  0.00  0.00           C 0
+ATOM  11541   OH TYR A1507     -13.781  13.712   7.956  0.40  4.29           O 0
+ATOM  11542   CZ TYR A1507     -13.471  12.670   8.766  0.00  0.00           C 0
+ATOM  10141  CE1 TYR A1327      -2.872  16.017  10.245  0.00  0.00           C 0
+ATOM  11539  CE1 TYR A1507     -12.141  12.211   8.899  0.00  0.00           C 0
+ATOM   7671  OD1 ASP A1009      -9.558  20.627  11.324  0.00  0.00           O 0
+ATOM  10145    N MET A1328      -5.194  10.710   9.048  0.55  1.09           N 0
+ATOM   9210   CZ ARG A1209      -7.710  12.013  16.144  0.00  0.00           C 0
+ATOM  11537  CD1 TYR A1507     -11.857  11.117   9.744  0.00  0.00           C 0
+ATOM  10148   CB MET A1328      -7.340  10.498   7.898  0.00  0.00           C 0
+ATOM   9208  NH1 ARG A1209      -8.492  10.969  16.189  0.40  1.09           N 0
+ATOM   7673    N HIS A1010     -13.281  21.713  11.367  0.44  1.09           N 0
+ATOM   7677    O HIS A1010     -14.983  21.321  14.035  0.00  0.00           O 0
+ATOM   7676   CB HIS A1010     -15.049  19.996  11.504  0.00  0.00           C 0
+ATOM  11575  CE1 PHE A1511     -12.403  13.894  16.536  0.00  0.00           C 0
+ATOM  10132    O GLY A1326      -4.008   9.664  12.769  0.67  1.07           O 0
+ATOM   7668   CB ASP A1009     -10.394  22.602  12.359  0.00  0.00           C 0
+ATOM   7670   CG ASP A1009      -9.291  21.571  12.102  0.00  0.00           C 0
+ATOM  11534   CB TYR A1507     -12.610   9.291  11.351  0.00  0.00           C 0
+ATOM  11552   OG SER A1509     -11.383   9.089  15.173  0.00  0.00           O 0
+ATOM  10134   CA TYR A1327      -3.339  11.269  10.555  0.00  0.00           C 0
+ATOM   9173   CE LYS A1205      -6.528   7.084  12.254  0.00  0.00           C 0
+ATOM  10152   CE MET A1328      -9.640   8.151   8.767  0.00  0.00           C 0
+ATOM  11577   CZ PHE A1511     -12.624  12.975  15.496  0.00  0.00           C 0
+ATOM  11515  ND2 ASN A1504     -16.354  11.496  12.998  0.33  7.66           N 0
+ATOM  11538  CD2 TYR A1507     -14.213  10.957  10.331  0.00  0.00           C 0
+ATOM  11536   CG TYR A1507     -12.895  10.487  10.460  0.00  0.00           C 0
+ATOM  11535    O TYR A1507     -11.002   6.723  11.560  0.72  2.14           O 0
+TER
+END

@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    49:
+HEADER 0  - Pocket Score                      : -0.1348
+HEADER 1  - Drug Score                        : 0.0012
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.8210
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4553
+HEADER 5  - Mean B-factor of pocket residues  : 0.8250
+HEADER 6  - Hydrophobicity Score              : 9.8000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 223.5595
+HEADER 10 - Pocket volume (convex hull)       : 3.3200
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.6190
+ATOM   4792   CB THR A 625     -37.160 -11.830 -24.429  0.00  0.00           C 0
+ATOM   4793    O THR A 625     -34.207 -12.381 -24.437  0.73  4.29           O 0
+ATOM   4790   CA THR A 625     -36.204 -11.847 -25.633  0.00  0.00           C 0
+ATOM   4642   CB LEU A 606     -31.826  -8.353 -23.919  0.00  0.00           C 0
+ATOM   4644   CG LEU A 606     -31.703  -8.546 -22.398  0.00  0.00           C 0
+ATOM   4635   CB THR A 605     -34.968  -3.648 -24.711  0.00  0.00           C 0
+ATOM   4794  CG2 THR A 625     -38.231 -10.748 -24.568  0.00  0.00           C 0
+ATOM   4637  CG2 THR A 605     -36.338  -3.052 -24.384  0.00  0.00           C 0
+ATOM   4772    O PRO A 622     -38.715  -8.261 -28.204  0.62  7.50           O 0
+ATOM   4643    O LEU A 606     -32.637  -7.255 -26.626  0.61  7.50           O 0
+ATOM   4645  CD1 LEU A 606     -31.746 -10.044 -22.089  0.00  0.00           C 0
+ATOM   4639    N LEU A 606     -32.931  -6.129 -23.929  0.51  1.09           N 0
+ATOM   4628    O ASN A 604     -34.587  -4.135 -20.681  0.00  0.00           O 0
+ATOM   4633   CA THR A 605     -34.206  -4.089 -23.449  0.00  0.00           C 0
+TER
+END

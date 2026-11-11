@@ -1,0 +1,11 @@
+{
+  "ESR1": {
+    "tested": 2,
+    "archivedScoreParity": true
+  },
+  "ERBB2": {
+    "reference": "3PP0",
+    "waterComponents": 1,
+    "waterToggle": true
+  }
+}

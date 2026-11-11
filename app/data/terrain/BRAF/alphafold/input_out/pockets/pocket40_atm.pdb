@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    40:
+HEADER 0  - Pocket Score                      : -0.1407
+HEADER 1  - Drug Score                        : 0.0079
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 4.0565
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5650
+HEADER 5  - Mean B-factor of pocket residues  : 0.7369
+HEADER 6  - Hydrophobicity Score              : 48.6667
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 359.7772
+HEADER 10 - Pocket volume (convex hull)       : 26.8880
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 15.0000
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.6667
+ATOM   5601    O PRO A 722     -11.237   8.001 -27.912  0.72  3.21           O 0
+ATOM   5618  CG1 ILE A 724     -14.365   5.313 -28.359  0.00  0.00           C 0
+ATOM   4227  CG2 ILE A 551     -12.243   3.928 -22.761  0.00  0.00           C 0
+ATOM   4226  CG1 ILE A 551     -11.646   6.264 -22.106  0.00  0.00           C 0
+ATOM   5620  CD1 ILE A 724     -14.492   3.823 -28.016  0.00  0.00           C 0
+ATOM   4221    N ILE A 551      -9.342   3.161 -22.291  0.00  0.00           N 0
+ATOM   4213    N MET A 550      -8.807   0.413 -22.885  0.68  2.19           N 0
+ATOM   4216   CB MET A 550      -6.811   1.556 -23.708  0.00  0.00           C 0
+ATOM   4207   CB GLU A 549     -11.934  -0.021 -23.163  0.00  0.00           C 0
+ATOM   5616   CB ILE A 724     -15.712   6.078 -28.422  0.00  0.00           C 0
+ATOM   5602   CG PRO A 722      -8.623   7.746 -29.728  0.00  0.00           C 0
+ATOM   5613    N ILE A 724     -14.552   8.187 -27.724  0.00  0.00           N 0
+ATOM   4224   CB ILE A 551     -11.073   4.912 -22.587  0.00  0.00           C 0
+ATOM   4212  OE2 GLU A 549     -14.016   1.433 -24.123  0.72  7.50           O 0
+ATOM   4210   CD GLU A 549     -14.057   0.243 -24.519  0.00  0.00           C 0
+ATOM   5596  CD2 LEU A 721      -5.852   7.286 -24.956  0.00  0.00           C 0
+ATOM   5595  CD1 LEU A 721      -7.190   7.760 -22.925  0.00  0.00           C 0
+ATOM   5592   CB LEU A 721      -7.694   9.037 -25.013  0.00  0.00           C 0
+ATOM   5603   CD PRO A 722      -7.760   8.484 -28.704  0.00  0.00           C 0
+TER
+END

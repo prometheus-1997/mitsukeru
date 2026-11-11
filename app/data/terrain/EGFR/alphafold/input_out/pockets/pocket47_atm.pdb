@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    47:
+HEADER 0  - Pocket Score                      : -0.1299
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.8963
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5113
+HEADER 5  - Mean B-factor of pocket residues  : 0.9704
+HEADER 6  - Hydrophobicity Score              : 27.8571
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 237.1506
+HEADER 10 - Pocket volume (convex hull)       : 8.2395
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1429
+ATOM   4465  NE2 GLN A 581     -14.748  -9.385 -48.021  0.00  0.00           N 0
+ATOM   4471    O CYS A 582     -14.462  -9.625 -43.274  0.00  0.00           O 0
+ATOM   4717  CD2 HIS A 615     -20.831 -13.701 -44.496  0.00  0.00           C 0
+ATOM   4720  NE2 HIS A 615     -20.443 -15.047 -44.466  0.61  7.66           N 0
+ATOM   4477    O ALA A 583     -14.224 -13.200 -41.373  0.00  0.00           O 0
+ATOM   4507  CD1 ILE A 586     -19.786  -6.305 -43.802  0.00  0.00           C 0
+ATOM   4463   CG GLN A 581     -14.156  -7.562 -46.516  0.00  0.00           C 0
+ATOM   4505  CG1 ILE A 586     -19.759  -6.817 -42.357  0.00  0.00           C 0
+ATOM   4714   CB HIS A 615     -21.116 -11.826 -42.744  0.00  0.00           C 0
+ATOM   4482    O HIS A 584     -18.400 -12.405 -40.755  0.65  4.29           O 0
+ATOM   4719  CE1 HIS A 615     -20.195 -15.333 -43.178  0.00  0.00           C 0
+ATOM   4710    O GLY A 614     -22.196 -10.017 -45.073  0.75  7.50           O 0
+ATOM   4718  ND1 HIS A 615     -20.404 -14.256 -42.403  0.55  1.09           N 0
+ATOM   4716   CG HIS A 615     -20.813 -13.226 -43.212  0.00  0.00           C 0
+ATOM   4467    N CYS A 582     -14.400  -6.790 -43.257  0.77  1.09           N 0
+ATOM   4470   CB CYS A 582     -15.846  -7.395 -41.386  0.00  0.00           C 0
+TER
+END

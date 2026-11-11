@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    25:
+HEADER 0  - Pocket Score                      : -0.0718
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8592
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4743
+HEADER 5  - Mean B-factor of pocket residues  : 0.9366
+HEADER 6  - Hydrophobicity Score              : 16.0000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 284.1182
+HEADER 10 - Pocket volume (convex hull)       : 7.0154
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0625
+ATOM   5237    N ASP A 677       9.297  -5.373 -16.059  0.43  2.19           N 0
+ATOM   5071  CD1 TYR A 656       9.979  -7.965 -11.057  0.00  0.00           C 0
+ATOM   5065    N TYR A 656       7.463  -9.374 -12.383  0.28  2.19           N 0
+ATOM   5066   CA TYR A 656       8.396 -10.474 -12.086  0.00  0.00           C 0
+ATOM   5240   CB ASP A 677       9.689  -6.928 -17.908  0.00  0.00           C 0
+ATOM   5090  OD1 ASN A 658      10.319 -12.298 -15.137  0.58  6.43           O 0
+ATOM   5222  CD1 LEU A 674      13.677  -8.627 -12.029  0.00  0.00           C 0
+ATOM   5228    O SER A 675      11.874  -5.321 -13.818  0.56  5.36           O 0
+ATOM   5089  ND2 ASN A 658      12.176 -13.478 -15.173  0.00  0.00           N 0
+ATOM   5244  OD2 ASP A 677       9.621  -8.209 -19.897  0.24  4.29           O 0
+ATOM   5003   OH TYR A 647       5.868  -6.846 -16.421  0.25  1.07           O 0
+ATOM   5267   NZ LYS A 680       6.830 -11.362 -18.018  0.68  4.37           N 0
+ATOM   5088   CG ASN A 658      10.881 -13.366 -15.346  0.00  0.00           C 0
+ATOM   5266   CE LYS A 680       7.139 -10.308 -19.020  0.00  0.00           C 0
+ATOM   5086   CB ASN A 658      10.105 -14.600 -15.771  0.00  0.00           C 0
+TER
+END

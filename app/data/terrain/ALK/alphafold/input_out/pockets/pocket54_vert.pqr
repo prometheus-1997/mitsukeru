@@ -1,0 +1,68 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    54:
+HEADER 0  - Pocket Score                      : -0.1062
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of V. Vertices             :    46
+HEADER 3  - Mean alpha-sphere radius          : 3.8176
+HEADER 4  - Mean alpha-sphere SA              : 0.4442
+HEADER 5  - Mean B-factor                     : 0.6995
+HEADER 6  - Hydrophobicity Score              : 24.2143
+HEADER 7  - Polarity Score                    :     9
+HEADER 8  - Volume Score                      : 4.5000
+HEADER 9  - Real volume (approximation)       : 376.8817
+HEADER 10 - Charge Score                      :     4
+HEADER 11 - Local hydrophobic density Score   : 3.2000
+HEADER 12 - Number of apolar alpha sphere     :     5
+HEADER 13 - Proportion of apolar alpha sphere : 0.1087
+ATOM      1    O STP    54     -16.622 -36.132 -48.710    0.00     3.82
+ATOM      2    O STP    54     -23.712 -31.467 -49.812    0.00     3.85
+ATOM      3    O STP    54     -23.930 -31.198 -49.708    0.00     3.82
+ATOM      4    C STP    54     -23.937 -30.992 -49.618    0.00     3.69
+ATOM      5    O STP    54     -23.984 -31.117 -49.611    0.00     3.77
+ATOM      6    O STP    54     -23.880 -31.391 -49.931    0.00     3.92
+ATOM      7    O STP    54     -16.117 -36.903 -47.904    0.00     3.97
+ATOM      8    O STP    54     -15.926 -37.686 -48.238    0.00     3.96
+ATOM      9    O STP    54     -15.880 -37.947 -48.116    0.00     3.81
+ATOM     10    O STP    54     -15.688 -37.922 -48.267    0.00     3.85
+ATOM     11    O STP    54     -15.649 -37.943 -48.266    0.00     3.83
+ATOM     12    O STP    54     -15.720 -37.856 -48.284    0.00     3.89
+ATOM     13    O STP    54     -15.714 -37.858 -48.285    0.00     3.89
+ATOM     14    O STP    54     -15.817 -37.793 -48.407    0.00     3.86
+ATOM     15    O STP    54     -15.978 -37.647 -48.261    0.00     3.97
+ATOM     16    O STP    54     -16.540 -36.338 -50.344    0.00     3.44
+ATOM     17    O STP    54     -16.902 -36.446 -48.598    0.00     4.16
+ATOM     18    O STP    54     -16.766 -36.683 -48.358    0.00     4.19
+ATOM     19    O STP    54     -22.556 -32.631 -49.098    0.00     3.65
+ATOM     20    O STP    54     -22.567 -32.565 -48.832    0.00     3.48
+ATOM     21    O STP    54     -23.303 -33.892 -49.901    0.00     3.78
+ATOM     22    O STP    54     -22.488 -34.373 -49.821    0.00     3.64
+ATOM     23    O STP    54     -20.676 -32.716 -48.918    0.00     3.45
+ATOM     24    O STP    54     -21.483 -32.942 -48.853    0.00     3.59
+ATOM     25    O STP    54     -20.746 -34.086 -49.084    0.00     3.73
+ATOM     26    C STP    54     -21.600 -32.844 -48.611    0.00     3.42
+ATOM     27    O STP    54     -17.304 -37.831 -48.317    0.00     3.50
+ATOM     28    O STP    54     -17.296 -36.224 -47.952    0.00     4.07
+ATOM     29    C STP    54     -17.511 -36.281 -49.205    0.00     3.85
+ATOM     30    O STP    54     -16.988 -36.436 -48.551    0.00     4.19
+ATOM     31    O STP    54     -16.892 -36.611 -48.369    0.00     4.21
+ATOM     32    O STP    54     -17.715 -35.695 -47.939    0.00     4.03
+ATOM     33    O STP    54     -17.764 -35.603 -48.041    0.00     4.04
+ATOM     34    C STP    54     -18.585 -35.566 -47.656    0.00     3.58
+ATOM     35    C STP    54     -18.297 -35.254 -48.240    0.00     3.89
+ATOM     36    O STP    54     -18.760 -35.605 -50.017    0.00     3.61
+ATOM     37    O STP    54     -19.115 -34.820 -48.794    0.00     3.81
+ATOM     38    O STP    54     -22.450 -36.342 -52.163    0.00     4.38
+ATOM     39    O STP    54     -21.932 -35.257 -50.435    0.00     3.70
+ATOM     40    O STP    54     -20.357 -35.559 -50.980    0.00     3.61
+ATOM     41    O STP    54     -20.515 -34.476 -49.074    0.00     3.81
+ATOM     42    O STP    54     -20.734 -34.497 -49.256    0.00     3.81
+ATOM     43    O STP    54     -20.918 -34.558 -49.347    0.00     3.77
+ATOM     44    O STP    54     -17.130 -36.205 -47.624    0.00     3.89
+ATOM     45    O STP    54     -17.502 -35.672 -47.521    0.00     3.79
+ATOM     46    O STP    54     -16.223 -36.622 -47.291    0.00     3.69
+TER
+END

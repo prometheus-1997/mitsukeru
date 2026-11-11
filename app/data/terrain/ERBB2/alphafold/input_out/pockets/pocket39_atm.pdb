@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    39:
+HEADER 0  - Pocket Score                      : -0.0214
+HEADER 1  - Drug Score                        : 0.0034
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.8175
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5412
+HEADER 5  - Mean B-factor of pocket residues  : 0.4581
+HEADER 6  - Hydrophobicity Score              : 0.7500
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 6.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 184.5557
+HEADER 10 - Pocket volume (convex hull)       : 4.4978
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 19.0000
+HEADER 13 - Number of apolar alpha sphere     :    20
+HEADER 14 - Proportion of apolar alpha sphere : 0.8333
+ATOM   5251  CE1 TYR A 685       2.258 -17.808  30.578  0.00  0.00           C 0
+ATOM   5237   CB LYS A 684      -2.684 -18.017  26.095  0.00  0.00           C 0
+ATOM   5254   CZ TYR A 685       1.216 -18.297  31.396  0.00  0.00           C 0
+ATOM   5278  NH1 ARG A 688       0.689 -12.832  28.434  0.00  0.00           N 0
+ATOM   5249  CD1 TYR A 685       2.537 -18.437  29.348  0.00  0.00           C 0
+ATOM   5248   CG TYR A 685       1.790 -19.559  28.934  0.00  0.00           C 0
+ATOM   5240   CD LYS A 684      -4.840 -16.783  26.583  0.00  0.00           C 0
+ATOM   5253   OH TYR A 685       0.926 -17.697  32.582  0.64  8.57           O 0
+ATOM   5276   CD ARG A 688       1.387 -14.274  26.034  0.00  0.00           C 0
+ATOM   5236    C LYS A 684      -0.317 -18.526  25.385  0.00  0.00           C 0
+ATOM   5252  CE2 TYR A 685       0.474 -19.426  30.990  0.00  0.00           C 0
+ATOM   5250  CD2 TYR A 685       0.776 -20.064  29.772  0.00  0.00           C 0
+ATOM   5280   CZ ARG A 688       0.090 -12.564  27.307  0.00  0.00           C 0
+ATOM   5279  NH2 ARG A 688      -0.771 -11.585  27.296  0.00  0.00           N 0
+ATOM   5277   NE ARG A 688       0.350 -13.237  26.201  0.55  2.19           N 0
+ATOM   5211   CG LYS A 681      -4.240 -20.348  31.174  0.00  0.00           C 0
+ATOM   5213   CE LYS A 681      -4.512 -19.217  33.427  0.00  0.00           C 0
+ATOM   5210    O LYS A 681      -1.509 -20.778  27.792  0.00  0.00           O 0
+ATOM   5238    O LYS A 684       0.226 -17.499  25.003  0.69  1.07           O 0
+TER
+END

@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    79:
+HEADER 0  - Pocket Score                      : -0.1402
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of V. Vertices             :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.9644
+HEADER 4  - Mean alpha-sphere SA              : 0.5622
+HEADER 5  - Mean B-factor                     : 0.8946
+HEADER 6  - Hydrophobicity Score              : 3.5833
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Volume Score                      : 3.6667
+HEADER 9  - Real volume (approximation)       : 444.4635
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 4.0000
+HEADER 12 - Number of apolar alpha sphere     :     5
+HEADER 13 - Proportion of apolar alpha sphere : 0.2174
+ATOM      1    O STP    79       3.893   9.773   6.846    0.00     4.03
+ATOM      2    C STP    79       6.070   6.045  10.856    0.00     3.54
+ATOM      3    C STP    79       5.847   6.028  11.122    0.00     3.43
+ATOM      4    O STP    79       7.941  12.587   8.819    0.00     3.45
+ATOM      5    O STP    79       7.778  12.809   8.716    0.00     3.46
+ATOM      6    C STP    79       5.184   8.291   7.561    0.00     3.86
+ATOM      7    O STP    79       7.604   6.275  11.303    0.00     3.54
+ATOM      8    O STP    79       7.690   6.219  11.389    0.00     3.47
+ATOM      9    O STP    79       6.517   7.925   8.227    0.00     4.31
+ATOM     10    O STP    79       6.882   8.121   8.183    0.00     4.56
+ATOM     11    C STP    79       6.607   7.667   8.774    0.00     4.17
+ATOM     12    C STP    79       7.006   8.138   8.258    0.00     4.61
+ATOM     13    O STP    79       6.256   5.733  10.528    0.00     3.48
+ATOM     14    O STP    79       6.456   6.080  10.528    0.00     3.72
+ATOM     15    O STP    79       8.036   6.284  10.322    0.00     4.20
+ATOM     16    O STP    79       9.118   5.836  10.135    0.00     4.49
+ATOM     17    O STP    79       8.346  11.168   8.927    0.00     3.90
+ATOM     18    O STP    79       8.493  10.986   9.924    0.00     3.42
+ATOM     19    O STP    79       8.564  10.274  10.263    0.00     3.72
+ATOM     20    O STP    79       8.919  10.050  10.901    0.00     3.57
+ATOM     21    O STP    79       9.188   9.204   9.705    0.00     4.37
+ATOM     22    O STP    79       8.358   9.937   8.727    0.00     4.67
+ATOM     23    O STP    79      10.000   7.231   8.937    0.00     5.21
+TER
+END

@@ -1,0 +1,434 @@
+{
+  "schema": "mitsukeru.gpu-parity.v1",
+  "binary_sha256": "3340c1f49cd3c7c84d8699182a1c6af13c7fa2a22448d1204640446106f72172",
+  "model": "default",
+  "seed": 20261106,
+  "cpu_threads": 4,
+  "repeats_per_backend": 2,
+  "coordinate_tolerance_angstrom": 0.00011,
+  "comparison": "Score-only same inputs, same flags, no search; CPU adds --no_gpu, CUDA omits it. First and second wall times reported separately; validate inputs and identity/coordinates, full and pairwise ordering, numeric errors. Historical CPU data context only, not device ground truth.",
+  "frames": [
+    {
+      "name": "aura",
+      "receptor": "aura-receptor.pdb",
+      "receptor_sha256": "1e3ac2eb356e8fc65b10d232f47ee7853a9356a047d17358fbc66664e2fd93ba",
+      "poses": "aura-poses.sdf",
+      "poses_sha256": "878047359be6c219a645efc42ee06cc55ffbff68daba0c42783fe2222deeaeab",
+      "pose_count": 40,
+      "historical_cpu_ranking": [
+        {
+          "input_rank": 8,
+          "cnn_pose_score": 0.6588692069,
+          "native_affinity_score": -8.84281
+        },
+        {
+          "input_rank": 25,
+          "cnn_pose_score": 0.6481344104,
+          "native_affinity_score": -8.83657
+        },
+        {
+          "input_rank": 34,
+          "cnn_pose_score": 0.3817448616,
+          "native_affinity_score": -8.04792
+        },
+        {
+          "input_rank": 6,
+          "cnn_pose_score": 0.3064904809,
+          "native_affinity_score": -8.94672
+        },
+        {
+          "input_rank": 18,
+          "cnn_pose_score": 0.240257591,
+          "native_affinity_score": -7.52601
+        },
+        {
+          "input_rank": 29,
+          "cnn_pose_score": 0.2393414676,
+          "native_affinity_score": -8.69418
+        },
+        {
+          "input_rank": 13,
+          "cnn_pose_score": 0.2379261851,
+          "native_affinity_score": -8.45343
+        },
+        {
+          "input_rank": 28,
+          "cnn_pose_score": 0.210643068,
+          "native_affinity_score": -8.69867
+        },
+        {
+          "input_rank": 22,
+          "cnn_pose_score": 0.1508352607,
+          "native_affinity_score": -9.44056
+        },
+        {
+          "input_rank": 11,
+          "cnn_pose_score": 0.1184609681,
+          "native_affinity_score": -7.80631
+        },
+        {
+          "input_rank": 38,
+          "cnn_pose_score": 0.0895527005,
+          "native_affinity_score": -7.44333
+        },
+        {
+          "input_rank": 20,
+          "cnn_pose_score": 0.0831538588,
+          "native_affinity_score": -7.07792
+        },
+        {
+          "input_rank": 32,
+          "cnn_pose_score": 0.0830977708,
+          "native_affinity_score": -8.09325
+        },
+        {
+          "input_rank": 37,
+          "cnn_pose_score": 0.0804642588,
+          "native_affinity_score": -7.31438
+        },
+        {
+          "input_rank": 24,
+          "cnn_pose_score": 0.0800192058,
+          "native_affinity_score": -8.90624
+        },
+        {
+          "input_rank": 39,
+          "cnn_pose_score": 0.0767570436,
+          "native_affinity_score": -7.45763
+        },
+        {
+          "input_rank": 14,
+          "cnn_pose_score": 0.0709148198,
+          "native_affinity_score": -7.64375
+        },
+        {
+          "input_rank": 35,
+          "cnn_pose_score": 0.0699042082,
+          "native_affinity_score": -7.56078
+        },
+        {
+          "input_rank": 23,
+          "cnn_pose_score": 0.0659398735,
+          "native_affinity_score": -9.15411
+        },
+        {
+          "input_rank": 19,
+          "cnn_pose_score": 0.0625221208,
+          "native_affinity_score": -7.10532
+        },
+        {
+          "input_rank": 40,
+          "cnn_pose_score": 0.0616286136,
+          "native_affinity_score": -7.07469
+        },
+        {
+          "input_rank": 9,
+          "cnn_pose_score": 0.0594961047,
+          "native_affinity_score": -8.46611
+        },
+        {
+          "input_rank": 33,
+          "cnn_pose_score": 0.0575548187,
+          "native_affinity_score": -7.93825
+        },
+        {
+          "input_rank": 26,
+          "cnn_pose_score": 0.0539633967,
+          "native_affinity_score": -8.83049
+        },
+        {
+          "input_rank": 16,
+          "cnn_pose_score": 0.0499224737,
+          "native_affinity_score": -7.57648
+        },
+        {
+          "input_rank": 21,
+          "cnn_pose_score": 0.0484795645,
+          "native_affinity_score": -9.54825
+        },
+        {
+          "input_rank": 4,
+          "cnn_pose_score": 0.0461149551,
+          "native_affinity_score": -9.07121
+        },
+        {
+          "input_rank": 7,
+          "cnn_pose_score": 0.0456460901,
+          "native_affinity_score": -8.88479
+        },
+        {
+          "input_rank": 30,
+          "cnn_pose_score": 0.0450629666,
+          "native_affinity_score": -8.55588
+        },
+        {
+          "input_rank": 17,
+          "cnn_pose_score": 0.0402128808,
+          "native_affinity_score": -7.64718
+        },
+        {
+          "input_rank": 2,
+          "cnn_pose_score": 0.0339198932,
+          "native_affinity_score": -9.20356
+        },
+        {
+          "input_rank": 10,
+          "cnn_pose_score": 0.0304869935,
+          "native_affinity_score": -8.23283
+        },
+        {
+          "input_rank": 31,
+          "cnn_pose_score": 0.029572282,
+          "native_affinity_score": -8.12472
+        },
+        {
+          "input_rank": 36,
+          "cnn_pose_score": 0.029518852,
+          "native_affinity_score": -7.37399
+        },
+        {
+          "input_rank": 3,
+          "cnn_pose_score": 0.0288006514,
+          "native_affinity_score": -8.9742
+        },
+        {
+          "input_rank": 12,
+          "cnn_pose_score": 0.0255936459,
+          "native_affinity_score": -7.75237
+        },
+        {
+          "input_rank": 5,
+          "cnn_pose_score": 0.0248006023,
+          "native_affinity_score": -8.84534
+        },
+        {
+          "input_rank": 1,
+          "cnn_pose_score": 0.0241177324,
+          "native_affinity_score": -9.19419
+        },
+        {
+          "input_rank": 27,
+          "cnn_pose_score": 0.0218153056,
+          "native_affinity_score": -8.69598
+        },
+        {
+          "input_rank": 15,
+          "cnn_pose_score": 0.0187428799,
+          "native_affinity_score": -7.69103
+        }
+      ],
+      "historical_cpu_seconds": 48.08515680000005
+    },
+    {
+      "name": "map2k1",
+      "receptor": "map2k1-receptor.pdb",
+      "receptor_sha256": "bf2ea15810b30e60c384e8cc9a95347b6a8ddc993421dcaa4999905082ab11b4",
+      "poses": "map2k1-poses.sdf",
+      "poses_sha256": "5101410711b185049fcaaf60a3af9a66e4a8a533657bf52bd466dc88d7ddb18f",
+      "pose_count": 40,
+      "historical_cpu_ranking": [
+        {
+          "input_rank": 21,
+          "cnn_pose_score": 0.9602890015,
+          "native_affinity_score": -9.2268
+        },
+        {
+          "input_rank": 1,
+          "cnn_pose_score": 0.398029089,
+          "native_affinity_score": -8.05715
+        },
+        {
+          "input_rank": 26,
+          "cnn_pose_score": 0.3300383389,
+          "native_affinity_score": -6.89041
+        },
+        {
+          "input_rank": 5,
+          "cnn_pose_score": 0.2347197831,
+          "native_affinity_score": -7.47318
+        },
+        {
+          "input_rank": 27,
+          "cnn_pose_score": 0.2308902442,
+          "native_affinity_score": -7.42103
+        },
+        {
+          "input_rank": 22,
+          "cnn_pose_score": 0.1839917451,
+          "native_affinity_score": -7.80044
+        },
+        {
+          "input_rank": 11,
+          "cnn_pose_score": 0.1819133162,
+          "native_affinity_score": -7.36101
+        },
+        {
+          "input_rank": 28,
+          "cnn_pose_score": 0.1468317956,
+          "native_affinity_score": -7.16618
+        },
+        {
+          "input_rank": 2,
+          "cnn_pose_score": 0.1214548722,
+          "native_affinity_score": -7.72187
+        },
+        {
+          "input_rank": 12,
+          "cnn_pose_score": 0.1108622998,
+          "native_affinity_score": -7.39823
+        },
+        {
+          "input_rank": 13,
+          "cnn_pose_score": 0.1069593877,
+          "native_affinity_score": -6.72026
+        },
+        {
+          "input_rank": 33,
+          "cnn_pose_score": 0.1044078097,
+          "native_affinity_score": -6.68798
+        },
+        {
+          "input_rank": 25,
+          "cnn_pose_score": 0.1036527976,
+          "native_affinity_score": -7.48142
+        },
+        {
+          "input_rank": 24,
+          "cnn_pose_score": 0.0974993855,
+          "native_affinity_score": -7.28922
+        },
+        {
+          "input_rank": 7,
+          "cnn_pose_score": 0.0914205015,
+          "native_affinity_score": -7.50813
+        },
+        {
+          "input_rank": 35,
+          "cnn_pose_score": 0.0824542493,
+          "native_affinity_score": -6.56306
+        },
+        {
+          "input_rank": 8,
+          "cnn_pose_score": 0.0803240836,
+          "native_affinity_score": -7.33543
+        },
+        {
+          "input_rank": 4,
+          "cnn_pose_score": 0.0774220228,
+          "native_affinity_score": -7.58535
+        },
+        {
+          "input_rank": 15,
+          "cnn_pose_score": 0.0764987618,
+          "native_affinity_score": -6.50454
+        },
+        {
+          "input_rank": 38,
+          "cnn_pose_score": 0.0734410137,
+          "native_affinity_score": -6.13723
+        },
+        {
+          "input_rank": 36,
+          "cnn_pose_score": 0.0682266802,
+          "native_affinity_score": -6.14455
+        },
+        {
+          "input_rank": 6,
+          "cnn_pose_score": 0.0654500872,
+          "native_affinity_score": -7.50328
+        },
+        {
+          "input_rank": 19,
+          "cnn_pose_score": 0.0651511475,
+          "native_affinity_score": -6.27691
+        },
+        {
+          "input_rank": 23,
+          "cnn_pose_score": 0.0647133142,
+          "native_affinity_score": -7.6654
+        },
+        {
+          "input_rank": 18,
+          "cnn_pose_score": 0.0590194501,
+          "native_affinity_score": -6.40152
+        },
+        {
+          "input_rank": 3,
+          "cnn_pose_score": 0.0542093813,
+          "native_affinity_score": -7.7668
+        },
+        {
+          "input_rank": 29,
+          "cnn_pose_score": 0.0539360456,
+          "native_affinity_score": -7.0843
+        },
+        {
+          "input_rank": 40,
+          "cnn_pose_score": 0.0436987504,
+          "native_affinity_score": -5.82911
+        },
+        {
+          "input_rank": 14,
+          "cnn_pose_score": 0.04087409,
+          "native_affinity_score": -6.40208
+        },
+        {
+          "input_rank": 32,
+          "cnn_pose_score": 0.0337513909,
+          "native_affinity_score": -6.40824
+        },
+        {
+          "input_rank": 34,
+          "cnn_pose_score": 0.0296044834,
+          "native_affinity_score": -6.5309
+        },
+        {
+          "input_rank": 30,
+          "cnn_pose_score": 0.026782494,
+          "native_affinity_score": -6.64644
+        },
+        {
+          "input_rank": 20,
+          "cnn_pose_score": 0.026298793,
+          "native_affinity_score": -6.2585
+        },
+        {
+          "input_rank": 37,
+          "cnn_pose_score": 0.024213247,
+          "native_affinity_score": -6.1667
+        },
+        {
+          "input_rank": 9,
+          "cnn_pose_score": 0.0230116118,
+          "native_affinity_score": -7.37168
+        },
+        {
+          "input_rank": 31,
+          "cnn_pose_score": 0.0215822812,
+          "native_affinity_score": -6.57881
+        },
+        {
+          "input_rank": 10,
+          "cnn_pose_score": 0.0208691563,
+          "native_affinity_score": -7.47013
+        },
+        {
+          "input_rank": 39,
+          "cnn_pose_score": 0.0185508262,
+          "native_affinity_score": -5.99626
+        },
+        {
+          "input_rank": 16,
+          "cnn_pose_score": 0.0155523298,
+          "native_affinity_score": -6.87357
+        },
+        {
+          "input_rank": 17,
+          "cnn_pose_score": 0.0133053372,
+          "native_affinity_score": -6.4445
+        }
+      ],
+      "historical_cpu_seconds": 78.40416749999986
+    }
+  ]
+}

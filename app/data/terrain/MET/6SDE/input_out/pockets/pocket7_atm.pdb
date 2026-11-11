@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : -0.0122
+HEADER 1  - Drug Score                        : 0.0013
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.9480
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5699
+HEADER 5  - Mean B-factor of pocket residues  : 0.0153
+HEADER 6  - Hydrophobicity Score              : 14.5714
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 176.5660
+HEADER 10 - Pocket volume (convex hull)       : 1.9474
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.5500
+ATOM   2084  CG1 ILE A1340      20.939  13.296  80.019  0.00  0.00           C 0
+ATOM   1846   CB PRO A1311      24.218  11.250  81.701  0.00  0.00           C 0
+ATOM   2052    O ARG A1336      18.802  12.040  77.793  0.66  2.14           O 0
+ATOM   2086  CD1 ILE A1340      21.914  13.030  78.858  0.00  0.00           C 0
+ATOM   1845    O PRO A1311      25.189  11.515  78.708  0.63  2.14           O 0
+ATOM   1884  CG2 VAL A1315      23.684  10.980  75.867  0.00  0.00           C 0
+ATOM   2055   CD ARG A1336      21.066   7.481  75.554  0.00  0.00           C 0
+ATOM   2053   CB ARG A1336      19.749   9.608  75.757  0.00  0.00           C 0
+ATOM   2059  NH2 ARG A1336      22.232   5.529  77.236  0.00  0.00           N 0
+ATOM   1876  OE1 GLU A1314      26.475   7.887  81.111  0.60  7.50           O 0
+ATOM   1873   CB GLU A1314      27.629   9.163  78.819  0.00  0.00           C 0
+ATOM   1908   CE LYS A1318      26.127   6.037  76.129  0.00  0.00           C 0
+ATOM   2054   CG ARG A1336      19.705   8.070  75.809  0.00  0.00           C 0
+ATOM   2050   CA ARG A1336      18.426  10.277  76.224  0.00  0.00           C 0
+ATOM   2078   CB ALA A1339      16.222  11.168  79.895  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    84:
+HEADER 0  - Pocket Score                      : -0.1378
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.0114
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5057
+HEADER 5  - Mean B-factor of pocket residues  : 0.0671
+HEADER 6  - Hydrophobicity Score              : -4.8000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 294.9027
+HEADER 10 - Pocket volume (convex hull)       : 10.7236
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   9477   NE ARG A1230      35.403   6.843  -0.364  0.39  5.47           N 0
+ATOM   9478  NH1 ARG A1230      36.392   7.652   1.544  0.48  6.56           N 0
+ATOM   9069   NZ LYS A1177      42.574   4.916  -3.170  0.00  0.00           N 0
+ATOM   9480   CZ ARG A1230      35.793   7.847   0.401  0.00  0.00           C 0
+ATOM   9076  ND2 ASN A1178      37.077   3.149  -7.170  0.10  6.56           N 0
+ATOM   9068   CE LYS A1177      42.474   3.902  -4.249  0.00  0.00           C 0
+ATOM   9067   CD LYS A1177      42.270   4.548  -5.624  0.00  0.00           C 0
+ATOM   9476   CD ARG A1230      35.533   5.406  -0.053  0.00  0.00           C 0
+ATOM   9484    O GLY A1231      38.846  -1.145  -1.655  0.00  0.00           O 0
+ATOM   9489    O ALA A1232      41.472  -1.537  -3.303  0.60  7.50           O 0
+ATOM   9473   CB ARG A1230      35.225   3.049  -0.847  0.00  0.00           C 0
+ATOM   9475   CG ARG A1230      34.957   4.526  -1.170  0.00  0.00           C 0
+ATOM   9482   CA GLY A1231      37.859   0.270  -3.353  0.00  0.00           C 0
+ATOM   9474    O ARG A1230      36.294   0.451  -0.905  0.52  7.50           O 0
+ATOM   9471   CA ARG A1230      34.931   2.086  -2.019  0.00  0.00           C 0
+ATOM   9481    N GLY A1231      36.420   0.520  -3.146  0.80  5.47           N 0
+TER
+END

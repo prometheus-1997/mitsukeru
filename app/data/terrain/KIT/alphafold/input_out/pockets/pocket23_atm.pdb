@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    23:
+HEADER 0  - Pocket Score                      : -0.0225
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    27
+HEADER 3  - Mean alpha-sphere radius          : 3.9520
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5734
+HEADER 5  - Mean B-factor of pocket residues  : 0.9682
+HEADER 6  - Hydrophobicity Score              : 22.6000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 296.4836
+HEADER 10 - Pocket volume (convex hull)       : 17.3322
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.1481
+ATOM   1648    N ALA A 210       6.813  15.449 -22.168  0.00  0.00           N 0
+ATOM   1652    O ALA A 210       7.945  16.599 -20.006  0.71  3.21           O 0
+ATOM   1651   CB ALA A 210       5.670  14.201 -20.413  0.00  0.00           C 0
+ATOM   1865  CG1 VAL A 238      11.441  10.742 -20.510  0.00  0.00           C 0
+ATOM   1386  NH1 ARG A 177      10.163   9.480 -24.076  0.00  0.00           N 0
+ATOM   1387  NH2 ARG A 177      10.545  11.447 -25.055  0.00  0.00           N 0
+ATOM   1854    C ASP A 237      13.002  11.624 -16.808  0.00  0.00           C 0
+ATOM   2110    O PHE A 267      13.330   7.667 -19.344  0.00  0.00           O 0
+ATOM   2124  OD1 ASN A 268      12.964   6.442 -14.609  0.47  6.43           O 0
+ATOM   1642   CB LYS A 209       7.265  13.845 -25.354  0.00  0.00           C 0
+ATOM   1657    O VAL A 211       6.851  15.592 -16.906  0.62  4.29           O 0
+ATOM   1673  CG2 VAL A 213       6.116  12.312 -13.948  0.00  0.00           C 0
+ATOM   1639    N LYS A 209       8.817  15.242 -24.005  0.38  1.09           N 0
+ATOM   1856    O ASP A 237      13.686  10.696 -16.379  0.00  0.00           O 0
+ATOM   1853   CA ASP A 237      12.259  12.595 -15.867  0.00  0.00           C 0
+ATOM   1860    N VAL A 238      12.902  11.835 -18.119  0.00  0.00           N 0
+ATOM   1847    O LYS A 236      10.364  13.071 -13.853  0.73  1.07           O 0
+ATOM   1858  OD1 ASP A 237      11.903  14.334 -18.130  0.70  4.29           O 0
+ATOM   1866  CG2 VAL A 238      12.981  12.623 -21.058  0.00  0.00           C 0
+ATOM   1852    N ASP A 237      12.288  12.105 -14.485  0.00  0.00           N 0
+ATOM   1846   CB LYS A 236      10.480  10.602 -11.976  0.00  0.00           C 0
+ATOM   1845    C LYS A 236      11.337  12.361 -13.594  0.00  0.00           C 0
+TER
+END

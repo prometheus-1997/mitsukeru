@@ -1,0 +1,33 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.0527
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.7715
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6113
+HEADER 5  - Mean B-factor of pocket residues  : 0.0932
+HEADER 6  - Hydrophobicity Score              : -4.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 2.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 92.0414
+HEADER 10 - Pocket volume (convex hull)       : 0.1211
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.5333
+ATOM   2787    C SER A 365      -3.885 -11.054   2.842  0.00  0.00           C 0
+ATOM   2785    N SER A 365      -2.519 -13.111   3.135  0.63  2.19           N 0
+ATOM   2791    N ALA A 366      -4.882 -10.634   3.631  0.00  0.00           N 0
+ATOM   2782   CB SER A 364      -3.439 -16.289   3.636  0.00  0.00           C 0
+ATOM   2795    O ALA A 366      -6.939 -10.564   1.126  0.56  8.57           O 0
+ATOM   2789    O SER A 365      -3.822 -10.858   1.635  0.00  0.00           O 0
+ATOM   2802   CD PRO A 367      -8.419 -11.338   4.291  0.00  0.00           C 0
+ATOM   3539    O SER A 465      -7.493 -13.662   6.518  0.42  2.14           O 0
+ATOM   2799   CB PRO A 367     -10.006 -12.531   2.872  0.00  0.00           C 0
+ATOM   2793    C ALA A 366      -7.112 -10.513   2.342  0.00  0.00           C 0
+ATOM   2796    N PRO A 367      -8.259 -10.939   2.903  0.00  0.00           N 0
+TER
+END

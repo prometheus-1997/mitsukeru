@@ -1,0 +1,5 @@
+{
+  "http_status": 400,
+  "time_utc": "2026-11-09T09:21:21.977760+00:00",
+  "error": "Organization doesn't have GPU credits. Add more by visiting the Wallet page"
+}

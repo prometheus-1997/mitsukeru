@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    38:
+HEADER 0  - Pocket Score                      : -0.2920
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    29
+HEADER 3  - Mean alpha-sphere radius          : 4.1804
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4694
+HEADER 5  - Mean B-factor of pocket residues  : 0.4220
+HEADER 6  - Hydrophobicity Score              : 41.3846
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 461.1125
+HEADER 10 - Pocket volume (convex hull)       : 50.9128
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.2414
+ATOM   2382    O VAL B1070      24.092   3.657  51.727  0.00  0.00           O 0
+ATOM   2416   OG SER B1075      27.964   0.231  56.209  0.00  0.00           O 0
+ATOM   2614  ND2 ASN B1100      20.223  -1.160  55.998  0.64  7.66           N 0
+ATOM   2387   CA ILE B1071      26.779   2.840  52.422  0.00  0.00           C 0
+ATOM   2943    O LEU B1143      23.863  -1.490  47.882  0.00  0.00           O 0
+ATOM   2365    O HIS B1068      20.040   3.075  48.906  0.00  0.00           O 0
+ATOM   2415   CB SER B1075      28.077  -0.163  57.576  0.00  0.00           C 0
+ATOM   2594    O LEU B1098      24.880  -3.943  56.947  0.00  0.00           O 0
+ATOM   2605  OD1 ASP B1099      20.410  -5.796  54.291  0.00  0.00           O 0
+ATOM   2860   NZ LYS B1132      19.474  -0.926  46.482  0.00  0.00           N 0
+ATOM   2652  CD1 ILE B1105      24.151  -8.211  52.409  0.00  0.00           C 0
+ATOM   2590  CD2 LEU B1097      26.920  -4.509  52.077  0.00  0.00           C 0
+ATOM   2394    N GLY B1072      27.331   3.472  54.731  0.00  0.00           N 0
+ATOM   2589  CD1 LEU B1097      27.912  -3.039  53.826  0.00  0.00           C 0
+ATOM   2947  CD2 LEU B1143      24.734  -6.393  47.361  0.00  0.00           C 0
+ATOM   2944   CB LEU B1143      25.950  -4.149  47.656  0.00  0.00           C 0
+ATOM   2600   CA ASP B1099      22.825  -5.672  55.958  0.00  0.00           C 0
+ATOM   2607    N ASN B1100      20.889  -4.350  56.733  0.00  0.00           N 0
+ATOM   2375    O VAL B1069      24.392   2.765  48.460  0.65  2.14           O 0
+ATOM   2391  CG1 ILE B1071      26.736   0.728  51.048  0.00  0.00           C 0
+ATOM   2393  CD1 ILE B1071      27.457  -0.212  50.103  0.00  0.00           C 0
+ATOM   2392  CG2 ILE B1071      28.398   0.907  52.898  0.00  0.00           C 0
+TER
+END

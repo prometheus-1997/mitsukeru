@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    55:
+HEADER 0  - Pocket Score                      : -0.0963
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.8435
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4931
+HEADER 5  - Mean B-factor of pocket residues  : 0.7910
+HEADER 6  - Hydrophobicity Score              : -3.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 230.6254
+HEADER 10 - Pocket volume (convex hull)       : 11.6598
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.3913
+ATOM   4749    O LYS A 599     -29.223  22.396 -14.200  0.74  2.14           O 0
+ATOM   4760   CD LYS A 600     -31.370  23.744 -18.434  0.00  0.00           C 0
+ATOM   4690  NH1 ARG A 592     -24.963  26.862 -19.285  0.00  0.00           N 0
+ATOM   4748   CB LYS A 599     -26.138  22.108 -14.578  0.00  0.00           C 0
+ATOM   4688   CD ARG A 592     -24.134  24.731 -21.056  0.00  0.00           C 0
+ATOM   4666  CD1 PHE A 590     -27.700  21.136 -21.749  0.00  0.00           C 0
+ATOM   4757   CB LYS A 600     -30.086  21.515 -18.159  0.00  0.00           C 0
+ATOM   4754    N LYS A 600     -28.956  21.092 -16.019  0.00  0.00           N 0
+ATOM   4687   CG ARG A 592     -23.627  23.959 -22.280  0.00  0.00           C 0
+ATOM   4668  CE1 PHE A 590     -27.848  22.091 -22.770  0.00  0.00           C 0
+ATOM   4689   NE ARG A 592     -24.056  26.188 -21.282  0.59  1.09           N 0
+ATOM   4692   CZ ARG A 592     -24.457  27.138 -20.456  0.00  0.00           C 0
+ATOM   4736  OD2 ASP A 597     -23.162  21.151 -17.214  0.78  3.21           O 0
+ATOM   4751   CD LYS A 599     -23.787  22.874 -14.232  0.00  0.00           C 0
+ATOM   4761   CE LYS A 600     -32.397  24.444 -19.334  0.00  0.00           C 0
+ATOM   4762   NZ LYS A 600     -32.660  25.849 -18.927  0.59  7.66           N 0
+ATOM   4735  OD1 ASP A 597     -25.141  20.231 -16.974  0.56  1.07           O 0
+ATOM   4747    C LYS A 599     -28.559  21.569 -14.835  0.00  0.00           C 0
+TER
+END

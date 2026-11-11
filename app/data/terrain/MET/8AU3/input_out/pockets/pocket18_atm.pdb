@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.0560
+HEADER 1  - Drug Score                        : 0.0013
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.7314
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4947
+HEADER 5  - Mean B-factor of pocket residues  : 0.3957
+HEADER 6  - Hydrophobicity Score              : 39.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 216.5716
+HEADER 10 - Pocket volume (convex hull)       : 7.5021
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.6667
+ATOM   2582  CG2 THR B1096      32.521  -8.841  56.349  0.00  0.00           C 0
+ATOM   2432  CD1 ILE B1077      34.607  -4.689  59.271  0.00  0.00           C 0
+ATOM   2596   CG LEU B1098      27.353  -6.118  59.886  0.00  0.00           C 0
+ATOM   2597  CD1 LEU B1098      27.706  -5.288  61.122  0.00  0.00           C 0
+ATOM   2585    C LEU B1097      28.265  -6.293  55.930  0.00  0.00           C 0
+ATOM   2586    O LEU B1097      28.165  -7.519  56.052  0.68  1.07           O 0
+ATOM   2414    O SER B1075      29.772  -2.465  56.892  0.69  2.14           O 0
+ATOM   2408    O SER B1074      31.876  -0.018  59.642  0.72  8.57           O 0
+ATOM   2412   CA SER B1075      29.531  -0.391  58.050  0.00  0.00           C 0
+ATOM   2579    O THR B1096      32.092  -5.180  55.193  0.91  1.07           O 0
+ATOM   2641   CG LYS B1104      29.755 -11.331  57.136  0.00  0.00           C 0
+ATOM   2642   CD LYS B1104      30.846 -11.882  58.049  0.00  0.00           C 0
+ATOM   2598  CD2 LEU B1098      26.501  -7.322  60.281  0.00  0.00           C 0
+ATOM   2640   CB LYS B1104      28.362 -11.549  57.728  0.00  0.00           C 0
+ATOM   2583    N LEU B1097      30.423  -6.634  54.780  0.00  0.00           N 0
+TER
+END

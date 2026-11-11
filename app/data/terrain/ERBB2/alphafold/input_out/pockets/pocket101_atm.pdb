@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   101:
+HEADER 0  - Pocket Score                      : -0.2452
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.1044
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5174
+HEADER 5  - Mean B-factor of pocket residues  : 0.7969
+HEADER 6  - Hydrophobicity Score              : -7.6250
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 365.0154
+HEADER 10 - Pocket volume (convex hull)       : 7.7564
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2667
+ATOM   8812  NE2 GLN A1142       8.633 -39.174 -37.151  0.45  7.66           N 0
+ATOM   7285    N GLN A 943       9.488 -32.550 -31.724  0.00  0.00           N 0
+ATOM   7289    O GLN A 943       8.725 -35.308 -31.013  0.62  6.43           O 0
+ATOM   7281   CB PRO A 942      12.596 -33.359 -32.309  0.00  0.00           C 0
+ATOM   7288   CB GLN A 943       7.138 -33.016 -32.225  0.00  0.00           C 0
+ATOM   7302   CA PRO A 945       6.327 -38.809 -29.905  0.00  0.00           C 0
+ATOM   7306   CG PRO A 945       8.544 -39.714 -30.000  0.00  0.00           C 0
+ATOM   7292  NE2 GLN A 943       3.433 -33.716 -32.411  0.62  4.37           N 0
+ATOM   7291   CD GLN A 943       4.631 -33.274 -32.713  0.00  0.00           C 0
+ATOM   7290   CG GLN A 943       5.758 -33.447 -31.693  0.00  0.00           C 0
+ATOM   7293  OE1 GLN A 943       4.787 -32.749 -33.804  0.00  0.00           O 0
+ATOM   7304   CB PRO A 945       7.080 -40.139 -30.008  0.00  0.00           C 0
+ATOM   8804  OD1 ASN A1141       6.111 -35.082 -39.719  0.47  7.50           O 0
+ATOM   8794    O VAL A1140       9.695 -33.100 -41.849  0.00  0.00           O 0
+ATOM   7298    O PRO A 944       5.809 -36.161 -29.200  0.00  0.00           O 0
+ATOM   7305    O PRO A 945       4.045 -39.507 -29.918  0.64  7.50           O 0
+ATOM   7320    O CYS A 947       2.342 -35.200 -30.247  0.73  5.36           O 0
+TER
+END

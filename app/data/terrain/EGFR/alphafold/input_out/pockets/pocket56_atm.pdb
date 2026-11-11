@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    56:
+HEADER 0  - Pocket Score                      : -0.1474
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    28
+HEADER 3  - Mean alpha-sphere radius          : 3.8813
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4791
+HEADER 5  - Mean B-factor of pocket residues  : 0.8205
+HEADER 6  - Hydrophobicity Score              : -10.6667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 311.8672
+HEADER 10 - Pocket volume (convex hull)       : 24.0715
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.1786
+ATOM   2158  OD1 ASN A 280     -28.784   3.154 -18.221  0.54  3.21           O 0
+ATOM   4624    N ASN A 604     -34.003  -0.578 -21.013  0.62  4.37           N 0
+ATOM   2064  CD1 LEU A 269     -29.158   2.162 -21.733  0.00  0.00           C 0
+ATOM   4629   CG ASN A 604     -33.531  -1.678 -17.755  0.00  0.00           C 0
+ATOM   2171   CG GLU A 282     -32.212   4.056 -15.718  0.00  0.00           C 0
+ATOM   2174  OE2 GLU A 282     -33.621   2.103 -15.672  0.57  6.43           O 0
+ATOM   2065  CD2 LEU A 269     -28.020   0.077 -21.025  0.00  0.00           C 0
+ATOM   2157  ND2 ASN A 280     -27.816   1.281 -17.678  0.75  3.28           N 0
+ATOM   4631  OD1 ASN A 604     -32.595  -2.442 -17.585  0.65  6.43           O 0
+ATOM   4630  ND2 ASN A 604     -33.728  -0.707 -16.891  0.64  6.56           N 0
+ATOM   2162   CB PRO A 281     -29.687   7.873 -17.839  0.00  0.00           C 0
+ATOM   2165   CD PRO A 281     -28.844   6.345 -19.447  0.00  0.00           C 0
+ATOM   2164   CG PRO A 281     -29.416   7.753 -19.339  0.00  0.00           C 0
+ATOM   2173  OE1 GLU A 282     -34.343   3.944 -14.666  0.00  0.00           O 0
+ATOM   4623  OD1 ASN A 603     -36.673   3.700 -23.204  0.00  0.00           O 0
+ATOM   2172   CD GLU A 282     -33.504   3.310 -15.349  0.00  0.00           C 0
+ATOM   4616    N ASN A 603     -33.924   1.545 -22.958  0.74  6.56           N 0
+ATOM   4618    C ASN A 603     -35.169  -0.153 -21.529  0.00  0.00           C 0
+ATOM   4620    O ASN A 603     -36.213  -0.787 -21.381  0.00  0.00           O 0
+ATOM   4627   CB ASN A 604     -34.501  -1.820 -18.917  0.00  0.00           C 0
+ATOM   4617   CA ASN A 603     -35.186   1.192 -22.296  0.00  0.00           C 0
+ATOM   4619   CB ASN A 603     -36.350   1.337 -23.299  0.00  0.00           C 0
+TER
+END

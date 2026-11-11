@@ -1,0 +1,104 @@
+{
+  "schema": "mitsukeru.pocket-design-handoff.v1",
+  "status": "staged backend and real isolated workflow tested; root owns packaging and deployment",
+  "changed_application_files": [
+    "app/mitsukeru/fragment_design.py",
+    "app/mitsukeru/pocket_design.py",
+    "app/mitsukeru/server.py"
+  ],
+  "new_dependencies": [],
+  "api": {
+    "method": "POST",
+    "path": "/api/design/fragments",
+    "legacy": {
+      "scaffold": "c1ccc([*:1])cc1",
+      "fragments": [
+        "[*:1]C"
+      ]
+    },
+    "optional_addition": {
+      "pocket": {
+        "target": "EGFR",
+        "structure_id": "2ITY",
+        "pocket_id": 1
+      }
+    },
+    "response_additions": [
+      "pocket_design method/parameters/provenance/counts/pocket_residue_profile/limitations",
+      "candidates[].pocket_pose status/reason/screening/conformers/coordinates/SDF/residue_contacts/pose_sha256"
+    ],
+    "candidate_policy": "Retain every original canonical SMILES and name. Accepted geometry can be selected for import; rejected poses remain reviewable and must not be silently accepted.",
+    "geometry_definition": "Ligand heavy atom sphere fits use distance-to-alpha-sphere-center + ligand vdW radius <= alpha-sphere radius + 0.5 Angstrom. >=80% contained atoms and no receptor atom pair below 0.75 of summed vdW radii. These declared engineering thresholds are not fitted hit-probability calibration."
+  },
+  "comparison": {
+    "products": 12,
+    "pockets": 6,
+    "candidate_pocket_pairs": 72,
+    "geometry_gate_accepted": 72,
+    "independent_audits_passed": 72,
+    "center_only_diagnostic_passes": 31,
+    "historical_baseline_3d_poses": 0,
+    "deterministic_repeat": true,
+    "minimum_whole_receptor_vdw_ratio": 0.8095756869407886,
+    "minimum_containment": 1.0,
+    "pocket_residue_records": 168,
+    "seconds_cpu1_by_pocket": [
+      29.39975770000001,
+      29.139812699999993,
+      35.406856800000014,
+      34.08579060000011,
+      20.884679499999947,
+      14.700140099999999
+    ],
+    "observed_process_rss_mib": 150.0,
+    "observed_process_peak_working_set_mib": 157.0,
+    "memory_note": "One Windows process observation during the comparison, not a complete cross-machine memory bound."
+  },
+  "tests": {
+    "unit_controls": 11,
+    "http_contracts": 7,
+    "real_foundation_workflow_import_targets": 3,
+    "actual_source_states": [
+      {
+        "target": "EGFR",
+        "structure": "2ITY",
+        "variant": "WT"
+      },
+      {
+        "target": "KRAS",
+        "structure": "7RPZ",
+        "variant": "G12D"
+      },
+      {
+        "target": "MET",
+        "structure": "8AU3",
+        "variant": "Y1234E/Y1235E"
+      }
+    ]
+  },
+  "positive_result": "The existing fragment products now have reproducible, source-hashed geometric placements and residue-contact evidence in saved real pockets, and can be imported through the existing study workflow.",
+  "not_demonstrated": "All twelve small known products fit every selected pocket. This does not demonstrate target selectivity, reduced false-positive HIT rate, affinity improvement, novel chemistry, synthesis feasibility or prospective success. The 31/72 initial-placement comparison is a diagnostic of placement search, not an accuracy comparison with the historical 2D algorithm.",
+  "promotion": "Additive experimental geometry-screening capability only. Existing scientific scores, native engines and default fragment workflow preserved.",
+  "remaining_gaps": [
+    "Full external target/scaffold/time-split docking and confirmed-active/inactive HIT evaluation.",
+    "Full PoseBusters or equivalent complete geometry evaluation; this runtime does not contain PoseBusters.",
+    "A trained pocket-conditioned generation model needs verified licensed checkpoints, reproducible inference and external validity; no missing weights replaced by model claims.",
+    "Free-only Daytona GPU availability and actual native score parity/timing are owned by deployment root; no GPU provision or GPU benchmark performed here.",
+    "Wet-lab hit confirmation and synthesis remain separate experiments."
+  ],
+  "source_hashes": {
+    "app\\mitsukeru\\fragment_design.py": "59da67663b4ef78ac3b5ee553c0bf603fae35d34907cd2bfd59b0ba68bc09707",
+    "app\\mitsukeru\\pocket_design.py": "8ce4e931c3a44608c63a8f17b85ff9a41af7e7e20874ef745e896ca02f0c4797",
+    "app\\mitsukeru\\server.py": "0dd935200adb7d97941835200cc84a9d4138877232b868163fa254877dd46c57",
+    "research\\pocket-design\\run_comparison.py": "1b5bf54757190a5f096df6ac0f3ad9bcb18c07793ed670bc3d37e2a244593f3e"
+  },
+  "evidence_files": [
+    "primary-evidence.json",
+    "protocol.json",
+    "comparison.json",
+    "workflow-test.json",
+    "unit-tests.json",
+    "baseline.json",
+    "first-run-correction.json"
+  ]
+}

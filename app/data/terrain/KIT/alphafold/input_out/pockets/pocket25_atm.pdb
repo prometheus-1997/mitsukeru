@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    25:
+HEADER 0  - Pocket Score                      : -0.0277
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    30
+HEADER 3  - Mean alpha-sphere radius          : 3.8790
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5358
+HEADER 5  - Mean B-factor of pocket residues  : 0.9501
+HEADER 6  - Hydrophobicity Score              : 19.5000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 232.8687
+HEADER 10 - Pocket volume (convex hull)       : 1.7632
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM   2042  CE1 TYR A 259      23.398  18.741  -5.990  0.00  0.00           C 0
+ATOM   2153   NE ARG A 271      18.922  16.262 -10.281  0.35  2.19           N 0
+ATOM   2154  NH1 ARG A 271      17.981  18.079 -11.341  0.00  0.00           N 0
+ATOM   2156   CZ ARG A 271      18.735  17.021 -11.342  0.00  0.00           C 0
+ATOM   2045   CZ TYR A 259      24.049  17.940  -6.954  0.00  0.00           C 0
+ATOM   2044   OH TYR A 259      25.179  18.388  -7.560  0.00  0.00           O 0
+ATOM   2043  CE2 TYR A 259      23.525  16.676  -7.292  0.00  0.00           C 0
+ATOM   2040  CD1 TYR A 259      22.229  18.271  -5.362  0.00  0.00           C 0
+ATOM   2023  OE1 GLU A 257      18.864  22.248  -5.186  0.40  3.21           O 0
+ATOM   1908    O SER A 244      16.918  22.312  -8.865  0.00  0.00           O 0
+ATOM   2155  NH2 ARG A 271      19.300  16.699 -12.466  0.00  0.00           N 0
+ATOM   2135   OH TYR A 269      20.071  13.773 -11.702  0.00  0.00           O 0
+ATOM   1909   OG SER A 244      16.567  19.273  -9.162  0.40  2.14           O 0
+ATOM   2037   CB TYR A 259      20.488  16.478  -4.969  0.00  0.00           C 0
+ATOM   2169   CB ALA A 273      16.371  17.823  -4.262  0.00  0.00           C 0
+ATOM   2039   CG TYR A 259      21.714  17.003  -5.690  0.00  0.00           C 0
+ATOM   2041  CD2 TYR A 259      22.358  16.208  -6.659  0.00  0.00           C 0
+ATOM   2152   CD ARG A 271      18.255  16.390  -8.971  0.00  0.00           C 0
+TER
+END

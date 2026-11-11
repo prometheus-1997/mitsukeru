@@ -1,0 +1,76 @@
+{
+  "classification_family_metrics": {
+    "AKT1": {
+      "pairs": 34,
+      "positives": 1,
+      "BA": 0.48484848484848486,
+      "AP": 0.07692307692307693
+    },
+    "ALK": {
+      "pairs": 34,
+      "positives": 2,
+      "BA": 0.640625,
+      "AP": 0.54
+    },
+    "BRAF": {
+      "pairs": 68,
+      "positives": 4,
+      "BA": 0.5,
+      "AP": 0.07685866013071896
+    },
+    "EGFR": {
+      "pairs": 408,
+      "positives": 68,
+      "BA": 0.9264705882352942,
+      "AP": 0.8399996888812437
+    },
+    "ERBB2": {
+      "pairs": 34,
+      "positives": 2,
+      "BA": 0.953125,
+      "AP": 0.45
+    },
+    "KIT": {
+      "pairs": 272,
+      "positives": 98,
+      "BA": 0.580166549378372,
+      "AP": 0.6538678986774813
+    },
+    "MET": {
+      "pairs": 102,
+      "positives": 5,
+      "BA": 0.4020618556701031,
+      "AP": 0.07071678668971706
+    },
+    "PIK3CA": {
+      "pairs": 340,
+      "positives": 7,
+      "BA": 0.9225654225654225,
+      "AP": 0.5267857142857142
+    }
+  },
+  "macro_family_BA_excluding_singleclass": 0.6762328625872096,
+  "wildtype_targets_for_affinity_comparison": [
+    "EGFR",
+    "ERBB2",
+    "BRAF",
+    "ALK",
+    "MET",
+    "KIT",
+    "PIK3CA",
+    "AKT1"
+  ],
+  "absent_wildtype_targets": [
+    "KRAS",
+    "ESR1"
+  ],
+  "affinity_selectivity_10fold_observed_margin": {
+    "comparisons": 332,
+    "compound_count": 29,
+    "direction_accuracy": 0.8644578313253012,
+    "floor_censored_comparisons": 270,
+    "uncensored_comparisons": 62,
+    "uncensored_direction_accuracy": 0.8870967741935484
+  },
+  "scope": "Exploratory reusedDavis; pairs within compounds are correlated, pooled pair accuracy not independent trials; pKd floor comparisons establish direction/lower-bound margin not exact selectivity magnitude; mutation-specific and cell-specific efficacy not established"
+}

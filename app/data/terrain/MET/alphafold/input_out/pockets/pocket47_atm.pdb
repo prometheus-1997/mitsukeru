@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    47:
+HEADER 0  - Pocket Score                      : -0.0889
+HEADER 1  - Drug Score                        : 0.0076
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.7802
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5830
+HEADER 5  - Mean B-factor of pocket residues  : 0.8788
+HEADER 6  - Hydrophobicity Score              : 26.8333
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 166.3876
+HEADER 10 - Pocket volume (convex hull)       : 1.8138
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.9333
+ATOM  10555  CG2 THR A1343      17.125  32.817  28.997  0.00  0.00           C 0
+ATOM  10524    O ALA A1339      15.660  30.079  30.882  0.79  1.07           O 0
+ATOM  10522    C ALA A1339      15.695  28.853  30.865  0.00  0.00           C 0
+ATOM  10523   CB ALA A1339      17.412  27.399  32.083  0.00  0.00           C 0
+ATOM  10525    N ILE A1340      15.324  28.147  29.790  0.00  0.00           N 0
+ATOM  10556  OG1 THR A1343      15.472  32.836  27.316  0.67  6.43           O 0
+ATOM  10276   CB PRO A1309      14.396  29.662  21.202  0.00  0.00           C 0
+ATOM  10293   CG PRO A1311      18.760  28.719  23.299  0.00  0.00           C 0
+ATOM  10531  CG2 ILE A1340      14.028  28.275  26.170  0.00  0.00           C 0
+ATOM  10566  CE2 PHE A1344      12.339  31.873  25.224  0.00  0.00           C 0
+ATOM  10530  CG1 ILE A1340      15.918  26.908  27.127  0.00  0.00           C 0
+ATOM  10526   CA ILE A1340      14.882  28.762  28.525  0.00  0.00           C 0
+ATOM  10291   CB PRO A1311      18.224  27.480  24.010  0.00  0.00           C 0
+ATOM  10567   CZ PHE A1344      12.117  32.345  23.920  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,58 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    44:
+HEADER 0  - Pocket Score                      : -0.1218
+HEADER 1  - Drug Score                        : 0.0012
+HEADER 2  - Number of alpha spheres           :    51
+HEADER 3  - Mean alpha-sphere radius          : 3.9306
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4851
+HEADER 5  - Mean B-factor of pocket residues  : 0.6414
+HEADER 6  - Hydrophobicity Score              : 15.5714
+HEADER 7  - Polarity Score                    :    10
+HEADER 8  - Amino Acid based volume Score     : 5.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 468.9393
+HEADER 10 - Pocket volume (convex hull)       : 74.3431
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.6000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.1961
+ATOM   5449  OE1 GLU A 711     -17.018  22.032  -0.941  0.00  0.00           O 0
+ATOM   5422   CG LYS A 708     -12.954  23.069  -4.758  0.00  0.00           C 0
+ATOM   5405    O ILE A 706     -10.675  20.511  -0.199  0.00  0.00           O 0
+ATOM   5424   CE LYS A 708     -13.861  21.207  -6.233  0.00  0.00           C 0
+ATOM   5423   CD LYS A 708     -14.161  22.545  -5.553  0.00  0.00           C 0
+ATOM   5417    N LYS A 708     -12.338  24.206  -1.961  0.00  0.00           N 0
+ATOM   5630  OE2 GLU A 734     -17.257  19.776  -5.394  0.43  5.36           O 0
+ATOM   2285  NH1 ARG A 297     -18.445  14.642   1.467  0.17  9.84           N 0
+ATOM   5398  NH1 ARG A 705     -15.728  18.298   6.545  0.51  2.19           N 0
+ATOM   5246  OE1 GLU A 685     -16.888  13.918   3.497  0.50  5.36           O 0
+ATOM   5416  CD2 LEU A 707     -13.222  21.778   2.344  0.00  0.00           C 0
+ATOM   5247  OE2 GLU A 685     -17.486  15.127   5.250  0.42  6.43           O 0
+ATOM   5605  CZ2 TRP A 731     -16.598  22.107   4.220  0.00  0.00           C 0
+ATOM   5618   CB PRO A 733     -20.223  21.739   2.203  0.00  0.00           C 0
+ATOM   5395   CG ARG A 705     -11.563  18.271   5.236  0.00  0.00           C 0
+ATOM   5397   NE ARG A 705     -13.618  17.430   6.301  0.56  2.19           N 0
+ATOM   5396   CD ARG A 705     -12.932  18.641   5.815  0.00  0.00           C 0
+ATOM   5393   CB ARG A 705     -10.927  19.448   4.484  0.00  0.00           C 0
+ATOM   5391   CA ARG A 705      -9.527  19.098   3.956  0.00  0.00           C 0
+ATOM   2287   CZ ARG A 297     -18.125  14.479   0.222  0.00  0.00           C 0
+ATOM   7895   OH TYR A1016     -21.241  19.769   4.857  0.91  4.29           O 0
+ATOM   5604  CH2 TRP A 731     -16.874  21.672   5.528  0.00  0.00           C 0
+ATOM   5221  CD2 LEU A 682     -21.756  16.890   6.667  0.00  0.00           C 0
+ATOM   5625   CB GLU A 734     -18.975  21.121  -3.399  0.00  0.00           C 0
+ATOM   2286  NH2 ARG A 297     -18.465  15.445  -0.589  0.00  0.00           N 0
+ATOM   5626    O GLU A 734     -21.109  19.211  -2.297  0.75  4.29           O 0
+ATOM   5622    N GLU A 734     -19.811  21.773  -1.180  0.00  0.00           N 0
+ATOM   5245   CD GLU A 685     -17.411  14.041   4.628  0.00  0.00           C 0
+ATOM   5450  OE2 GLU A 711     -15.631  23.227   0.276  0.00  0.00           O 0
+ATOM   5448   CD GLU A 711     -16.413  23.098  -0.693  0.00  0.00           C 0
+ATOM   5400   CZ ARG A 705     -14.912  17.286   6.508  0.00  0.00           C 0
+ATOM   5640   CG GLU A 736     -23.688  19.296   1.636  0.00  0.00           C 0
+ATOM   5642  OE1 GLU A 736     -23.429  17.325   2.941  0.81  7.50           O 0
+ATOM   5206   CB ARG A 681     -23.499  12.353   3.943  0.00  0.00           C 0
+ATOM   5244   CG GLU A 685     -18.003  12.778   5.253  0.00  0.00           C 0
+ATOM   5205    C ARG A 681     -22.283  12.187   6.136  0.00  0.00           C 0
+TER
+END

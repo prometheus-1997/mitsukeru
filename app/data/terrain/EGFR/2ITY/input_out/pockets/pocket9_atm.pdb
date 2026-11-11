@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : 0.0660
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.6593
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4493
+HEADER 5  - Mean B-factor of pocket residues  : 0.2151
+HEADER 6  - Hydrophobicity Score              : 11.7500
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 71.6279
+HEADER 10 - Pocket volume (convex hull)       : 0.3757
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0625
+ATOM   1497   OG SER A 895     -58.792 -19.400 -34.499  0.76  1.07           O 0
+ATOM   1495    O SER A 895     -59.288 -19.908 -30.843  0.46  1.07           O 0
+ATOM   1408   OG SER A 885     -55.555 -21.835 -34.798  0.75  2.14           O 0
+ATOM   1532   OG SER A 899     -57.152 -18.537 -28.854  0.48  3.21           O 0
+ATOM   1462  CE1 TYR A 891     -53.913 -18.303 -35.475  0.00  0.00           C 0
+ATOM   1496   CB SER A 895     -58.906 -20.718 -33.911  0.00  0.00           C 0
+ATOM   1460  CD1 TYR A 891     -55.184 -18.240 -35.992  0.00  0.00           C 0
+ATOM   1105    O ARG A 836     -53.882 -15.032 -31.774  0.50  1.07           O 0
+ATOM   1103   CA ARG A 836     -55.747 -14.358 -33.156  0.00  0.00           C 0
+ATOM   1381    N ALA A 882     -55.703 -22.834 -30.479  0.00  0.00           N 0
+ATOM   1378   CG MET A 881     -52.072 -20.184 -30.645  0.00  0.00           C 0
+ATOM   1374   CA MET A 881     -53.908 -21.605 -29.560  0.00  0.00           C 0
+ATOM   1505  OD2 ASP A 896     -59.229 -15.727 -32.453  0.00  0.00           O 0
+TER
+END

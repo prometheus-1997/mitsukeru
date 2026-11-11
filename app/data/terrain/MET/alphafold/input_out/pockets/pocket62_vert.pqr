@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    62:
+HEADER 0  - Pocket Score                      : -0.1080
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of V. Vertices             :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.1647
+HEADER 4  - Mean alpha-sphere SA              : 0.6514
+HEADER 5  - Mean B-factor                     : 0.9687
+HEADER 6  - Hydrophobicity Score              : 14.5714
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Volume Score                      : 4.4286
+HEADER 9  - Real volume (approximation)       : 204.6883
+HEADER 10 - Charge Score                      :     1
+HEADER 11 - Local hydrophobic density Score   : 9.0000
+HEADER 12 - Number of apolar alpha sphere     :    10
+HEADER 13 - Proportion of apolar alpha sphere : 0.5882
+ATOM      1    O STP    62      20.167  25.063  27.472    0.00     4.65
+ATOM      2    C STP    62      19.243  23.080  27.274    0.00     3.41
+ATOM      3    O STP    62      20.110  22.534  25.444    0.00     3.69
+ATOM      4    C STP    62      20.272  25.350  29.183    0.00     4.56
+ATOM      5    O STP    62      20.467  22.952  25.466    0.00     3.80
+ATOM      6    O STP    62      20.078  22.499  25.381    0.00     3.66
+ATOM      7    O STP    62      20.171  25.066  27.471    0.00     4.65
+ATOM      8    C STP    62      20.156  25.071  27.461    0.00     4.63
+ATOM      9    C STP    62      19.106  24.077  27.238    0.00     3.83
+ATOM     10    C STP    62      19.796  25.027  28.875    0.00     4.16
+ATOM     11    O STP    62      19.682  24.477  27.428    0.00     4.28
+ATOM     12    O STP    62      19.451  23.957  27.209    0.00     3.99
+ATOM     13    C STP    62      19.331  23.514  27.270    0.00     3.68
+ATOM     14    C STP    62      20.035  25.167  28.204    0.00     4.60
+ATOM     15    C STP    62      19.383  24.920  28.021    0.00     4.09
+ATOM     16    C STP    62      20.016  25.024  27.947    0.00     4.58
+ATOM     17    C STP    62      19.942  24.931  27.804    0.00     4.53
+TER
+END

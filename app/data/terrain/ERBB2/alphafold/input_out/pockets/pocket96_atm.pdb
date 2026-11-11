@@ -1,0 +1,50 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    96:
+HEADER 0  - Pocket Score                      : -0.1977
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    30
+HEADER 3  - Mean alpha-sphere radius          : 3.8909
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5265
+HEADER 5  - Mean B-factor of pocket residues  : 0.2730
+HEADER 6  - Hydrophobicity Score              : -16.6923
+HEADER 7  - Polarity Score                    :    10
+HEADER 8  - Amino Acid based volume Score     : 3.6923
+HEADER 9  - Pocket volume (Monte Carlo)       : 634.2662
+HEADER 10 - Pocket volume (convex hull)       : 76.2739
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM   5392    O PRO A 702      20.564  -4.275  -2.747  0.00  0.00           O 0
+ATOM   6704  OD2 ASP A 871      17.168  -3.937  -7.695  0.54  9.64           O 0
+ATOM   5396   CA SER A 703      17.647  -4.051  -3.220  0.00  0.00           C 0
+ATOM   9446  OD2 ASP A1226      22.522  -0.656  -5.677  0.00  0.00           O 0
+ATOM   9445  OD1 ASP A1226      23.152  -1.104  -3.603  0.64  5.36           O 0
+ATOM   5876   NZ LYS A 765      23.392  -6.685  -2.180  0.00  0.00           N 0
+ATOM   6678  NH1 ARG A 868      22.178  -9.629  -7.294  0.00  0.00           N 0
+ATOM   9434    O GLN A1225      19.826   0.733  -1.084  0.61  4.29           O 0
+ATOM   9432    C GLN A1225      19.762   1.679  -1.867  0.00  0.00           C 0
+ATOM   9430    N GLN A1225      17.365   2.024  -2.514  0.64  5.47           N 0
+ATOM   2027  CD1 LEU A 266      17.090   8.094  -3.201  0.00  0.00           C 0
+ATOM   9425   CB ASP A1224      15.578   2.789  -5.451  0.00  0.00           C 0
+ATOM   2028  CD2 LEU A 266      19.232   7.307  -2.283  0.00  0.00           C 0
+ATOM   9426    O ASP A1224      16.215   3.942  -2.792  0.97  1.07           O 0
+ATOM   9439    N ASP A1226      20.763   2.012  -2.682  0.72  3.28           N 0
+ATOM   9431   CA GLN A1225      18.548   2.620  -1.875  0.00  0.00           C 0
+ATOM   9424    C ASP A1224      16.381   2.749  -3.068  0.00  0.00           C 0
+ATOM   5400   OG SER A 703      18.974  -6.003  -3.917  0.40  6.43           O 0
+ATOM   1958  NE2 HIS A 257      15.625   9.098  -6.048  0.61  5.47           N 0
+ATOM   1957  CE1 HIS A 257      14.645   8.213  -5.799  0.00  0.00           C 0
+ATOM   9429  OD2 ASP A1224      14.790   2.277  -7.630  0.00  0.00           O 0
+ATOM   9428  OD1 ASP A1224      16.170   0.828  -6.640  0.65  9.64           O 0
+ATOM   9442   CB ASP A1226      22.559   1.151  -4.131  0.00  0.00           C 0
+ATOM   5401    N GLY A 704      15.540  -2.773  -3.349  0.41  1.09           N 0
+ATOM   9444   CG ASP A1226      22.721  -0.330  -4.490  0.00  0.00           C 0
+ATOM   5390    C PRO A 702      19.795  -3.797  -1.911  0.00  0.00           C 0
+ATOM   1374  ND2 ASN A 176      17.593   6.393 -13.110  0.00  0.00           N 0
+ATOM   1828  OE1 GLU A 238      23.974   9.490  -8.015  0.00  0.00           O 0
+TER
+END

@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    39:
+HEADER 0  - Pocket Score                      : -0.0739
+HEADER 1  - Drug Score                        : 0.0051
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 4.1186
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5143
+HEADER 5  - Mean B-factor of pocket residues  : 0.7236
+HEADER 6  - Hydrophobicity Score              : 20.1111
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 336.3799
+HEADER 10 - Pocket volume (convex hull)       : 13.9050
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 8.6000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.4762
+ATOM   3090    O GLY A 387     -25.171  10.961  39.426  0.29  3.21           O 0
+ATOM   3698   CG PRO A 467     -26.886  13.271  46.852  0.00  0.00           C 0
+ATOM   2786   CE MET A 351     -21.077  13.199  42.901  0.00  0.00           C 0
+ATOM   3696   CB PRO A 467     -25.771  14.206  46.381  0.00  0.00           C 0
+ATOM   3075    O THR A 385     -26.304   7.379  40.865  0.65  6.43           O 0
+ATOM   3710   CB PHE A 469     -26.608  14.317  40.583  0.00  0.00           C 0
+ATOM   2777   OH TYR A 350     -23.242   8.669  39.865  0.59  1.07           O 0
+ATOM   3711    O PHE A 469     -29.003  12.921  41.331  0.30  6.43           O 0
+ATOM   3714  CD2 PHE A 469     -24.541  15.789  40.441  0.00  0.00           C 0
+ATOM   3072   CA THR A 385     -28.580   6.686  40.863  0.00  0.00           C 0
+ATOM   3074   CB THR A 385     -28.352   5.453  41.747  0.00  0.00           C 0
+ATOM   3076  CG2 THR A 385     -29.539   5.193  42.674  0.00  0.00           C 0
+ATOM   3729   CE LYS A 471     -35.148   7.861  42.634  0.00  0.00           C 0
+ATOM   3727   CG LYS A 471     -34.574  10.332  43.045  0.00  0.00           C 0
+ATOM   3728   CD LYS A 471     -35.402   9.110  43.493  0.00  0.00           C 0
+ATOM   3070    O GLY A 384     -30.233   8.602  39.638  0.19  5.36           O 0
+ATOM   3722    N LYS A 471     -32.681  12.690  43.656  0.71  3.28           N 0
+ATOM   3709    C PHE A 469     -28.792  13.989  41.897  0.00  0.00           C 0
+ATOM   3719   CA GLY A 470     -30.361  13.423  43.726  0.00  0.00           C 0
+TER
+END

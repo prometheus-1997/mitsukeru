@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    23:
+HEADER 0  - Pocket Score                      : -0.0408
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.8906
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5326
+HEADER 5  - Mean B-factor of pocket residues  : 0.2002
+HEADER 6  - Hydrophobicity Score              : -16.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 226.8780
+HEADER 10 - Pocket volume (convex hull)       : 6.6095
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3810
+ATOM   3181  OD2 ASP B 821      38.549  48.434  11.054  0.44  4.29           O 0
+ATOM   3172  OE1 GLN B 820      34.558  51.407  14.898  0.00  0.00           O 0
+ATOM   3467   CBAASN B 857      36.498  51.543   7.136  0.00  0.00           C 0
+ATOM   3170   CG GLN B 820      33.732  49.265  14.256  0.00  0.00           C 0
+ATOM   3471  OD1AASN B 857      35.549  53.687   7.621  0.00  0.00           O 0
+ATOM   3205  ND2 ASN B 824      31.170  50.081   8.541  0.00  0.00           N 0
+ATOM   3171   CD GLN B 820      33.760  50.500  15.116  0.00  0.00           C 0
+ATOM   4470   CB ALA B 980      28.872  47.825  13.204  0.00  0.00           C 0
+ATOM   4469    O ALA B 980      30.079  49.021  15.825  0.00  0.00           O 0
+ATOM   3202   CB ASN B 824      32.410  48.266   9.553  0.00  0.00           C 0
+ATOM   3168    O GLN B 820      33.988  46.922  11.788  0.67  1.07           O 0
+ATOM   3175   CA ASP B 821      36.549  46.464  10.811  0.00  0.00           C 0
+ATOM   3167    C GLN B 820      34.900  46.817  12.586  0.00  0.00           C 0
+ATOM   3204  OD1 ASN B 824      33.139  49.494   7.644  0.62  1.07           O 0
+ATOM   3203   CG ASN B 824      32.260  49.331   8.491  0.00  0.00           C 0
+TER
+END

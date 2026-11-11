@@ -1,0 +1,52 @@
+[
+  {
+    "path": "app\\deployment\\docking\\gnina\\gnina.cuda12.8.static",
+    "bytes": 2056131000,
+    "sha256": "3340c1f49cd3c7c84d8699182a1c6af13c7fa2a22448d1204640446106f72172"
+  },
+  {
+    "path": "app\\deployment\\docking\\gnina\\runtime\\nvidia\\cublas\\lib\\libcublas.so.12",
+    "bytes": 116388640,
+    "sha256": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21"
+  },
+  {
+    "path": "app\\deployment\\docking\\gnina\\runtime\\nvidia\\cublas\\lib\\libcublasLt.so.12",
+    "bytes": 751771728,
+    "sha256": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c"
+  },
+  {
+    "path": "app\\deployment\\docking\\gnina\\runtime\\nvidia\\cudnn\\lib\\libcudnn_adv.so.9",
+    "bytes": 329266760,
+    "sha256": "0d645ba2e1e06ee103eea844ac4f0c379d6b5a5c9445b58c4ed5b3dedef85bd0"
+  },
+  {
+    "path": "app\\deployment\\docking\\gnina\\runtime\\nvidia\\cudnn\\lib\\libcudnn_engines_precompiled.so.9",
+    "bytes": 555760440,
+    "sha256": "7b4177d216a6758ed92a991633ee0d83eb9041b3ab99f323b572cbf2b2b8a787"
+  },
+  {
+    "path": "app\\deployment\\docking\\gnina\\runtime\\nvidia\\cudnn\\lib\\libcudnn_ops.so.9",
+    "bytes": 119547400,
+    "sha256": "1cb34d36627569ab3be54e994b4dea9ebb9c4efcefb61a3884e96966b6b2ed69"
+  },
+  {
+    "path": "app\\deployment\\docking\\gnina\\runtime\\nvidia\\cufft\\lib\\libcufft.so.11",
+    "bytes": 278925016,
+    "sha256": "5c912146449614f9d73ebd1a5cb604242da6b819d94ba5b4a99272a0649f3761"
+  },
+  {
+    "path": "app\\deployment\\docking\\gnina\\runtime\\nvidia\\cusolver\\lib\\libcusolver.so.11",
+    "bytes": 243303872,
+    "sha256": "b64b838bf3e2f27373a59312aff73a5fb7e452300c4048db353a7f30d009a1d7"
+  },
+  {
+    "path": "app\\deployment\\docking\\gnina\\runtime\\nvidia\\cusolver\\lib\\libcusolverMg.so.11",
+    "bytes": 161493576,
+    "sha256": "d947654631c536e9099abcc9fe551ece97d0ffeb8fbab142189ea2c85bc55e8e"
+  },
+  {
+    "path": "app\\deployment\\docking\\gnina\\runtime\\nvidia\\cusparse\\lib\\libcusparse.so.12",
+    "bytes": 387990224,
+    "sha256": "437651d1ec5d0e5b1b4d07b8c492f153cb4825222fe2d763232a407f667d9bb2"
+  }
+]

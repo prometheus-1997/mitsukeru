@@ -1,0 +1,126 @@
+{
+  "scaffold": "c1ccc([*:1])cc1",
+  "candidates": [
+    {
+      "smiles": "Cc1ccccc1",
+      "name": "Designed compound 1",
+      "fragment": "C[*:1]",
+      "molecular_weight_Da": 92.14099999999998,
+      "logP": 1.99502,
+      "TPSA_A2": 0.0,
+      "rule_of_five_violations": 0,
+      "pains_alerts": []
+    },
+    {
+      "smiles": "CCc1ccccc1",
+      "name": "Designed compound 2",
+      "fragment": "CC[*:1]",
+      "molecular_weight_Da": 106.16799999999998,
+      "logP": 2.2490000000000006,
+      "TPSA_A2": 0.0,
+      "rule_of_five_violations": 0,
+      "pains_alerts": []
+    },
+    {
+      "smiles": "CCCc1ccccc1",
+      "name": "Designed compound 3",
+      "fragment": "CCC[*:1]",
+      "molecular_weight_Da": 120.19499999999998,
+      "logP": 2.639100000000001,
+      "TPSA_A2": 0.0,
+      "rule_of_five_violations": 0,
+      "pains_alerts": []
+    },
+    {
+      "smiles": "CC(C)c1ccccc1",
+      "name": "Designed compound 4",
+      "fragment": "CC(C)[*:1]",
+      "molecular_weight_Da": 120.19499999999996,
+      "logP": 2.8100000000000014,
+      "TPSA_A2": 0.0,
+      "rule_of_five_violations": 0,
+      "pains_alerts": []
+    },
+    {
+      "smiles": "Oc1ccccc1",
+      "name": "Designed compound 5",
+      "fragment": "O[*:1]",
+      "molecular_weight_Da": 94.11299999999997,
+      "logP": 1.3921999999999997,
+      "TPSA_A2": 20.23,
+      "rule_of_five_violations": 0,
+      "pains_alerts": []
+    },
+    {
+      "smiles": "COc1ccccc1",
+      "name": "Designed compound 6",
+      "fragment": "CO[*:1]",
+      "molecular_weight_Da": 108.13999999999997,
+      "logP": 1.6951999999999996,
+      "TPSA_A2": 9.23,
+      "rule_of_five_violations": 0,
+      "pains_alerts": []
+    },
+    {
+      "smiles": "Nc1ccccc1",
+      "name": "Designed compound 7",
+      "fragment": "N[*:1]",
+      "molecular_weight_Da": 93.12899999999999,
+      "logP": 1.2687999999999997,
+      "TPSA_A2": 26.02,
+      "rule_of_five_violations": 0,
+      "pains_alerts": []
+    },
+    {
+      "smiles": "N#Cc1ccccc1",
+      "name": "Designed compound 8",
+      "fragment": "N#C[*:1]",
+      "molecular_weight_Da": 103.12399999999998,
+      "logP": 1.5582799999999999,
+      "TPSA_A2": 23.79,
+      "rule_of_five_violations": 0,
+      "pains_alerts": []
+    },
+    {
+      "smiles": "NC(=O)c1ccccc1",
+      "name": "Designed compound 9",
+      "fragment": "NC(=O)[*:1]",
+      "molecular_weight_Da": 121.13899999999998,
+      "logP": 0.7855000000000001,
+      "TPSA_A2": 43.09,
+      "rule_of_five_violations": 0,
+      "pains_alerts": []
+    },
+    {
+      "smiles": "FC(F)(F)c1ccccc1",
+      "name": "Designed compound 10",
+      "fragment": "FC(F)(F)[*:1]",
+      "molecular_weight_Da": 146.111,
+      "logP": 2.705400000000001,
+      "TPSA_A2": 0.0,
+      "rule_of_five_violations": 0,
+      "pains_alerts": []
+    },
+    {
+      "smiles": "c1ccc(-c2ccccc2)cc1",
+      "name": "Designed compound 11",
+      "fragment": "c1ccc([*:1])cc1",
+      "molecular_weight_Da": 154.21199999999996,
+      "logP": 3.353600000000002,
+      "TPSA_A2": 0.0,
+      "rule_of_five_violations": 0,
+      "pains_alerts": []
+    },
+    {
+      "smiles": "c1ccc(-c2ccncc2)cc1",
+      "name": "Designed compound 12",
+      "fragment": "c1cc([*:1])ccn1",
+      "molecular_weight_Da": 155.19999999999996,
+      "logP": 2.7486000000000006,
+      "TPSA_A2": 12.89,
+      "rule_of_five_violations": 0,
+      "pains_alerts": []
+    }
+  ],
+  "scope": "One-site fragment assembly with structural alerts and physicochemical rules. Experimental ADMET and synthetic feasibility require separate evidence."
+}

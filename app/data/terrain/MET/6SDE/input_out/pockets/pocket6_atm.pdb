@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     6:
+HEADER 0  - Pocket Score                      : -0.0034
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.6618
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4467
+HEADER 5  - Mean B-factor of pocket residues  : 0.3701
+HEADER 6  - Hydrophobicity Score              : 63.1429
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 4.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 133.6053
+HEADER 10 - Pocket volume (convex hull)       : 1.4497
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.8235
+ATOM    423   CB MET A1131      13.412  21.813  50.162  0.00  0.00           C 0
+ATOM    453  CE2 PHE A1134      14.338  17.371  53.240  0.00  0.00           C 0
+ATOM   1140  CD2 PHE A1223      17.402  20.471  53.794  0.00  0.00           C 0
+ATOM   1142  CE2 PHE A1223      16.067  20.709  54.112  0.00  0.00           C 0
+ATOM   1145   CA GLY A1224      18.850  21.366  49.979  0.00  0.00           C 0
+ATOM    419    N MET A1131      12.371  19.682  49.606  0.00  0.00           N 0
+ATOM    424   CG MET A1131      14.189  22.518  51.227  0.00  0.00           C 0
+ATOM    955  CE1 PHE A1200      18.419  16.683  52.348  0.00  0.00           C 0
+ATOM    417  CG2 ILE A1130      13.607  16.141  49.313  0.00  0.00           C 0
+ATOM    395   CG GLU A1127      17.956  19.583  45.847  0.00  0.00           C 0
+ATOM    398  OE2 GLU A1127      17.875  17.305  45.134  0.00  0.00           O 0
+ATOM    415   CB ILE A1130      13.121  16.944  48.115  0.00  0.00           C 0
+ATOM    420   CA MET A1131      12.529  20.672  50.675  0.00  0.00           C 0
+ATOM    953  CD1 PHE A1200      17.724  15.514  52.674  0.00  0.00           C 0
+ATOM    393    O GLU A1127      14.315  20.429  47.260  0.64  2.14           O 0
+TER
+END

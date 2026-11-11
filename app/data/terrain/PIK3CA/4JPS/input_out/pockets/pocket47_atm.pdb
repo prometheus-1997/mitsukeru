@@ -1,0 +1,59 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    47:
+HEADER 0  - Pocket Score                      : -0.0103
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    60
+HEADER 3  - Mean alpha-sphere radius          : 4.0126
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4674
+HEADER 5  - Mean B-factor of pocket residues  : 0.3404
+HEADER 6  - Hydrophobicity Score              : -0.3571
+HEADER 7  - Polarity Score                    :    12
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 651.9807
+HEADER 10 - Pocket volume (convex hull)       : 117.3807
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.7273
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.1833
+ATOM   3415   CB GLU A 453     -21.781 -12.757  46.634  0.00  0.00           C 0
+ATOM   8263  NH1 ARG B 348     -28.100 -13.239  44.806  0.29  9.84           N 0
+ATOM   8262   CZ ARG B 348     -28.286 -13.600  46.070  0.00  0.00           C 0
+ATOM   3418  OE1 GLU A 453     -22.550 -10.154  45.740  0.00  0.00           O 0
+ATOM   8260   CD ARG B 348     -28.156 -15.330  47.835  0.00  0.00           C 0
+ATOM   3144    O HIS A 419     -22.853 -12.555  53.327  0.00  0.00           O 0
+ATOM   9856   NZ LYS B 575     -27.387  -8.302  49.460  0.00  0.00           N 0
+ATOM   8272  OD2 ASP B 349     -27.984 -16.959  51.644  0.75  3.21           O 0
+ATOM   3414    O GLU A 453     -22.423 -14.695  48.933  0.53  4.29           O 0
+ATOM   8261   NE ARG B 348     -27.979 -14.831  46.469  0.67  2.19           N 0
+ATOM   3126    O GLU A 417     -27.144  -8.684  56.075  0.00  0.00           O 0
+ATOM   8257    O ARG B 348     -31.945 -15.371  50.610  0.00  0.00           O 0
+ATOM   8264  NH2 ARG B 348     -28.785 -12.719  46.930  0.59  5.47           N 0
+ATOM   8235    O GLU B 345     -31.984 -12.322  47.013  0.58  5.36           O 0
+ATOM   3149  CE1 HIS A 419     -26.488 -14.171  58.608  0.00  0.00           C 0
+ATOM   8269   CB ASP B 349     -30.187 -17.419  52.438  0.00  0.00           C 0
+ATOM   8268    O ASP B 349     -32.637 -17.747  53.934  0.00  0.00           O 0
+ATOM   3150  NE2 HIS A 419     -26.975 -12.964  58.313  0.00  0.00           N 0
+ATOM   3148  CD2 HIS A 419     -26.382 -12.563  57.148  0.00  0.00           C 0
+ATOM   3146   CG HIS A 419     -25.532 -13.551  56.783  0.00  0.00           C 0
+ATOM   3147  ND1 HIS A 419     -25.591 -14.561  57.722  0.00  0.00           N 0
+ATOM   2642   OH TYR A 355     -24.888 -17.188  57.303  0.44  1.07           O 0
+ATOM   3434  CD1 LEU A 455     -25.357 -17.033  53.851  0.00  0.00           C 0
+ATOM   2770  ND2 ASN A 372     -28.044 -20.140  58.706  0.55  7.66           N 0
+ATOM   2658   CZ ARG A 357     -28.167 -20.815  54.400  0.00  0.00           C 0
+ATOM   2659  NH1 ARG A 357     -28.399 -21.062  55.681  0.44  3.28           N 0
+ATOM   9855   CE LYS B 575     -27.115  -7.408  48.304  0.00  0.00           C 0
+ATOM   8236   CB GLU B 345     -31.139 -11.426  43.950  0.00  0.00           C 0
+ATOM   9846  NH1 ARG B 574     -23.343  -7.280  44.326  0.00  0.00           N 0
+ATOM   3141    N HIS A 419     -23.989 -11.260  55.527  0.00  0.00           N 0
+ATOM   3139  OE1 GLU A 418     -23.501  -8.071  52.677  0.63  1.07           O 0
+ATOM   3140  OE2 GLU A 418     -25.330  -6.842  52.718  0.36  1.07           O 0
+ATOM   3433   CG LEU A 455     -24.406 -17.037  52.668  0.00  0.00           C 0
+ATOM   3435  CD2 LEU A 455     -23.233 -16.100  52.948  0.00  0.00           C 0
+ATOM   3145   CB HIS A 419     -24.619 -13.642  55.599  0.00  0.00           C 0
+ATOM   9818  CG2 ILE B 571     -23.282  -7.733  48.975  0.00  0.00           C 0
+ATOM   9819  CD1 ILE B 571     -20.424  -9.459  49.019  0.00  0.00           C 0
+TER
+END

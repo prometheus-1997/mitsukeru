@@ -1,0 +1,387 @@
+{
+  "schema": "mitsukeru.v3.handoff-evidence.v1",
+  "compiled_utc": "2026-11-10T05:06:15.008699+00:00",
+  "documents": {
+    "PRODUCT-AND-ARCHITECTURE.md": "d110fd39f1470171b3bcf84b5c7bd7ba28681d9bf291de6c1da2abf5d8d05931",
+    "DEVELOPMENT-AND-VALIDATION.md": "b3481bcf2ed4e70eb3e8d29880aed6ba3d2529e5c22a34581c7b4765342e9b13"
+  },
+  "scope": "Research prototype. Endpoint-specific held-out tests do not establish general, clinical or prospective efficacy.",
+  "known_gaps": {
+    "actionable_total": 12,
+    "counts_by_phase_and_status": {
+      "1": {
+        "implementation_missing": 1
+      },
+      "2": {},
+      "3": {
+        "qualification_missing": 2
+      },
+      "4": {
+        "qualification_missing": 3
+      },
+      "5": {
+        "qualification_missing": 5,
+        "implementation_missing": 1
+      }
+    },
+    "open_ids": [
+      "P1-01",
+      "P3-01",
+      "P3-02",
+      "P4-01",
+      "P4-02",
+      "P4-03",
+      "P5-01",
+      "P5-02",
+      "P5-03",
+      "P5-04",
+      "P5-06",
+      "P5-05"
+    ],
+    "resolved_ids": [
+      "P2-01",
+      "P2-02"
+    ],
+    "deferred_ids": [
+      "D-WET-01"
+    ]
+  },
+  "sources": {
+    "count": 23,
+    "manifest_hash_matches": 23,
+    "live_rcsb_byte_matches": 13,
+    "alphafold_live_refetch_performed": false
+  },
+  "latest_docking": {
+    "planned": 6,
+    "successes": {
+      "legacy_vina_e8": 4,
+      "vina_e16_single": 4,
+      "stronger_empirical_vina": 4,
+      "global_cnn": 4,
+      "template_cnn": 5,
+      "primary_geometry_gate": 5,
+      "learned_ranker": 5
+    },
+    "scope": "Fresh locally held-out compounds and target-heldout relative to the local small ranker. Template-site-conditioned; GNINA pretraining overlap not excluded. Errors retained in denominator.",
+    "genotype_limitation": "Template 4EHG V600E vs query 3TV6/5FD2 V600; retained in locked denominator; no general genotype match claimed."
+  },
+  "esr1_functional": {
+    "test_n": 482,
+    "active_n": 16,
+    "test_scaffolds": 271,
+    "auroc": 0.713,
+    "auroc_scaffold_ci": [
+      0.52,
+      0.857
+    ],
+    "average_precision": 0.152,
+    "ef1_percent": 12.05,
+    "ef5_percent": 4.82,
+    "threshold_0_5_balanced_accuracy": 0.499,
+    "scope": "Public retrospective functional assay partition, not Kd, prospective or clinical; application domain unvalidated."
+  },
+  "packaging_warning": "Static deployment does not provide the local native scientific service.",
+  "hosted_e2e": {
+    "status": "passed",
+    "path": "Cloudflare frontend to Daytona CPU engine",
+    "targets": 10,
+    "EGFR_2ITY_residues": 320,
+    "pockets": 20,
+    "binding_receipt": "complete",
+    "PTEN_R130Q": "complete",
+    "pocket_design_products": 2,
+    "pocket_design_accepted": 2,
+    "docking_poses": 40,
+    "CPU_threads": 4,
+    "browser_page_errors": 0,
+    "scope": "one public browser workflow, not general accuracy or continuous uptime",
+    "source": "daytona-public-browser-e2e.json"
+  },
+  "gpu_provision": {
+    "status": "unavailable",
+    "http_status": 400,
+    "reason": "organization lacks GPU credits",
+    "sandbox_created": false,
+    "purchase_made": false
+  },
+  "final_live": {
+    "browser_workflow": {
+      "390": {
+        "gap": 35.31360626220703,
+        "width": 390,
+        "ratio": 1.0194412677667049,
+        "source": 736,
+        "heroWidth": 390,
+        "ctaLeft": 18,
+        "cta": 306.8760986328125,
+        "behind": true,
+        "fit": "cover",
+        "overflow": 0
+      },
+      "1366": {
+        "gap": 40.20824432373047,
+        "width": 1366,
+        "ratio": 1.7777777777777777,
+        "source": 736,
+        "heroWidth": 1366,
+        "ctaLeft": 40,
+        "cta": 425.661376953125,
+        "behind": true,
+        "fit": "cover",
+        "overflow": 0
+      },
+      "workflow": {
+        "library": [
+          "Choose a deposited ligand",
+          "Gefitinib Â· 2ITY",
+          "Erlotinib Â· 1M17",
+          "Lapatinib Â· 1XKK",
+          "TAK-285 Â· 3POZ"
+        ],
+        "screen": "2 predicted hits Â· 0 binding calls withheld Â· 2 probabilities withheld Â· 2 screened",
+        "screenContext": "EGFR Â· WT Â· 2ITY Â· Pocket 1 Â· Compute 3.0 s",
+        "screenMs": 6850,
+        "screenSeconds": 3.018846597522497,
+        "poseCount": 40,
+        "dockMs": 42894,
+        "dockSeconds": 40.6208332888782
+      }
+    },
+    "docking_portal": {
+      "poseCount": 13,
+      "wallMs": 12888,
+      "embeddedViewer": true,
+      "singleViewer": true,
+      "clear": true,
+      "restore": true
+    },
+    "science": {
+      "390": {
+        "gallery": 11,
+        "distinctImages": 11,
+        "engines": 4,
+        "comparisons": 4,
+        "capabilityFlows": 4
+      },
+      "1366": {
+        "gallery": 11,
+        "distinctImages": 11,
+        "engines": 4,
+        "comparisons": 4,
+        "capabilityFlows": 4
+      },
+      "pten": {
+        "rows": [
+          "VariantEstimated activity-loss probabilityModel callTraining overlap",
+          "R130Q68.5%Predicted reduced activityTraining variant",
+          "C124S45.7%Predicted retained activityReview catalytic-site substitution. This model call conflicts with published functional evidence.Training variant",
+          "G129E84.6%Predicted reduced activityTraining variant"
+        ],
+        "browserMs": 3568,
+        "time": "0.24 s compute",
+        "invalid": "Substitution does not match the canonical PTEN sequence"
+      }
+    },
+    "frontend_versions": {
+      "main": "c33ff287-2f0f-4dfe-bc35-7c3609d5a271",
+      "subdomain": "eff57619-bedb-4fa5-8a11-2ebb8899b124"
+    },
+    "verified_frontend_and_assets": [
+      {
+        "url": "https://metastability.tech/mitsukeru/",
+        "script": "product-c700adb96f6f0361.js",
+        "hashVerified": true,
+        "galleryMedia": 11
+      },
+      {
+        "url": "https://mitsukeru.metastability.tech/",
+        "script": "product-c700adb96f6f0361.js",
+        "hashVerified": true,
+        "galleryMedia": 11
+      },
+      {
+        "url": "http://127.0.0.1:4382/",
+        "frontendVerified": true,
+        "engineHealth": 200
+      }
+    ]
+  },
+  "new_repository_execution": {
+    "index": "research/docking-methods-2026-11-09/evidence-index.json",
+    "Protenix_Dock_and_Vina_family_5S8I": [
+      {
+        "method": "Protenix-Dock",
+        "poses": 8,
+        "first": {
+          "rank": 1,
+          "rmsd": 1.0640026547103958,
+          "pass": true,
+          "failed": []
+        },
+        "best_geometry": {
+          "rank": 2,
+          "rmsd": 0.9649432047854104,
+          "pass": true,
+          "failed": []
+        },
+        "best_passing": {
+          "rank": 2,
+          "rmsd": 0.9649432047854104,
+          "pass": true,
+          "failed": []
+        },
+        "qualified_ranks": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "method": "vina",
+        "poses": 20,
+        "first": {
+          "rank": 1,
+          "rmsd": 5.519367633789497,
+          "pass": true,
+          "failed": []
+        },
+        "best_geometry": {
+          "rank": 3,
+          "rmsd": 0.8621577581858203,
+          "pass": true,
+          "failed": []
+        },
+        "best_passing": {
+          "rank": 3,
+          "rmsd": 0.8621577581858203,
+          "pass": true,
+          "failed": []
+        },
+        "qualified_ranks": [
+          3
+        ]
+      },
+      {
+        "method": "vinardo",
+        "poses": 19,
+        "first": {
+          "rank": 1,
+          "rmsd": 5.391578133462481,
+          "pass": true,
+          "failed": []
+        },
+        "best_geometry": {
+          "rank": 4,
+          "rmsd": 0.2915987759813924,
+          "pass": true,
+          "failed": []
+        },
+        "best_passing": {
+          "rank": 4,
+          "rmsd": 0.2915987759813924,
+          "pass": true,
+          "failed": []
+        },
+        "qualified_ranks": [
+          4,
+          15
+        ]
+      }
+    ],
+    "GeoDock": {
+      "scope": "Single bound-input PD-1/PD-L1 4ZQK reproduction; no training-overlap exclusion, no OpenMM refinement, C-alpha-only independent metrics",
+      "partner_residue_counts": [
+        115,
+        106
+      ],
+      "partner_A_CA_fit_rmsd": 0.260372340824667,
+      "partner_B_CA_rmsd_after_A_fit": 30.674712387376484,
+      "native_interpartner_CA_contacts_8A": 17,
+      "native_CA_contact_recall_8A": 0.0,
+      "predicted_interpartner_CA_contacts_8A": 53
+    },
+    "MeetDock": {
+      "stage": "sampling, geometric scores and original RF inference completed",
+      "n": 135,
+      "sampled_pdb_files": 136,
+      "missing_score_records": [
+        "1j5plig_1j5prec.pdb"
+      ],
+      "depth": "msms",
+      "input": "repository 1J5P example",
+      "scope": "Legacy model restored using renamed-module aliases; not a matched oncology accuracy benchmark",
+      "best_predicted_tm_score": 0.7316611075757571
+    },
+    "GeoDock_OpenMM": {
+      "refinement": {
+        "method": "Upstream GeoDock restrained CPU OpenMM refinement",
+        "seconds": 31.18699999999808,
+        "threads": 4,
+        "tolerance_kj_per_mol_nm": 9.99976,
+        "compatibility_adjustment": "Explicit force units on the original numeric tolerance",
+        "openmm": "8.2",
+        "pdbfixer": "1.12.0",
+        "coordinate_file": "mitsukeru-PD1-PDL1-OpenMM.pdb"
+      },
+      "evaluation": {
+        "scope": "Bound-input PD-L1/PD-1 4ZQK reproduction. Training overlap unexcluded. C-alpha-only independent metrics.",
+        "source_prediction": "mitsukeru-PD1-PDL1-OpenMM.pdb",
+        "partner_residue_counts": [
+          115,
+          106
+        ],
+        "partner_A_CA_fit_rmsd": 0.38372099189937164,
+        "partner_B_CA_rmsd_after_A_fit": 30.646982943647593,
+        "native_interpartner_CA_contacts_8A": 17,
+        "native_CA_contact_recall_8A": 0.0,
+        "predicted_interpartner_CA_contacts_8A": 50
+      }
+    }
+  },
+  "november_10_followup": {
+    "research": "research/oncology-benchmark-2026-11-09/evidence-index.json",
+    "main_version": "8bbcc47a-de31-486a-8486-541afbe77f1a",
+    "subdomain_version": "169fed65-c3d4-4f33-a24c-2a727aa47685",
+    "frontend": "product-72128543f9712431.js",
+    "replay": {
+      "cases": 16,
+      "poses": 854,
+      "first_pose_vina": 2,
+      "first_pose_new": 3
+    },
+    "new_development_cases": 2,
+    "proposed_holdouts_scored": 0,
+    "boltz_inference_runs": 0,
+    "live_regression": {
+      "domains": [
+        {
+          "url": "https://metastability.tech/mitsukeru/",
+          "script": "product-72128543f9712431.js",
+          "hashVerified": true,
+          "galleryMedia": 11
+        },
+        {
+          "url": "https://mitsukeru.metastability.tech/",
+          "script": "product-72128543f9712431.js",
+          "hashVerified": true,
+          "galleryMedia": 11
+        },
+        {
+          "url": "http://127.0.0.1:4382/",
+          "frontendVerified": true,
+          "engineHealth": 200
+        }
+      ],
+      "docking": {
+        "poseCount": 13,
+        "wallMs": 21701,
+        "embeddedViewer": true,
+        "singleViewer": true,
+        "clear": true,
+        "restore": true,
+        "historyPreservesReference": true
+      }
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+  "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+  "arrays_sha256": "218bf0eea6dbbe5f3fe714273a33a0d5a2f329dd37cda0e31ad3d94a2d1e9e98",
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libopenblas",
+      "filepath": "E:\\Codex-Projects\\Mitsureku v2\\execution-2026-11-04\\envs\\science\\Lib\\site-packages\\numpy.libs\\libopenblas64__v0.3.23-293-gc2f4bdbb-gcc_10_3_0-2bde3a66a51006b2b53eb373ff767a3f.dll",
+      "version": "0.3.23.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "values": {
+    "1": {
+      "affinity": {
+        "status": "estimated",
+        "model_row": "EGFR",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 8.55395585373917,
+        "Kd_nM": 2.792827719204709,
+        "pKd_interval": [
+          5.9024580694619555,
+          11.205453638016385
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": null,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.6973684430122375,
+        "domain_similarity_threshold": 0.13087719678878784,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+      },
+      "specificity": {
+        "panel": [
+          {
+            "target": "AKT1",
+            "status": "estimated",
+            "pKd": 7.0836637930666555,
+            "pKd_interval": [
+              4.348332675982984,
+              9.818994910150327
+            ],
+            "training_compound": false
+          },
+          {
+            "target": "BRAF",
+            "status": "estimated",
+            "pKd": 6.8576211210381945,
+            "pKd_interval": [
+              5.177287456781437,
+              8.537954785294952
+            ],
+            "training_compound": false
+          },
+          {
+            "target": "ERBB2",
+            "status": "estimated",
+            "pKd": 6.652359471904752,
+            "pKd_interval": [
+              4.636827169996303,
+              8.667891773813203
+            ],
+            "training_compound": false
+          },
+          {
+            "target": "KIT",
+            "status": "estimated",
+            "pKd": 6.631129209107323,
+            "pKd_interval": [
+              5.159105900145371,
+              8.103152518069276
+            ],
+            "training_compound": false
+          }
+        ],
+        "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+        "selectivity_claim": false
+      }
+    },
+    "4": {
+      "affinity": {
+        "status": "estimated",
+        "model_row": "EGFR",
+        "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+        "pKd": 8.55395585373917,
+        "Kd_nM": 2.792827719204709,
+        "pKd_interval": [
+          5.9024580694619555,
+          11.205453638016385
+        ],
+        "nominal_coverage": 0.9,
+        "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+        "hit_probability": null,
+        "hit_decision": "uncertain",
+        "maximum_training_Tanimoto": 0.6973684430122375,
+        "domain_similarity_threshold": 0.13087719678878784,
+        "training_compound": false,
+        "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+        "endpoint": "Biochemical Kd",
+        "units": "pKd and nM",
+        "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+        "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+        "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+      },
+      "specificity": {
+        "panel": [
+          {
+            "target": "AKT1",
+            "status": "estimated",
+            "pKd": 7.0836637930666555,
+            "pKd_interval": [
+              4.348332675982984,
+              9.818994910150327
+            ],
+            "training_compound": false
+          },
+          {
+            "target": "BRAF",
+            "status": "estimated",
+            "pKd": 6.8576211210381945,
+            "pKd_interval": [
+              5.177287456781437,
+              8.537954785294952
+            ],
+            "training_compound": false
+          },
+          {
+            "target": "ERBB2",
+            "status": "estimated",
+            "pKd": 6.652359471904752,
+            "pKd_interval": [
+              4.636827169996303,
+              8.667891773813203
+            ],
+            "training_compound": false
+          },
+          {
+            "target": "KIT",
+            "status": "estimated",
+            "pKd": 6.631129209107323,
+            "pKd_interval": [
+              5.159105900145371,
+              8.103152518069276
+            ],
+            "training_compound": false
+          }
+        ],
+        "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+        "selectivity_claim": false
+      }
+    }
+  },
+  "differences": [],
+  "bounds": [
+    {
+      "target": "AKT1",
+      "neural_weight": 0.5,
+      "conservative_two_execution_pKd_bound": 0.0884789307246801
+    },
+    {
+      "target": "BRAF",
+      "neural_weight": 0.25,
+      "conservative_two_execution_pKd_bound": 0.04430116403420573
+    },
+    {
+      "target": "EGFR",
+      "neural_weight": 0,
+      "conservative_two_execution_pKd_bound": 0.0
+    },
+    {
+      "target": "ERBB2",
+      "neural_weight": 0.25,
+      "conservative_two_execution_pKd_bound": 0.04417676058426075
+    },
+    {
+      "target": "KIT",
+      "neural_weight": 0.25,
+      "conservative_two_execution_pKd_bound": 0.04432266668601615
+    }
+  ]
+}

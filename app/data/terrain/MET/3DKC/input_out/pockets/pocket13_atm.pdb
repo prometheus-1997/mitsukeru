@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : 0.0611
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.1863
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6684
+HEADER 5  - Mean B-factor of pocket residues  : 0.1423
+HEADER 6  - Hydrophobicity Score              : 17.1250
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.1250
+HEADER 9  - Pocket volume (Monte Carlo)       : 414.5174
+HEADER 10 - Pocket volume (convex hull)       : 14.6702
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM    856   CA GLY A1163      20.422  35.055  13.905  0.00  0.00           C 0
+ATOM    855    N GLY A1163      21.691  35.493  13.336  0.00  0.00           N 0
+ATOM    847    C HIS A1162      21.840  35.688  12.026  0.00  0.00           C 0
+ATOM    839    O LYS A1161      23.646  38.624  13.120  0.00  0.00           O 0
+ATOM    956  CE1 HIS A1174      18.927  37.095   4.829  0.00  0.00           C 0
+ATOM    902  CE1 PHE A1168      21.852  35.001   6.307  0.00  0.00           C 0
+ATOM    852  CD2 HIS A1162      24.510  37.986   9.118  0.00  0.00           C 0
+ATOM    900  CD1 PHE A1168      20.763  34.599   7.078  0.00  0.00           C 0
+ATOM    848    O HIS A1162      20.984  35.369  11.194  0.39  7.50           O 0
+ATOM    888    C ASN A1167      15.446  34.085   8.328  0.00  0.00           C 0
+ATOM    895   CA PHE A1168      17.619  33.669   7.313  0.00  0.00           C 0
+ATOM    894    N PHE A1168      16.615  33.438   8.349  0.00  0.00           N 0
+ATOM    890   CB ASN A1167      14.675  34.849  10.597  0.00  0.00           C 0
+ATOM    931  ND2 ASN A1171      15.868  39.426   5.695  0.50  9.84           N 0
+ATOM    889    O ASN A1167      15.126  34.846   7.410  0.55  2.14           O 0
+ATOM    846   CA HIS A1162      23.127  36.378  11.594  0.00  0.00           C 0
+ATOM   1291  CE1 PHE A1216      25.663  35.795   6.273  0.00  0.00           C 0
+ATOM    957  NE2 HIS A1174      18.996  38.219   4.137  0.00  0.00           N 0
+ATOM    854  NE2 HIS A1162      25.743  38.451   8.733  0.87  5.47           N 0
+ATOM   1293   CZ PHE A1216      26.760  36.562   5.884  0.00  0.00           C 0
+ATOM    904   CZ PHE A1168      22.284  34.206   5.250  0.00  0.00           C 0
+TER
+END

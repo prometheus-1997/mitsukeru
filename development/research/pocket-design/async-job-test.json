@@ -1,0 +1,1037 @@
+{
+  "cancelled": {
+    "job_id": "99598dd6591f4b98bcd2c49fcfdf8360",
+    "enqueue_seconds": 0.899310400000104,
+    "terminal_status": "cancelled",
+    "receipt_published": false,
+    "cancellation_seconds": 0.15650120000009338,
+    "observed_progress": [
+      {
+        "status": "preparing",
+        "stage": "Verifying inputs and code",
+        "elapsed": 0.0
+      },
+      {
+        "status": "preparing",
+        "stage": "Verifying inputs and code",
+        "elapsed": 0.0
+      },
+      {
+        "status": "preparing",
+        "stage": "Verifying inputs and code",
+        "elapsed": 0.0
+      },
+      {
+        "status": "preparing",
+        "stage": "Verifying inputs and code",
+        "elapsed": 0.0
+      },
+      {
+        "status": "preparing",
+        "stage": "Verifying inputs and code",
+        "elapsed": 0.0
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 1.0
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 1.1399999999998727
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 1.2970000000000255
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 1.5149999999998727
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 1.7339999999999236
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 2.0149999999998727
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 2.1720000000000255
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 2.3279999999999745
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 2.6720000000000255
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 2.8899999999998727
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 3.061999999999898
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 3.3589999999999236
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 3.530999999999949
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 3.6720000000000255
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 4.0
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 4.25
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 4.561999999999898
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 4.7029999999999745
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 4.875
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 5.030999999999949
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 5.375
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 5.639999999999873
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 5.9220000000000255
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 6.061999999999898
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 6.358999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 6.5
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 6.6720000000000255
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 6.9220000000000255
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 7.061999999999898
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 7.389999999999873
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 7.530999999999949
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 7.8279999999999745
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 7.983999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 8.25
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 8.547000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 8.702999999999975
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 8.983999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 9.108999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 9.375
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 9.514999999999873
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 9.797000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 9.922000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 10.219000000000051
+      },
+      {
+        "status": "running",
+        "stage": "Design 0/30 products; generating_conformers",
+        "elapsed": 10.375
+      }
+    ],
+    "worker_pid": 7364
+  },
+  "completed": {
+    "job_id": "67eb847e1c7d4d15958d3d216515c761",
+    "enqueue_seconds": 0.5279970999999932,
+    "terminal_status": "complete",
+    "input_fragment_count": 200,
+    "unique_products": 30,
+    "processed_products": 30,
+    "counts": {
+      "accepted": 30,
+      "rejected": 0,
+      "unsupported": 0
+    },
+    "imported": 30,
+    "observed_progress": [
+      {
+        "status": "preparing",
+        "stage": "Verifying inputs and code",
+        "elapsed": 0.0
+      },
+      {
+        "status": "running",
+        "stage": "Computing on CPU",
+        "elapsed": 0.4679999999998472
+      },
+      {
+        "status": "running",
+        "stage": "Design 0/30 products; placing_conformer 1/4",
+        "elapsed": 3.0470000000000255
+      },
+      {
+        "status": "running",
+        "stage": "Design 0/30 products; placing_conformer 2/4",
+        "elapsed": 3.467999999999847
+      },
+      {
+        "status": "running",
+        "stage": "Design 0/30 products; placing_conformer 3/4",
+        "elapsed": 4.061999999999898
+      },
+      {
+        "status": "running",
+        "stage": "Design 0/30 products; placing_conformer 4/4",
+        "elapsed": 4.5
+      },
+      {
+        "status": "running",
+        "stage": "Design 1/30 products; placing_conformer 1/4",
+        "elapsed": 5.092999999999847
+      },
+      {
+        "status": "running",
+        "stage": "Design 1/30 products; placing_conformer 2/4",
+        "elapsed": 5.514999999999873
+      },
+      {
+        "status": "running",
+        "stage": "Design 1/30 products; placing_conformer 4/4",
+        "elapsed": 6.092999999999847
+      },
+      {
+        "status": "running",
+        "stage": "Design 2/30 products; placing_conformer 1/4",
+        "elapsed": 7.1720000000000255
+      },
+      {
+        "status": "running",
+        "stage": "Design 2/30 products; placing_conformer 2/4",
+        "elapsed": 7.639999999999873
+      },
+      {
+        "status": "running",
+        "stage": "Design 2/30 products; placing_conformer 3/4",
+        "elapsed": 8.217999999999847
+      },
+      {
+        "status": "running",
+        "stage": "Design 2/30 products; placing_conformer 4/4",
+        "elapsed": 9.202999999999975
+      },
+      {
+        "status": "running",
+        "stage": "Design 3/30 products; placing_conformer 1/4",
+        "elapsed": 9.639999999999873
+      },
+      {
+        "status": "running",
+        "stage": "Design 3/30 products; placing_conformer 2/4",
+        "elapsed": 10.202999999999975
+      },
+      {
+        "status": "running",
+        "stage": "Design 3/30 products; placing_conformer 4/4",
+        "elapsed": 10.764999999999873
+      },
+      {
+        "status": "running",
+        "stage": "Design 4/30 products; placing_conformer 1/4",
+        "elapsed": 11.202999999999975
+      },
+      {
+        "status": "running",
+        "stage": "Design 4/30 products; placing_conformer 2/4",
+        "elapsed": 11.780999999999949
+      },
+      {
+        "status": "running",
+        "stage": "Design 4/30 products; placing_conformer 3/4",
+        "elapsed": 12.202999999999975
+      },
+      {
+        "status": "running",
+        "stage": "Design 4/30 products; placing_conformer 4/4",
+        "elapsed": 12.75
+      },
+      {
+        "status": "running",
+        "stage": "Design 5/30 products; placing_conformer 2/4",
+        "elapsed": 13.327999999999975
+      },
+      {
+        "status": "running",
+        "stage": "Design 5/30 products; placing_conformer 3/4",
+        "elapsed": 13.875
+      },
+      {
+        "status": "running",
+        "stage": "Design 5/30 products; placing_conformer 4/4",
+        "elapsed": 14.297000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 6/30 products; placing_conformer 1/4",
+        "elapsed": 14.858999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Design 6/30 products; placing_conformer 2/4",
+        "elapsed": 15.405999999999949
+      },
+      {
+        "status": "running",
+        "stage": "Design 6/30 products; placing_conformer 3/4",
+        "elapsed": 15.811999999999898
+      },
+      {
+        "status": "running",
+        "stage": "Design 6/30 products; placing_conformer 4/4",
+        "elapsed": 16.358999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Design 7/30 products; placing_conformer 2/4",
+        "elapsed": 16.889999999999873
+      },
+      {
+        "status": "running",
+        "stage": "Design 7/30 products; placing_conformer 4/4",
+        "elapsed": 17.889999999999873
+      },
+      {
+        "status": "running",
+        "stage": "Design 8/30 products; placing_conformer 1/4",
+        "elapsed": 18.467999999999847
+      },
+      {
+        "status": "running",
+        "stage": "Design 8/30 products; placing_conformer 2/4",
+        "elapsed": 19.467999999999847
+      },
+      {
+        "status": "running",
+        "stage": "Design 8/30 products; placing_conformer 3/4",
+        "elapsed": 19.922000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 8/30 products; placing_conformer 4/4",
+        "elapsed": 20.514999999999873
+      },
+      {
+        "status": "running",
+        "stage": "Design 9/30 products; generating_conformers",
+        "elapsed": 21.047000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 9/30 products; placing_conformer 1/4",
+        "elapsed": 21.452999999999975
+      },
+      {
+        "status": "running",
+        "stage": "Design 9/30 products; placing_conformer 3/4",
+        "elapsed": 22.0
+      },
+      {
+        "status": "running",
+        "stage": "Design 9/30 products; placing_conformer 4/4",
+        "elapsed": 22.547000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 10/30 products; placing_conformer 1/4",
+        "elapsed": 22.967999999999847
+      },
+      {
+        "status": "running",
+        "stage": "Design 10/30 products; placing_conformer 2/4",
+        "elapsed": 23.5
+      },
+      {
+        "status": "running",
+        "stage": "Design 10/30 products; placing_conformer 3/4",
+        "elapsed": 24.03099999999995
+      },
+      {
+        "status": "running",
+        "stage": "Design 10/30 products; placing_conformer 4/4",
+        "elapsed": 24.547000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 11/30 products; placing_conformer 1/4",
+        "elapsed": 25.077999999999975
+      },
+      {
+        "status": "running",
+        "stage": "Design 11/30 products; placing_conformer 2/4",
+        "elapsed": 25.483999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Design 11/30 products; placing_conformer 3/4",
+        "elapsed": 26.139999999999873
+      },
+      {
+        "status": "running",
+        "stage": "Design 11/30 products; placing_conformer 4/4",
+        "elapsed": 26.547000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 12/30 products; placing_conformer 1/4",
+        "elapsed": 27.172000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 12/30 products; placing_conformer 2/4",
+        "elapsed": 27.608999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Design 12/30 products; placing_conformer 3/4",
+        "elapsed": 28.139999999999873
+      },
+      {
+        "status": "running",
+        "stage": "Design 12/30 products; placing_conformer 4/4",
+        "elapsed": 28.686999999999898
+      },
+      {
+        "status": "running",
+        "stage": "Design 13/30 products; placing_conformer 1/4",
+        "elapsed": 29.733999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Design 13/30 products; placing_conformer 2/4",
+        "elapsed": 30.28099999999995
+      },
+      {
+        "status": "running",
+        "stage": "Design 13/30 products; placing_conformer 4/4",
+        "elapsed": 30.936999999999898
+      },
+      {
+        "status": "running",
+        "stage": "Design 14/30 products; placing_conformer 1/4",
+        "elapsed": 32.09299999999985
+      },
+      {
+        "status": "running",
+        "stage": "Design 14/30 products; placing_conformer 2/4",
+        "elapsed": 32.51499999999987
+      },
+      {
+        "status": "running",
+        "stage": "Design 14/30 products; placing_conformer 3/4",
+        "elapsed": 33.327999999999975
+      },
+      {
+        "status": "running",
+        "stage": "Design 14/30 products; placing_conformer 4/4",
+        "elapsed": 33.78099999999995
+      },
+      {
+        "status": "running",
+        "stage": "Design 15/30 products; placing_conformer 1/4",
+        "elapsed": 34.9369999999999
+      },
+      {
+        "status": "running",
+        "stage": "Design 15/30 products; placing_conformer 2/4",
+        "elapsed": 35.46799999999985
+      },
+      {
+        "status": "running",
+        "stage": "Design 15/30 products; placing_conformer 3/4",
+        "elapsed": 36.047000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 15/30 products; placing_conformer 4/4",
+        "elapsed": 37.125
+      },
+      {
+        "status": "running",
+        "stage": "Design 16/30 products; generating_conformers",
+        "elapsed": 37.672000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 16/30 products; placing_conformer 1/4",
+        "elapsed": 38.28099999999995
+      },
+      {
+        "status": "running",
+        "stage": "Design 16/30 products; placing_conformer 2/4",
+        "elapsed": 38.922000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 16/30 products; placing_conformer 3/4",
+        "elapsed": 39.875
+      },
+      {
+        "status": "running",
+        "stage": "Design 16/30 products; placing_conformer 4/4",
+        "elapsed": 40.40599999999995
+      },
+      {
+        "status": "running",
+        "stage": "Design 17/30 products; placing_conformer 1/4",
+        "elapsed": 41.9369999999999
+      },
+      {
+        "status": "running",
+        "stage": "Design 17/30 products; placing_conformer 2/4",
+        "elapsed": 43.047000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 17/30 products; placing_conformer 3/4",
+        "elapsed": 43.672000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 17/30 products; placing_conformer 4/4",
+        "elapsed": 44.108999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Design 18/30 products; placing_conformer 1/4",
+        "elapsed": 44.63999999999987
+      },
+      {
+        "status": "running",
+        "stage": "Design 18/30 products; placing_conformer 2/4",
+        "elapsed": 45.202999999999975
+      },
+      {
+        "status": "running",
+        "stage": "Design 18/30 products; placing_conformer 3/4",
+        "elapsed": 45.75
+      },
+      {
+        "status": "running",
+        "stage": "Design 18/30 products; placing_conformer 4/4",
+        "elapsed": 46.78099999999995
+      },
+      {
+        "status": "running",
+        "stage": "Design 19/30 products; placing_conformer 1/4",
+        "elapsed": 47.233999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Design 19/30 products; placing_conformer 2/4",
+        "elapsed": 47.78099999999995
+      },
+      {
+        "status": "running",
+        "stage": "Design 19/30 products; placing_conformer 3/4",
+        "elapsed": 48.358999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Design 19/30 products; placing_conformer 4/4",
+        "elapsed": 48.88999999999987
+      },
+      {
+        "status": "running",
+        "stage": "Design 20/30 products; placing_conformer 1/4",
+        "elapsed": 49.76499999999987
+      },
+      {
+        "status": "running",
+        "stage": "Design 20/30 products; placing_conformer 2/4",
+        "elapsed": 50.577999999999975
+      },
+      {
+        "status": "running",
+        "stage": "Design 20/30 products; placing_conformer 3/4",
+        "elapsed": 51.5619999999999
+      },
+      {
+        "status": "running",
+        "stage": "Design 20/30 products; placing_conformer 4/4",
+        "elapsed": 52.59299999999985
+      },
+      {
+        "status": "running",
+        "stage": "Design 21/30 products; placing_conformer 1/4",
+        "elapsed": 53.233999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Design 21/30 products; placing_conformer 2/4",
+        "elapsed": 53.76499999999987
+      },
+      {
+        "status": "running",
+        "stage": "Design 21/30 products; placing_conformer 3/4",
+        "elapsed": 54.34299999999985
+      },
+      {
+        "status": "running",
+        "stage": "Design 21/30 products; placing_conformer 4/4",
+        "elapsed": 54.858999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Design 22/30 products; placing_conformer 1/4",
+        "elapsed": 55.46799999999985
+      },
+      {
+        "status": "running",
+        "stage": "Design 22/30 products; placing_conformer 2/4",
+        "elapsed": 55.96799999999985
+      },
+      {
+        "status": "running",
+        "stage": "Design 22/30 products; placing_conformer 3/4",
+        "elapsed": 56.547000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 23/30 products; generating_conformers",
+        "elapsed": 57.547000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 23/30 products; placing_conformer 1/4",
+        "elapsed": 57.983999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Design 23/30 products; placing_conformer 2/4",
+        "elapsed": 58.547000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 23/30 products; placing_conformer 3/4",
+        "elapsed": 59.108999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Design 23/30 products; placing_conformer 4/4",
+        "elapsed": 59.53099999999995
+      },
+      {
+        "status": "running",
+        "stage": "Design 24/30 products; placing_conformer 1/4",
+        "elapsed": 60.125
+      },
+      {
+        "status": "running",
+        "stage": "Design 24/30 products; placing_conformer 2/4",
+        "elapsed": 60.6869999999999
+      },
+      {
+        "status": "running",
+        "stage": "Design 24/30 products; placing_conformer 3/4",
+        "elapsed": 61.76499999999987
+      },
+      {
+        "status": "running",
+        "stage": "Design 24/30 products; placing_conformer 4/4",
+        "elapsed": 62.1869999999999
+      },
+      {
+        "status": "running",
+        "stage": "Design 25/30 products; placing_conformer 1/4",
+        "elapsed": 62.733999999999924
+      },
+      {
+        "status": "running",
+        "stage": "Design 25/30 products; placing_conformer 2/4",
+        "elapsed": 63.297000000000025
+      },
+      {
+        "status": "running",
+        "stage": "Design 25/30 products; placing_conformer 3/4",
+        "elapsed": 63.827999999999975
+      },
+      {
+        "status": "running",
+        "stage": "Design 25/30 products; placing_conformer 4/4",
+        "elapsed": 64.375
+      },
+      {
+        "status": "running",
+        "stage": "Design 26/30 products; placing_conformer 1/4",
+        "elapsed": 65.34299999999985
+      },
+      {
+        "status": "running",
+        "stage": "Design 26/30 products; placing_conformer 2/4",
+        "elapsed": 65.88999999999987
+      },
+      {
+        "status": "running",
+        "stage": "Design 26/30 products; placing_conformer 3/4",
+        "elapsed": 66.42200000000003
+      },
+      {
+        "status": "running",
+        "stage": "Design 26/30 products; placing_conformer 4/4",
+        "elapsed": 66.95299999999997
+      },
+      {
+        "status": "running",
+        "stage": "Design 27/30 products; placing_conformer 1/4",
+        "elapsed": 67.90599999999995
+      },
+      {
+        "status": "running",
+        "stage": "Design 27/30 products; placing_conformer 2/4",
+        "elapsed": 68.48399999999992
+      },
+      {
+        "status": "running",
+        "stage": "Design 27/30 products; placing_conformer 3/4",
+        "elapsed": 69.01499999999987
+      },
+      {
+        "status": "running",
+        "stage": "Design 27/30 products; placing_conformer 4/4",
+        "elapsed": 69.54700000000003
+      },
+      {
+        "status": "running",
+        "stage": "Design 28/30 products; placing_conformer 1/4",
+        "elapsed": 70.51499999999987
+      },
+      {
+        "status": "running",
+        "stage": "Design 28/30 products; placing_conformer 2/4",
+        "elapsed": 71.0
+      },
+      {
+        "status": "running",
+        "stage": "Design 28/30 products; placing_conformer 3/4",
+        "elapsed": 71.53099999999995
+      },
+      {
+        "status": "running",
+        "stage": "Design 28/30 products; placing_conformer 4/4",
+        "elapsed": 71.9369999999999
+      },
+      {
+        "status": "running",
+        "stage": "Design 29/30 products; placing_conformer 1/4",
+        "elapsed": 72.59299999999985
+      },
+      {
+        "status": "running",
+        "stage": "Design 29/30 products; placing_conformer 2/4",
+        "elapsed": 73.5
+      },
+      {
+        "status": "running",
+        "stage": "Design 29/30 products; placing_conformer 3/4",
+        "elapsed": 74.03099999999995
+      },
+      {
+        "status": "running",
+        "stage": "Design 29/30 products; placing_conformer 4/4",
+        "elapsed": 74.54700000000003
+      },
+      {
+        "status": "running",
+        "stage": "Design 30/30 products; candidate_complete",
+        "elapsed": 75.09299999999985
+      },
+      {
+        "status": "validating",
+        "stage": "Validating result and provenance",
+        "elapsed": 75.4369999999999
+      },
+      {
+        "status": "complete",
+        "stage": "Complete: validated receipt",
+        "elapsed": 76.40599999999995
+      }
+    ],
+    "resource_usage": {
+      "memory_enforcement": "Optional admin RSS cap only; otherwise sustained critical host/cgroup pressure protection. Sampled estimates, not an OS allocation guarantee",
+      "minimum_available_memory_bytes": 1150717952,
+      "peak_sampled_process_tree_rss_bytes": 277098496,
+      "resource_policy": {
+        "admin_caps": {
+          "budget_minutes": null,
+          "memory_mb": null,
+          "threads": null
+        },
+        "default_deadline_seconds": null,
+        "estimate_scope": "Approximate model array and working-copy footprint; not a peak-memory guarantee",
+        "estimated_working_bytes": 0,
+        "machine": {
+          "additional_memory_headroom_bytes": 642790605,
+          "affinity_cpus": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "cgroup_limits": {},
+          "cpu_quota": null,
+          "critical_memory_pressure": false,
+          "host_logical_cpus": 4,
+          "memory_available_bytes": 1490436096,
+          "memory_reserve_bytes": 847645491,
+          "memory_total_bytes": 8476454912,
+          "usable_cpu_threads": 4
+        },
+        "memory_policy": "Available host/cgroup headroom; cooperative batch sizing; sustained critical pressure protection",
+        "mode": "adaptive",
+        "threads": 4
+      },
+      "sampling_interval_seconds": 0.1,
+      "wall_seconds": 76.35899999999992
+    },
+    "archived_inputs": [
+      {
+        "bytes": 7593,
+        "original_path": "data/studies/9843e9bf08be474c8e779052ee902781/b5d2defd8fb04f24b30dbca7d33707a7.json",
+        "path": "state/blobs/3aaded7f1fdb9ee04fd38de541ff07ff1c82e44460e94c44bfda3628e733cc4b",
+        "sha256": "3aaded7f1fdb9ee04fd38de541ff07ff1c82e44460e94c44bfda3628e733cc4b"
+      },
+      {
+        "bytes": 1114726,
+        "original_path": "data/geometry/8d0d288ba754bd382a14a6bd679f445f6616632565ae05b3831f0b961d02abb7.json",
+        "path": "state/blobs/3e7ffb64b251cd16291704de97b61eca4ed09a13ba8cf6d6a8f7f72918d22bcf",
+        "sha256": "3e7ffb64b251cd16291704de97b61eca4ed09a13ba8cf6d6a8f7f72918d22bcf"
+      },
+      {
+        "bytes": 14486,
+        "original_path": "data/geometry/index.json",
+        "path": "state/blobs/b6eb101f5e7bce41327454281efa6544c93e31c1148b359cf2b8a0f719b88b74",
+        "sha256": "b6eb101f5e7bce41327454281efa6544c93e31c1148b359cf2b8a0f719b88b74"
+      },
+      {
+        "bytes": 19257,
+        "original_path": "data/pocket-depth-v2/EGFR/2ITY/result.json",
+        "path": "state/blobs/46d7101e1a84001645d1cef3c3eeef37a65729474344e9d77b057423a183c307",
+        "sha256": "46d7101e1a84001645d1cef3c3eeef37a65729474344e9d77b057423a183c307"
+      },
+      {
+        "bytes": 17641,
+        "original_path": "data/pocket-depth-v2/index.json",
+        "path": "state/blobs/ea42989ad23d2489defee6b2570907165c3f81539a3656a4807f2efa6224c761",
+        "sha256": "ea42989ad23d2489defee6b2570907165c3f81539a3656a4807f2efa6224c761"
+      },
+      {
+        "bytes": 26348,
+        "original_path": "data/structure-mapping/2ity.json",
+        "path": "state/blobs/ed61c439bae5d522c2ada9e2fbada0752a032bd99733774d96d0121fc986c4ea",
+        "sha256": "ed61c439bae5d522c2ada9e2fbada0752a032bd99733774d96d0121fc986c4ea"
+      },
+      {
+        "bytes": 6302,
+        "original_path": "data/structure-mapping/index.json",
+        "path": "state/blobs/573b3e991bbf440b838c6485373318dcddcbac1b3eda4984471f812da9f5d8c8",
+        "sha256": "573b3e991bbf440b838c6485373318dcddcbac1b3eda4984471f812da9f5d8c8"
+      },
+      {
+        "bytes": 22505,
+        "original_path": "data/structure-mapping/sifts/2ity.xml.gz",
+        "path": "state/blobs/1d93b0030f45ac3fd5e3f22d4996f523cbedd1fb7f5a4d8ad3c659b7aa798159",
+        "sha256": "1d93b0030f45ac3fd5e3f22d4996f523cbedd1fb7f5a4d8ad3c659b7aa798159"
+      },
+      {
+        "bytes": 250452,
+        "original_path": "data/targets/EGFR/rcsb/2ITY/2ITY.pdb",
+        "path": "state/blobs/c49febda8422da4d8d072f1c45614abd1a6a64c1ad9420e6dc550babfdab9e6d",
+        "sha256": "c49febda8422da4d8d072f1c45614abd1a6a64c1ad9420e6dc550babfdab9e6d"
+      },
+      {
+        "bytes": 102261,
+        "original_path": "data/targets/catalog.json",
+        "path": "state/blobs/0db9574f347a5748c4c36f0eec48d6f7d96a3828017df14619f1b3730c383ba9",
+        "sha256": "0db9574f347a5748c4c36f0eec48d6f7d96a3828017df14619f1b3730c383ba9"
+      },
+      {
+        "bytes": 5044,
+        "original_path": "data/terrain/EGFR/2ITY/input_out/pockets/pocket1_vert.pqr",
+        "path": "state/blobs/dda3e11e01312f4096046f9b7a642061fb42b56630323110f7dba9f525d36107",
+        "sha256": "dda3e11e01312f4096046f9b7a642061fb42b56630323110f7dba9f525d36107"
+      },
+      {
+        "bytes": 77779,
+        "original_path": "data/terrain/EGFR/2ITY/result.json",
+        "path": "state/blobs/ee94dbb76bc2bcfe655f18065f73ffb5314fde2db508d2da06cd80b6689c7275",
+        "sha256": "ee94dbb76bc2bcfe655f18065f73ffb5314fde2db508d2da06cd80b6689c7275"
+      },
+      {
+        "bytes": 9162,
+        "original_path": "data/terrain/index.json",
+        "path": "state/blobs/3e2194a884a7e00bc51ab4051f3873bb24306851ce89a54dbb54c06bdfb9f184",
+        "sha256": "3e2194a884a7e00bc51ab4051f3873bb24306851ce89a54dbb54c06bdfb9f184"
+      }
+    ],
+    "source_hashes": {
+      "mitsukeru/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mitsukeru/admet.py": "6584c86c5114748340eff19bdc47d714800c87dfc9ff812a365ea3d88dc8d126",
+      "mitsukeru/affinity.py": "a84ab6592011a58411171e47fe01c4dbbbddc4c58d9e8d72fac5309aa83039ed",
+      "mitsukeru/binding_classifier.py": "f8eea57d39b09ab57590830c7d00b81b0bf16fb42f80c05d082a5696db6fe92f",
+      "mitsukeru/chemistry.py": "fdab2f578a6f58ce2d86291e213e30c14d002996cf787454c03a45ff83ba9f0c",
+      "mitsukeru/contracts.py": "a626671bba267880905469a1e53bdb843bbcf442429556915eb1e742201f52c5",
+      "mitsukeru/docking_jobs.py": "43aff236647f21e05385f4c2a67a41ff477faaa77cd7070f1d1fa117cf112621",
+      "mitsukeru/electrostatics.py": "98695dab57ee47b902decb80b6f784566e8ce83815826a17839afc70dbb2e553",
+      "mitsukeru/esr1_functional_jobs.py": "eaa4f519fa1157cd1ba1d5d17cace4d1e9296bb41a3e6d386b8438184ddb14a2",
+      "mitsukeru/esr1_functional_research.py": "47a48a4f8da61e5b398239ac345c35ac426727475468c255745254bc838c9f98",
+      "mitsukeru/foundation.py": "8ddd62a3b7dd7ac3afd4dd61772b309bb65a3a9a862d4d7521acd02d66c62d2f",
+      "mitsukeru/fragment_design.py": "59da67663b4ef78ac3b5ee553c0bf603fae35d34907cd2bfd59b0ba68bc09707",
+      "mitsukeru/hosting_activity.py": "623d6ff3c6be08a1043b13b6f54c13a7e59080e4f52120c99c826c9d6535cd01",
+      "mitsukeru/paired_selectivity.py": "4ad4dd0e47f7446664a78e63366c982a119b9a6b4f960c759100869707625927",
+      "mitsukeru/pocket_depth.py": "4faff810fc389c15a6a0bc9c0dcba24557abdb8d5f9ec0902050e7455f970ffe",
+      "mitsukeru/pocket_depth_v2.py": "da4120edfeccafa09e939020ae2895cc303da72f7ed53b007588ed374e6cc1df",
+      "mitsukeru/pocket_design.py": "c7d23af26811705e0efdb17474bd05a00f9e435fefc3ee4017db00ff5c25b160",
+      "mitsukeru/pocket_design_jobs.py": "caae0b35d2c64380e18afd969963359140ea43b1a14e8771a8c7934f1ac7f0c8",
+      "mitsukeru/pose_interactions.py": "be0ebc36f859341350d23567eb96e2054b9cc4ac7405793ba7845ccddd3f9f0b",
+      "mitsukeru/process_group.py": "dcb637eb8305c9616c3622a989d0c980442d38c433fcb93aeb88b9fa726adfd1",
+      "mitsukeru/public_gateway.py": "acfe03a56df45ff793b574722316bdaa45137c1cd304c377c32046b8205868e0",
+      "mitsukeru/receptor_genotype_guard.py": "e68dc0949ff1e895860d66338fd5b35849acdfc72e001ca5f48a5bcd97f23097",
+      "mitsukeru/resources.py": "94dc674e54b5022338d292755d7f1a4ddf601a888b529fa03d0c6d13a777c8e2",
+      "mitsukeru/runtime_paths.py": "ea492f240526aa7dd658d6353e60313756dd6667d97c9f1fbb5be0431ce0976f",
+      "mitsukeru/seed.py": "16ffefc27c40b2fc6255dd1c18017fb0e1ebcaea78c97e305ded527ebae2eac7",
+      "mitsukeru/selectivity.py": "70e2ff63ee47b7191a155ac1f543b81e2826b698b78b264f64e1d89b810f2d48",
+      "mitsukeru/server.py": "c545b8adf4d403eaca98b57317e4cb20e5d1a918dcc7cf35c5a43885cd0a259c",
+      "mitsukeru/structure_contacts.py": "08dde7ebcede67efce7d02a84aa5870840e9bfd6cf4efeb4c572f33f0e2be90c",
+      "mitsukeru/structure_data.py": "887d6b0b9b7ec85641a4503c97051273d3a67fb636f3ef476c7e5fd01fa3cbc9",
+      "mitsukeru/structure_geometry.py": "aa5ebda2e94e6ba6c863ea49cd14eb4845a9944a1e0e04aabc1706278162b1ef",
+      "mitsukeru/structure_mapping.py": "801db44cfdb9dd0e6109081dc1b61b0ab9cfc181b507c9b9db44a24c8d4d1814",
+      "mitsukeru/study_evidence.py": "7555d873fa299f1215a0021e35d486c8ccf57342cae6f49986da2bdd0508b974",
+      "mitsukeru/variant_jobs.py": "25b6623a42ad9e4fea4439647455cd5c38021c9c950d46e47aafa6d5ca5ad6ab",
+      "mitsukeru/variants.py": "892b9266fae526f46391c1d9b1e60cbc21ca0ab5726631647d4e3483a42173be",
+      "mitsukeru/variants_upgrade.py": "5f8b2d5279ec569596197e482891ad8753d8f3cd14605ea0d593c99d4e2ed721",
+      "mitsukeru/worker.py": "5ca064a7ae21c1d95e1bc656884f506de7b6b830170a988aad5aa99f07148b3f",
+      "mitsukeru/workflow.py": "9d06bf06d02b45e1d96a01101560385fbac51432b5f3b0854dfc6009b5eeb1c6"
+    },
+    "receipt_hash": "893550eba41c115eb7e1d85ae7d4dcfcfdd5c1c3e990986367a40ab7c16596b3",
+    "no_default_deadline": true,
+    "no_admin_caps": true
+  },
+  "schema": "mitsukeru.async-pocket-design-test.v1",
+  "real_worker": true,
+  "real_http": true,
+  "runtime": "E:\\Codex-Projects\\MetaStability-x-Mitsukeru-v2\\runtime",
+  "scope": "Cancellation discards results, new resubmission completes all products; no partial scientific success or automatic resume claimed."
+}

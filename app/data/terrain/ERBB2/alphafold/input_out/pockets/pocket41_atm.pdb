@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    41:
+HEADER 0  - Pocket Score                      : -0.0270
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 4.0578
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5993
+HEADER 5  - Mean B-factor of pocket residues  : 0.9577
+HEADER 6  - Hydrophobicity Score              : -16.8571
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 327.9388
+HEADER 10 - Pocket volume (convex hull)       : 17.7951
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0455
+ATOM   1100  NH1 ARG A 143       7.967  34.794 -17.079  0.42  5.47           N 0
+ATOM   1640  OD2 ASP A 211       6.838  33.922 -22.690  0.88  3.21           O 0
+ATOM   1615   CB SER A 208       8.201  36.701 -23.093  0.00  0.00           C 0
+ATOM   1617   OG SER A 208       8.836  37.667 -22.270  0.71  9.64           O 0
+ATOM   1083  OE1 GLN A 141       2.200  32.911 -20.151  0.77  5.36           O 0
+ATOM    746   CG GLN A  97       4.099  31.714 -16.707  0.00  0.00           C 0
+ATOM   1639  OD1 ASP A 211       7.319  32.689 -20.904  0.82  3.21           O 0
+ATOM    748  NE2 GLN A  97       1.911  32.551 -17.388  0.73  2.19           N 0
+ATOM    747   CD GLN A  97       2.631  32.009 -16.437  0.00  0.00           C 0
+ATOM   1101  NH2 ARG A 143       7.775  34.612 -14.878  0.38  7.66           N 0
+ATOM    744   CB GLN A  97       4.847  31.112 -15.507  0.00  0.00           C 0
+ATOM    749  OE1 GLN A  97       2.100  31.781 -15.365  0.86  5.36           O 0
+ATOM    569  NE2 GLN A  75      -1.242  35.011 -12.807  0.33  7.66           N 0
+ATOM    757   NE ARG A  98       5.463  32.229  -8.880  0.60  4.37           N 0
+ATOM    570  OE1 GLN A  75      -0.402  35.081 -10.808  0.62  5.36           O 0
+ATOM    759  NH2 ARG A  98       4.603  34.080  -7.841  0.00  0.00           N 0
+ATOM    755   CG ARG A  98       5.716  30.375 -10.542  0.00  0.00           C 0
+ATOM    568   CD GLN A  75      -0.705  34.401 -11.773  0.00  0.00           C 0
+ATOM    567   CG GLN A  75      -0.462  32.897 -11.880  0.00  0.00           C 0
+ATOM    566    O GLN A  75       2.485  30.447  -9.842  0.59  3.21           O 0
+ATOM    565   CB GLN A  75       0.139  32.285 -10.609  0.00  0.00           C 0
+TER
+END

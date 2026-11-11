@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : -0.0584
+HEADER 1  - Drug Score                        : 0.0075
+HEADER 2  - Number of alpha spheres           :    28
+HEADER 3  - Mean alpha-sphere radius          : 3.9781
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5620
+HEADER 5  - Mean B-factor of pocket residues  : 0.1783
+HEADER 6  - Hydrophobicity Score              : 48.8889
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 349.2065
+HEADER 10 - Pocket volume (convex hull)       : 15.4378
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 19.4286
+HEADER 13 - Number of apolar alpha sphere     :    21
+HEADER 14 - Proportion of apolar alpha sphere : 0.7500
+ATOM   2014   CA MET A 889      48.687  30.690  23.721  0.00  0.00           C 0
+ATOM   2018   CG MET A 889      47.576  31.578  25.819  0.00  0.00           C 0
+ATOM   2005    O ARG A 888      49.310  31.963  21.387  0.52  7.50           O 0
+ATOM   1860  CD2 TYR A 870      46.122  34.947  25.299  0.00  0.00           C 0
+ATOM   1882   SD MET A 873      48.544  38.187  24.507  0.00  0.00           S 0
+ATOM   1854   CA TYR A 870      47.557  35.012  28.297  0.00  0.00           C 0
+ATOM   1868    O PRO A 871      51.597  36.840  28.994  0.37  9.64           O 0
+ATOM   1995   CB PHE A 887      47.808  36.338  19.173  0.00  0.00           C 0
+ATOM   1997  CD1 PHE A 887      50.278  36.589  18.932  0.00  0.00           C 0
+ATOM   2002    N ARG A 888      47.536  33.081  19.715  0.48  1.09           N 0
+ATOM   2004    C ARG A 888      48.127  31.678  21.599  0.00  0.00           C 0
+ATOM   2017   CB MET A 889      47.995  30.357  25.038  0.00  0.00           C 0
+ATOM   1783  CZ2 TRP A 860      49.390  29.645  29.876  0.00  0.00           C 0
+ATOM   2021    N LEU A 890      50.787  29.523  23.666  0.37  3.28           N 0
+ATOM   1780  NE1 TRP A 860      48.781  28.199  27.921  0.43  1.09           N 0
+ATOM   1870   CG PRO A 871      50.687  33.355  30.740  0.00  0.00           C 0
+ATOM   1871   CD PRO A 871      49.851  33.693  29.542  0.00  0.00           C 0
+ATOM   1869   CB PRO A 871      51.411  34.624  31.071  0.00  0.00           C 0
+ATOM   2025   CB LEU A 890      53.108  28.731  23.637  0.00  0.00           C 0
+ATOM   2027  CD1 LEU A 890      54.845  30.307  22.767  0.00  0.00           C 0
+ATOM   1883   CE MET A 873      47.095  38.330  23.454  0.00  0.00           C 0
+ATOM   2024    O LEU A 890      50.463  27.544  25.446  0.46  2.14           O 0
+ATOM   2032    O SER A 891      53.045  25.607  26.770  0.00  0.00           O 0
+ATOM   1862  CE2 TYR A 870      45.304  34.268  24.404  0.00  0.00           C 0
+TER
+END

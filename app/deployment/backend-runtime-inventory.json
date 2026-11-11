@@ -1,0 +1,441 @@
+{
+  "schema": "mitsukeru.portable-backend-inventory.v1",
+  "application_root": "app",
+  "python_runtime": "runtime/python/python.exe",
+  "required_script_closure": [
+    "scripts/build2_acceleration_policy.py",
+    "scripts/build2_gnina_acceleration.py",
+    "scripts/build2_gnina_cpu_adapter.py",
+    "scripts/dock_pocket.py",
+    "scripts/ensemble_docking.py",
+    "scripts/gnina_rescore.py",
+    "scripts/native_execution.py",
+    "scripts/pose_distance_backend.py",
+    "scripts/prepare_docking_ligand.py",
+    "scripts/profile_docking_poses.py",
+    "scripts/receptor_frame.py",
+    "scripts/refine_docking_poses.py",
+    "scripts/run_phase5_docking.py",
+    "scripts/run_study_ensemble.py",
+    "scripts/template_contact_ranking.py",
+    "scripts/template_docking.py",
+    "scripts/workbench_acceleration.py"
+  ],
+  "backend_modules": [
+    "mitsukeru/__init__.py",
+    "mitsukeru/admet.py",
+    "mitsukeru/affinity.py",
+    "mitsukeru/binding_classifier.py",
+    "mitsukeru/chemistry.py",
+    "mitsukeru/contracts.py",
+    "mitsukeru/docking_jobs.py",
+    "mitsukeru/electrostatics.py",
+    "mitsukeru/esr1_functional_jobs.py",
+    "mitsukeru/esr1_functional_research.py",
+    "mitsukeru/foundation.py",
+    "mitsukeru/fragment_design.py",
+    "mitsukeru/hosting_activity.py",
+    "mitsukeru/pocket_design.py",
+    "mitsukeru/pocket_design_jobs.py",
+    "mitsukeru/pose_interactions.py",
+    "mitsukeru/process_group.py",
+    "mitsukeru/public_gateway.py",
+    "mitsukeru/resources.py",
+    "mitsukeru/runtime_paths.py",
+    "mitsukeru/seed.py",
+    "mitsukeru/selectivity.py",
+    "mitsukeru/server.py",
+    "mitsukeru/structure_contacts.py",
+    "mitsukeru/structure_data.py",
+    "mitsukeru/structure_geometry.py",
+    "mitsukeru/structure_mapping.py",
+    "mitsukeru/study_evidence.py",
+    "mitsukeru/variant_jobs.py",
+    "mitsukeru/variants_upgrade.py",
+    "mitsukeru/worker.py",
+    "mitsukeru/workflow.py"
+  ],
+  "required_models": [
+    "models/Davis-HIT-kernel-model.npz",
+    "models/phase4/affinity.json",
+    "models/phase4/affinity-arrays.npz",
+    "models/affinity-censored-upgrade/model.json",
+    "models/affinity-censored-upgrade/arrays.npz",
+    "models/phase5-pkis2/candidate.json",
+    "models/esr1-functional/antagonism.joblib",
+    "models/pten-upgrade/PTEN-activity.json",
+    "models/pten-upgrade/PTEN-activity.npz",
+    "models/pten-upgrade/feature-provenance.json",
+    "models/pten-upgrade/SaProt-features.npz",
+    "models/phase5-admet/bbb_martins.json",
+    "models/phase5-admet/cyp3a4_veith.json",
+    "models/phase5-admet/dili.json",
+    "models/phase5-admet/herg-karim-candidate.json",
+    "models/phase5-admet/herg-qualified.json",
+    "models/phase5-admet/herg.json",
+    "models/phase5-admet/hia_hou.json"
+  ],
+  "small_generated_runtime_manifests": [
+    "data/provenance/affinity.json",
+    "data/provenance/binding.json",
+    "data/provenance/esr1-functional.json",
+    "data/provenance/hit-kernel.json",
+    "data/provenance/pten-upgrade.json",
+    "data/provenance/release-runtime.json",
+    "data/validation/admet.json",
+    "data/validation/affinity.json",
+    "data/validation/binding.json",
+    "data/validation/compute-policy/worker-benchmark.json",
+    "data/validation/compute-policy/worker-qualification.json",
+    "data/validation/docking.json",
+    "data/validation/esr1-functional.json",
+    "data/validation/variants.json"
+  ],
+  "required_lookup_data": [
+    "data/phase5-docking-selectivity.json",
+    "data/phase5-pkis/measured.json",
+    "data/phase5-lincs/measured.json",
+    "data/docking/references.json",
+    "data/targets/catalog.json",
+    "data/targets/binding-coverage.json"
+  ],
+  "source_index_graphs_to_copy_with_verified_children": [
+    "data/targets/catalog.json",
+    "data/geometry/index.json",
+    "data/terrain/index.json",
+    "data/pocket-depth-v2/index.json",
+    "data/electrostatics/index.json",
+    "data/structure-mapping/index.json"
+  ],
+  "native_runtime": [
+    "deployment/docking/vina_1.2.7_win.exe",
+    "deployment/docking/gnina/gnina.cuda12.8.static",
+    "deployment/docking/gnina/runtime-manifest.json",
+    "deployment/docking/gnina/runtime/**",
+    "deployment/docking/vina_1.2.7_linux_x86_64"
+  ],
+  "not_required": [
+    "raw training/test cohorts",
+    "source assay downloads",
+    "57MB LIT-PCBA training archive",
+    "experiment run directories",
+    "old outputs tree",
+    "SaProt full pretrained weights for serving cached features"
+  ],
+  "workspace_layout": "app/runtime-userdata/workspaces/<id>/{state,data}; private app/state +app/data",
+  "esr1_source_archive_sha256": "1f50ef6bf66b8e987f056a2d2528f1d5a9031ad542ddc97f8ee2fbfd651c8de3",
+  "esr1_provenance_sha256": "826fc0171dd211dd7de2b1e5e14605150c7f997b2066980b05b5aff14e0521da",
+  "compute_policy": "Only measured app-worker qualification packaged; it failed speed qualification and therefore retains machine-adaptive inference.",
+  "runtime_import_edges": {
+    "scripts/native_execution.py": [],
+    "scripts/build2_acceleration_policy.py": [
+      "mitsukeru/resources.py",
+      "scripts/build2_gnina_acceleration.py"
+    ],
+    "mitsukeru/resources.py": [],
+    "scripts/build2_gnina_acceleration.py": [
+      "mitsukeru/process_group.py",
+      "mitsukeru/resources.py",
+      "scripts/gnina_rescore.py",
+      "scripts/native_execution.py"
+    ],
+    "mitsukeru/process_group.py": [],
+    "scripts/gnina_rescore.py": [
+      "mitsukeru/resources.py",
+      "scripts/native_execution.py"
+    ],
+    "scripts/build2_gnina_cpu_adapter.py": [
+      "scripts/build2_acceleration_policy.py",
+      "scripts/build2_gnina_acceleration.py",
+      "scripts/gnina_rescore.py"
+    ],
+    "scripts/workbench_acceleration.py": [
+      "mitsukeru/resources.py",
+      "scripts/build2_acceleration_policy.py",
+      "scripts/build2_gnina_acceleration.py",
+      "scripts/build2_gnina_cpu_adapter.py",
+      "scripts/ensemble_docking.py",
+      "scripts/gnina_rescore.py"
+    ],
+    "scripts/ensemble_docking.py": [
+      "scripts/dock_pocket.py",
+      "scripts/gnina_rescore.py",
+      "scripts/prepare_docking_ligand.py"
+    ],
+    "scripts/prepare_docking_ligand.py": [
+      "scripts/dock_pocket.py"
+    ],
+    "scripts/dock_pocket.py": [
+      "mitsukeru/resources.py",
+      "scripts/native_execution.py"
+    ],
+    "scripts/template_contact_ranking.py": [],
+    "scripts/run_study_ensemble.py": [
+      "scripts/ensemble_docking.py",
+      "scripts/gnina_rescore.py",
+      "scripts/profile_docking_poses.py",
+      "scripts/template_contact_ranking.py",
+      "scripts/workbench_acceleration.py"
+    ],
+    "scripts/profile_docking_poses.py": [
+      "scripts/pose_distance_backend.py",
+      "scripts/receptor_frame.py"
+    ],
+    "scripts/pose_distance_backend.py": [],
+    "scripts/receptor_frame.py": [],
+    "scripts/template_docking.py": [
+      "scripts/profile_docking_poses.py",
+      "scripts/refine_docking_poses.py",
+      "scripts/run_phase5_docking.py"
+    ],
+    "scripts/run_phase5_docking.py": [
+      "scripts/dock_pocket.py",
+      "scripts/prepare_docking_ligand.py",
+      "scripts/profile_docking_poses.py",
+      "scripts/receptor_frame.py",
+      "scripts/refine_docking_poses.py"
+    ],
+    "scripts/refine_docking_poses.py": [
+      "scripts/dock_pocket.py"
+    ],
+    "mitsukeru/public_gateway.py": [
+      "mitsukeru/foundation.py",
+      "mitsukeru/hosting_activity.py",
+      "mitsukeru/seed.py",
+      "mitsukeru/server.py"
+    ],
+    "mitsukeru/hosting_activity.py": [],
+    "mitsukeru/server.py": [
+      "mitsukeru/admet.py",
+      "mitsukeru/docking_jobs.py",
+      "mitsukeru/electrostatics.py",
+      "mitsukeru/esr1_functional_jobs.py",
+      "mitsukeru/foundation.py",
+      "mitsukeru/fragment_design.py",
+      "mitsukeru/pocket_design_jobs.py",
+      "mitsukeru/seed.py",
+      "mitsukeru/selectivity.py",
+      "mitsukeru/study_evidence.py",
+      "mitsukeru/variant_jobs.py",
+      "mitsukeru/variants_upgrade.py",
+      "mitsukeru/workflow.py"
+    ],
+    "mitsukeru/study_evidence.py": [],
+    "mitsukeru/docking_jobs.py": [
+      "mitsukeru/foundation.py",
+      "mitsukeru/pose_interactions.py",
+      "mitsukeru/runtime_paths.py",
+      "scripts/template_contact_ranking.py",
+      "scripts/workbench_acceleration.py"
+    ],
+    "mitsukeru/runtime_paths.py": [],
+    "mitsukeru/pose_interactions.py": [],
+    "mitsukeru/foundation.py": [
+      "mitsukeru/affinity.py",
+      "mitsukeru/binding_classifier.py",
+      "mitsukeru/chemistry.py",
+      "mitsukeru/contracts.py",
+      "mitsukeru/docking_jobs.py",
+      "mitsukeru/esr1_functional_jobs.py",
+      "mitsukeru/esr1_functional_research.py",
+      "mitsukeru/pocket_design_jobs.py",
+      "mitsukeru/process_group.py",
+      "mitsukeru/resources.py",
+      "mitsukeru/runtime_paths.py",
+      "mitsukeru/variant_jobs.py"
+    ],
+    "mitsukeru/affinity.py": [
+      "mitsukeru/resources.py"
+    ],
+    "mitsukeru/binding_classifier.py": [
+      "mitsukeru/resources.py"
+    ],
+    "mitsukeru/chemistry.py": [
+      "mitsukeru/contracts.py",
+      "mitsukeru/resources.py"
+    ],
+    "mitsukeru/contracts.py": [],
+    "mitsukeru/variant_jobs.py": [
+      "mitsukeru/foundation.py",
+      "mitsukeru/variants_upgrade.py"
+    ],
+    "mitsukeru/variants_upgrade.py": [
+      "mitsukeru/resources.py"
+    ],
+    "mitsukeru/pocket_design_jobs.py": [
+      "mitsukeru/foundation.py",
+      "mitsukeru/fragment_design.py",
+      "mitsukeru/pocket_design.py",
+      "mitsukeru/resources.py",
+      "mitsukeru/structure_data.py"
+    ],
+    "mitsukeru/structure_data.py": [
+      "mitsukeru/foundation.py",
+      "mitsukeru/structure_contacts.py",
+      "mitsukeru/structure_geometry.py",
+      "mitsukeru/structure_mapping.py"
+    ],
+    "mitsukeru/structure_mapping.py": [],
+    "mitsukeru/structure_contacts.py": [],
+    "mitsukeru/structure_geometry.py": [],
+    "mitsukeru/pocket_design.py": [
+      "mitsukeru/resources.py"
+    ],
+    "mitsukeru/fragment_design.py": [
+      "mitsukeru/pocket_design.py"
+    ],
+    "mitsukeru/esr1_functional_research.py": [],
+    "mitsukeru/esr1_functional_jobs.py": [
+      "mitsukeru/esr1_functional_research.py",
+      "mitsukeru/foundation.py",
+      "mitsukeru/resources.py"
+    ],
+    "mitsukeru/selectivity.py": [
+      "mitsukeru/admet.py"
+    ],
+    "mitsukeru/admet.py": [],
+    "mitsukeru/electrostatics.py": [
+      "mitsukeru/resources.py",
+      "mitsukeru/runtime_paths.py",
+      "mitsukeru/structure_geometry.py"
+    ],
+    "mitsukeru/workflow.py": [
+      "mitsukeru/contracts.py",
+      "mitsukeru/foundation.py",
+      "mitsukeru/structure_data.py"
+    ],
+    "mitsukeru/seed.py": [
+      "mitsukeru/foundation.py"
+    ],
+    "mitsukeru/worker.py": [
+      "mitsukeru/affinity.py",
+      "mitsukeru/binding_classifier.py",
+      "mitsukeru/chemistry.py",
+      "mitsukeru/contracts.py",
+      "mitsukeru/docking_jobs.py",
+      "mitsukeru/esr1_functional_jobs.py",
+      "mitsukeru/pocket_design_jobs.py",
+      "mitsukeru/resources.py",
+      "mitsukeru/variant_jobs.py"
+    ],
+    "mitsukeru/__init__.py": []
+  },
+  "external_import_roots": [
+    "__future__",
+    "argparse",
+    "collections",
+    "concurrent",
+    "contextlib",
+    "copy",
+    "csv",
+    "ctypes",
+    "datetime",
+    "fcntl",
+    "functools",
+    "hashlib",
+    "hmac",
+    "http",
+    "importlib",
+    "io",
+    "itertools",
+    "joblib",
+    "json",
+    "math",
+    "meeko",
+    "mimetypes",
+    "msvcrt",
+    "numbers",
+    "numpy",
+    "os",
+    "pathlib",
+    "platform",
+    "psutil",
+    "rdkit",
+    "re",
+    "scipy",
+    "secrets",
+    "shutil",
+    "signal",
+    "sqlite3",
+    "statistics",
+    "subprocess",
+    "sys",
+    "sysconfig",
+    "threading",
+    "threadpoolctl",
+    "time",
+    "urllib",
+    "uuid",
+    "zipfile"
+  ],
+  "source_closure_sha256": {
+    "mitsukeru/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mitsukeru/admet.py": "6584c86c5114748340eff19bdc47d714800c87dfc9ff812a365ea3d88dc8d126",
+    "mitsukeru/affinity.py": "c3cb04ba0007ce3f3918b7f921e332a2c134336e8d8e51543abda44c6d5b0e79",
+    "mitsukeru/binding_classifier.py": "f8eea57d39b09ab57590830c7d00b81b0bf16fb42f80c05d082a5696db6fe92f",
+    "mitsukeru/chemistry.py": "fdab2f578a6f58ce2d86291e213e30c14d002996cf787454c03a45ff83ba9f0c",
+    "mitsukeru/contracts.py": "a626671bba267880905469a1e53bdb843bbcf442429556915eb1e742201f52c5",
+    "mitsukeru/docking_jobs.py": "43aff236647f21e05385f4c2a67a41ff477faaa77cd7070f1d1fa117cf112621",
+    "mitsukeru/electrostatics.py": "98695dab57ee47b902decb80b6f784566e8ce83815826a17839afc70dbb2e553",
+    "mitsukeru/esr1_functional_jobs.py": "eaa4f519fa1157cd1ba1d5d17cace4d1e9296bb41a3e6d386b8438184ddb14a2",
+    "mitsukeru/esr1_functional_research.py": "47a48a4f8da61e5b398239ac345c35ac426727475468c255745254bc838c9f98",
+    "mitsukeru/foundation.py": "8ddd62a3b7dd7ac3afd4dd61772b309bb65a3a9a862d4d7521acd02d66c62d2f",
+    "mitsukeru/fragment_design.py": "59da67663b4ef78ac3b5ee553c0bf603fae35d34907cd2bfd59b0ba68bc09707",
+    "mitsukeru/hosting_activity.py": "eee13f4397b5f569b9afa5f573d8621c6c4fcf61ec45231f9b60ab5e5deeb18e",
+    "mitsukeru/pocket_design.py": "45b3f649098a3d50ff7353b61b4aa0d119a26c4c394b823cd293cd244e207f8e",
+    "mitsukeru/pocket_design_jobs.py": "caae0b35d2c64380e18afd969963359140ea43b1a14e8771a8c7934f1ac7f0c8",
+    "mitsukeru/pose_interactions.py": "be0ebc36f859341350d23567eb96e2054b9cc4ac7405793ba7845ccddd3f9f0b",
+    "mitsukeru/process_group.py": "dcb637eb8305c9616c3622a989d0c980442d38c433fcb93aeb88b9fa726adfd1",
+    "mitsukeru/public_gateway.py": "32e3fb3b0c4008c31dc23652a2b785fb3d1353723d1efdfd24bbe20e2cb89952",
+    "mitsukeru/resources.py": "94dc674e54b5022338d292755d7f1a4ddf601a888b529fa03d0c6d13a777c8e2",
+    "mitsukeru/runtime_paths.py": "ea492f240526aa7dd658d6353e60313756dd6667d97c9f1fbb5be0431ce0976f",
+    "mitsukeru/seed.py": "16ffefc27c40b2fc6255dd1c18017fb0e1ebcaea78c97e305ded527ebae2eac7",
+    "mitsukeru/selectivity.py": "70e2ff63ee47b7191a155ac1f543b81e2826b698b78b264f64e1d89b810f2d48",
+    "mitsukeru/server.py": "c545b8adf4d403eaca98b57317e4cb20e5d1a918dcc7cf35c5a43885cd0a259c",
+    "mitsukeru/structure_contacts.py": "08dde7ebcede67efce7d02a84aa5870840e9bfd6cf4efeb4c572f33f0e2be90c",
+    "mitsukeru/structure_data.py": "887d6b0b9b7ec85641a4503c97051273d3a67fb636f3ef476c7e5fd01fa3cbc9",
+    "mitsukeru/structure_geometry.py": "aa5ebda2e94e6ba6c863ea49cd14eb4845a9944a1e0e04aabc1706278162b1ef",
+    "mitsukeru/structure_mapping.py": "801db44cfdb9dd0e6109081dc1b61b0ab9cfc181b507c9b9db44a24c8d4d1814",
+    "mitsukeru/study_evidence.py": "7555d873fa299f1215a0021e35d486c8ccf57342cae6f49986da2bdd0508b974",
+    "mitsukeru/variant_jobs.py": "25b6623a42ad9e4fea4439647455cd5c38021c9c950d46e47aafa6d5ca5ad6ab",
+    "mitsukeru/variants_upgrade.py": "5f8b2d5279ec569596197e482891ad8753d8f3cd14605ea0d593c99d4e2ed721",
+    "mitsukeru/worker.py": "5ca064a7ae21c1d95e1bc656884f506de7b6b830170a988aad5aa99f07148b3f",
+    "mitsukeru/workflow.py": "9d06bf06d02b45e1d96a01101560385fbac51432b5f3b0854dfc6009b5eeb1c6",
+    "scripts/build2_acceleration_policy.py": "e2501dda653ca01b3144eee7a7d4ea69c9af781c1de7942bf35c90d83edfbd58",
+    "scripts/build2_gnina_acceleration.py": "f099f8fd989f9e2ed0666445c030b064e66a33e363e150eb5fc5ace0a4bc91a4",
+    "scripts/build2_gnina_cpu_adapter.py": "634d8f087e4faaffc05a2b0f03399cb6a47f19aaa9adb6c28aab78807d779b42",
+    "scripts/dock_pocket.py": "c9ebf380b6cdc659e274836b0aed899f418486fea236adc0e8c670865a99dce9",
+    "scripts/ensemble_docking.py": "10146f23a1f1de428935d1acefbdcbf8810bf2ded2ddbaf1e8df9df2f67db6ec",
+    "scripts/gnina_rescore.py": "cb7de662704465919cb0e24a30021e8f85a2bac304b135b6c668307465aeec6d",
+    "scripts/native_execution.py": "384865302bc861f82409caec92ac3d3ec3792a17fb49bc7eee0424bc66369ad7",
+    "scripts/pose_distance_backend.py": "9f78e529e43479df2711afde66910a46beba1d01e462434b1fbcdd17797c4a0f",
+    "scripts/prepare_docking_ligand.py": "eb80d9be291b0731b26fe92e30bf865f0938b718e6d0539c7ef2a84184b51efe",
+    "scripts/profile_docking_poses.py": "68028276825e6bb38bee5bbcd9fde15e1f400103567a0f23ed1a99e3705ef33a",
+    "scripts/receptor_frame.py": "283a6f40e5c4ba8591c5ac82438e5de7bfe392d8f8c608bca0adf2c57f516caf",
+    "scripts/refine_docking_poses.py": "16cec9160799a01eb3fef93396d7d50945ab9d286b7f5093137a4316ab36ba7f",
+    "scripts/run_phase5_docking.py": "c603b62f6aa2ad42ef9ca5f2faf43deef47d0dc5aab2d2cca0c1581b1c3b1ecf",
+    "scripts/run_study_ensemble.py": "9be4d4af2c0175a23ad9604cf49001380429eb620b4b378b84c84fa45c5136d8",
+    "scripts/template_contact_ranking.py": "dfca049270ddab4db3343721f42df42387d828a2a998485c9daa8e8b260688ef",
+    "scripts/template_docking.py": "294e6059da7d458c7e215f348143cafe6d727787860f699cbffc10900acca9ed",
+    "scripts/workbench_acceleration.py": "1a2c47e2470576dad0615cf4288db35e74b2a9cf29e6cc50532c1e018346cd54"
+  },
+  "runtime_closure_checks": {
+    "files": 49,
+    "scripts": 17,
+    "backend_modules": 32,
+    "missing_worker_archive_sources": [],
+    "benchmark_script_dependency": false,
+    "old_outputs_references": false,
+    "syntax_compilation": "pass",
+    "development_fallback": "Only runtime_paths.py and optional electrostatics tools; disabled by release-runtime marker."
+  },
+  "linux_native_runtime": {
+    "vina_path": "deployment/docking/vina_1.2.7_linux_x86_64",
+    "vina_sha256": "f31f774f723bba7bbe6e9d1c47577020eea9a8da16424284c043d22593570644",
+    "gnina": "same pinned Linux binary; direct process launch on Linux, WSL launch on Windows",
+    "python": "runtime/python/bin/python when configured, otherwise active Linux interpreter; no experiment fallback",
+    "deployment_definition": "deployment/daytona/Dockerfile",
+    "requirements": "deployment/daytona/requirements-linux.lock",
+    "scientific_scope": "Model hashes, scoring functions, seeds and search settings preserved; cross-platform numerical replay remains required."
+  }
+}

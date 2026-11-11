@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    92:
+HEADER 0  - Pocket Score                      : -0.1710
+HEADER 1  - Drug Score                        : 0.0030
+HEADER 2  - Number of V. Vertices             :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.9200
+HEADER 4  - Mean alpha-sphere SA              : 0.6040
+HEADER 5  - Mean B-factor                     : 0.5188
+HEADER 6  - Hydrophobicity Score              : 29.2500
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Volume Score                      : 5.0000
+HEADER 9  - Real volume (approximation)       : 208.3906
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 16.0000
+HEADER 12 - Number of apolar alpha sphere     :    17
+HEADER 13 - Proportion of apolar alpha sphere : 0.8500
+ATOM      1    C STP    92     -39.294  -2.592  23.839    0.00     4.44
+ATOM      2    C STP    92     -40.098  -3.192  22.180    0.00     4.22
+ATOM      3    C STP    92     -39.533  -2.532  23.151    0.00     4.54
+ATOM      4    C STP    92     -39.576  -2.585  23.730    0.00     4.47
+ATOM      5    C STP    92     -40.181  -1.925  23.662    0.00     3.95
+ATOM      6    C STP    92     -40.059  -2.118  24.027    0.00     4.05
+ATOM      7    O STP    92     -40.095  -3.784  24.865    0.00     3.62
+ATOM      8    C STP    92     -40.062  -3.610  24.710    0.00     3.72
+ATOM      9    C STP    92     -41.244  -4.539  22.682    0.00     3.44
+ATOM     10    C STP    92     -41.699  -4.161  20.502    0.00     4.15
+ATOM     11    C STP    92     -40.165  -3.695  24.996    0.00     3.49
+ATOM     12    O STP    92     -40.105  -3.803  24.896    0.00     3.60
+ATOM     13    C STP    92     -40.094  -3.842  24.917    0.00     3.59
+ATOM     14    C STP    92     -40.710  -1.892  24.493    0.00     3.54
+ATOM     15    C STP    92     -40.507  -3.679  23.866    0.00     3.65
+ATOM     16    O STP    92     -40.147  -3.646  24.634    0.00     3.69
+ATOM     17    C STP    92     -40.040  -3.131  24.178    0.00     4.05
+ATOM     18    C STP    92     -40.051  -3.223  24.277    0.00     3.98
+ATOM     19    C STP    92     -40.075  -3.108  24.202    0.00     4.02
+ATOM     20    C STP    92     -41.728  -4.179  20.368    0.00     4.20
+TER
+END

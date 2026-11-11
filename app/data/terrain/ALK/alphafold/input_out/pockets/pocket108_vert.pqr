@@ -1,0 +1,62 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket   108:
+HEADER 0  - Pocket Score                      : -0.2284
+HEADER 1  - Drug Score                        : 0.0027
+HEADER 2  - Number of V. Vertices             :    40
+HEADER 3  - Mean alpha-sphere radius          : 4.1223
+HEADER 4  - Mean alpha-sphere SA              : 0.5071
+HEADER 5  - Mean B-factor                     : 0.3591
+HEADER 6  - Hydrophobicity Score              : -13.3750
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Volume Score                      : 4.1250
+HEADER 9  - Real volume (approximation)       : 504.9323
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 13.8824
+HEADER 12 - Number of apolar alpha sphere     :    17
+HEADER 13 - Proportion of apolar alpha sphere : 0.4250
+ATOM      1    C STP   108     -19.490 -44.397 -28.056    0.00     4.25
+ATOM      2    O STP   108     -10.832 -38.748 -26.381    0.00     4.66
+ATOM      3    C STP   108     -11.304 -40.151 -27.859    0.00     3.77
+ATOM      4    O STP   108     -12.670 -39.865 -27.551    0.00     4.20
+ATOM      5    C STP   108     -12.435 -39.944 -27.622    0.00     4.09
+ATOM      6    C STP   108     -12.070 -39.953 -27.569    0.00     4.03
+ATOM      7    O STP   108     -19.276 -44.319 -28.119    0.00     4.33
+ATOM      8    O STP   108     -14.996 -41.254 -24.715    0.00     4.69
+ATOM      9    O STP   108     -19.135 -44.346 -28.384    0.00     4.43
+ATOM     10    O STP   108     -19.167 -44.393 -28.394    0.00     4.45
+ATOM     11    O STP   108     -18.245 -42.857 -29.985    0.00     4.06
+ATOM     12    C STP   108     -17.546 -42.443 -28.778    0.00     4.06
+ATOM     13    O STP   108     -16.863 -42.235 -28.605    0.00     3.93
+ATOM     14    O STP   108     -19.215 -44.238 -28.113    0.00     4.31
+ATOM     15    O STP   108     -19.263 -44.276 -28.084    0.00     4.31
+ATOM     16    C STP   108     -19.485 -43.851 -27.921    0.00     3.87
+ATOM     17    O STP   108     -19.375 -44.277 -28.011    0.00     4.24
+ATOM     18    O STP   108     -17.626 -42.741 -28.098    0.00     4.15
+ATOM     19    O STP   108     -18.371 -43.563 -28.141    0.00     4.18
+ATOM     20    O STP   108     -17.339 -42.733 -27.821    0.00     4.13
+ATOM     21    O STP   108     -10.898 -40.365 -28.256    0.00     3.57
+ATOM     22    O STP   108     -11.036 -40.433 -28.433    0.00     3.48
+ATOM     23    C STP   108     -13.086 -38.178 -27.731    0.00     3.84
+ATOM     24    C STP   108     -14.433 -40.642 -25.244    0.00     4.51
+ATOM     25    C STP   108     -14.475 -40.846 -27.018    0.00     4.08
+ATOM     26    C STP   108     -12.957 -39.573 -26.428    0.00     4.52
+ATOM     27    C STP   108     -12.716 -39.429 -26.942    0.00     4.58
+ATOM     28    C STP   108     -12.706 -39.419 -26.927    0.00     4.59
+ATOM     29    C STP   108     -13.604 -41.089 -27.823    0.00     3.49
+ATOM     30    O STP   108     -13.888 -40.934 -27.717    0.00     3.74
+ATOM     31    C STP   108     -15.531 -42.065 -26.842    0.00     4.18
+ATOM     32    O STP   108     -16.092 -42.375 -27.452    0.00     4.13
+ATOM     33    C STP   108     -14.856 -41.311 -27.238    0.00     4.04
+ATOM     34    O STP   108     -16.037 -42.137 -28.003    0.00     4.00
+ATOM     35    O STP   108     -18.200 -42.851 -30.010    0.00     4.03
+ATOM     36    O STP   108     -16.899 -42.571 -30.275    0.00     3.42
+ATOM     37    O STP   108     -18.190 -42.930 -30.097    0.00     3.97
+ATOM     38    C STP   108     -19.677 -43.490 -30.641    0.00     4.10
+ATOM     39    C STP   108     -19.300 -44.060 -29.917    0.00     4.38
+ATOM     40    O STP   108     -18.372 -42.987 -30.025    0.00     4.08
+TER
+END

@@ -1,0 +1,24 @@
+[
+  {
+    "name": "TAK-285",
+    "receptor": "1XKK",
+    "method": "atom-property-overlay",
+    "status": "complete",
+    "converged_seeds": 26,
+    "poses": 13,
+    "top_rmsd": 3.9721853019573787,
+    "best_rmsd": 1.1848258684992647,
+    "seconds": 62.125
+  },
+  {
+    "name": "Lapatinib",
+    "receptor": "3POZ",
+    "method": "atom-property-overlay",
+    "status": "complete",
+    "converged_seeds": 30,
+    "poses": 2,
+    "top_rmsd": 2.111650795332193,
+    "best_rmsd": 2.111650795332193,
+    "seconds": 51.921000000002095
+  }
+]

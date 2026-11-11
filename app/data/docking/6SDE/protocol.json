@@ -1,0 +1,22 @@
+{
+  "pdb": "6SDE",
+  "chain": "A",
+  "residue_ca_anchors": [
+    1157,
+    1160,
+    1222,
+    1230
+  ],
+  "center": [
+    19.9785,
+    29.83225,
+    56.39
+  ],
+  "box_edges_angstrom": [
+    22,
+    22,
+    22
+  ],
+  "retained_cofactors": [],
+  "smiles": "C[C@@H](c1ccc2nccn2c1)n1nnc2ncc(-c3cnn(C)c3)nc21"
+}

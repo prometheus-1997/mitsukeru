@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    34:
+HEADER 0  - Pocket Score                      : -0.0963
+HEADER 1  - Drug Score                        : 0.0022
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 4.1968
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5358
+HEADER 5  - Mean B-factor of pocket residues  : 0.9357
+HEADER 6  - Hydrophobicity Score              : 30.2857
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 241.4791
+HEADER 10 - Pocket volume (convex hull)       : 3.7978
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.7895
+ATOM   7240   CG PRO A 937      -4.452  44.941  41.698  0.00  0.00           C 0
+ATOM   7027    O THR A 909      -6.267  43.705  33.973  0.36  4.29           O 0
+ATOM   7241   CD PRO A 937      -4.142  43.676  40.901  0.00  0.00           C 0
+ATOM   6190   NZ LYS A 806     -10.243  47.733  35.620  0.53  9.84           N 0
+ATOM   7037  CD2 PHE A 910      -9.866  42.762  35.983  0.00  0.00           C 0
+ATOM   6189   CE LYS A 806     -11.204  46.610  35.602  0.00  0.00           C 0
+ATOM   7039  CE2 PHE A 910     -10.600  42.228  37.057  0.00  0.00           C 0
+ATOM   7024   CA THR A 909      -5.538  41.928  35.409  0.00  0.00           C 0
+ATOM   7028  CG2 THR A 909      -3.128  41.872  36.247  0.00  0.00           C 0
+ATOM   7026   CB THR A 909      -4.074  42.282  35.122  0.00  0.00           C 0
+ATOM   7050   OG SER A 912      -4.015  45.389  33.437  0.78  9.64           O 0
+ATOM   7019    O MET A 908      -6.522  40.480  37.638  0.51  2.14           O 0
+ATOM   7248  CG2 ILE A 938      -9.487  41.736  41.232  0.00  0.00           C 0
+ATOM   7238   CB PRO A 937      -5.502  44.463  42.695  0.00  0.00           C 0
+TER
+END

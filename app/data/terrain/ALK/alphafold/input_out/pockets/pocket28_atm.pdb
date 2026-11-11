@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    28:
+HEADER 0  - Pocket Score                      : -0.0644
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.9942
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4706
+HEADER 5  - Mean B-factor of pocket residues  : 0.4196
+HEADER 6  - Hydrophobicity Score              : 2.5000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 425.3214
+HEADER 10 - Pocket volume (convex hull)       : 41.8273
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.1600
+ATOM   2962   CB HIS A 384      -7.608 -29.316 -55.135  0.00  0.00           C 0
+ATOM   2420  OE2 GLU A 314      -4.176 -23.622 -52.289  0.00  0.00           O 0
+ATOM   2402   OG SER A 312      -1.275 -29.970 -51.430  0.00  0.00           O 0
+ATOM   2965  CD2 HIS A 384      -7.126 -28.187 -57.406  0.00  0.00           C 0
+ATOM   2385  OE2 GLU A 310      -4.901 -30.310 -50.350  0.63  8.57           O 0
+ATOM   2955   CG LYS A 383      -8.194 -23.053 -54.724  0.00  0.00           C 0
+ATOM   2956   CD LYS A 383      -6.959 -22.570 -53.949  0.00  0.00           C 0
+ATOM   2953   CB LYS A 383      -8.618 -24.382 -54.074  0.00  0.00           C 0
+ATOM   2957   CE LYS A 383      -6.146 -21.461 -54.610  0.00  0.00           C 0
+ATOM   2959    N HIS A 384      -8.973 -27.326 -54.752  0.00  0.00           N 0
+ATOM   2384  OE1 GLU A 310      -5.779 -31.756 -51.769  0.70  5.36           O 0
+ATOM   2963    O HIS A 384      -8.451 -28.124 -52.109  0.45  7.50           O 0
+ATOM   2976   CB TRP A 386     -10.928 -27.125 -48.391  0.00  0.00           C 0
+ATOM   2979  CD1 TRP A 386      -8.764 -28.126 -47.513  0.00  0.00           C 0
+ATOM   2977    O TRP A 386     -12.555 -26.535 -51.011  0.82  5.36           O 0
+ATOM   2416    O GLU A 314      -4.258 -25.032 -46.982  0.65  2.14           O 0
+ATOM   2400   CB SER A 312      -0.835 -28.799 -50.775  0.00  0.00           C 0
+ATOM   2415   CB GLU A 314      -3.086 -24.473 -49.600  0.00  0.00           C 0
+TER
+END

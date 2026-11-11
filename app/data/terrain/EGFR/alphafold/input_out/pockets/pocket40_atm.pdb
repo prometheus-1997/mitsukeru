@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    40:
+HEADER 0  - Pocket Score                      : -0.1062
+HEADER 1  - Drug Score                        : 0.0027
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.7677
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4634
+HEADER 5  - Mean B-factor of pocket residues  : 0.9941
+HEADER 6  - Hydrophobicity Score              : 10.8333
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 113.8848
+HEADER 10 - Pocket volume (convex hull)       : 1.6428
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 16.0000
+HEADER 13 - Number of apolar alpha sphere     :    17
+HEADER 14 - Proportion of apolar alpha sphere : 0.9444
+ATOM   7452    C GLU A 963      -2.171  20.941  37.974  0.00  0.00           C 0
+ATOM   7415   CB PRO A 959       2.908  22.903  38.139  0.00  0.00           C 0
+ATOM   7454    O GLU A 963      -2.991  21.173  38.865  0.77  1.07           O 0
+ATOM   7453   CB GLU A 963      -0.012  19.763  38.425  0.00  0.00           C 0
+ATOM   7466  CD2 LEU A 964      -0.459  25.400  36.873  0.00  0.00           C 0
+ATOM   7417   CG PRO A 959       3.105  24.386  37.813  0.00  0.00           C 0
+ATOM   7312  CG2 ILE A 946      -0.859  27.801  39.442  0.00  0.00           C 0
+ATOM   7311  CG1 ILE A 946      -1.381  27.676  41.912  0.00  0.00           C 0
+ATOM   7335   CD LYS A 949       3.479  25.803  42.553  0.00  0.00           C 0
+ATOM   7459    N LEU A 964      -1.934  21.800  36.977  0.00  0.00           N 0
+ATOM   7488   CG GLU A 967      -3.197  22.869  42.452  0.00  0.00           C 0
+ATOM   7486   CB GLU A 967      -4.087  23.744  41.543  0.00  0.00           C 0
+ATOM   7337   NZ LYS A 949       2.700  24.203  44.272  0.00  9.84           N 0
+ATOM   7458  OE2 GLU A 963       2.666  19.603  39.377  0.87  7.50           O 0
+TER
+END

@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    15:
+HEADER 0  - Pocket Score                      : -0.0124
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    28
+HEADER 3  - Mean alpha-sphere radius          : 4.0495
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5501
+HEADER 5  - Mean B-factor of pocket residues  : 0.1820
+HEADER 6  - Hydrophobicity Score              : 9.3333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 367.6444
+HEADER 10 - Pocket volume (convex hull)       : 15.2629
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 5.2500
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.2857
+ATOM   3817    O PRO B 675      97.687  10.810  45.981  0.60  4.29           O 0
+ATOM   3981  CD1 LEU B 696      96.409  16.144  47.451  0.00  0.00           C 0
+ATOM   3835  CD1 LEU B 677      93.843  13.342  43.593  0.00  0.00           C 0
+ATOM   3834   CG LEU B 677      94.124  12.378  44.737  0.00  0.00           C 0
+ATOM   3979   CB LEU B 696      97.492  17.806  45.947  0.00  0.00           C 0
+ATOM   3813   OG SER B 674     100.573  11.500  44.096  0.45  8.57           O 0
+ATOM   4005   CB LYS B 699     103.853  22.570  39.147  0.00  0.00           C 0
+ATOM   3996   CB LYS B 698     103.991  18.170  41.909  0.00  0.00           C 0
+ATOM   4001    N LYS B 699     103.346  21.285  41.157  0.00  0.00           N 0
+ATOM   4037  OE2 GLU B 702     102.044  21.961  36.637  0.90  2.14           O 0
+ATOM   4008   CE LYS B 699     105.400  21.956  36.548  0.00  0.00           C 0
+ATOM   3820   CD PRO B 675      99.695  13.560  47.531  0.00  0.00           C 0
+ATOM   3958    O ALA B 693      95.670  18.609  42.139  0.67  5.36           O 0
+ATOM   4000   NZ LYS B 698     102.578  13.917  41.896  0.00  0.00           N 0
+ATOM   3997   CG LYS B 698     103.454  16.792  42.263  0.00  0.00           C 0
+ATOM   3990   CE LYS B 697      97.853  20.084  38.375  0.00  0.00           C 0
+ATOM   3991   NZ LYS B 697      96.820  19.022  38.572  0.00  0.00           N 0
+ATOM   3956   CA ALA B 693      93.832  17.352  42.986  0.00  0.00           C 0
+ATOM   3959   CB ALA B 693      93.344  16.501  41.844  0.00  0.00           C 0
+ATOM   3992    N LYS B 698     101.846  19.278  42.198  0.52  4.37           N 0
+ATOM   3978    O LEU B 696      99.890  18.500  44.478  0.67  4.29           O 0
+ATOM   3812   CB SER B 674     101.429  12.439  44.725  0.00  0.00           C 0
+ATOM   3984   CA LYS B 697      99.527  19.959  42.223  0.00  0.00           C 0
+TER
+END

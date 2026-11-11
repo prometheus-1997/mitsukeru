@@ -1,0 +1,54 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   101:
+HEADER 0  - Pocket Score                      : -0.2077
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    45
+HEADER 3  - Mean alpha-sphere radius          : 4.0548
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4136
+HEADER 5  - Mean B-factor of pocket residues  : 0.8093
+HEADER 6  - Hydrophobicity Score              : 10.6154
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 704.3746
+HEADER 10 - Pocket volume (convex hull)       : 121.8675
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 17.2800
+HEADER 13 - Number of apolar alpha sphere     :    25
+HEADER 14 - Proportion of apolar alpha sphere : 0.5556
+ATOM  10381   CB TYR A1359       9.654   8.563   2.410  0.00  0.00           C 0
+ATOM   7362  CD2 LEU A 970      13.263  10.630  -0.834  0.00  0.00           C 0
+ATOM   7361  CD1 LEU A 970      11.292  11.907  -1.639  0.00  0.00           C 0
+ATOM  10361   CA GLY A1356      13.964   9.768   2.961  0.00  0.00           C 0
+ATOM   7348   CG PRO A 968      14.060  14.656   1.155  0.00  0.00           C 0
+ATOM  10351    O CYS A1354      11.258  12.231   5.707  0.50  9.64           O 0
+ATOM  10321   CG PRO A1350       7.768  12.636   1.056  0.00  0.00           C 0
+ATOM  10319   CB PRO A1350       7.544  12.521   2.562  0.00  0.00           C 0
+ATOM  10320    O PRO A1350       5.121  13.988   3.779  0.38  9.64           O 0
+ATOM   7341  CG2 THR A 967       9.232  17.083  -0.750  0.00  0.00           C 0
+ATOM  10322   CD PRO A1350       6.385  12.971   0.504  0.00  0.00           C 0
+ATOM  10333   CB LYS A1352       5.266  17.117   8.562  0.00  0.00           C 0
+ATOM  10331   CA LYS A1352       6.166  16.102   7.824  0.00  0.00           C 0
+ATOM  10330    N LYS A1352       5.342  14.963   7.376  0.00  0.00           N 0
+ATOM   7349   CD PRO A 968      13.231  15.934   1.027  0.00  0.00           C 0
+ATOM  10327    O PRO A1351       7.009  13.844   6.365  0.57  3.21           O 0
+ATOM   7328    O TYR A 966      10.435  19.963   0.954  0.54  6.43           O 0
+ATOM   7332  CE1 TYR A 966       6.211  20.608  -0.461  0.00  0.00           C 0
+ATOM   5874  CD2 LEU A 760       7.392  19.176  -4.436  0.00  0.00           C 0
+ATOM  10314  OD1 ASP A1349       3.296  14.551  -2.493  0.00  0.00           O 0
+ATOM  10339    N ASN A1353       8.569  15.945   8.230  0.00  0.00           N 0
+ATOM  10340   CA ASN A1353       9.859  15.478   8.762  0.00  0.00           C 0
+ATOM  10346  OD1 ASN A1353       9.558  18.293   9.535  0.76  3.21           O 0
+ATOM  10335   CG LYS A1352       5.907  18.501   8.800  0.00  0.00           C 0
+ATOM  10347    N CYS A1354       9.424  13.216   7.778  0.00  0.00           N 0
+ATOM   7334   OH TYR A 966       4.485  21.576   0.884  0.00  0.00           O 0
+ATOM  10337   CE LYS A1352       5.405  20.948   9.441  0.00  0.00           C 0
+ATOM  10338   NZ LYS A1352       4.323  21.965   9.625  0.00  0.00           N 0
+ATOM  10336   CD LYS A1352       4.854  19.515   9.305  0.00  0.00           C 0
+ATOM  10311   CB ASP A1349       3.189  14.062  -0.169  0.00  0.00           C 0
+ATOM  10315  OD2 ASP A1349       1.299  14.593  -1.510  0.00  0.00           O 0
+ATOM  10313   CG ASP A1349       2.547  14.463  -1.497  0.00  0.00           C 0
+TER
+END

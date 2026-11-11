@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    20:
+HEADER 0  - Pocket Score                      : -0.1087
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.1068
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5283
+HEADER 5  - Mean B-factor of pocket residues  : 0.7319
+HEADER 6  - Hydrophobicity Score              : 3.1667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 252.3710
+HEADER 10 - Pocket volume (convex hull)       : 4.2520
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM    892   OG SER A1216      24.744  72.589   9.923  0.52  3.21           O 0
+ATOM    874   CG ARG A1214      26.401  70.150  10.842  0.00  0.00           C 0
+ATOM    893    N GLN A1217      25.260  73.861  12.240  0.00  0.00           N 0
+ATOM    875   CD ARG A1214      25.268  69.760   9.902  0.00  0.00           C 0
+ATOM    898   CB SER A1220      24.310  66.864  16.833  0.00  0.00           C 0
+ATOM    894    N SER A1220      25.015  65.689  14.767  0.00  0.00           N 0
+ATOM    872    O ARG A1214      28.244  72.372  12.340  0.54  5.36           O 0
+ATOM    869    N ARG A1214      28.915  69.692  12.268  0.66  2.19           N 0
+ATOM    866   CB PRO A1213      30.294  69.224  15.442  0.00  0.00           C 0
+ATOM    899   OG SER A1220      24.747  67.440  18.052  0.70  8.57           O 0
+ATOM   2252  CD1 ILE A1399      30.410  73.534  15.930  0.00  0.00           C 0
+ATOM    895   CA SER A1220      25.474  66.205  16.088  0.00  0.00           C 0
+ATOM    863   CA PRO A1213      29.848  68.515  14.164  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,81 @@
+{
+  "figure": "07_matched_docking_baselines",
+  "dimensions_px": [
+    1600,
+    900
+  ],
+  "metrics": {
+    "n": 6,
+    "successes": {
+      "legacy_vina_e8": 4,
+      "vina_e16_single": 4,
+      "stronger_empirical_vina": 4,
+      "global_cnn": 4,
+      "template_cnn": 5,
+      "primary_geometry_gate": 5
+    },
+    "case_outcomes": {
+      "BRAF-3tv6": {
+        "legacy_vina_e8": true,
+        "vina_e16_single": true,
+        "stronger_empirical_vina": true,
+        "global_cnn": true,
+        "template_cnn": true,
+        "primary_geometry_gate": true
+      },
+      "BRAF-5fd2": {
+        "legacy_vina_e8": false,
+        "vina_e16_single": false,
+        "stronger_empirical_vina": false,
+        "global_cnn": true,
+        "template_cnn": true,
+        "primary_geometry_gate": true
+      },
+      "IRAK4-5uis": {
+        "legacy_vina_e8": true,
+        "vina_e16_single": true,
+        "stronger_empirical_vina": true,
+        "global_cnn": false,
+        "template_cnn": true,
+        "primary_geometry_gate": true
+      },
+      "IRAK4-5uit": {
+        "legacy_vina_e8": true,
+        "vina_e16_single": true,
+        "stronger_empirical_vina": true,
+        "global_cnn": true,
+        "template_cnn": true,
+        "primary_geometry_gate": true
+      },
+      "MST3-4qmq": {
+        "legacy_vina_e8": true,
+        "vina_e16_single": true,
+        "stronger_empirical_vina": true,
+        "global_cnn": true,
+        "template_cnn": true,
+        "primary_geometry_gate": true
+      },
+      "MST3-4w8e": {
+        "legacy_vina_e8": false,
+        "vina_e16_single": false,
+        "stronger_empirical_vina": false,
+        "global_cnn": false,
+        "template_cnn": false,
+        "primary_geometry_gate": false
+      }
+    }
+  },
+  "sources": [
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\outputs\\build2-validation-acceleration\\docking\\comparison.json",
+      "sha256": "356d71087feb645579afaf11c83cd698b8ee10285f5810a770fd630a15e8096f"
+    },
+    {
+      "path": "E:\\Codex-Projects\\Mitsureku v2\\build\\outputs\\build2-validation-acceleration\\docking\\ablation-and-failure-analysis.json",
+      "sha256": "9ba90da4c7ea641b1f477fefb7d33571ce164b527c7117e386b5d2a008bbc0f1"
+    }
+  ],
+  "renderer_sha256": "b48dcfe60b507bb5bf4c9c557370e9d641a9f5d79a871193bfd14844835f83ff",
+  "visual_method": "Matplotlib drawing from actual recorded data; neural topology verified against saved tensor shapes.",
+  "template_renderer_sha256": "cf7be4276ad1f126dca5508618c7559fc77ad85eb65f6d1db1df6c0caee7a3b0"
+}

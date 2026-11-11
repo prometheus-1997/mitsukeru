@@ -1,0 +1,177 @@
+[
+  {
+    "target": "EGFR",
+    "canonical_length": 1210,
+    "references": [
+      {
+        "reference": "alphafold",
+        "kind": "alphafold_predicted",
+        "protein_ca": 1210
+      },
+      {
+        "reference": "2ITY",
+        "kind": "rcsb_experimental",
+        "protein_ca": 300
+      }
+    ]
+  },
+  {
+    "target": "ERBB2",
+    "canonical_length": 1255,
+    "references": [
+      {
+        "reference": "alphafold",
+        "kind": "alphafold_predicted",
+        "protein_ca": 1255
+      },
+      {
+        "reference": "3PP0",
+        "kind": "rcsb_experimental",
+        "protein_ca": 582
+      }
+    ]
+  },
+  {
+    "target": "BRAF",
+    "canonical_length": 766,
+    "references": [
+      {
+        "reference": "alphafold",
+        "kind": "alphafold_predicted",
+        "protein_ca": 766
+      },
+      {
+        "reference": "1UWH",
+        "kind": "rcsb_experimental",
+        "protein_ca": 528
+      }
+    ]
+  },
+  {
+    "target": "ALK",
+    "canonical_length": 1620,
+    "references": [
+      {
+        "reference": "alphafold",
+        "kind": "alphafold_predicted",
+        "protein_ca": 1620
+      },
+      {
+        "reference": "2XP2",
+        "kind": "rcsb_experimental",
+        "protein_ca": 285
+      }
+    ]
+  },
+  {
+    "target": "MET",
+    "canonical_length": 1390,
+    "references": [
+      {
+        "reference": "alphafold",
+        "kind": "alphafold_predicted",
+        "protein_ca": 1390
+      },
+      {
+        "reference": "3DKC",
+        "kind": "rcsb_experimental",
+        "protein_ca": 312
+      },
+      {
+        "reference": "8AU3",
+        "kind": "rcsb_experimental",
+        "protein_ca": 566
+      },
+      {
+        "reference": "6SDE",
+        "kind": "rcsb_experimental",
+        "protein_ca": 268
+      }
+    ]
+  },
+  {
+    "target": "KIT",
+    "canonical_length": 976,
+    "references": [
+      {
+        "reference": "alphafold",
+        "kind": "alphafold_predicted",
+        "protein_ca": 976
+      },
+      {
+        "reference": "1T46",
+        "kind": "rcsb_experimental",
+        "protein_ca": 297
+      }
+    ]
+  },
+  {
+    "target": "PIK3CA",
+    "canonical_length": 1068,
+    "references": [
+      {
+        "reference": "alphafold",
+        "kind": "alphafold_predicted",
+        "protein_ca": 1068
+      },
+      {
+        "reference": "4JPS",
+        "kind": "rcsb_experimental",
+        "protein_ca": 1226
+      }
+    ]
+  },
+  {
+    "target": "AKT1",
+    "canonical_length": 480,
+    "references": [
+      {
+        "reference": "alphafold",
+        "kind": "alphafold_predicted",
+        "protein_ca": 480
+      },
+      {
+        "reference": "4EJN",
+        "kind": "rcsb_experimental",
+        "protein_ca": 376
+      }
+    ]
+  },
+  {
+    "target": "KRAS",
+    "canonical_length": 189,
+    "references": [
+      {
+        "reference": "alphafold",
+        "kind": "alphafold_predicted",
+        "protein_ca": 189
+      },
+      {
+        "reference": "6GJ8",
+        "kind": "rcsb_experimental",
+        "protein_ca": 169
+      },
+      {
+        "reference": "7RPZ",
+        "kind": "rcsb_experimental",
+        "protein_ca": 168
+      }
+    ]
+  },
+  {
+    "target": "ESR1",
+    "canonical_length": 595,
+    "references": [
+      {
+        "reference": "alphafold",
+        "kind": "alphafold_predicted",
+        "protein_ca": 595
+      },
+      {
+        "reference": "3ERT",
+        "kind": "rcsb_experimental",
+        "protein_ca": 246
+      }
+    ]
+  }
+]

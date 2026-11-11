@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    27:
+HEADER 0  - Pocket Score                      : -0.0384
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.8798
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5274
+HEADER 5  - Mean B-factor of pocket residues  : 0.8765
+HEADER 6  - Hydrophobicity Score              : 21.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 261.8346
+HEADER 10 - Pocket volume (convex hull)       : 11.6131
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 3.6000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2778
+ATOM    974   OH TYR A 125      24.999  10.196 -50.762  0.58  1.07           O 0
+ATOM   1476   CD ARG A 191      28.112  13.638 -50.930  0.00  0.00           C 0
+ATOM   1473   CB ARG A 191      27.422  11.882 -49.341  0.00  0.00           C 0
+ATOM   1730  OE1 GLU A 221      30.734   6.146 -53.746  0.00  0.00           O 0
+ATOM   1731  OE2 GLU A 221      32.116   5.984 -52.029  0.88  7.50           O 0
+ATOM    968    O TYR A 125      21.628   6.387 -52.339  0.00  0.00           O 0
+ATOM    972  CE1 TYR A 125      24.236   8.108 -49.895  0.00  0.00           C 0
+ATOM    975   CZ TYR A 125      23.967   9.410 -50.365  0.00  0.00           C 0
+ATOM    982  CD1 TYR A 126      24.737   4.421 -51.274  0.00  0.00           C 0
+ATOM   1491   CZ PHE A 192      31.654   8.544 -47.702  0.00  0.00           C 0
+ATOM   1490  CE2 PHE A 192      31.208   9.584 -46.866  0.00  0.00           C 0
+ATOM   1474    O ARG A 191      26.981   9.151 -48.758  0.60  4.29           O 0
+ATOM   1729   CD GLU A 221      31.134   5.587 -52.700  0.00  0.00           C 0
+ATOM   1466    O ASP A 190      28.776  12.294 -46.623  0.71  5.36           O 0
+ATOM    984  CE1 TYR A 126      25.853   4.906 -50.567  0.00  0.00           C 0
+ATOM   1489  CE1 PHE A 192      30.933   7.339 -47.771  0.00  0.00           C 0
+ATOM    986   OH TYR A 126      27.425   4.676 -48.778  0.62  1.07           O 0
+ATOM   1728   CG GLU A 221      30.343   4.362 -52.202  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,26 @@
+{
+  "390": {
+    "gap": 32.606842041015625,
+    "width": 354,
+    "ratio": 1.7777777777777777,
+    "source": 736,
+    "cta": 304.1693420410156,
+    "fit": "contain",
+    "overflow": 0
+  },
+  "1366": {
+    "gap": 94.34304809570312,
+    "width": 615.6875,
+    "ratio": 1.7778379353907237,
+    "source": 736,
+    "cta": 450.2961730957031,
+    "fit": "contain",
+    "overflow": 0
+  },
+  "workflow": {
+    "fullEGFR": 1210,
+    "designs": 2,
+    "screen": "1 predicted hits · 0 withheld · 3 screened",
+    "dock": "40 poses"
+  }
+}

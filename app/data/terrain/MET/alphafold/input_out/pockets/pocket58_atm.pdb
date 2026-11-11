@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    58:
+HEADER 0  - Pocket Score                      : -0.1011
+HEADER 1  - Drug Score                        : 0.0077
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9928
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5597
+HEADER 5  - Mean B-factor of pocket residues  : 0.7741
+HEADER 6  - Hydrophobicity Score              : 18.1429
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 253.4173
+HEADER 10 - Pocket volume (convex hull)       : 11.5766
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 17.0000
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.8571
+ATOM  10389   CB PRO A1322      20.217   6.859  17.642  0.00  0.00           C 0
+ATOM  10398   CG LYS A1323      23.073   4.929  21.360  0.00  0.00           C 0
+ATOM  10391   CG PRO A1322      20.718   8.187  17.080  0.00  0.00           C 0
+ATOM  10384  CE1 HIS A1321      22.982   9.005  21.205  0.00  0.00           C 0
+ATOM  10755  CD2 LEU A1368      23.033   3.825  15.168  0.00  0.00           C 0
+ATOM  10385  NE2 HIS A1321      23.499  10.218  20.990  0.00  0.00           N 0
+ATOM  10421   CG MET A1326      23.848   8.514  24.633  0.00  0.00           C 0
+ATOM  10423   CE MET A1326      25.740  10.526  25.012  0.00  0.00           C 0
+ATOM  10740   CG PRO A1366      26.224   8.884  13.802  0.00  0.00           C 0
+ATOM  10741   CD PRO A1366      25.412  10.167  13.974  0.00  0.00           C 0
+ATOM  10400   CE LYS A1323      25.413   4.148  20.861  0.00  0.00           C 0
+ATOM  10401   NZ LYS A1323      26.806   3.987  21.353  0.00  0.00           N 0
+ATOM  10729  CD1 TYR A1365      22.257  11.971  16.826  0.00  0.00           C 0
+ATOM  10392   CD PRO A1322      20.530   9.184  18.220  0.00  0.00           C 0
+ATOM  10399   CD LYS A1323      24.515   4.853  21.887  0.00  0.00           C 0
+ATOM  10422   SD MET A1326      25.192   8.966  25.759  0.00  0.00           S 0
+ATOM  10739    O PRO A1366      23.149   7.967  12.416  0.48  2.14           O 0
+TER
+END

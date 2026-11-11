@@ -1,0 +1,64 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : 0.0407
+HEADER 1  - Drug Score                        : 0.0027
+HEADER 2  - Number of V. Vertices             :    42
+HEADER 3  - Mean alpha-sphere radius          : 3.9070
+HEADER 4  - Mean alpha-sphere SA              : 0.5296
+HEADER 5  - Mean B-factor                     : 0.9789
+HEADER 6  - Hydrophobicity Score              : 12.6364
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Volume Score                      : 4.4545
+HEADER 9  - Real volume (approximation)       : 456.2821
+HEADER 10 - Charge Score                      :    -1
+HEADER 11 - Local hydrophobic density Score   : 18.8571
+HEADER 12 - Number of apolar alpha sphere     :    21
+HEADER 13 - Proportion of apolar alpha sphere : 0.5000
+ATOM      1    C STP    14      -0.489 -23.439 -29.122    0.00     3.56
+ATOM      2    C STP    14      -0.301 -23.415 -29.091    0.00     3.49
+ATOM      3    O STP    14      -1.399 -23.761 -29.248    0.00     3.92
+ATOM      4    O STP    14      -2.791 -23.994 -30.108    0.00     4.68
+ATOM      5    C STP    14      -0.150 -23.374 -29.145    0.00     3.40
+ATOM      6    C STP    14      -1.660 -22.277 -26.881    0.00     3.44
+ATOM      7    C STP    14      -0.310 -21.220 -25.811    0.00     3.65
+ATOM      8    O STP    14      -3.263 -25.008 -28.981    0.00     4.09
+ATOM      9    O STP    14      -3.127 -25.501 -28.439    0.00     3.68
+ATOM     10    O STP    14      -2.779 -25.500 -29.536    0.00     3.54
+ATOM     11    O STP    14      -2.280 -24.973 -30.514    0.00     3.89
+ATOM     12    O STP    14      -2.103 -18.732 -25.407    0.00     4.18
+ATOM     13    O STP    14      -2.612 -23.551 -28.443    0.00     4.18
+ATOM     14    O STP    14      -2.679 -18.064 -25.662    0.00     4.42
+ATOM     15    O STP    14      -3.687 -18.884 -23.668    0.00     3.62
+ATOM     16    O STP    14      -2.656 -23.619 -28.501    0.00     4.22
+ATOM     17    C STP    14      -2.632 -24.858 -27.651    0.00     3.58
+ATOM     18    O STP    14      -2.692 -24.830 -27.917    0.00     3.76
+ATOM     19    O STP    14      -2.831 -24.870 -28.055    0.00     3.82
+ATOM     20    O STP    14      -2.782 -23.877 -28.872    0.00     4.49
+ATOM     21    O STP    14      -2.667 -23.630 -28.542    0.00     4.25
+ATOM     22    C STP    14      -0.238 -20.326 -25.360    0.00     3.88
+ATOM     23    O STP    14      -1.264 -18.297 -25.506    0.00     4.04
+ATOM     24    C STP    14      -1.216 -19.141 -25.221    0.00     4.06
+ATOM     25    C STP    14       0.422 -20.989 -25.135    0.00     3.87
+ATOM     26    C STP    14       0.286 -20.953 -25.132    0.00     3.92
+ATOM     27    C STP    14      -0.459 -20.020 -23.818    0.00     3.55
+ATOM     28    O STP    14      -1.562 -18.118 -25.582    0.00     4.10
+ATOM     29    O STP    14      -2.432 -18.030 -25.660    0.00     4.33
+ATOM     30    O STP    14      -1.511 -17.506 -26.033    0.00     4.03
+ATOM     31    C STP    14      -4.689 -18.260 -22.732    0.00     3.82
+ATOM     32    O STP    14      -4.859 -18.331 -23.197    0.00     4.15
+ATOM     33    O STP    14      -5.035 -18.130 -23.272    0.00     4.30
+ATOM     34    C STP    14       0.422 -21.040 -24.970    0.00     3.86
+ATOM     35    C STP    14       0.355 -21.031 -24.940    0.00     3.88
+ATOM     36    C STP    14      -0.119 -20.427 -23.638    0.00     3.57
+ATOM     37    C STP    14       0.004 -20.327 -23.454    0.00     3.43
+ATOM     38    C STP    14      -5.176 -17.349 -22.423    0.00     4.10
+ATOM     39    C STP    14      -5.292 -17.373 -22.702    0.00     4.28
+ATOM     40    C STP    14       0.284 -21.529 -24.539    0.00     3.55
+ATOM     41    C STP    14       0.555 -21.100 -24.997    0.00     3.80
+ATOM     42    C STP    14       0.744 -21.126 -25.224    0.00     3.72
+TER
+END

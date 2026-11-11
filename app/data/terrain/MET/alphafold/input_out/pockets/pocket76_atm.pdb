@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    76:
+HEADER 0  - Pocket Score                      : -0.1798
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 4.0965
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4511
+HEADER 5  - Mean B-factor of pocket residues  : 0.1668
+HEADER 6  - Hydrophobicity Score              : -29.8333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 359.5668
+HEADER 10 - Pocket volume (convex hull)       : 9.4971
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM   7923  OD2 ASP A1010      -6.699  28.059  -1.173  0.71  3.21           O 0
+ATOM   2429   CZ ARG A 304      -7.283  24.830  -8.883  0.00  0.00           C 0
+ATOM   2428  NH2 ARG A 304      -6.691  25.812  -9.503  0.00  0.00           N 0
+ATOM   2426   NE ARG A 304      -6.589  24.012  -8.109  0.00  0.00           N 0
+ATOM   7911    O GLU A1009      -9.254  25.543  -1.098  0.00  0.00           O 0
+ATOM   7919   CB ASP A1010      -9.064  28.578  -0.964  0.00  0.00           C 0
+ATOM   2427  NH1 ARG A 304      -8.569  24.699  -9.052  0.00  0.00           N 0
+ATOM   7932  OE1 GLN A1011      -9.888  32.957  -3.391  0.50  2.14           O 0
+ATOM   2446   CE LYS A 306      -3.390  26.748  -0.350  0.00  0.00           C 0
+ATOM   2424   CG ARG A 304      -6.016  21.991  -6.776  0.00  0.00           C 0
+ATOM   2425   CD ARG A 304      -7.129  22.924  -7.268  0.00  0.00           C 0
+ATOM   2444   CG LYS A 306      -2.746  24.173  -0.272  0.00  0.00           C 0
+ATOM   2445   CD LYS A 306      -3.485  25.382   0.336  0.00  0.00           C 0
+ATOM   7903   CB PRO A1008      -8.545  21.620  -1.459  0.00  0.00           C 0
+ATOM   2422   CB ARG A 304      -6.560  21.004  -5.733  0.00  0.00           C 0
+ATOM   2420   CA ARG A 304      -5.472  20.062  -5.171  0.00  0.00           C 0
+ATOM   2439    N LYS A 306      -3.671  21.047  -0.373  0.00  0.00           N 0
+ATOM   2421    C ARG A 304      -5.900  19.404  -3.848  0.00  0.00           C 0
+ATOM   7905   CG PRO A1008      -9.580  21.274  -2.526  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : 0.1511
+HEADER 1  - Drug Score                        : 0.0015
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.8879
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7351
+HEADER 5  - Mean B-factor of pocket residues  : 0.5802
+HEADER 6  - Hydrophobicity Score              : -11.1667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 250.6499
+HEADER 10 - Pocket volume (convex hull)       : 4.8229
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 6.2500
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.4211
+ATOM   3777    N ALA A 497      -3.158   3.540  20.177  0.72  1.09           N 0
+ATOM   3773   CG GLN A 496      -3.237   6.544  22.853  0.00  0.00           C 0
+ATOM   3746    O GLN A 493      -1.676   1.799  21.960  0.70  4.29           O 0
+ATOM   3808  ND2 ASN A 500      -2.004   7.556  19.234  0.00  0.00           N 0
+ATOM   3771   CB GLN A 496      -3.495   5.043  23.088  0.00  0.00           C 0
+ATOM   3780   CB ALA A 497      -1.744   2.288  18.620  0.00  0.00           C 0
+ATOM   3778   CA ALA A 497      -2.724   3.458  18.781  0.00  0.00           C 0
+ATOM   3747   CG GLN A 493       1.077   1.276  25.723  0.00  0.00           C 0
+ATOM   3748   CD GLN A 493       0.716   0.493  26.992  0.00  0.00           C 0
+ATOM   3749  NE2 GLN A 493       1.379   0.746  28.097  0.00  0.00           N 0
+ATOM   3738   CB PRO A 492      -3.559   1.300  28.130  0.00  0.00           C 0
+ATOM   4638   CD ARG A 603       2.107   3.336  17.077  0.00  0.00           C 0
+ATOM   3743   CA GLN A 493      -1.070   1.374  24.241  0.00  0.00           C 0
+ATOM   3739    O PRO A 492      -3.630   2.335  24.980  0.55  2.14           O 0
+ATOM   4639   NE ARG A 603       2.927   4.558  17.063  0.61  3.28           N 0
+ATOM   4640  NH1 ARG A 603       1.279   6.011  16.415  0.65  3.28           N 0
+ATOM   4642   CZ ARG A 603       2.509   5.776  16.783  0.00  0.00           C 0
+ATOM   3737    C PRO A 492      -3.135   1.412  25.625  0.00  0.00           C 0
+ATOM   3742    N GLN A 493      -1.927   0.922  25.334  0.00  0.00           N 0
+TER
+END

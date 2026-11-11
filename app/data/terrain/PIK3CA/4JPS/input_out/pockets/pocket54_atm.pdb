@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    54:
+HEADER 0  - Pocket Score                      : -0.0189
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8959
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5953
+HEADER 5  - Mean B-factor of pocket residues  : 0.3696
+HEADER 6  - Hydrophobicity Score              : -1.5000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 250.7457
+HEADER 10 - Pocket volume (convex hull)       : 11.8189
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1875
+ATOM   9700   CD ARG B 557      -2.688 -16.728  60.128  0.00  0.00           C 0
+ATOM   9703  NH1 ARG B 557      -2.510 -17.949  62.678  0.00  0.00           N 0
+ATOM   9672   CB ALA B 554       2.285 -13.490  59.983  0.00  0.00           C 0
+ATOM   9713  OE2 GLU B 558      -3.235 -10.803  61.132  0.00  0.00           O 0
+ATOM   9738   NZ LYS B 561      -5.734 -12.183  62.609  0.58  7.66           N 0
+ATOM   9668    N ALA B 554       1.934 -15.082  58.143  0.00  0.00           N 0
+ATOM   9667   CB ALA B 553       2.499 -18.090  57.234  0.00  0.00           C 0
+ATOM   9639    O LYS B 550       4.879 -16.071  59.284  0.59  3.21           O 0
+ATOM   9698   CB ARG B 557      -3.318 -14.705  58.757  0.00  0.00           C 0
+ATOM   9671    O ALA B 554      -0.437 -12.582  58.286  0.59  1.07           O 0
+ATOM   9669   CA ALA B 554       1.289 -14.065  58.982  0.00  0.00           C 0
+ATOM   9665    C ALA B 553       1.282 -15.895  57.277  0.00  0.00           C 0
+ATOM   9701   NE ARG B 557      -3.821 -17.152  60.953  0.68  1.09           N 0
+ATOM   9702   CZ ARG B 557      -3.709 -17.726  62.149  0.00  0.00           C 0
+ATOM   9704  NH2 ARG B 557      -4.793 -18.080  62.826  0.00  0.00           N 0
+TER
+END

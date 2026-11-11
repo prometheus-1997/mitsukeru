@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    50:
+HEADER 0  - Pocket Score                      : -0.0142
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.1210
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6858
+HEADER 5  - Mean B-factor of pocket residues  : 0.5372
+HEADER 6  - Hydrophobicity Score              : 19.8571
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 406.7322
+HEADER 10 - Pocket volume (convex hull)       : 6.4204
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   9982    N GLN B 591     -40.807   5.233  29.614  0.62  3.28           N 0
+ATOM   9983   CA GLN B 591     -41.136   4.640  28.305  0.00  0.00           C 0
+ATOM   9980  NH1 ARG B 590     -38.722   2.624  34.193  0.00  0.00           N 0
+ATOM   9990  NE2 GLN B 591     -44.299   2.463  27.634  0.00  0.00           N 0
+ATOM   9991    N LYS B 592     -39.714   3.557  26.591  0.70  2.19           N 0
+ATOM   9984    C GLN B 591     -39.858   4.588  27.449  0.00  0.00           C 0
+ATOM   9945  CG2 THR B 585     -35.068   3.424  35.341  0.00  0.00           C 0
+ATOM   9985    O GLN B 591     -38.987   5.446  27.609  0.68  7.50           O 0
+ATOM   9967    O VAL B 589     -37.802   8.464  31.361  0.00  0.00           O 0
+ATOM   9977   CD ARG B 590     -39.520   5.336  34.209  0.00  0.00           C 0
+ATOM   9942    O THR B 585     -37.003   6.101  35.995  0.48  3.21           O 0
+ATOM   9940   CA THR B 585     -34.836   5.505  36.800  0.00  0.00           C 0
+ATOM   9961   CA GLY B 588     -37.059  10.222  35.571  0.00  0.00           C 0
+ATOM   9934    O LEU B 584     -34.856   8.220  37.674  0.57  7.50           O 0
+ATOM   9972   CA ARG B 590     -40.164   6.807  31.391  0.00  0.00           C 0
+ATOM   9995   CB LYS B 592     -37.611   2.292  26.431  0.00  0.00           C 0
+TER
+END

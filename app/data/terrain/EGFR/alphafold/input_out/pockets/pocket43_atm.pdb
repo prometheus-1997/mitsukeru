@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    43:
+HEADER 0  - Pocket Score                      : -0.1174
+HEADER 1  - Drug Score                        : 0.0104
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 4.0300
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5616
+HEADER 5  - Mean B-factor of pocket residues  : 0.9394
+HEADER 6  - Hydrophobicity Score              : 43.8333
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 286.4151
+HEADER 10 - Pocket volume (convex hull)       : 6.6652
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 15.0000
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.7273
+ATOM   4177  OE2 GLU A 543       5.008  -8.919 -50.516  0.58  8.57           O 0
+ATOM   4364   SD MET A 567       0.336  -7.716 -54.647  0.00  0.00           S 0
+ATOM   4172   CB GLU A 543       2.749  -8.504 -48.877  0.00  0.00           C 0
+ATOM   4174   CG GLU A 543       3.941  -7.525 -48.854  0.00  0.00           C 0
+ATOM   4164   CB LEU A 542       0.507  -4.443 -50.321  0.00  0.00           C 0
+ATOM   4175   CD GLU A 543       5.096  -7.903 -49.796  0.00  0.00           C 0
+ATOM   4167  CD1 LEU A 542       1.076  -2.600 -51.920  0.00  0.00           C 0
+ATOM   4176  OE1 GLU A 543       6.117  -7.171 -49.755  0.79  1.07           O 0
+ATOM   4143    O CYS A 539       4.551  -3.013 -44.972  0.65  2.14           O 0
+ATOM   4166   CG LEU A 542       0.471  -2.920 -50.553  0.00  0.00           C 0
+ATOM   4136   CD LYS A 538       8.262  -4.296 -47.563  0.00  0.00           C 0
+ATOM   4159  CD1 LEU A 541       2.164   0.725 -46.374  0.00  0.00           C 0
+ATOM   4156   CB LEU A 541       1.016  -1.510 -46.501  0.00  0.00           C 0
+ATOM   4158   CG LEU A 541       1.863  -0.571 -45.620  0.00  0.00           C 0
+ATOM   4161    N LEU A 542       0.466  -4.189 -47.874  0.00  0.00           N 0
+TER
+END

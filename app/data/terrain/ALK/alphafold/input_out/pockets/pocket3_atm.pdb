@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : 0.0157
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.8394
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5646
+HEADER 5  - Mean B-factor of pocket residues  : 0.8979
+HEADER 6  - Hydrophobicity Score              : 42.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 168.5542
+HEADER 10 - Pocket volume (convex hull)       : 4.7132
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0526
+ATOM   5525   OG SER A 711       1.712  26.243 -27.723  0.00  0.00           O 0
+ATOM   5516    O LEU A 710       0.106  22.718 -24.858  0.74  4.29           O 0
+ATOM   5455  OD1 ASN A 702       3.174  21.217 -31.532  0.59  5.36           O 0
+ATOM   5521   CA SER A 711       1.767  24.834 -25.744  0.00  0.00           C 0
+ATOM   5449   CA ASN A 702       1.592  18.963 -30.757  0.00  0.00           C 0
+ATOM   5452    O ASN A 702      -0.646  18.276 -30.240  0.00  0.00           O 0
+ATOM   5526    N VAL A 712       4.062  24.270 -26.375  0.00  0.00           N 0
+ATOM   5453   CG ASN A 702       2.528  20.688 -32.417  0.00  0.00           C 0
+ATOM   5451   CB ASN A 702       1.721  19.418 -32.222  0.00  0.00           C 0
+ATOM   5472   CB TYR A 705       0.273  19.315 -25.522  0.00  0.00           C 0
+ATOM   5473    O TYR A 705      -2.576  19.849 -26.041  0.50  2.14           O 0
+ATOM   5471    C TYR A 705      -2.048  18.847 -26.510  0.00  0.00           C 0
+ATOM   5523   CB SER A 711       1.157  26.055 -26.436  0.00  0.00           C 0
+ATOM   5446    O CYS A 701       2.159  18.031 -28.198  0.00  0.00           O 0
+ATOM   5476  CD2 TYR A 705       2.790  19.236 -25.250  0.00  0.00           C 0
+ATOM   5532  CG2 VAL A 712       5.774  21.721 -26.189  0.00  0.00           C 0
+TER
+END

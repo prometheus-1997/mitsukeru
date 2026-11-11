@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    37:
+HEADER 0  - Pocket Score                      : -0.0730
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.1584
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6610
+HEADER 5  - Mean B-factor of pocket residues  : 0.0577
+HEADER 6  - Hydrophobicity Score              : -27.3333
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 343.3909
+HEADER 10 - Pocket volume (convex hull)       : 10.4141
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.5294
+ATOM   5141   CG ASN A 661     -23.009  27.770 -48.510  0.00  0.00           C 0
+ATOM   5139   CB ASN A 661     -23.425  29.204 -48.256  0.00  0.00           C 0
+ATOM   5143  OD1 ASN A 661     -22.091  27.238 -47.915  0.00  0.00           O 0
+ATOM   5161  OE2 GLU A 663     -16.501  33.291 -50.396  0.00  0.00           O 0
+ATOM   5146    C LYS A 662     -20.289  33.605 -46.129  0.00  0.00           C 0
+ATOM   5158   CG GLU A 663     -16.594  33.124 -48.026  0.00  0.00           C 0
+ATOM   5153    N GLU A 663     -19.286  33.937 -46.934  0.64  3.28           N 0
+ATOM   5148    O LYS A 662     -20.223  33.678 -44.909  0.37  6.43           O 0
+ATOM   5137   CA ASN A 661     -22.962  29.780 -46.897  0.00  0.00           C 0
+ATOM   5145   CA LYS A 662     -21.582  33.179 -46.826  0.00  0.00           C 0
+ATOM   5149   CG LYS A 662     -22.883  34.626 -48.413  0.00  0.00           C 0
+ATOM   5144    N LYS A 662     -22.239  32.014 -46.192  0.59  2.19           N 0
+ATOM   5140    O ASN A 661     -24.083  31.839 -47.481  0.00  0.00           O 0
+ATOM   5151   CE LYS A 662     -24.493  35.578 -50.044  0.00  0.00           C 0
+TER
+END

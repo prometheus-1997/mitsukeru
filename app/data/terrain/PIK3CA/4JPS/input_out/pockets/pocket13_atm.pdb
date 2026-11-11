@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : 0.0900
+HEADER 1  - Drug Score                        : 0.0012
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 3.7627
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4664
+HEADER 5  - Mean B-factor of pocket residues  : 0.1365
+HEADER 6  - Hydrophobicity Score              : 23.2000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 119.5953
+HEADER 10 - Pocket volume (convex hull)       : 1.7057
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM    287  NH2 ARG A  38      20.870 -21.139  29.886  0.44  1.09           N 0
+ATOM   5592  CD2 PHE A 744      16.011 -19.988  24.986  0.00  0.00           C 0
+ATOM    109  CD2 LEU A  15      19.278 -18.570  31.591  0.00  0.00           C 0
+ATOM   5539  NE2 GLN A 738      20.756 -17.700  28.582  0.00  0.00           N 0
+ATOM   5584  OD2 ASP A 743      19.862 -22.951  27.629  0.53  2.14           O 0
+ATOM   5536   CG GLN A 738      19.141 -16.206  27.627  0.00  0.00           C 0
+ATOM   5310   CD LYS A 711      15.528 -23.299  27.693  0.00  0.00           C 0
+ATOM     57  OE2 GLU A   9      19.293 -22.107  31.843  0.36  1.07           O 0
+ATOM   5312   NZ LYS A 711      17.595 -24.243  28.601  0.00  0.00           N 0
+ATOM   5367  CD1 ILE A 718      16.098 -15.388  32.372  0.00  0.00           C 0
+ATOM   5343  CD1 LEU A 715      15.154 -14.844  27.483  0.00  0.00           C 0
+ATOM   5341   CB LEU A 715      13.161 -16.310  28.076  0.00  0.00           C 0
+ATOM   5338   CA LEU A 715      13.048 -15.958  29.569  0.00  0.00           C 0
+ATOM   5337    N LEU A 715      12.594 -17.142  30.302  0.00  0.00           N 0
+ATOM   5307    O LYS A 711      12.487 -19.558  28.575  0.64  1.07           O 0
+ATOM   5336  ND2 ASN A 714      15.354 -19.476  32.965  0.61  3.28           N 0
+TER
+END

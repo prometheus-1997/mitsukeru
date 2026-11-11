@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    33:
+HEADER 0  - Pocket Score                      : -0.1171
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0073
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6098
+HEADER 5  - Mean B-factor of pocket residues  : 0.8855
+HEADER 6  - Hydrophobicity Score              : 35.1429
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 203.6431
+HEADER 10 - Pocket volume (convex hull)       : 2.6394
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4667
+ATOM   1542    N GLY A 209     -33.317  30.234  -2.207  0.58  6.56           N 0
+ATOM   1531    O PRO A 207     -35.532  28.222  -5.611  0.41  5.36           O 0
+ATOM   1535   CA ILE A 208     -34.007  28.104  -3.202  0.00  0.00           C 0
+ATOM   1574  OG1 THR A 212     -35.362  30.396   0.825  0.82  6.43           O 0
+ATOM   1573  CG2 THR A 212     -36.895  29.120   2.093  0.00  0.00           C 0
+ATOM   1469  NH2 ARG A 199     -40.852  24.840  -0.815  0.17  3.28           N 0
+ATOM   1600   CB TRP A 216     -41.107  27.188   4.191  0.00  0.00           C 0
+ATOM   1606  CE3 TRP A 216     -40.522  30.436   3.568  0.00  0.00           C 0
+ATOM   1468  NH1 ARG A 199     -41.048  25.501  -2.944  0.00  5.47           N 0
+ATOM   1540  CG2 ILE A 208     -34.601  27.526  -0.804  0.00  0.00           C 0
+ATOM   1470   CZ ARG A 199     -40.537  24.687  -2.063  0.00  0.00           C 0
+ATOM   1539  CG1 ILE A 208     -35.226  25.911  -2.657  0.00  0.00           C 0
+ATOM   1618  CD2 LEU A 217     -38.250  24.971   1.213  0.00  0.00           C 0
+TER
+END

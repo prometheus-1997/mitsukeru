@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    17:
+HEADER 0  - Pocket Score                      : -0.1449
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.9643
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4781
+HEADER 5  - Mean B-factor of pocket residues  : 0.2239
+HEADER 6  - Hydrophobicity Score              : -26.8571
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 221.3294
+HEADER 10 - Pocket volume (convex hull)       : 4.8972
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   2593    O SER A 396      46.976  28.066  13.853  0.38  6.43           O 0
+ATOM   2599    O GLU A 397      47.057  30.252  10.454  0.52  5.36           O 0
+ATOM   2626   NZ LYS A 400      51.909  31.419  10.180  0.50  5.47           N 0
+ATOM   2603  OE1 GLU A 397      50.429  27.143  11.076  0.00  0.00           O 0
+ATOM   1628   OG SER A 266      48.793  36.474  14.811  0.62  9.64           O 0
+ATOM   2625   CE LYS A 400      51.480  32.730   9.580  0.00  0.00           C 0
+ATOM   2609   CB ASP A 398      44.371  31.231  11.964  0.00  0.00           C 0
+ATOM   1591  OD1 ASP A 262      46.999  36.277  10.651  0.69  3.21           O 0
+ATOM   1627   CB SER A 266      47.552  37.064  14.494  0.00  0.00           C 0
+ATOM   2612  OD2 ASP A 398      43.339  33.380  12.275  0.46  2.14           O 0
+ATOM   2624   CD LYS A 400      50.150  32.584   8.854  0.00  0.00           C 0
+ATOM   2072  NH1 ARG A 328      43.095  32.718  16.579  0.62  6.56           N 0
+ATOM   1624   CA SER A 266      46.643  37.116  15.729  0.00  0.00           C 0
+TER
+END

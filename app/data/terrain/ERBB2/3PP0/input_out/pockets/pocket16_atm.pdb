@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    16:
+HEADER 0  - Pocket Score                      : 0.0082
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.6451
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4333
+HEADER 5  - Mean B-factor of pocket residues  : 0.0183
+HEADER 6  - Hydrophobicity Score              : 16.3750
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 68.0446
+HEADER 10 - Pocket volume (convex hull)       : 0.1095
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0667
+ATOM   3847  OD2 ASP B 904      22.290  35.903  -4.780  0.57  2.14           O 0
+ATOM   3839   OG SER B 903      19.273  32.200  -4.444  0.00  0.00           O 0
+ATOM   3874   OG SER B 907      25.243  32.762  -2.376  0.69  3.21           O 0
+ATOM   3837    O SER B 903      21.834  32.631  -1.541  0.53  1.07           O 0
+ATOM   3364   CA ARG B 844      24.025  34.573  -7.616  0.00  0.00           C 0
+ATOM   3714   CA MET B 889      25.126  28.131  -3.246  0.00  0.00           C 0
+ATOM   3748   OG SER B 893      20.168  28.749  -5.261  0.00  0.00           O 0
+ATOM   3721    N ALA B 890      22.949  28.239  -2.220  0.00  0.00           N 0
+ATOM   3838   CB SER B 903      19.414  31.417  -3.273  0.00  0.00           C 0
+ATOM   3806  CE2 PHE B 899      22.025  30.028  -8.262  0.00  0.00           C 0
+ATOM   3366    O ARG B 844      25.743  32.931  -7.396  0.47  4.29           O 0
+ATOM   3718   CG MET B 889      25.719  27.749  -5.725  0.00  0.00           C 0
+ATOM   3804  CD2 PHE B 899      21.048  30.956  -7.990  0.00  0.00           C 0
+TER
+END

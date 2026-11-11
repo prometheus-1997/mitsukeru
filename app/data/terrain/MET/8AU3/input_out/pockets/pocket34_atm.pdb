@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    34:
+HEADER 0  - Pocket Score                      : -0.1279
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0532
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7039
+HEADER 5  - Mean B-factor of pocket residues  : 0.2948
+HEADER 6  - Hydrophobicity Score              : 21.2000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 177.7376
+HEADER 10 - Pocket volume (convex hull)       : 1.4162
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM   2481    O VAL B1083      43.517  -9.961  44.678  0.00  0.00           O 0
+ATOM   2488    O ILE B1084      40.066 -10.562  41.578  0.29  4.29           O 0
+ATOM   2487    C ILE B1084      40.532  -9.680  42.277  0.00  0.00           C 0
+ATOM   3641    O ASP B1231      42.562  -9.607  36.353  0.63  9.64           O 0
+ATOM   2504   NE ARG B1086      47.151  -6.099  40.542  0.75  2.19           N 0
+ATOM   2502   CG ARG B1086      44.952  -5.796  39.524  0.00  0.00           C 0
+ATOM   2503   CD ARG B1086      46.438  -6.052  39.269  0.00  0.00           C 0
+ATOM   2483  CG1 VAL B1083      43.899  -6.514  43.586  0.00  0.00           C 0
+ATOM   2482   CB VAL B1083      44.456  -7.111  44.884  0.00  0.00           C 0
+ATOM   2507  NH2 ARG B1086      49.027  -6.205  41.848  0.48  7.66           N 0
+ATOM   2494   CA GLY B1085      40.778  -8.091  40.393  0.00  0.00           C 0
+ATOM   2497    N ARG B1086      42.012  -6.577  38.915  0.00  0.00           N 0
+ATOM   2493    N GLY B1085      40.786  -8.452  41.818  0.85  1.09           N 0
+ATOM   2495    C GLY B1085      41.554  -6.798  40.152  0.00  0.00           C 0
+TER
+END

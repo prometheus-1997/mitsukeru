@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : -0.0570
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.0373
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6136
+HEADER 5  - Mean B-factor of pocket residues  : 0.3584
+HEADER 6  - Hydrophobicity Score              : 33.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 5.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 249.7156
+HEADER 10 - Pocket volume (convex hull)       : 5.0713
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.6875
+ATOM    417  CG2 ILE A1130      13.607  16.141  49.313  0.00  0.00           C 0
+ATOM    414    O ILE A1130      11.122  18.077  50.664  0.70  1.07           O 0
+ATOM    443  OD2 ASP A1133       7.711  16.101  48.485  0.00  0.00           O 0
+ATOM    440   CB ASP A1133       7.893  16.977  50.713  0.00  0.00           C 0
+ATOM    452  CE1 PHE A1134      12.760  15.662  53.753  0.00  0.00           C 0
+ATOM    932    O LYS A1198      13.939  10.379  53.455  0.00  0.00           O 0
+ATOM    953  CD1 PHE A1200      17.724  15.514  52.674  0.00  0.00           C 0
+ATOM    941    O LYS A1199      17.781   9.884  53.171  0.57  6.43           O 0
+ATOM    454   CZ PHE A1134      13.982  16.040  53.248  0.00  0.00           C 0
+ATOM    951   CB PHE A1200      16.967  13.767  54.331  0.00  0.00           C 0
+ATOM    948   CA PHE A1200      17.791  12.463  54.267  0.00  0.00           C 0
+ATOM    935   CD LYS A1198      10.267  13.112  54.908  0.00  0.00           C 0
+ATOM    937   NZ LYS A1198       8.100  14.109  54.236  0.81  4.37           N 0
+ATOM    418  CD1 ILE A1130      11.910  15.167  46.461  0.00  0.00           C 0
+TER
+END

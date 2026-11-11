@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    35:
+HEADER 0  - Pocket Score                      : -0.0164
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.0138
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5889
+HEADER 5  - Mean B-factor of pocket residues  : 0.9461
+HEADER 6  - Hydrophobicity Score              : 29.3333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 278.2396
+HEADER 10 - Pocket volume (convex hull)       : 7.6884
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM   7220  OD1 ASN A 885     -24.064 -15.807  22.264  0.44  4.29           O 0
+ATOM   7529   CB ASP A 926     -22.307 -12.744  18.735  0.00  0.00           C 0
+ATOM   7274   CB ALA A 892     -28.278 -18.008  17.178  0.00  0.00           C 0
+ATOM   7246   CB ILE A 889     -28.878 -16.699  22.069  0.00  0.00           C 0
+ATOM   7247    O ILE A 889     -27.186 -18.685  20.521  0.77  1.07           O 0
+ATOM   7249  CG2 ILE A 889     -30.068 -15.732  21.923  0.00  0.00           C 0
+ATOM   7250  CD1 ILE A 889     -27.692 -15.466  23.996  0.00  0.00           C 0
+ATOM   2283    O LEU A 279     -28.287  -9.655  13.738  0.56  8.57           O 0
+ATOM   7533  OD2 ASP A 926     -21.655 -11.166  17.012  0.46  6.43           O 0
+ATOM   2300  NH2 ARG A 281     -23.216  -6.451  15.942  0.04  9.84           N 0
+ATOM   2298   NE ARG A 281     -25.381  -6.057  15.355  0.37  2.19           N 0
+ATOM   6808  NH1 ARG A 832     -24.270 -12.724  12.738  0.40  3.28           N 0
+ATOM   7304  CD2 LEU A 896     -22.500 -14.694  14.894  0.00  0.00           C 0
+ATOM   6809  NH2 ARG A 832     -25.355 -14.651  12.447  0.00  0.00           N 0
+ATOM   7275    O ALA A 892     -25.292 -18.585  15.867  0.51  1.07           O 0
+ATOM   7530    O ASP A 926     -22.310 -15.711  18.267  0.74  1.07           O 0
+ATOM   7276    N ALA A 893     -25.299 -18.974  18.084  0.79  1.09           N 0
+ATOM   7273    C ALA A 892     -25.904 -18.882  16.895  0.00  0.00           C 0
+ATOM   2286  CD2 LEU A 279     -24.172  -9.317  11.504  0.00  0.00           C 0
+ATOM   2282   CB LEU A 279     -26.377  -8.163  12.043  0.00  0.00           C 0
+TER
+END

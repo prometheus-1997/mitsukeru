@@ -1,0 +1,689 @@
+{
+  "symbol": "ESR1",
+  "structure_id": "alphafold",
+  "source_kind": "alphafold_predicted",
+  "method": "whole_reference_grid_small_probe_shortest_path_to_large_probe_bulk_envelope_v2",
+  "algorithm_sha256": "da4120edfeccafa09e939020ae2895cc303da72f7ed53b007588ed374e6cc1df",
+  "parameters": {
+    "requested_grid_spacing_angstrom": 1.0,
+    "small_probe_radius_angstrom": 1.4,
+    "large_probe_radius_angstrom": 5.0,
+    "neighbor_connectivity": 26,
+    "atom_selection": "first model; shared blank plus dominant occupancy residue conformer, ties A then lexical; standard amino-acid heavy ATOM atoms",
+    "atomic_radii_angstrom": {
+      "C": 1.7,
+      "N": 1.55,
+      "O": 1.52,
+      "S": 1.8,
+      "P": 1.8,
+      "F": 1.47,
+      "CL": 1.75,
+      "BR": 1.85,
+      "I": 1.98,
+      "SE": 1.9
+    },
+    "occupancy": "union of spheres at continuous source atom coordinates; no atom-to-grid rounding",
+    "search_domain": "all small-probe-clear points in the whole-reference grid; bulk nodes beyond the first touching layer are compressed to zero-depth seeds",
+    "edge_rule": "Euclidean-weighted 26 neighbors, all intermediate corner/edge grid nodes must be free",
+    "center_mapping": "nearest grid node within 2 grid spacings connected to the exact center by a collision-free straight segment",
+    "bulk_envelope": "centers accessible to a 5 angstrom probe from the exterior, dilated by large-minus-small probe radii"
+  },
+  "resource_snapshot_at_start": {
+    "host_logical_cpus": 4,
+    "affinity_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "usable_cpu_threads": 4,
+    "cpu_quota": null,
+    "memory_total_bytes": 8476454912,
+    "memory_available_bytes": 1445945344,
+    "memory_reserve_bytes": 847645491,
+    "additional_memory_headroom_bytes": 598299853,
+    "critical_memory_pressure": false,
+    "cgroup_limits": {}
+  },
+  "source_result_sha256": "34caa2c2497b92d4138a5655224388c7d7a714ffccfee40c8d9ab4bde4228328",
+  "input_structure_sha256": "2fa13dc7aaca375b258691e99c228cbe5970692fb1793be69690370c9543c2c1",
+  "atom_selection": {
+    "included_heavy_atoms": 4637,
+    "excluded_atoms": 0,
+    "discarded_alternate_atoms": 0,
+    "source_model_number": 1,
+    "missing_residues_not_rebuilt": []
+  },
+  "grid_origin_angstrom": [
+    -75.0,
+    -71.0,
+    -77.0
+  ],
+  "grid_shape": [
+    142,
+    121,
+    157
+  ],
+  "grid_spacing_angstrom": 1.0,
+  "requested_grid_spacing_angstrom": 1.0,
+  "resolution_adapted_for_memory": false,
+  "graph": {
+    "graph_nodes": 113508,
+    "graph_edges": 1598814,
+    "bulk_seed_nodes": 73530,
+    "estimated_graph_peak_bytes": 115004712
+  },
+  "duration_seconds": 8.843,
+  "pockets": [
+    {
+      "status": "unresolved_incomplete_center_paths",
+      "depth_angstrom": null,
+      "mean_center_depth_angstrom": null,
+      "mapped_center_count": 91,
+      "unmapped_center_count": 1,
+      "disconnected_center_count": 1,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 18.269,
+      "center_status_counts": {
+        "disconnected_at_grid_probe_resolution": 1,
+        "reachable": 91
+      },
+      "pocket_id": 1,
+      "source_alpha_spheres_sha256": "a9b9ca60c6943395faa69848028c4db35f81f691f09afe7f5baec398193661b3",
+      "unit": "angstrom"
+    },
+    {
+      "status": "unresolved_incomplete_center_paths",
+      "depth_angstrom": null,
+      "mean_center_depth_angstrom": null,
+      "mapped_center_count": 0,
+      "unmapped_center_count": 74,
+      "disconnected_center_count": 74,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": null,
+      "center_status_counts": {
+        "disconnected_at_grid_probe_resolution": 74
+      },
+      "pocket_id": 2,
+      "source_alpha_spheres_sha256": "4f759d1232fbba2d113f7eccce4fd323d0045fb5c4f893d4573897da3ea114f3",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 4.1,
+      "mean_center_depth_angstrom": 3.012,
+      "mapped_center_count": 36,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 4.1,
+      "center_status_counts": {
+        "reachable": 36
+      },
+      "pocket_id": 3,
+      "source_alpha_spheres_sha256": "f7d95341432d56852cd9347770723326be888b22668296d2126d4012ad736c62",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 7.11,
+      "mean_center_depth_angstrom": 3.654,
+      "mapped_center_count": 51,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 7.11,
+      "center_status_counts": {
+        "reachable": 51
+      },
+      "pocket_id": 4,
+      "source_alpha_spheres_sha256": "e96af8985b68f0ada37c8246a0e21ff34be843fc6a14463c4d79cb40a8fa8164",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 9.619,
+      "mean_center_depth_angstrom": 6.675,
+      "mapped_center_count": 41,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 9.619,
+      "center_status_counts": {
+        "reachable": 41
+      },
+      "pocket_id": 5,
+      "source_alpha_spheres_sha256": "6c447fbe7f4f159b8767002081aeb50c4f400cc93edbba137cb77d64e02bfc41",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 6.402,
+      "mean_center_depth_angstrom": 4.246,
+      "mapped_center_count": 30,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 6.402,
+      "center_status_counts": {
+        "reachable": 30
+      },
+      "pocket_id": 6,
+      "source_alpha_spheres_sha256": "6c6c11e42ef949965173ed1be8fab1b8c4d5c1f52fc61fc0b9f95f95dea84eeb",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 4.706,
+      "mean_center_depth_angstrom": 3.297,
+      "mapped_center_count": 65,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 4.706,
+      "center_status_counts": {
+        "reachable": 65
+      },
+      "pocket_id": 7,
+      "source_alpha_spheres_sha256": "f04eb03129b603f88a190848fe271e9a39e51e0742c1bcb1c919b5884ce154c1",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 3.623,
+      "mean_center_depth_angstrom": 1.835,
+      "mapped_center_count": 33,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 3.623,
+      "center_status_counts": {
+        "reachable": 33
+      },
+      "pocket_id": 8,
+      "source_alpha_spheres_sha256": "f8dcd82d0c8641175306ad696c64e12d91afadb3f10bca82cce9f8ece3cd784c",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 4.338,
+      "mean_center_depth_angstrom": 3.342,
+      "mapped_center_count": 36,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 4.338,
+      "center_status_counts": {
+        "reachable": 36
+      },
+      "pocket_id": 9,
+      "source_alpha_spheres_sha256": "ae6095e0e01b2e5c9813cba543c20cb33484e90b1d329661995eaa0a0a11c891",
+      "unit": "angstrom"
+    },
+    {
+      "status": "unresolved_incomplete_center_paths",
+      "depth_angstrom": null,
+      "mean_center_depth_angstrom": null,
+      "mapped_center_count": 45,
+      "unmapped_center_count": 2,
+      "disconnected_center_count": 2,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 11.706,
+      "center_status_counts": {
+        "disconnected_at_grid_probe_resolution": 2,
+        "reachable": 45
+      },
+      "pocket_id": 10,
+      "source_alpha_spheres_sha256": "1b1b3d1a87a395bd2ae27a59044d7e280ca31b652d302b00e9028cdf0853abd6",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 18.653,
+      "mean_center_depth_angstrom": 10.21,
+      "mapped_center_count": 78,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 18.653,
+      "center_status_counts": {
+        "reachable": 78
+      },
+      "pocket_id": 11,
+      "source_alpha_spheres_sha256": "2bfaf017a1892aa7390ab596adb53b9c7277ddca7213109e72217a5484e26fc5",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 3.202,
+      "mean_center_depth_angstrom": 2.282,
+      "mapped_center_count": 17,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 3.202,
+      "center_status_counts": {
+        "reachable": 17
+      },
+      "pocket_id": 12,
+      "source_alpha_spheres_sha256": "3e64e177f31235b0e3703a504a588b5d543b6b5eea7261ef9e280abab895240a",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 7.625,
+      "mean_center_depth_angstrom": 4.815,
+      "mapped_center_count": 22,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 7.625,
+      "center_status_counts": {
+        "reachable": 22
+      },
+      "pocket_id": 13,
+      "source_alpha_spheres_sha256": "e090658998770273edb91dbb5a48c98b10a5bb35895e7fdfa0f6726e4734d001",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 6.387,
+      "mean_center_depth_angstrom": 2.988,
+      "mapped_center_count": 53,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 6.387,
+      "center_status_counts": {
+        "reachable": 53
+      },
+      "pocket_id": 14,
+      "source_alpha_spheres_sha256": "149955adf0c70ccf795bcaf35efada2d869ee1528495cf63044d882e4dec38b0",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 3.297,
+      "mean_center_depth_angstrom": 2.531,
+      "mapped_center_count": 16,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 3.297,
+      "center_status_counts": {
+        "reachable": 16
+      },
+      "pocket_id": 15,
+      "source_alpha_spheres_sha256": "1e0f9e522145d4675bbf470821547557611d9cb11bad4499597327a212f3f126",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 4.071,
+      "mean_center_depth_angstrom": 3.021,
+      "mapped_center_count": 18,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 4.071,
+      "center_status_counts": {
+        "reachable": 18
+      },
+      "pocket_id": 16,
+      "source_alpha_spheres_sha256": "5fe07bc151a0a2913c163766dc772092ea633467a87318e7e66192fcf5a417e3",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 2.683,
+      "mean_center_depth_angstrom": 1.681,
+      "mapped_center_count": 21,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 2.683,
+      "center_status_counts": {
+        "reachable": 21
+      },
+      "pocket_id": 17,
+      "source_alpha_spheres_sha256": "4d5624221bc0303d843d74841eec90e0b56ac1937501d37ba14915383dffed41",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 6.916,
+      "mean_center_depth_angstrom": 3.05,
+      "mapped_center_count": 26,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 6.916,
+      "center_status_counts": {
+        "reachable": 26
+      },
+      "pocket_id": 18,
+      "source_alpha_spheres_sha256": "e23918fa091d1ae67620d68b0f0e32bfba5d3ca5d6f5df5b4192f1e58747a175",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 7.605,
+      "mean_center_depth_angstrom": 5.065,
+      "mapped_center_count": 31,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 7.605,
+      "center_status_counts": {
+        "reachable": 31
+      },
+      "pocket_id": 19,
+      "source_alpha_spheres_sha256": "e0e410b46cc8ad23ff9fa544ce684d860cd11b5d741dead575d1bfeb3235bc61",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 11.749,
+      "mean_center_depth_angstrom": 5.905,
+      "mapped_center_count": 66,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 11.749,
+      "center_status_counts": {
+        "reachable": 66
+      },
+      "pocket_id": 20,
+      "source_alpha_spheres_sha256": "468db46a29fd124744a83e2a4c945862c24f0ef6ddc2c492c85cfdfa0ac5b649",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 7.519,
+      "mean_center_depth_angstrom": 6.236,
+      "mapped_center_count": 16,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 7.519,
+      "center_status_counts": {
+        "reachable": 16
+      },
+      "pocket_id": 21,
+      "source_alpha_spheres_sha256": "32d84bf0bdfb98dd627b56edfed6c963d459a353a48e41fe53c11fa2c6f245f8",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 2.712,
+      "mean_center_depth_angstrom": 1.717,
+      "mapped_center_count": 19,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 2.712,
+      "center_status_counts": {
+        "reachable": 19
+      },
+      "pocket_id": 22,
+      "source_alpha_spheres_sha256": "5b68767ea77693e866fec1236d1540f243a551b3cf0d7f6193b9c0d459443332",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 1.805,
+      "mean_center_depth_angstrom": 1.239,
+      "mapped_center_count": 19,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 1.805,
+      "center_status_counts": {
+        "reachable": 19
+      },
+      "pocket_id": 23,
+      "source_alpha_spheres_sha256": "3266a776a755ede9773c155e424470300e95d7abf661f732be6f99f5cb60582f",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 3.892,
+      "mean_center_depth_angstrom": 3.05,
+      "mapped_center_count": 19,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 3.892,
+      "center_status_counts": {
+        "reachable": 19
+      },
+      "pocket_id": 24,
+      "source_alpha_spheres_sha256": "ef7ef8d58b87d32e393b4c5946be282701fcc71ff8306fc0df8706c51f2a63dc",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 3.907,
+      "mean_center_depth_angstrom": 2.577,
+      "mapped_center_count": 25,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 3.907,
+      "center_status_counts": {
+        "reachable": 25
+      },
+      "pocket_id": 25,
+      "source_alpha_spheres_sha256": "4d53e79346421e3ee8b7cc0c958e001579cf6389bf9445197993e36ebb642360",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 5.157,
+      "mean_center_depth_angstrom": 3.545,
+      "mapped_center_count": 25,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 5.157,
+      "center_status_counts": {
+        "reachable": 25
+      },
+      "pocket_id": 26,
+      "source_alpha_spheres_sha256": "e56071591fa5ca74e7bf33db3afc4cd43b1581965ece09ce2ddc7031d07b2dc4",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 9.204,
+      "mean_center_depth_angstrom": 5.824,
+      "mapped_center_count": 21,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 9.204,
+      "center_status_counts": {
+        "reachable": 21
+      },
+      "pocket_id": 27,
+      "source_alpha_spheres_sha256": "dea71d1cf213111a5435f7f8c01ccf89eefa76245b81fdfcd87e9cabbf4d8ce5",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 3.607,
+      "mean_center_depth_angstrom": 2.957,
+      "mapped_center_count": 26,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 3.607,
+      "center_status_counts": {
+        "reachable": 26
+      },
+      "pocket_id": 28,
+      "source_alpha_spheres_sha256": "f534e19fbe4e94a26b2b84daeaf814f17c7692bf34b9a0386dc394537f9e8e5c",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 4.102,
+      "mean_center_depth_angstrom": 3.167,
+      "mapped_center_count": 22,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 4.102,
+      "center_status_counts": {
+        "reachable": 22
+      },
+      "pocket_id": 29,
+      "source_alpha_spheres_sha256": "c3406232352537b1acc536a37902a91eb4a9fcf4878a23d47c3ce3804bd52bf4",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 3.31,
+      "mean_center_depth_angstrom": 1.944,
+      "mapped_center_count": 16,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 3.31,
+      "center_status_counts": {
+        "reachable": 16
+      },
+      "pocket_id": 30,
+      "source_alpha_spheres_sha256": "f7439e162426cd48333852f546cf9f54af3c8786f9cf03328d210f34c9434273",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 4.953,
+      "mean_center_depth_angstrom": 2.933,
+      "mapped_center_count": 22,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 4.953,
+      "center_status_counts": {
+        "reachable": 22
+      },
+      "pocket_id": 31,
+      "source_alpha_spheres_sha256": "b4fc7a96270626c9b583cb68ab5d41ea2994e9e4c3f5f3d5032cad45b27e3a6f",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 5.744,
+      "mean_center_depth_angstrom": 3.513,
+      "mapped_center_count": 20,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 5.744,
+      "center_status_counts": {
+        "reachable": 20
+      },
+      "pocket_id": 32,
+      "source_alpha_spheres_sha256": "3f416ace74571eade1938d30bcb5d21f8f283170b7ed4a0727c8001261a21f46",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 8.988,
+      "mean_center_depth_angstrom": 6.858,
+      "mapped_center_count": 28,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 8.988,
+      "center_status_counts": {
+        "reachable": 28
+      },
+      "pocket_id": 33,
+      "source_alpha_spheres_sha256": "e26a3a6a2a76b8a178b9c1b5776f3d4e4b03da850bfa53821ba9cdb2870fb307",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 3.08,
+      "mean_center_depth_angstrom": 2.04,
+      "mapped_center_count": 16,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 3.08,
+      "center_status_counts": {
+        "reachable": 16
+      },
+      "pocket_id": 34,
+      "source_alpha_spheres_sha256": "ff2490eb63bc5dab57145e29bf87b5c4150385a3b4faaa5758db334f917f8acb",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 5.649,
+      "mean_center_depth_angstrom": 4.009,
+      "mapped_center_count": 24,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 5.649,
+      "center_status_counts": {
+        "reachable": 24
+      },
+      "pocket_id": 35,
+      "source_alpha_spheres_sha256": "b58bc5ef9a118e731a5ba81f5aa6ac05ad6dd0cebcb169abc90dc7d80953bd8e",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 9.886,
+      "mean_center_depth_angstrom": 6.69,
+      "mapped_center_count": 50,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 9.886,
+      "center_status_counts": {
+        "reachable": 50
+      },
+      "pocket_id": 36,
+      "source_alpha_spheres_sha256": "7fa8a8c06d96a0bb43c32b1ff3461c8d9a609d539de3b932518454e6e5b13157",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 5.69,
+      "mean_center_depth_angstrom": 4.01,
+      "mapped_center_count": 23,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 5.69,
+      "center_status_counts": {
+        "reachable": 23
+      },
+      "pocket_id": 37,
+      "source_alpha_spheres_sha256": "c99f509d70382df709a0420fd4749e411e742c1c2f36013967b230edf97f5042",
+      "unit": "angstrom"
+    },
+    {
+      "status": "resolved",
+      "depth_angstrom": 7.498,
+      "mean_center_depth_angstrom": 5.472,
+      "mapped_center_count": 20,
+      "unmapped_center_count": 0,
+      "disconnected_center_count": 0,
+      "unresolved_mapping_center_count": 0,
+      "reachable_centers_max_depth_lower_bound_angstrom": 7.498,
+      "center_status_counts": {
+        "reachable": 20
+      },
+      "pocket_id": 38,
+      "source_alpha_spheres_sha256": "b14d277863d235db0ce6f8ed1ce9873bdd8a129894b9e353d2c7c9ad64ab0da0",
+      "unit": "angstrom"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    99:
+HEADER 0  - Pocket Score                      : -0.2009
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of V. Vertices             :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.2837
+HEADER 4  - Mean alpha-sphere SA              : 0.5312
+HEADER 5  - Mean B-factor                     : 0.2090
+HEADER 6  - Hydrophobicity Score              : 31.8333
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Volume Score                      : 4.6667
+HEADER 9  - Real volume (approximation)       : 386.3690
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 8.0000
+HEADER 12 - Number of apolar alpha sphere     :     9
+HEADER 13 - Proportion of apolar alpha sphere : 0.5294
+ATOM      1    C STP    99     -48.529 -26.319   6.300    0.00     3.84
+ATOM      2    O STP    99     -48.876 -24.504   9.313    0.00     3.75
+ATOM      3    O STP    99     -48.259 -22.034   6.004    0.00     4.36
+ATOM      4    O STP    99     -47.766 -23.787   6.765    0.00     4.69
+ATOM      5    O STP    99     -49.455 -23.083   6.222    0.00     4.43
+ATOM      6    C STP    99     -48.835 -26.945   6.902    0.00     4.16
+ATOM      7    O STP    99     -51.627 -22.678   6.801    0.00     3.66
+ATOM      8    C STP    99     -49.749 -23.194   6.402    0.00     4.35
+ATOM      9    O STP    99     -50.090 -23.221   6.699    0.00     4.16
+ATOM     10    O STP    99     -49.375 -24.272   7.182    0.00     4.45
+ATOM     11    O STP    99     -49.697 -25.788   8.286    0.00     4.59
+ATOM     12    C STP    99     -49.193 -25.051   7.645    0.00     4.66
+ATOM     13    C STP    99     -52.172 -21.803   5.563    0.00     3.97
+ATOM     14    C STP    99     -50.531 -22.247   5.201    0.00     4.29
+ATOM     15    C STP    99     -51.110 -21.687   4.577    0.00     4.51
+ATOM     16    C STP    99     -51.377 -21.804   4.094    0.00     4.39
+ATOM     17    C STP    99     -51.362 -21.576   4.235    0.00     4.56
+TER
+END

@@ -1,0 +1,59 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    26:
+HEADER 0  - Pocket Score                      : -0.0731
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    43
+HEADER 3  - Mean alpha-sphere radius          : 4.0389
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6144
+HEADER 5  - Mean B-factor of pocket residues  : 0.2411
+HEADER 6  - Hydrophobicity Score              : 13.1818
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 597.1704
+HEADER 10 - Pocket volume (convex hull)       : 111.0847
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 2.3333
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.1395
+ATOM    769   CD GLU A 544      53.879  33.421  72.234  0.00  0.00           C 0
+ATOM    770  OE1 GLU A 544      53.735  32.790  73.310  0.00  0.00           O 0
+ATOM   1527    O GLY A 651      57.036  36.283  76.634  0.69  5.36           O 0
+ATOM    771  OE2 GLU A 544      52.933  33.982  71.642  0.00  0.00           O 0
+ATOM   1772  NH2 ARG A 681      60.177  30.782  78.473  0.70  5.47           N 0
+ATOM    784   CG LYS A 546      57.690  27.515  75.420  0.00  0.00           C 0
+ATOM    785   CD LYS A 546      56.827  26.843  76.498  0.00  0.00           C 0
+ATOM    767   CB GLU A 544      55.949  32.168  71.486  0.00  0.00           C 0
+ATOM    775    O THR A 545      60.457  30.325  74.024  0.00  0.00           O 0
+ATOM    732    O LEU A 540      58.123  35.213  73.224  0.55  5.36           O 0
+ATOM    766    O GLU A 544      57.461  29.918  71.412  0.13  7.50           O 0
+ATOM   1768   CD ARG A 681      59.599  30.090  82.044  0.00  0.00           C 0
+ATOM   1767   CG ARG A 681      58.825  30.979  83.012  0.00  0.00           C 0
+ATOM   1769   NE ARG A 681      59.722  30.726  80.733  0.85  2.19           N 0
+ATOM    787   NZ LYS A 546      56.679  26.307  78.985  0.00  0.00           N 0
+ATOM    786   CE LYS A 546      57.479  26.944  77.894  0.00  0.00           C 0
+ATOM   1520    O THR A 650      56.790  35.047  80.255  0.49  9.64           O 0
+ATOM    765    C GLU A 544      58.115  30.949  71.375  0.00  0.00           C 0
+ATOM   1533   CG GLN A 652      54.738  37.365  78.858  0.00  0.00           C 0
+ATOM   1535  OE1 GLN A 652      52.633  38.201  79.609  0.00  0.00           O 0
+ATOM   1534   CD GLN A 652      53.543  37.381  79.774  0.00  0.00           C 0
+ATOM   1536  NE2 GLN A 652      53.535  36.480  80.760  0.21  7.66           N 0
+ATOM   1537    N LEU A 653      56.825  41.092  77.499  0.00  0.00           N 0
+ATOM   1568   CB SER A 656      51.819  43.013  78.334  0.00  0.00           C 0
+ATOM   1541   CB LEU A 653      57.060  43.249  76.330  0.00  0.00           C 0
+ATOM   1543  CD1 LEU A 653      57.226  43.614  73.899  0.00  0.00           C 0
+ATOM   1770   CZ ARG A 681      60.100  30.103  79.618  0.00  0.00           C 0
+ATOM    764   CA GLU A 544      57.439  32.294  71.184  0.00  0.00           C 0
+ATOM   1525   CA GLY A 651      58.569  35.380  78.206  0.00  0.00           C 0
+ATOM   1542   CG LEU A 653      57.849  42.928  75.075  0.00  0.00           C 0
+ATOM    743  ND1 HIS A 541      58.456  38.529  74.537  0.00  0.00           N 0
+ATOM    741   CB HIS A 541      57.712  38.903  72.156  0.00  0.00           C 0
+ATOM   1529   CA GLN A 652      56.717  38.697  77.973  0.00  0.00           C 0
+ATOM    735  CD1 LEU A 540      62.474  34.190  74.908  0.00  0.00           C 0
+ATOM    738   CA HIS A 541      57.674  37.432  71.767  0.00  0.00           C 0
+ATOM    740    O HIS A 541      55.906  37.671  70.204  0.60  6.43           O 0
+ATOM    742   CG HIS A 541      58.587  39.185  73.332  0.00  0.00           C 0
+TER
+END

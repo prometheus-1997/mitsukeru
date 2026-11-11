@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : 0.0782
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.0639
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5500
+HEADER 5  - Mean B-factor of pocket residues  : 0.2639
+HEADER 6  - Hydrophobicity Score              : 21.3333
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 249.6082
+HEADER 10 - Pocket volume (convex hull)       : 6.2559
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3750
+ATOM   1393  CD1 LEU A 813      21.063  35.730  41.588  0.00  0.00           C 0
+ATOM    559    O ALA A 636      18.060  32.354  38.198  0.68  5.36           O 0
+ATOM   1392   CG LEU A 813      22.381  36.083  40.916  0.00  0.00           C 0
+ATOM    591  OE2 GLU A 640      21.930  30.147  40.323  0.59  4.29           O 0
+ATOM    560   CB ALA A 636      18.506  35.615  38.013  0.00  0.00           C 0
+ATOM   1384   CA GLY A 812      26.416  33.292  38.708  0.00  0.00           C 0
+ATOM   1371  OD2 ASP A 810      25.907  30.252  35.512  0.00  0.00           O 0
+ATOM   1387    N LEU A 813      25.203  34.691  40.269  0.58  2.19           N 0
+ATOM    589   CD GLU A 640      22.216  29.175  39.597  0.00  0.00           C 0
+ATOM    590  OE1 GLU A 640      23.381  28.755  39.456  0.00  0.00           O 0
+ATOM    584   CA GLU A 640      18.864  28.694  37.642  0.00  0.00           C 0
+ATOM    614  CG1 VAL A 643      19.880  25.321  33.626  0.00  0.00           C 0
+ATOM    613   CB VAL A 643      18.643  25.925  34.301  0.00  0.00           C 0
+ATOM    615  CG2 VAL A 643      17.976  26.931  33.389  0.00  0.00           C 0
+ATOM    588   CG GLU A 640      21.111  28.466  38.844  0.00  0.00           C 0
+ATOM    587   CB GLU A 640      19.940  29.374  38.493  0.00  0.00           C 0
+TER
+END

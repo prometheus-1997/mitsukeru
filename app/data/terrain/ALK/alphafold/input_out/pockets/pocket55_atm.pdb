@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    55:
+HEADER 0  - Pocket Score                      : -0.1063
+HEADER 1  - Drug Score                        : 0.0012
+HEADER 2  - Number of alpha spheres           :    35
+HEADER 3  - Mean alpha-sphere radius          : 3.7673
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4533
+HEADER 5  - Mean B-factor of pocket residues  : 0.0659
+HEADER 6  - Hydrophobicity Score              : 36.6667
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 5.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 393.3693
+HEADER 10 - Pocket volume (convex hull)       : 40.7309
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 12.5714
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.4000
+ATOM  12013    C LEU A1571     -33.386   2.853  35.388  0.00  0.00           C 0
+ATOM  12014   CB LEU A1571     -34.562   0.581  35.396  0.00  0.00           C 0
+ATOM  12044   CB LEU A1574     -31.294   1.706  29.199  0.00  0.00           C 0
+ATOM  12018  CD2 LEU A1571     -33.509  -1.480  34.366  0.00  0.00           C 0
+ATOM  12047  CD1 LEU A1574     -31.208  -0.725  29.805  0.00  0.00           C 0
+ATOM  12015    O LEU A1571     -34.433   3.330  34.955  0.62  7.50           O 0
+ATOM  12059   CZ ARG A1575     -36.757   8.409  29.759  0.00  0.00           C 0
+ATOM  12022   CB PHE A1572     -32.527   5.986  35.935  0.00  0.00           C 0
+ATOM  12058  NH2 ARG A1575     -37.945   7.912  29.962  0.21  9.84           N 0
+ATOM  12045    O LEU A1574     -32.357   3.971  27.842  0.54  9.64           O 0
+ATOM  12056   NE ARG A1575     -35.750   7.625  29.406  0.36  4.37           N 0
+ATOM  12054   CG ARG A1575     -33.491   6.929  28.585  0.00  0.00           C 0
+ATOM  12057  NH1 ARG A1575     -36.611   9.695  29.921  0.00  0.00           N 0
+ATOM  12020   CA PHE A1572     -32.174   4.940  34.857  0.00  0.00           C 0
+ATOM  12041    N LEU A1574     -30.335   3.475  30.631  0.52  1.09           N 0
+ATOM  12030    N ARG A1573     -30.250   4.283  33.403  0.37  2.19           N 0
+ATOM  12012   CA LEU A1571     -33.335   1.389  35.879  0.00  0.00           C 0
+ATOM  12023    O PHE A1572     -30.557   6.442  33.900  0.52  9.64           O 0
+ATOM  12055   CD ARG A1575     -34.359   8.057  29.162  0.00  0.00           C 0
+ATOM  12021    C PHE A1572     -30.917   5.274  34.023  0.00  0.00           C 0
+ATOM  12046   CG LEU A1574     -30.369   0.525  29.549  0.00  0.00           C 0
+ATOM  12033   CB ARG A1573     -27.779   4.037  33.176  0.00  0.00           C 0
+ATOM  12008    O PRO A1570     -31.142   1.975  37.614  0.39  7.50           O 0
+ATOM  12019    N PHE A1572     -32.256   3.571  35.409  0.00  0.00           N 0
+TER
+END

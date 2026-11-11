@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    68:
+HEADER 0  - Pocket Score                      : -0.0465
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of V. Vertices             :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9849
+HEADER 4  - Mean alpha-sphere SA              : 0.5987
+HEADER 5  - Mean B-factor                     : 0.3830
+HEADER 6  - Hydrophobicity Score              : 8.1111
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Volume Score                      : 4.2222
+HEADER 9  - Real volume (approximation)       : 240.7368
+HEADER 10 - Charge Score                      :     1
+HEADER 11 - Local hydrophobic density Score   : 1.0000
+HEADER 12 - Number of apolar alpha sphere     :     2
+HEADER 13 - Proportion of apolar alpha sphere : 0.1250
+ATOM      1    O STP    68     -13.596 -39.215 -12.537    0.00     4.68
+ATOM      2    O STP    68     -13.447 -39.005 -12.543    0.00     4.55
+ATOM      3    O STP    68     -12.943 -38.435 -13.159    0.00     4.28
+ATOM      4    O STP    68     -12.923 -38.678 -13.351    0.00     4.49
+ATOM      5    O STP    68     -10.986 -40.301 -11.308    0.00     3.81
+ATOM      6    O STP    68     -10.884 -40.408 -11.342    0.00     3.74
+ATOM      7    C STP    68     -10.692 -44.030  -9.840    0.00     3.53
+ATOM      8    C STP    68     -10.768 -43.839  -9.868    0.00     3.50
+ATOM      9    O STP    68     -10.702 -43.531  -9.906    0.00     3.41
+ATOM     10    O STP    68     -11.804 -43.160 -10.284    0.00     3.71
+ATOM     11    O STP    68     -12.045 -41.614 -10.635    0.00     4.03
+ATOM     12    O STP    68     -11.949 -41.541 -10.622    0.00     4.00
+ATOM     13    O STP    68     -11.525 -40.451 -11.209    0.00     4.08
+ATOM     14    O STP    68     -12.046 -40.311 -11.738    0.00     4.29
+ATOM     15    O STP    68     -11.127 -40.357 -11.324    0.00     3.90
+ATOM     16    O STP    68     -14.338 -38.388 -12.135    0.00     3.75
+TER
+END

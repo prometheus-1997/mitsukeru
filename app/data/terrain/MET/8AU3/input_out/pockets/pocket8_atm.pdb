@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     8:
+HEADER 0  - Pocket Score                      : -0.0041
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9776
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6373
+HEADER 5  - Mean B-factor of pocket residues  : 0.2657
+HEADER 6  - Hydrophobicity Score              : 14.5714
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 229.2940
+HEADER 10 - Pocket volume (convex hull)       : 8.1952
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4667
+ATOM   4220   CB GLU B1314      22.578 -24.658  14.050  0.00  0.00           C 0
+ATOM   4231  CG2 VAL B1315      21.026 -22.366  18.785  0.00  0.00           C 0
+ATOM   4225    N VAL B1315      23.043 -22.481  16.434  0.00  0.00           N 0
+ATOM   4256   NZ LYS B1318      17.451 -21.506  13.601  0.00  0.00           N 0
+ATOM   4192    O PRO B1311      22.109 -25.432  17.590  0.00  0.00           O 0
+ATOM   4223  OE1 GLU B1314      20.623 -26.202  12.567  0.67  5.36           O 0
+ATOM   4402   CD ARG B1336      16.882 -20.876  18.377  0.00  0.00           C 0
+ATOM   4401   CG ARG B1336      16.262 -21.801  19.422  0.00  0.00           C 0
+ATOM   4403   NE ARG B1336      15.947 -20.540  17.295  0.00  0.00           N 0
+ATOM   4193   CB PRO B1311      21.205 -28.493  18.018  0.00  0.00           C 0
+ATOM   4190   CA PRO B1311      22.301 -27.771  17.213  0.00  0.00           C 0
+ATOM   4425   CB ALA B1339      14.961 -26.540  23.381  0.00  0.00           C 0
+ATOM   4399    O ARG B1336      17.725 -24.550  22.615  0.76  1.07           O 0
+ATOM   4397   CA ARG B1336      16.524 -22.667  21.817  0.00  0.00           C 0
+ATOM   4433  CD1 ILE B1340      20.579 -25.651  21.157  0.00  0.00           C 0
+ATOM   4400   CB ARG B1336      17.204 -22.035  20.592  0.00  0.00           C 0
+ATOM   4431  CG1 ILE B1340      19.902 -26.856  21.796  0.00  0.00           C 0
+TER
+END

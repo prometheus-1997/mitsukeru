@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    67:
+HEADER 0  - Pocket Score                      : -0.1267
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.7772
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4415
+HEADER 5  - Mean B-factor of pocket residues  : 0.4235
+HEADER 6  - Hydrophobicity Score              : 22.7143
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 203.6584
+HEADER 10 - Pocket volume (convex hull)       : 6.5991
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.4800
+ATOM   5052    O LYS A 651     -25.133  22.981 -21.944  0.00  0.00           O 0
+ATOM   5063    N ARG A 653     -27.815  24.957 -23.725  0.44  5.47           N 0
+ATOM   4605  CD1 TRP A 595     -32.885  20.627 -24.065  0.00  0.00           C 0
+ATOM   5058   CA SER A 652     -27.497  24.401 -21.356  0.00  0.00           C 0
+ATOM   4627  CG2 VAL A 597     -32.124  18.640 -20.092  0.00  0.00           C 0
+ATOM   5044   CB PRO A 650     -26.551  19.747 -17.540  0.00  0.00           C 0
+ATOM   4603    O TRP A 595     -33.020  24.706 -21.838  0.69  1.07           O 0
+ATOM   4624   CB VAL A 597     -31.835  18.850 -18.597  0.00  0.00           C 0
+ATOM   4621    N VAL A 597     -32.980  21.061 -18.632  0.53  1.09           N 0
+ATOM   4625    O VAL A 597     -31.643  20.834 -16.181  0.50  9.64           O 0
+ATOM   5060   CB SER A 652     -28.597  25.091 -20.539  0.00  0.00           C 0
+ATOM   5057    N SER A 652     -26.334  24.195 -20.491  0.59  1.09           N 0
+ATOM   5043    C PRO A 650     -25.154  21.766 -18.316  0.00  0.00           C 0
+ATOM   4614   CA MET A 596     -33.973  22.920 -19.846  0.00  0.00           C 0
+ATOM   5045    O PRO A 650     -26.024  22.558 -17.948  0.58  1.07           O 0
+TER
+END

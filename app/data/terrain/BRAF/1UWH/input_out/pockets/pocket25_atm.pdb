@@ -1,0 +1,65 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    25:
+HEADER 0  - Pocket Score                      : -0.0673
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    44
+HEADER 3  - Mean alpha-sphere radius          : 3.8931
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5558
+HEADER 5  - Mean B-factor of pocket residues  : 0.3027
+HEADER 6  - Hydrophobicity Score              : 0.2222
+HEADER 7  - Polarity Score                    :    15
+HEADER 8  - Amino Acid based volume Score     : 4.2222
+HEADER 9  - Pocket volume (Monte Carlo)       : 641.6166
+HEADER 10 - Pocket volume (convex hull)       : 160.4480
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 2.4000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.1136
+ATOM    671  OE1 GLU A 532      72.613  32.051  58.249  0.00  0.00           O 0
+ATOM    647    O TRP A 530      76.628  35.428  60.934  0.00  0.00           O 0
+ATOM    668   CB GLU A 532      73.078  31.779  61.298  0.00  0.00           C 0
+ATOM    248  OD2 ASP A 478      76.409  32.868  54.771  0.00  0.00           O 0
+ATOM   2973   CD ARG B 557      80.888  27.479  52.316  0.00  0.00           C 0
+ATOM   4133  OE1 GLU B 714      81.047  31.112  50.481  0.71  1.07           O 0
+ATOM   4131   CG GLU B 714      80.680  29.090  49.251  0.00  0.00           C 0
+ATOM    212   NZ LYS A 474      78.243  33.237  50.955  0.66  5.47           N 0
+ATOM   2974   NE ARG B 557      80.618  27.842  53.692  0.59  1.09           N 0
+ATOM   1110  OE2 GLU A 585      74.667  28.623  62.525  0.71  6.43           O 0
+ATOM    669   CG GLU A 532      72.113  31.050  60.373  0.00  0.00           C 0
+ATOM   3006  OE1 GLN B 561      82.517  30.754  55.097  0.65  4.29           O 0
+ATOM   2977  NH2 ARG B 557      79.801  27.464  55.808  0.00  0.00           N 0
+ATOM    245   CB ASP A 478      77.552  34.808  55.491  0.00  0.00           C 0
+ATOM    241    N ASP A 478      79.820  34.850  54.563  0.53  3.28           N 0
+ATOM   2985  OE1 GLN B 558      82.649  27.410  60.094  0.44  4.29           O 0
+ATOM   2983   CG GLN B 558      82.790  26.793  57.802  0.00  0.00           C 0
+ATOM   2595  CG2 VAL B 510      82.921  33.547  60.543  0.00  0.00           C 0
+ATOM    244    O ASP A 478      79.660  36.533  56.854  0.32  7.50           O 0
+ATOM    238   CA GLY A 477      82.039  34.394  53.723  0.00  0.00           C 0
+ATOM   3230  CG2 THR B 588      82.786  28.803  64.016  0.00  0.00           C 0
+ATOM   3229  OG1 THR B 588      80.607  27.823  64.186  0.60  6.43           O 0
+ATOM   1100  CE1 HIS A 584      77.599  32.441  64.607  0.00  0.00           C 0
+ATOM   2593   CB VAL B 510      83.079  34.016  61.998  0.00  0.00           C 0
+ATOM   2594  CG1 VAL B 510      82.326  35.295  62.215  0.00  0.00           C 0
+ATOM   1101  NE2 HIS A 584      76.667  32.849  63.762  0.62  4.37           N 0
+ATOM    644    N TRP A 530      78.096  37.779  60.102  0.00  0.00           N 0
+ATOM   2975   CZ ARG B 557      79.969  27.066  54.544  0.00  0.00           C 0
+ATOM   2602  OD1 ASN B 511      84.699  31.202  58.143  0.62  1.07           O 0
+ATOM   2587  CE1 HIS B 509      85.724  34.201  57.693  0.00  0.00           C 0
+ATOM   3007  NE2 GLN B 561      82.215  31.157  52.892  0.53  1.09           N 0
+ATOM   1109  OE1 GLU A 585      76.244  29.671  63.655  0.52  8.57           O 0
+ATOM    230    O HIS A 476      84.445  35.192  54.837  0.52  1.07           O 0
+ATOM    650  CD1 TRP A 530      74.537  35.276  58.272  0.00  0.00           C 0
+ATOM   4165  NH1 ARG B 718      77.145  29.331  45.619  0.62  5.47           N 0
+ATOM   4161   CG ARG B 718      74.751  27.173  46.291  0.00  0.00           C 0
+ATOM   4129    O GLU B 714      78.271  26.577  46.729  0.57  1.07           O 0
+ATOM   4155   CB ALA B 717      78.315  24.219  49.023  0.00  0.00           C 0
+ATOM   4156    N ARG B 718      75.978  24.369  47.036  0.00  0.00           N 0
+ATOM   4157   CA ARG B 718      74.590  24.668  46.724  0.00  0.00           C 0
+ATOM   2603  ND2 ASN B 511      84.794  29.844  59.927  0.00  0.00           N 0
+ATOM   4154    O ALA B 717      75.474  22.607  48.341  0.53  4.29           O 0
+ATOM   4153    C ALA B 717      76.306  23.354  47.830  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    43:
+HEADER 0  - Pocket Score                      : -0.0804
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8863
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4614
+HEADER 5  - Mean B-factor of pocket residues  : 0.6769
+HEADER 6  - Hydrophobicity Score              : 3.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 172.9073
+HEADER 10 - Pocket volume (convex hull)       : 3.2842
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1765
+ATOM   2406   CG GLU A 302      -3.981  12.296  -5.095  0.00  0.00           C 0
+ATOM   2498  OE2 GLU A 312      -0.106   5.632  -7.871  0.00  0.00           O 0
+ATOM   2408  OE1 GLU A 302      -4.782  10.709  -3.496  0.00  0.00           O 0
+ATOM   2393  CD2 LEU A 300      -2.114   8.355 -10.088  0.00  0.00           C 0
+ATOM   2493   CB GLU A 312       2.179   7.549  -7.415  0.00  0.00           C 0
+ATOM   2476    O LYS A 310       1.327  11.352  -4.491  0.68  2.14           O 0
+ATOM   2391   CG LEU A 300      -1.483   9.737 -10.235  0.00  0.00           C 0
+ATOM   2478   CD LYS A 310       0.673   7.819  -1.508  0.00  0.00           C 0
+ATOM   2475   CB LYS A 310       1.050  10.345  -1.733  0.00  0.00           C 0
+ATOM   2496   CD GLU A 312       0.935   5.401  -7.223  0.00  0.00           C 0
+ATOM   2497  OE1 GLU A 312       0.946   4.662  -6.211  0.00  0.00           O 0
+ATOM   2480   NZ LYS A 310       0.406   5.317  -1.675  0.64  4.37           N 0
+ATOM   2390    O LEU A 300       1.439  11.533  -8.472  0.00  0.00           O 0
+ATOM   2401    N GLU A 302      -2.141  13.905  -7.054  0.00  0.00           N 0
+TER
+END

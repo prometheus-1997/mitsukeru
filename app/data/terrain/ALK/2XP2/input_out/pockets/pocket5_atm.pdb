@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : 0.0621
+HEADER 1  - Drug Score                        : 0.0026
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.5853
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3930
+HEADER 5  - Mean B-factor of pocket residues  : 0.3473
+HEADER 6  - Hydrophobicity Score              : 14.4286
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 110.0507
+HEADER 10 - Pocket volume (convex hull)       : 1.3627
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.7333
+ATOM    107    O ASP A1107      28.305  25.118  16.056  0.21  5.36           O 0
+ATOM    537    O SER A1172      30.365  31.562  19.437  0.24  6.43           O 0
+ATOM    548   NZ LYS A1173      31.079  27.675  21.598  0.44  5.47           N 0
+ATOM    538   CB SER A1172      31.077  30.979  16.449  0.00  0.00           C 0
+ATOM    546   CD LYS A1173      32.870  28.581  20.139  0.00  0.00           C 0
+ATOM    119  CD2 LEU A1108      31.541  28.489  13.782  0.00  0.00           C 0
+ATOM    108   CB ASP A1107      30.825  23.585  17.164  0.00  0.00           C 0
+ATOM    513    O LEU A1169      34.813  30.747  17.158  0.00  0.00           O 0
+ATOM    511   CA LEU A1169      35.198  29.849  14.960  0.00  0.00           C 0
+ATOM     82   CB SER A1103      35.252  25.778  18.782  0.00  0.00           C 0
+ATOM    112    N LEU A1108      29.817  25.102  14.389  0.00  0.00           N 0
+ATOM    106    C ASP A1107      29.260  24.591  15.482  0.00  0.00           C 0
+ATOM     87    O SER A1104      33.077  23.727  14.989  0.00  0.00           O 0
+ATOM    515   CG LEU A1169      36.155  27.489  14.254  0.00  0.00           C 0
+TER
+END

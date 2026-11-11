@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    90:
+HEADER 0  - Pocket Score                      : -0.1519
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 4.0783
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5970
+HEADER 5  - Mean B-factor of pocket residues  : 0.0435
+HEADER 6  - Hydrophobicity Score              : 17.8000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 299.3316
+HEADER 10 - Pocket volume (convex hull)       : 13.8935
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.0952
+ATOM   8097   CB HIS A1045      -9.347 -43.613   5.842  0.00  0.00           C 0
+ATOM   8563  NE2 GLN A1110      -8.341 -38.447   0.493  0.00  0.00           N 0
+ATOM   8098    O HIS A1045      -8.111 -41.837   7.793  0.00  0.00           O 0
+ATOM   8115    N HIS A1047      -4.078 -43.115   6.052  0.44  1.09           N 0
+ATOM   8108    O ARG A1046      -5.563 -44.708   5.431  0.56  1.07           O 0
+ATOM   8116   CA HIS A1047      -3.183 -43.189   4.901  0.00  0.00           C 0
+ATOM   8555  CD2 LEU A1109     -12.764 -39.000   4.054  0.00  0.00           C 0
+ATOM   8554  CD1 LEU A1109     -13.279 -41.127   2.911  0.00  0.00           C 0
+ATOM   8122  ND1 HIS A1047      -1.992 -40.052   3.976  0.27  4.37           N 0
+ATOM   8562   CD GLN A1110      -9.405 -37.990  -0.128  0.00  0.00           C 0
+ATOM   8564  OE1 GLN A1110      -9.655 -38.437  -1.231  0.00  0.00           O 0
+ATOM   8101  ND1 HIS A1045      -9.415 -45.859   4.580  0.44  2.19           N 0
+ATOM   8100  CD2 HIS A1045     -11.342 -44.789   4.701  0.00  0.00           C 0
+ATOM   8103  NE2 HIS A1045     -11.537 -45.984   4.000  0.00  0.00           N 0
+ATOM   8102  CE1 HIS A1045     -10.348 -46.599   3.959  0.00  0.00           C 0
+ATOM   8124  NE2 HIS A1047      -2.471 -38.700   5.643  0.00  0.00           N 0
+ATOM   8121  CD2 HIS A1047      -2.425 -40.000   6.143  0.00  0.00           C 0
+ATOM   8106    C ARG A1046      -5.047 -44.003   6.292  0.00  0.00           C 0
+ATOM   8099   CG HIS A1045     -10.023 -44.724   5.069  0.00  0.00           C 0
+ATOM   8120   CG HIS A1047      -2.146 -40.839   5.096  0.00  0.00           C 0
+ATOM   8123  CE1 HIS A1047      -2.189 -38.773   4.337  0.00  0.00           C 0
+TER
+END

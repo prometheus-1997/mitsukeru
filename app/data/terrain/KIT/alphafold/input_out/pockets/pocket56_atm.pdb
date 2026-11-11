@@ -1,0 +1,52 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    56:
+HEADER 0  - Pocket Score                      : -0.1136
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    33
+HEADER 3  - Mean alpha-sphere radius          : 4.0815
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6326
+HEADER 5  - Mean B-factor of pocket residues  : 0.0620
+HEADER 6  - Hydrophobicity Score              : 18.6667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 466.1740
+HEADER 10 - Pocket volume (convex hull)       : 52.6328
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.2424
+ATOM   5890    O SER A 746     -25.300  10.496 -32.886  0.00  0.00           O 0
+ATOM   5929  NH1 ARG A 750     -19.109   8.405 -33.671  0.00  0.00           N 0
+ATOM   5882    N GLY A 745     -24.112  12.598 -37.864  0.17  7.66           N 0
+ATOM   5886    N SER A 746     -25.583  12.941 -34.707  0.72  7.66           N 0
+ATOM   5908    O ILE A 748     -24.416   6.464 -30.210  0.56  9.64           O 0
+ATOM   5931   CZ ARG A 750     -19.704   7.411 -34.273  0.00  0.00           C 0
+ATOM   5924   CB ARG A 750     -19.852   4.528 -30.317  0.00  0.00           C 0
+ATOM   5926   CG ARG A 750     -20.373   4.978 -31.685  0.00  0.00           C 0
+ATOM   5921    N ARG A 750     -21.836   4.374 -28.816  0.54  4.37           N 0
+ATOM   5930  NH2 ARG A 750     -20.254   7.639 -35.432  0.00  0.00           N 0
+ATOM   5885    O GLY A 745     -26.333  11.344 -36.111  0.44  6.43           O 0
+ATOM   5927   CD ARG A 750     -19.296   5.789 -32.409  0.00  0.00           C 0
+ATOM   5884    C GLY A 745     -25.717  12.379 -35.910  0.00  0.00           C 0
+ATOM   5928   NE ARG A 750     -19.770   6.207 -33.742  0.37  2.19           N 0
+ATOM   5899  CD2 TYR A 747     -23.633  14.363 -29.703  0.00  0.00           C 0
+ATOM   5898  CD1 TYR A 747     -23.168  13.218 -27.599  0.00  0.00           C 0
+ATOM   5894    C TYR A 747     -25.984  10.195 -29.564  0.00  0.00           C 0
+ATOM   5896    O TYR A 747     -26.964  10.467 -28.884  0.33  5.36           O 0
+ATOM   5895   CB TYR A 747     -25.130  12.441 -28.941  0.00  0.00           C 0
+ATOM   5897   CG TYR A 747     -23.931  13.345 -28.776  0.00  0.00           C 0
+ATOM   5901  CE2 TYR A 747     -22.559  15.243 -29.456  0.00  0.00           C 0
+ATOM   5903   CZ TYR A 747     -21.793  15.105 -28.275  0.00  0.00           C 0
+ATOM   5900  CE1 TYR A 747     -22.100  14.092 -27.349  0.00  0.00           C 0
+ATOM   5888    C SER A 746     -25.740  11.576 -32.508  0.00  0.00           C 0
+ATOM   5892    N TYR A 747     -25.691  11.995 -31.243  0.00  0.00           N 0
+ATOM   5912    N GLU A 749     -24.790   5.995 -28.019  0.00  0.00           N 0
+ATOM   5905   CA ILE A 748     -26.128   7.740 -29.115  0.00  0.00           C 0
+ATOM   5904    N ILE A 748     -25.623   8.934 -29.830  0.59  1.09           N 0
+ATOM   5893   CA TYR A 747     -25.118  11.363 -30.057  0.00  0.00           C 0
+ATOM   5906    C ILE A 748     -25.040   6.643 -29.168  0.00  0.00           C 0
+TER
+END

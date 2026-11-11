@@ -1,0 +1,56 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    32:
+HEADER 0  - Pocket Score                      : -0.1141
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of V. Vertices             :    34
+HEADER 3  - Mean alpha-sphere radius          : 3.9154
+HEADER 4  - Mean alpha-sphere SA              : 0.4878
+HEADER 5  - Mean B-factor                     : 0.9232
+HEADER 6  - Hydrophobicity Score              : 24.2000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Volume Score                      : 4.4000
+HEADER 9  - Real volume (approximation)       : 471.0591
+HEADER 10 - Charge Score                      :     1
+HEADER 11 - Local hydrophobic density Score   : 0.0000
+HEADER 12 - Number of apolar alpha sphere     :     1
+HEADER 13 - Proportion of apolar alpha sphere : 0.0294
+ATOM      1    O STP    32      -7.706  -4.826 -18.837    0.00     3.43
+ATOM      2    O STP    32      -7.660  -4.697 -19.033    0.00     3.40
+ATOM      3    O STP    32      -7.682  -4.720 -19.013    0.00     3.42
+ATOM      4    O STP    32      -7.512  -8.322 -19.873    0.00     3.77
+ATOM      5    O STP    32      -6.118 -10.104 -20.992    0.00     4.62
+ATOM      6    O STP    32      -7.844  -5.944 -20.520    0.00     3.45
+ATOM      7    O STP    32      -7.677  -6.481 -22.756    0.00     4.13
+ATOM      8    O STP    32      -7.279  -5.719 -21.651    0.00     3.49
+ATOM      9    O STP    32      -7.569  -6.329 -21.853    0.00     3.84
+ATOM     10    O STP    32      -7.401  -7.188 -21.930    0.00     3.93
+ATOM     11    C STP    32      -7.548  -6.909 -22.499    0.00     4.05
+ATOM     12    O STP    32      -6.027  -9.719 -21.839    0.00     4.62
+ATOM     13    O STP    32      -7.098 -10.544 -20.454    0.00     3.91
+ATOM     14    O STP    32      -6.463  -9.937 -20.290    0.00     4.43
+ATOM     15    O STP    32      -7.440  -8.539 -19.737    0.00     3.84
+ATOM     16    O STP    32      -6.997  -8.762 -18.365    0.00     3.84
+ATOM     17    O STP    32      -6.705  -9.407 -18.363    0.00     3.86
+ATOM     18    O STP    32      -6.724  -9.117 -18.381    0.00     3.94
+ATOM     19    O STP    32      -6.930  -8.717 -18.120    0.00     3.85
+ATOM     20    O STP    32      -6.831  -7.838 -17.366    0.00     3.60
+ATOM     21    O STP    32      -5.705 -10.538 -18.288    0.00     3.76
+ATOM     22    O STP    32      -6.668  -9.444 -18.400    0.00     3.89
+ATOM     23    O STP    32      -6.367  -9.910 -19.695    0.00     4.30
+ATOM     24    O STP    32      -6.528  -9.416 -18.561    0.00     4.04
+ATOM     25    O STP    32      -5.748  -9.564 -18.426    0.00     3.89
+ATOM     26    O STP    32      -4.003  -9.743 -20.013    0.00     3.80
+ATOM     27    O STP    32      -5.810 -10.006 -18.946    0.00     4.21
+ATOM     28    O STP    32      -5.700 -10.364 -18.457    0.00     3.91
+ATOM     29    O STP    32      -5.884  -9.886 -18.734    0.00     4.16
+ATOM     30    O STP    32      -3.539 -12.744 -18.300    0.00     3.67
+ATOM     31    O STP    32      -5.166 -11.205 -17.906    0.00     3.46
+ATOM     32    O STP    32      -5.541 -10.660 -18.200    0.00     3.72
+ATOM     33    O STP    32      -2.545 -13.370 -19.175    0.00     4.46
+ATOM     34    O STP    32      -1.789 -14.010 -17.606    0.00     4.43
+TER
+END

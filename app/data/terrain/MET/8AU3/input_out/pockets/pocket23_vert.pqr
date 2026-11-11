@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    23:
+HEADER 0  - Pocket Score                      : -0.0863
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of V. Vertices             :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.7889
+HEADER 4  - Mean alpha-sphere SA              : 0.5612
+HEADER 5  - Mean B-factor                     : 0.3669
+HEADER 6  - Hydrophobicity Score              : 3.8000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Volume Score                      : 4.4000
+HEADER 9  - Real volume (approximation)       : 177.5085
+HEADER 10 - Charge Score                      :     2
+HEADER 11 - Local hydrophobic density Score   : 0.0000
+HEADER 12 - Number of apolar alpha sphere     :     1
+HEADER 13 - Proportion of apolar alpha sphere : 0.0667
+ATOM      1    O STP    23      35.444 -32.255  32.688    0.00     3.61
+ATOM      2    C STP    23      35.525 -32.169  32.665    0.00     3.61
+ATOM      3    O STP    23      35.945 -32.184  32.344    0.00     3.91
+ATOM      4    O STP    23      36.413 -31.280  32.100    0.00     3.86
+ATOM      5    O STP    23      36.368 -30.885  32.184    0.00     3.68
+ATOM      6    O STP    23      36.745 -30.677  32.172    0.00     3.76
+ATOM      7    O STP    23      36.335 -31.945  31.852    0.00     4.10
+ATOM      8    O STP    23      36.871 -29.476  32.596    0.00     3.47
+ATOM      9    O STP    23      37.195 -28.135  32.411    0.00     3.42
+ATOM     10    O STP    23      37.202 -29.860  32.371    0.00     3.75
+ATOM     11    O STP    23      37.502 -29.801  32.177    0.00     3.87
+ATOM     12    O STP    23      37.368 -32.422  31.035    0.00     4.60
+ATOM     13    O STP    23      37.408 -30.127  32.027    0.00     3.88
+ATOM     14    O STP    23      37.481 -30.001  32.056    0.00     3.89
+ATOM     15    O STP    23      37.254 -27.725  32.449    0.00     3.43
+TER
+END

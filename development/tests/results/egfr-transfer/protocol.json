@@ -1,0 +1,15 @@
+{
+  "scope": "Known-site WT EGFR transfer, 2ITY pocket 1, same frozen engine methods",
+  "development_case": "Erlotinib 1M17",
+  "held_out_from_this_comparison": [
+    "Lapatinib 1XKK",
+    "TAK-285 3POZ"
+  ],
+  "methods": [
+    "search",
+    "template"
+  ],
+  "eligibility": "Predeclared ligand identities, all failures retained; no scorer or template-threshold changes",
+  "metric": "Symmetry-aware receptor-frame heavy-atom RMSD; top and any pose, 2 A descriptive boundary",
+  "limits": "Public retrospective structural comparison; global pretraining or historical project overlap not excluded"
+}

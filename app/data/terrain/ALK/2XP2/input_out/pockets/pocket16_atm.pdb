@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    16:
+HEADER 0  - Pocket Score                      : -0.0147
+HEADER 1  - Drug Score                        : 0.0016
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.9616
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5807
+HEADER 5  - Mean B-factor of pocket residues  : 0.2437
+HEADER 6  - Hydrophobicity Score              : -12.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.2500
+HEADER 9  - Pocket volume (Monte Carlo)       : 250.3902
+HEADER 10 - Pocket volume (convex hull)       : 4.4199
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.6364
+ATOM   2147  CE2 TYR A1385      37.147  61.835  39.079  0.00  0.00           C 0
+ATOM   2176   CB ASP A1389      34.217  64.798  35.385  0.00  0.00           C 0
+ATOM   2148   CZ TYR A1385      36.541  61.574  40.295  0.00  0.00           C 0
+ATOM   2149   OH TYR A1385      36.652  62.482  41.326  0.00  0.00           O 0
+ATOM   2173   CA ASP A1389      32.701  64.887  35.600  0.00  0.00           C 0
+ATOM   2166    O GLN A1388      30.487  63.877  36.942  0.57  6.43           O 0
+ATOM   2186   CD PRO A1390      30.989  67.066  36.572  0.00  0.00           C 0
+ATOM   2177   CG ASP A1389      34.920  66.121  35.614  0.00  0.00           C 0
+ATOM   2179  OD2 ASP A1389      36.163  66.120  35.732  0.68  2.14           O 0
+ATOM   2178  OD1 ASP A1389      34.231  67.160  35.677  0.79  7.50           O 0
+ATOM   2146  CE1 TYR A1385      35.829  60.406  40.484  0.00  0.00           C 0
+ATOM   2167   CB GLN A1388      31.005  60.919  37.227  0.00  0.00           C 0
+ATOM   2165    C GLN A1388      31.077  63.149  36.146  0.00  0.00           C 0
+ATOM   2141    O TYR A1385      34.302  61.039  35.899  0.47  1.07           O 0
+ATOM   2172    N ASP A1389      32.111  63.562  35.422  0.00  0.00           N 0
+ATOM   2169   CD GLN A1388      30.914  58.780  38.522  0.00  0.00           C 0
+ATOM   2171  NE2 GLN A1388      30.141  58.708  39.600  0.78  8.75           N 0
+TER
+END

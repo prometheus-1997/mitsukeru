@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     8:
+HEADER 0  - Pocket Score                      : 0.0970
+HEADER 1  - Drug Score                        : 0.0024
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.9441
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6382
+HEADER 5  - Mean B-factor of pocket residues  : 0.0932
+HEADER 6  - Hydrophobicity Score              : 22.1667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 272.6333
+HEADER 10 - Pocket volume (convex hull)       : 11.9695
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.4783
+ATOM    650  NE2 HIS A1136      31.036  18.384  13.856  0.63  5.47           N 0
+ATOM   1104   CA PHE A1194      28.322  15.230  16.948  0.00  0.00           C 0
+ATOM    648  CD2 HIS A1136      31.517  18.442  15.145  0.00  0.00           C 0
+ATOM   1107   CB PHE A1194      28.954  16.620  16.947  0.00  0.00           C 0
+ATOM   1103    N PHE A1194      27.476  15.030  15.768  0.77  1.09           N 0
+ATOM   1099   CG LYS A1193      27.643  12.360  12.946  0.00  0.00           C 0
+ATOM   1097    O LYS A1193      27.155  12.824  16.212  0.61  3.21           O 0
+ATOM   1101   CE LYS A1193      29.549  11.340  11.656  0.00  0.00           C 0
+ATOM   1132   OG SER A1197      29.918  12.380  18.938  0.50  6.43           O 0
+ATOM   1109  CD1 PHE A1194      31.027  16.600  18.330  0.00  0.00           C 0
+ATOM   1076    O LYS A1190      27.505  16.915  13.422  0.76  1.07           O 0
+ATOM   1100   CD LYS A1193      28.429  12.373  11.654  0.00  0.00           C 0
+ATOM   1078   CG LYS A1190      28.262  17.521   9.005  0.00  0.00           C 0
+ATOM   1102   NZ LYS A1193      30.202  11.321  10.310  0.00  0.00           N 0
+ATOM   2261  CG1 VAL A1334      27.794  13.959   7.201  0.00  0.00           C 0
+ATOM   1131   CB SER A1197      29.371  11.171  18.438  0.00  0.00           C 0
+ATOM   1080   CE LYS A1190      29.541  17.701   6.862  0.00  0.00           C 0
+ATOM   1077   CB LYS A1190      27.948  18.128  10.378  0.00  0.00           C 0
+ATOM   1079   CD LYS A1190      29.236  18.354   8.204  0.00  0.00           C 0
+TER
+END

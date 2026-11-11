@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    59:
+HEADER 0  - Pocket Score                      : -0.1591
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.9546
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6667
+HEADER 5  - Mean B-factor of pocket residues  : 0.0634
+HEADER 6  - Hydrophobicity Score              : -8.8333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 2.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 414.7761
+HEADER 10 - Pocket volume (convex hull)       : 25.3786
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.0870
+ATOM   7999   CB SER A1030     -43.661  10.989  29.463  0.00  0.00           C 0
+ATOM   7989    N THR A1029     -42.261   8.842  24.622  0.57  2.19           N 0
+ATOM   8001   OG SER A1030     -44.947  10.419  29.270  0.00  0.00           O 0
+ATOM   7980    O PRO A1027     -43.439  12.336  21.657  0.00  0.00           O 0
+ATOM   7996    N SER A1030     -42.801   9.239  27.985  0.64  2.19           N 0
+ATOM   7984   CA SER A1028     -43.306   9.714  22.524  0.00  0.00           C 0
+ATOM   7978    C PRO A1027     -42.317  11.849  21.797  0.00  0.00           C 0
+ATOM   7991    C THR A1029     -41.870   8.928  27.084  0.00  0.00           C 0
+ATOM   7993    O THR A1029     -40.698   9.271  27.216  0.69  5.36           O 0
+ATOM   7967   CB SER A1025     -34.797  10.968  21.711  0.00  0.00           C 0
+ATOM   7995  OG1 THR A1029     -40.155   7.066  25.367  0.00  7.50           O 0
+ATOM   7969   OG SER A1025     -33.678  10.264  22.210  0.00  0.00           O 0
+ATOM   7985    C SER A1028     -43.141   8.653  23.631  0.00  0.00           C 0
+ATOM   7987    O SER A1028     -43.873   7.667  23.619  0.63  7.50           O 0
+ATOM   7974    O SER A1026     -39.538  10.343  21.062  0.44  8.57           O 0
+ATOM   7968    O SER A1025     -36.573  12.361  19.927  0.54  2.14           O 0
+ATOM   7977   CA PRO A1027     -41.058  12.666  21.444  0.00  0.00           C 0
+ATOM   7983    N SER A1028     -42.156  10.596  22.245  0.00  0.00           N 0
+TER
+END

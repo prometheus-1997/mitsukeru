@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    25:
+HEADER 0  - Pocket Score                      : 0.0059
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.7652
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4644
+HEADER 5  - Mean B-factor of pocket residues  : 0.9554
+HEADER 6  - Hydrophobicity Score              : 0.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.1250
+HEADER 9  - Pocket volume (Monte Carlo)       : 181.0445
+HEADER 10 - Pocket volume (convex hull)       : 1.7994
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   1797  OD1 ASP A 234      28.954  26.520 -13.154  0.62  7.50           O 0
+ATOM   1788    O THR A 233      29.550  24.005 -10.015  0.62  2.14           O 0
+ATOM   1757   NZ LYS A 228      23.777  29.899  -9.593  0.00  0.00           N 0
+ATOM   1755   CD LYS A 228      23.580  27.868 -10.976  0.00  0.00           C 0
+ATOM   1792   CA ASP A 234      27.852  23.980 -12.286  0.00  0.00           C 0
+ATOM   1752   CB LYS A 228      23.500  25.842 -12.419  0.00  0.00           C 0
+ATOM   1795    O ASP A 234      25.699  22.915 -12.162  0.00  0.00           O 0
+ATOM   1874    C GLY A 246      24.503  24.221  -6.175  0.00  0.00           C 0
+ATOM   1793    C ASP A 234      26.920  22.776 -12.070  0.00  0.00           C 0
+ATOM   1803    O CYS A 235      26.441  20.877  -9.253  0.37  3.21           O 0
+ATOM   1873   CA GLY A 246      24.323  25.749  -6.304  0.00  0.00           C 0
+ATOM   1876    N PRO A 247      25.682  23.726  -5.761  0.00  0.00           N 0
+ATOM   1869    O THR A 245      23.241  28.200  -7.485  0.65  4.29           O 0
+ATOM   1882   CD PRO A 247      26.853  24.509  -5.400  0.00  0.00           C 0
+ATOM   1864   SG CYS A 244      22.393  22.901  -9.472  0.00  0.00           S 0
+TER
+END

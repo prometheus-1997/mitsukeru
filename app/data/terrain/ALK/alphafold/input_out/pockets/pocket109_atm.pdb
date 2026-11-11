@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   109:
+HEADER 0  - Pocket Score                      : -0.2289
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0645
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4893
+HEADER 5  - Mean B-factor of pocket residues  : 0.5620
+HEADER 6  - Hydrophobicity Score              : 5.1667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 289.4588
+HEADER 10 - Pocket volume (convex hull)       : 6.6657
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.6000
+ATOM   3424  NE1 TRP A 444     -40.168  -0.365 -33.245  0.84  2.19           N 0
+ATOM   3426  CZ2 TRP A 444     -41.991   1.019 -34.357  0.00  0.00           C 0
+ATOM   3326    O PRO A 431     -41.467  -4.695 -34.123  0.64  7.50           O 0
+ATOM   3330   CA GLY A 432     -40.714  -3.826 -31.568  0.00  0.00           C 0
+ATOM   3338   OG SER A 433     -41.462   0.042 -29.035  0.00  0.00           O 0
+ATOM   3610   CG GLN A 469     -47.956   3.472 -30.408  0.00  0.00           C 0
+ATOM   3425  CH2 TRP A 444     -42.304   1.691 -35.551  0.00  0.00           C 0
+ATOM   3612  NE2 GLN A 469     -49.322   2.107 -31.903  0.00  0.00           N 0
+ATOM   3613  OE1 GLN A 469     -48.796   1.239 -29.954  0.00  0.00           O 0
+ATOM   3611   CD GLN A 469     -48.712   2.182 -30.742  0.00  0.00           C 0
+ATOM   3604   OG SER A 468     -43.194   4.497 -30.563  0.57  5.36           O 0
+ATOM   3602   CB SER A 468     -43.549   5.748 -31.130  0.00  0.00           C 0
+ATOM   3608   CB GLN A 469     -47.141   3.312 -29.123  0.00  0.00           C 0
+TER
+END

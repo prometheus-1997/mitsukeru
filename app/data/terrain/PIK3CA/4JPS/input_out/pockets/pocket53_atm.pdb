@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    53:
+HEADER 0  - Pocket Score                      : -0.0172
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.8825
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4949
+HEADER 5  - Mean B-factor of pocket residues  : 0.4200
+HEADER 6  - Hydrophobicity Score              : 48.2857
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 278.0740
+HEADER 10 - Pocket volume (convex hull)       : 10.3386
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1667
+ATOM   2150  ND2 ASN A 284      -1.640 -25.304  -3.846  0.23  4.37           N 0
+ATOM   2131    O MET A 282      -4.869 -25.141  -3.411  0.53  5.36           O 0
+ATOM   2128    N MET A 282      -6.861 -23.259  -4.468  0.00  0.00           N 0
+ATOM   2132   CB MET A 282      -5.310 -24.114  -6.168  0.00  0.00           C 0
+ATOM   2123   CD ARG A 281      -7.006 -20.808   0.157  0.00  0.00           C 0
+ATOM   2057   OH TYR A 272      -4.009 -27.186  -0.183  0.62  6.43           O 0
+ATOM   2088   SG CYS A 276      -7.609 -25.862  -0.325  0.00  0.00           S 0
+ATOM   2122   CG ARG A 281      -7.546 -20.580  -1.238  0.00  0.00           C 0
+ATOM   2124   NE ARG A 281      -6.306 -19.638   0.686  0.43  2.19           N 0
+ATOM   5977    O LEU A 792       0.235 -23.433  -0.035  0.00  0.00           O 0
+ATOM   2121   CB ARG A 281      -7.930 -21.916  -1.845  0.00  0.00           C 0
+ATOM   2054  CE1 TYR A 272      -4.961 -27.107   2.010  0.00  0.00           C 0
+ATOM   2126  NH1 ARG A 281      -5.721 -20.668   2.666  0.42  2.19           N 0
+ATOM   5988  CD1 LEU A 793      -1.433 -25.145   3.763  0.00  0.00           C 0
+ATOM   5985    O LEU A 793       0.550 -21.085   3.389  0.22  5.36           O 0
+ATOM   2125   CZ ARG A 281      -5.707 -19.602   1.874  0.00  0.00           C 0
+ATOM   2127  NH2 ARG A 281      -5.092 -18.499   2.279  0.00  0.00           N 0
+TER
+END

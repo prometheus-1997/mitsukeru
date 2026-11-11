@@ -1,0 +1,3041 @@
+{
+  "schema": "mitsukeru.affinity-float64-probe.v1",
+  "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+  "arrays_sha256": "218bf0eea6dbbe5f3fe714273a33a0d5a2f329dd37cda0e31ad3d94a2d1e9e98",
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libopenblas",
+      "filepath": "E:\\Codex-Projects\\Mitsureku v2\\execution-2026-11-04\\envs\\science\\Lib\\site-packages\\numpy.libs\\libopenblas64__v0.3.23-293-gc2f4bdbb-gcc_10_3_0-2bde3a66a51006b2b53eb373ff767a3f.dll",
+      "version": "0.3.23.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "compounds": 13,
+  "rows": [
+    {
+      "smiles_sha256": "d3cd41e66be72a4a6e3340d7dcc959252701159bc80fd2fada43adc2f29d9930",
+      "float64_thread1_thread4_tight_parity": true,
+      "fp32": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+          "pKd": 8.55395585373917,
+          "Kd_nM": 2.792827719204709,
+          "pKd_interval": [
+            5.9024580694619555,
+            11.205453638016385
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.6973684430122375,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 7.0836637930666555,
+              "pKd_interval": [
+                4.348332675982984,
+                9.818994910150327
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "estimated",
+              "pKd": 6.8576211210381945,
+              "pKd_interval": [
+                5.177287456781437,
+                8.537954785294952
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.652359471904752,
+              "pKd_interval": [
+                4.636827169996303,
+                8.667891773813203
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 6.631129209107323,
+              "pKd_interval": [
+                5.159105900145371,
+                8.103152518069276
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      },
+      "fp64": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+          "pKd": 8.55395585373917,
+          "Kd_nM": 2.792827719204709,
+          "pKd_interval": [
+            5.9024580694619555,
+            11.205453638016385
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.6973684430122375,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 7.08366374320328,
+              "pKd_interval": [
+                4.348332626119609,
+                9.818994860286951
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "estimated",
+              "pKd": 6.857621160836077,
+              "pKd_interval": [
+                5.17728749657932,
+                8.537954825092834
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.652359481942864,
+              "pKd_interval": [
+                4.636827180034414,
+                8.667891783851314
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 6.631129258585276,
+              "pKd_interval": [
+                5.159105949623324,
+                8.103152567547228
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      }
+    },
+    {
+      "smiles_sha256": "91d70ac4a0d1876eed82878e78ace917fca9142a785d1517e802e1e1c5926e2a",
+      "float64_thread1_thread4_tight_parity": true,
+      "fp32": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "CC(=O)OC(C)(C)C(=O)Nc1cccc(-c2ccc3nc(-c4cccnc4N)n(-c4ccc(C5(N)CCC5)cc4)c3n2)c1",
+          "pKd": 6.64197935860956,
+          "Kd_nM": 228.04504559463243,
+          "pKd_interval": [
+            3.990481574332345,
+            9.293477142886776
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.2118644118309021,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 9.172232606034298,
+              "pKd_interval": [
+                6.436901488950626,
+                11.907563723117969
+              ],
+              "training_compound": true
+            },
+            {
+              "target": "BRAF",
+              "status": "out_of_domain",
+              "pKd": 7.2946185072529275,
+              "pKd_interval": [
+                5.61428484299617,
+                8.974952171509685
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "out_of_domain",
+              "pKd": 7.080884970890961,
+              "pKd_interval": [
+                5.065352668982511,
+                9.09641727279941
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.832138129341107,
+              "pKd_interval": [
+                6.360114820379155,
+                9.304161438303058
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      },
+      "fp64": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "CC(=O)OC(C)(C)C(=O)Nc1cccc(-c2ccc3nc(-c4cccnc4N)n(-c4ccc(C5(N)CCC5)cc4)c3n2)c1",
+          "pKd": 6.64197935860956,
+          "Kd_nM": 228.04504559463243,
+          "pKd_interval": [
+            3.990481574332345,
+            9.293477142886776
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.2118644118309021,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 9.172232838677767,
+              "pKd_interval": [
+                6.436901721594095,
+                11.907563955761438
+              ],
+              "training_compound": true
+            },
+            {
+              "target": "BRAF",
+              "status": "out_of_domain",
+              "pKd": 7.294618615823058,
+              "pKd_interval": [
+                5.614284951566301,
+                8.974952280079815
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "out_of_domain",
+              "pKd": 7.08088503249061,
+              "pKd_interval": [
+                5.06535273058216,
+                9.09641733439906
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.832138096278027,
+              "pKd_interval": [
+                6.360114787316075,
+                9.304161405239979
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      }
+    },
+    {
+      "smiles_sha256": "d686901f777edfdd0f433d98bfb7f3dea31bc2bf91d2d098b550d074425da5ed",
+      "float64_thread1_thread4_tight_parity": true,
+      "fp32": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "CC(C)(C)C(=O)Nc1cccc(-c2ccc3nc(-c4cccnc4N)n(-c4ccc(C5(N)CCC5)cc4)c3n2)c1",
+          "pKd": 6.568080285174638,
+          "Kd_nM": 270.34585472473344,
+          "pKd_interval": [
+            3.916582500897423,
+            9.219578069451853
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.2232142835855484,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 9.339775718266157,
+              "pKd_interval": [
+                6.604444601182486,
+                12.075106835349828
+              ],
+              "training_compound": true
+            },
+            {
+              "target": "BRAF",
+              "status": "estimated",
+              "pKd": 7.313778126165358,
+              "pKd_interval": [
+                5.633444461908601,
+                8.994111790422116
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "out_of_domain",
+              "pKd": 7.1006451952967495,
+              "pKd_interval": [
+                5.0851128933883,
+                9.1161774972052
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.8963738442456215,
+              "pKd_interval": [
+                6.424350535283669,
+                9.368397153207574
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      },
+      "fp64": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "CC(C)(C)C(=O)Nc1cccc(-c2ccc3nc(-c4cccnc4N)n(-c4ccc(C5(N)CCC5)cc4)c3n2)c1",
+          "pKd": 6.568080285174638,
+          "Kd_nM": 270.34585472473344,
+          "pKd_interval": [
+            3.916582500897423,
+            9.219578069451853
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.2232142835855484,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 9.339775683502442,
+              "pKd_interval": [
+                6.6044445664187705,
+                12.075106800586113
+              ],
+              "training_compound": true
+            },
+            {
+              "target": "BRAF",
+              "status": "estimated",
+              "pKd": 7.313778153168315,
+              "pKd_interval": [
+                5.633444488911557,
+                8.994111817425072
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "out_of_domain",
+              "pKd": 7.100645179852359,
+              "pKd_interval": [
+                5.085112877943909,
+                9.116177481760808
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.896373885858627,
+              "pKd_interval": [
+                6.424350576896675,
+                9.368397194820579
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      }
+    },
+    {
+      "smiles_sha256": "aeac5c5e1444765a10035a95b17db4112fb6be34e976e893d6cd043a81ec2bd6",
+      "float64_thread1_thread4_tight_parity": true,
+      "fp32": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "CC(C)(C)c1nc(-c2cccc(NS(=O)(=O)c3c(F)cccc3F)c2F)c(-c2ccnc(N)n2)s1",
+          "pKd": 7.284375796521772,
+          "Kd_nM": 51.95462368112204,
+          "pKd_interval": [
+            4.632878012244557,
+            9.935873580798987
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.23999999463558197,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 6.776154310007626,
+              "pKd_interval": [
+                4.040823192923955,
+                9.511485427091298
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "estimated",
+              "pKd": 7.067834017286745,
+              "pKd_interval": [
+                5.387500353029988,
+                8.748167681543503
+              ],
+              "training_compound": true
+            },
+            {
+              "target": "ERBB2",
+              "status": "out_of_domain",
+              "pKd": 6.45531472108967,
+              "pKd_interval": [
+                4.4397824191812205,
+                8.47084702299812
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.131804372713932,
+              "pKd_interval": [
+                5.65978106375198,
+                8.603827681675885
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      },
+      "fp64": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "CC(C)(C)c1nc(-c2cccc(NS(=O)(=O)c3c(F)cccc3F)c2F)c(-c2ccnc(N)n2)s1",
+          "pKd": 7.284375796521772,
+          "Kd_nM": 51.95462368112204,
+          "pKd_interval": [
+            4.632878012244557,
+            9.935873580798987
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.23999999463558197,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 6.776154303440936,
+              "pKd_interval": [
+                4.040823186357265,
+                9.511485420524608
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "estimated",
+              "pKd": 7.067834003611175,
+              "pKd_interval": [
+                5.387500339354418,
+                8.748167667867932
+              ],
+              "training_compound": true
+            },
+            {
+              "target": "ERBB2",
+              "status": "out_of_domain",
+              "pKd": 6.455314708957846,
+              "pKd_interval": [
+                4.439782407049396,
+                8.470847010866295
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.131804349197628,
+              "pKd_interval": [
+                5.659781040235676,
+                8.603827658159581
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      }
+    },
+    {
+      "smiles_sha256": "095b47c79a6cfa23ab21c11a1458552214460df248a503e22d5c572b701f429a",
+      "float64_thread1_thread4_tight_parity": true,
+      "fp32": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "CC(C)[C@@H]1NC(=O)[C@H](Cc2cnc[nH]2)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](N)CCCCNC(=O)CC[C@@H](C(N)O)NC(=O)[C@H](C)NC1=O",
+          "pKd": 6.682721506448761,
+          "Kd_nM": 207.62444930309894,
+          "pKd_interval": [
+            4.031223722171546,
+            9.334219290725976
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.15723270177841187,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 7.069207518884861,
+              "pKd_interval": [
+                4.33387640180119,
+                9.804538635968532
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "estimated",
+              "pKd": 6.850524011500546,
+              "pKd_interval": [
+                5.170190347243789,
+                8.530857675757304
+              ],
+              "training_compound": true
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.457279422114041,
+              "pKd_interval": [
+                4.441747120205592,
+                8.472811724022492
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "out_of_domain",
+              "pKd": 7.262776524146339,
+              "pKd_interval": [
+                5.790753215184387,
+                8.73479983310829
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      },
+      "fp64": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "CC(C)[C@@H]1NC(=O)[C@H](Cc2cnc[nH]2)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@@H](N)CCCCNC(=O)CC[C@@H](C(N)O)NC(=O)[C@H](C)NC1=O",
+          "pKd": 6.682721506448761,
+          "Kd_nM": 207.62444930309894,
+          "pKd_interval": [
+            4.031223722171546,
+            9.334219290725976
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.15723270177841187,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 7.069207481856878,
+              "pKd_interval": [
+                4.333876364773207,
+                9.80453859894055
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "estimated",
+              "pKd": 6.850523988609707,
+              "pKd_interval": [
+                5.17019032435295,
+                8.530857652866464
+              ],
+              "training_compound": true
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.4572794068100725,
+              "pKd_interval": [
+                4.441747104901623,
+                8.472811708718522
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "out_of_domain",
+              "pKd": 7.2627765076286135,
+              "pKd_interval": [
+                5.790753198666661,
+                8.734799816590566
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      }
+    },
+    {
+      "smiles_sha256": "253ec5dd520a01c0c1052116e0bd187958d384b379c26b8d4e5b95fa827d8901",
+      "float64_thread1_thread4_tight_parity": true,
+      "fp32": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "Brc1cccc(Nc2ncnc3[nH]ccc23)c1",
+          "pKd": 7.161544255412612,
+          "Kd_nM": 68.937534096666,
+          "pKd_interval": [
+            4.510046471135397,
+            9.813042039689826
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 1.0,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": true,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 6.936679980026646,
+              "pKd_interval": [
+                4.201348862942975,
+                9.672011097110317
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "out_of_domain",
+              "pKd": 6.722586855080509,
+              "pKd_interval": [
+                5.042253190823752,
+                8.402920519337266
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.525939558657424,
+              "pKd_interval": [
+                4.510407256748974,
+                8.541471860565874
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 6.931441530908196,
+              "pKd_interval": [
+                5.459418221946244,
+                8.403464839870148
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      },
+      "fp64": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "Brc1cccc(Nc2ncnc3[nH]ccc23)c1",
+          "pKd": 7.161544255412612,
+          "Kd_nM": 68.937534096666,
+          "pKd_interval": [
+            4.510046471135397,
+            9.813042039689826
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 1.0,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": true,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 6.9366799222593585,
+              "pKd_interval": [
+                4.201348805175687,
+                9.67201103934303
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "out_of_domain",
+              "pKd": 6.722586815744557,
+              "pKd_interval": [
+                5.0422531514878,
+                8.402920480001313
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.525939577633608,
+              "pKd_interval": [
+                4.510407275725158,
+                8.541471879542058
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 6.931441584223361,
+              "pKd_interval": [
+                5.459418275261409,
+                8.403464893185312
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      }
+    },
+    {
+      "smiles_sha256": "239ba22516c5552737270bee8a0f1caaac21e60a4a0b0d401d4311e63eb10e7b",
+      "float64_thread1_thread4_tight_parity": true,
+      "fp32": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "C#Cc1cccc(Nc2c(C#N)cnc3cc(OC)c(OC)cc23)c1",
+          "pKd": 8.766769137799695,
+          "Kd_nM": 1.710924566442161,
+          "pKd_interval": [
+            6.1152713535224805,
+            11.41826692207691
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 1.0,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": true,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 7.794426772516932,
+              "pKd_interval": [
+                5.059095655433261,
+                10.529757889600603
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "out_of_domain",
+              "pKd": 7.135019667367597,
+              "pKd_interval": [
+                5.45468600311084,
+                8.815353331624355
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.956906229380413,
+              "pKd_interval": [
+                4.941373927471964,
+                8.972438531288862
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.4803235294897,
+              "pKd_interval": [
+                6.008300220527748,
+                8.952346838451653
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      },
+      "fp64": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "C#Cc1cccc(Nc2c(C#N)cnc3cc(OC)c(OC)cc23)c1",
+          "pKd": 8.766769137799695,
+          "Kd_nM": 1.710924566442161,
+          "pKd_interval": [
+            6.1152713535224805,
+            11.41826692207691
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 1.0,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": true,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 7.794426574244321,
+              "pKd_interval": [
+                5.05909545716065,
+                10.529757691327992
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "out_of_domain",
+              "pKd": 7.135019636340303,
+              "pKd_interval": [
+                5.454685972083546,
+                8.81535330059706
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.956906132240727,
+              "pKd_interval": [
+                4.941373830332277,
+                8.972438434149176
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.480323535808697,
+              "pKd_interval": [
+                6.008300226846745,
+                8.952346844770648
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      }
+    },
+    {
+      "smiles_sha256": "7d79578ca2bae03dcf6b865ae7ca026437f606ecce9a76d91275938ed69337ff",
+      "float64_thread1_thread4_tight_parity": true,
+      "fp32": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "C=CC(=O)N1CCC([C@@H]2CCNc3c(C(N)=O)c(-c4ccc(Oc5ccccc5)cc4)nn32)CC1",
+          "pKd": 5.382558933716579,
+          "Kd_nM": 4144.203434240735,
+          "pKd_interval": [
+            2.7310611494393644,
+            8.034056717993794
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 1.0,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": true,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 6.563805667302583,
+              "pKd_interval": [
+                3.828474550218912,
+                9.299136784386254
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "out_of_domain",
+              "pKd": 6.640078980929194,
+              "pKd_interval": [
+                4.959745316672437,
+                8.32041264518595
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.45282967218849,
+              "pKd_interval": [
+                4.4372973702800405,
+                8.46836197409694
+              ],
+              "training_compound": true
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.004528763868184,
+              "pKd_interval": [
+                5.532505454906232,
+                8.476552072830136
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      },
+      "fp64": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "C=CC(=O)N1CCC([C@@H]2CCNc3c(C(N)=O)c(-c4ccc(Oc5ccccc5)cc4)nn32)CC1",
+          "pKd": 5.382558933716579,
+          "Kd_nM": 4144.203434240735,
+          "pKd_interval": [
+            2.7310611494393644,
+            8.034056717993794
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 1.0,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": true,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 6.563805568569185,
+              "pKd_interval": [
+                3.828474451485514,
+                9.299136685652856
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "out_of_domain",
+              "pKd": 6.6400788915356665,
+              "pKd_interval": [
+                4.959745227278909,
+                8.320412555792423
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.45282967309777,
+              "pKd_interval": [
+                4.43729737118932,
+                8.46836197500622
+              ],
+              "training_compound": true
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.004528797220283,
+              "pKd_interval": [
+                5.532505488258331,
+                8.476552106182236
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      }
+    },
+    {
+      "smiles_sha256": "d99fc32ad5113b224834186553a3b0c2dca00cdb9d6f3038c20a126b17aa8284",
+      "float64_thread1_thread4_tight_parity": true,
+      "fp32": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "C=CC(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1",
+          "pKd": 7.870013621031599,
+          "Kd_nM": 13.48920574944017,
+          "pKd_interval": [
+            5.218515836754384,
+            10.521511405308814
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 1.0,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": true,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 7.745021971806561,
+              "pKd_interval": [
+                5.00969085472289,
+                10.480353088890233
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "out_of_domain",
+              "pKd": 7.16468715399918,
+              "pKd_interval": [
+                5.484353489742423,
+                8.845020818255938
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 7.041351025250304,
+              "pKd_interval": [
+                5.025818723341854,
+                9.056883327158754
+              ],
+              "training_compound": true
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.4614921968699335,
+              "pKd_interval": [
+                5.989468887907981,
+                8.933515505831885
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      },
+      "fp64": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "C=CC(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1",
+          "pKd": 7.870013621031599,
+          "Kd_nM": 13.48920574944017,
+          "pKd_interval": [
+            5.218515836754384,
+            10.521511405308814
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 1.0,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": true,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 7.7450219568653305,
+              "pKd_interval": [
+                5.009690839781659,
+                10.480353073949
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "out_of_domain",
+              "pKd": 7.164687147361233,
+              "pKd_interval": [
+                5.484353483104476,
+                8.84502081161799
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 7.041350913345104,
+              "pKd_interval": [
+                5.025818611436654,
+                9.056883215253553
+              ],
+              "training_compound": true
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.461492180628246,
+              "pKd_interval": [
+                5.989468871666294,
+                8.9335154895902
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      }
+    },
+    {
+      "smiles_sha256": "01e35897bcf86c19b6a0d2554734bf7bcd0cf2e39dfc520e1f3ae274204d8b23",
+      "float64_thread1_thread4_tight_parity": true,
+      "fp32": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "C=CC(=O)Nc1cc2c(Nc3ccc(F)c(Cl)c3)ncnc2cc1OCCCN1CCOCC1",
+          "pKd": 9.546904490205874,
+          "Kd_nM": 0.2838543210603917,
+          "pKd_interval": [
+            6.895406705928659,
+            12.198402274483088
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 1.0,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": true,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 6.926010089432866,
+              "pKd_interval": [
+                4.190678972349195,
+                9.661341206516537
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "estimated",
+              "pKd": 6.719423359778524,
+              "pKd_interval": [
+                5.039089695521767,
+                8.399757024035281
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.629525772965862,
+              "pKd_interval": [
+                4.613993471057412,
+                8.645058074874312
+              ],
+              "training_compound": true
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 5.75464732918683,
+              "pKd_interval": [
+                4.282624020224878,
+                7.226670638148782
+              ],
+              "training_compound": true
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      },
+      "fp64": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "C=CC(=O)Nc1cc2c(Nc3ccc(F)c(Cl)c3)ncnc2cc1OCCCN1CCOCC1",
+          "pKd": 9.546904490205874,
+          "Kd_nM": 0.2838543210603917,
+          "pKd_interval": [
+            6.895406705928659,
+            12.198402274483088
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 1.0,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": true,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 6.926010095667582,
+              "pKd_interval": [
+                4.190678978583911,
+                9.661341212751253
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "estimated",
+              "pKd": 6.719423357585126,
+              "pKd_interval": [
+                5.039089693328369,
+                8.399757021841882
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.629525735680309,
+              "pKd_interval": [
+                4.613993433771859,
+                8.645058037588758
+              ],
+              "training_compound": true
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 5.754647333957541,
+              "pKd_interval": [
+                4.282624024995589,
+                7.226670642919493
+              ],
+              "training_compound": true
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      }
+    },
+    {
+      "smiles_sha256": "688fce37a97318e2418d7d2b4788b2f1a6eeb7ba56111e91e4803a4ad88cbf9e",
+      "float64_thread1_thread4_tight_parity": true,
+      "fp32": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "CC(C)(C)c1cc(NC(=O)Nc2ccc(-c3cn(-c4ccc(OCCN5CCOCC5)cc4Cl)nn3)cc2)no1",
+          "pKd": 6.725663671534619,
+          "Kd_nM": 188.07727702519102,
+          "pKd_interval": [
+            4.074165887257404,
+            9.377161455811834
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.32692307233810425,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 7.250045170271973,
+              "pKd_interval": [
+                4.514714053188301,
+                9.985376287355644
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "estimated",
+              "pKd": 6.818128846546463,
+              "pKd_interval": [
+                5.137795182289706,
+                8.49846251080322
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.668787242717822,
+              "pKd_interval": [
+                4.653254940809372,
+                8.684319544626272
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.593320380889935,
+              "pKd_interval": [
+                6.121297071927983,
+                9.065343689851886
+              ],
+              "training_compound": true
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      },
+      "fp64": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "CC(C)(C)c1cc(NC(=O)Nc2ccc(-c3cn(-c4ccc(OCCN5CCOCC5)cc4Cl)nn3)cc2)no1",
+          "pKd": 6.725663671534619,
+          "Kd_nM": 188.07727702519102,
+          "pKd_interval": [
+            4.074165887257404,
+            9.377161455811834
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.32692307233810425,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 7.250044960957369,
+              "pKd_interval": [
+                4.514713843873698,
+                9.985376078041039
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "estimated",
+              "pKd": 6.8181288215319045,
+              "pKd_interval": [
+                5.137795157275147,
+                8.49846248578866
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.668787272974032,
+              "pKd_interval": [
+                4.653254971065582,
+                8.684319574882482
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.59332034967343,
+              "pKd_interval": [
+                6.121297040711478,
+                9.065343658635381
+              ],
+              "training_compound": true
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      }
+    },
+    {
+      "smiles_sha256": "9bfa45a29e1988b147947926369d86b0f34fdcbf1a02022926da7e8d59f23bdd",
+      "float64_thread1_thread4_tight_parity": true,
+      "fp32": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "CC(=O)N1CCC(N2CCCCCN3/C(=N/S(=O)(=O)c4ccc(O)c(c4)C2=O)Sc2c(Cl)ccc(O)c23)CC1",
+          "pKd": 6.6320755685724535,
+          "Kd_nM": 233.30520687411976,
+          "pKd_interval": [
+            3.980577784295239,
+            9.283573352849668
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.22680412232875824,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 6.276987744497612,
+              "pKd_interval": [
+                3.541656627413941,
+                9.012318861581283
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "out_of_domain",
+              "pKd": 6.508056877666673,
+              "pKd_interval": [
+                4.827723213409916,
+                8.18839054192343
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.150595399025685,
+              "pKd_interval": [
+                4.135063097117236,
+                8.166127700934135
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 6.910156668851322,
+              "pKd_interval": [
+                5.4381333598893695,
+                8.382179977813273
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      },
+      "fp64": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "CC(=O)N1CCC(N2CCCCCN3/C(=N/S(=O)(=O)c4ccc(O)c(c4)C2=O)Sc2c(Cl)ccc(O)c23)CC1",
+          "pKd": 6.6320755685724535,
+          "Kd_nM": 233.30520687411976,
+          "pKd_interval": [
+            3.980577784295239,
+            9.283573352849668
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.22680412232875824,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 6.276987695296517,
+              "pKd_interval": [
+                3.541656578212846,
+                9.012318812380189
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "out_of_domain",
+              "pKd": 6.5080568743968,
+              "pKd_interval": [
+                4.827723210140043,
+                8.188390538653557
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "estimated",
+              "pKd": 6.150595463669892,
+              "pKd_interval": [
+                4.135063161761442,
+                8.166127765578342
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 6.9101566593342065,
+              "pKd_interval": [
+                5.438133350372254,
+                8.382179968296159
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      }
+    },
+    {
+      "smiles_sha256": "0dcb8095de0fd643eb31ad9ca9515b7d1aac285935b91bb7c1b95db2ae3c50ec",
+      "float64_thread1_thread4_tight_parity": true,
+      "fp32": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "CC(C)CN1[C@@H]2CC[C@H]1C[C@@H](N1CCCCCN3/C(=N/S(=O)(=O)c4ccc(O)c(c4)C1=O)Sc1c(Cl)ccc(O)c13)C2",
+          "pKd": 6.691010497418874,
+          "Kd_nM": 203.6992840548874,
+          "pKd_interval": [
+            4.03951271314166,
+            9.34250828169609
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.22549019753932953,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 6.613104010826632,
+              "pKd_interval": [
+                3.8777728937429607,
+                9.348435127910303
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "out_of_domain",
+              "pKd": 6.728501216737431,
+              "pKd_interval": [
+                5.048167552480674,
+                8.408834880994188
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "out_of_domain",
+              "pKd": 6.333599289616086,
+              "pKd_interval": [
+                4.3180669877076365,
+                8.349131591524536
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.15220357893813,
+              "pKd_interval": [
+                5.680180269976178,
+                8.624226887900083
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      },
+      "fp64": {
+        "affinity": {
+          "status": "estimated",
+          "model_row": "EGFR",
+          "canonical_parent_smiles": "CC(C)CN1[C@@H]2CC[C@H]1C[C@@H](N1CCCCCN3/C(=N/S(=O)(=O)c4ccc(O)c(c4)C1=O)Sc1c(Cl)ccc(O)c13)C2",
+          "pKd": 6.691010497418874,
+          "Kd_nM": 203.6992840548874,
+          "pKd_interval": [
+            4.03951271314166,
+            9.34250828169609
+          ],
+          "nominal_coverage": 0.9,
+          "coverage_scope": "Empirical scaffold-held-out uncertainty; exchangeability is not guaranteed under scaffold shift",
+          "hit_probability": null,
+          "hit_decision": "uncertain",
+          "maximum_training_Tanimoto": 0.22549019753932953,
+          "domain_similarity_threshold": 0.13087719678878784,
+          "training_compound": false,
+          "method": "Exploratory mixture of Tanimoto ridge and target-conditioned from-scratch circuit",
+          "endpoint": "Biochemical Kd",
+          "units": "pKd and nM",
+          "model_sha256": "6a6fb1591e3cf301b0ff3bc40c45221795fb472f2a0d5e8d4ce9ca09fb1c2699",
+          "scope": "Cross-assay research estimate, not pocket-conditioned affinity or clinical efficacy",
+          "probability_scope": "Probability withheld without adequate calibration or inside-domain support"
+        },
+        "specificity": {
+          "panel": [
+            {
+              "target": "AKT1",
+              "status": "estimated",
+              "pKd": 6.613103953192888,
+              "pKd_interval": [
+                3.8777728361092167,
+                9.348435070276558
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "BRAF",
+              "status": "out_of_domain",
+              "pKd": 6.7285012652858125,
+              "pKd_interval": [
+                5.048167601029055,
+                8.40883492954257
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "ERBB2",
+              "status": "out_of_domain",
+              "pKd": 6.333599344130167,
+              "pKd_interval": [
+                4.318067042221717,
+                8.349131646038616
+              ],
+              "training_compound": false
+            },
+            {
+              "target": "KIT",
+              "status": "estimated",
+              "pKd": 7.152203598359785,
+              "pKd_interval": [
+                5.680180289397833,
+                8.624226907321738
+              ],
+              "training_compound": false
+            }
+          ],
+          "scope": "Cross-assay model comparison, not validated biological specificity; absent targets and variants remain unknown",
+          "selectivity_claim": false
+        }
+      }
+    }
+  ],
+  "all_changed_numeric_leaves": [
+    {
+      "path": ".specificity.panel[0].pKd",
+      "fp32": 7.0836637930666555,
+      "fp64": 7.08366374320328,
+      "absolute_difference": 4.986337565071608e-08,
+      "relative_difference": 7.039206984882785e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[0]",
+      "fp32": 4.348332675982984,
+      "fp64": 4.348332626119609,
+      "absolute_difference": 4.986337565071608e-08,
+      "relative_difference": 1.1467240288703064e-08
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[1]",
+      "fp32": 9.818994910150327,
+      "fp64": 9.818994860286951,
+      "absolute_difference": 4.986337565071608e-08,
+      "relative_difference": 5.078256594182579e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd",
+      "fp32": 6.8576211210381945,
+      "fp64": 6.857621160836077,
+      "absolute_difference": 3.979788232300052e-08,
+      "relative_difference": 5.803453032705643e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[0]",
+      "fp32": 5.177287456781437,
+      "fp64": 5.17728749657932,
+      "absolute_difference": 3.979788232300052e-08,
+      "relative_difference": 7.687014165100033e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[1]",
+      "fp32": 8.537954785294952,
+      "fp64": 8.537954825092834,
+      "absolute_difference": 3.979788232300052e-08,
+      "relative_difference": 4.661289868392785e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd",
+      "fp32": 6.652359471904752,
+      "fp64": 6.652359481942864,
+      "absolute_difference": 1.0038111675214623e-08,
+      "relative_difference": 1.5089550861558263e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[0]",
+      "fp32": 4.636827169996303,
+      "fp64": 4.636827180034414,
+      "absolute_difference": 1.0038111675214623e-08,
+      "relative_difference": 2.1648664669749715e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[1]",
+      "fp32": 8.667891773813203,
+      "fp64": 8.667891783851314,
+      "absolute_difference": 1.0038110787036203e-08,
+      "relative_difference": 1.1580798465594218e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd",
+      "fp32": 6.631129209107323,
+      "fp64": 6.631129258585276,
+      "absolute_difference": 4.947795329002247e-08,
+      "relative_difference": 7.461467174081053e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[0]",
+      "fp32": 5.159105900145371,
+      "fp64": 5.159105949623324,
+      "absolute_difference": 4.947795329002247e-08,
+      "relative_difference": 9.590412325925377e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[1]",
+      "fp32": 8.103152518069276,
+      "fp64": 8.103152567547228,
+      "absolute_difference": 4.947795240184405e-08,
+      "relative_difference": 6.106012689431652e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd",
+      "fp32": 9.172232606034298,
+      "fp64": 9.172232838677767,
+      "absolute_difference": 2.3264346893370202e-07,
+      "relative_difference": 2.5363886092455434e-08
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[0]",
+      "fp32": 6.436901488950626,
+      "fp64": 6.436901721594095,
+      "absolute_difference": 2.3264346893370202e-07,
+      "relative_difference": 3.61421502138591e-08
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[1]",
+      "fp32": 11.907563723117969,
+      "fp64": 11.907563955761438,
+      "absolute_difference": 2.3264346893370202e-07,
+      "relative_difference": 1.9537452815539e-08
+    },
+    {
+      "path": ".specificity.panel[1].pKd",
+      "fp32": 7.2946185072529275,
+      "fp64": 7.294618615823058,
+      "absolute_difference": 1.0857013066356558e-07,
+      "relative_difference": 1.488359246473306e-08
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[0]",
+      "fp32": 5.61428484299617,
+      "fp64": 5.614284951566301,
+      "absolute_difference": 1.0857013066356558e-07,
+      "relative_difference": 1.9338193839497967e-08
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[1]",
+      "fp32": 8.974952171509685,
+      "fp64": 8.974952280079815,
+      "absolute_difference": 1.0857013066356558e-07,
+      "relative_difference": 1.2097014811381265e-08
+    },
+    {
+      "path": ".specificity.panel[2].pKd",
+      "fp32": 7.080884970890961,
+      "fp64": 7.08088503249061,
+      "absolute_difference": 6.159964893726055e-08,
+      "relative_difference": 8.69942791820667e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[0]",
+      "fp32": 5.065352668982511,
+      "fp64": 5.06535273058216,
+      "absolute_difference": 6.159964893726055e-08,
+      "relative_difference": 1.2160979148668472e-08
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[1]",
+      "fp32": 9.09641727279941,
+      "fp64": 9.09641733439906,
+      "absolute_difference": 6.159964982543897e-08,
+      "relative_difference": 6.7718583658748166e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd",
+      "fp32": 7.832138129341107,
+      "fp64": 7.832138096278027,
+      "absolute_difference": 3.3063080273620926e-08,
+      "relative_difference": 4.221462865901015e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[0]",
+      "fp32": 6.360114820379155,
+      "fp64": 6.360114787316075,
+      "absolute_difference": 3.3063080273620926e-08,
+      "relative_difference": 5.198503676015378e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[1]",
+      "fp32": 9.304161438303058,
+      "fp64": 9.304161405239979,
+      "absolute_difference": 3.3063079385442506e-08,
+      "relative_difference": 3.5535797185686757e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd",
+      "fp32": 9.339775718266157,
+      "fp64": 9.339775683502442,
+      "absolute_difference": 3.476371546184964e-08,
+      "relative_difference": 3.7221145893108453e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[0]",
+      "fp32": 6.604444601182486,
+      "fp64": 6.6044445664187705,
+      "absolute_difference": 3.476371546184964e-08,
+      "relative_difference": 5.263684921458105e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[1]",
+      "fp32": 12.075106835349828,
+      "fp64": 12.075106800586113,
+      "absolute_difference": 3.476371546184964e-08,
+      "relative_difference": 2.8789571749443242e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd",
+      "fp32": 7.313778126165358,
+      "fp64": 7.313778153168315,
+      "absolute_difference": 2.700295631541394e-08,
+      "relative_difference": 3.692066637776853e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[0]",
+      "fp32": 5.633444461908601,
+      "fp64": 5.633444488911557,
+      "absolute_difference": 2.700295631541394e-08,
+      "relative_difference": 4.793329617175513e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[1]",
+      "fp32": 8.994111790422116,
+      "fp64": 8.994111817425072,
+      "absolute_difference": 2.700295631541394e-08,
+      "relative_difference": 3.0022927070017936e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd",
+      "fp32": 7.1006451952967495,
+      "fp64": 7.100645179852359,
+      "absolute_difference": 1.5444390655261486e-08,
+      "relative_difference": 2.1750686353813847e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[0]",
+      "fp32": 5.0851128933883,
+      "fp64": 5.085112877943909,
+      "absolute_difference": 1.5444390655261486e-08,
+      "relative_difference": 3.037177537462815e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[1]",
+      "fp32": 9.1161774972052,
+      "fp64": 9.116177481760808,
+      "absolute_difference": 1.5444392431618326e-08,
+      "relative_difference": 1.6941741685430327e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd",
+      "fp32": 7.8963738442456215,
+      "fp64": 7.896373885858627,
+      "absolute_difference": 4.1613005485885424e-08,
+      "relative_difference": 5.2698879368426154e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[0]",
+      "fp32": 6.424350535283669,
+      "fp64": 6.424350576896675,
+      "absolute_difference": 4.1613005485885424e-08,
+      "relative_difference": 6.477387089604762e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[1]",
+      "fp32": 9.368397153207574,
+      "fp64": 9.368397194820579,
+      "absolute_difference": 4.1613004597707004e-08,
+      "relative_difference": 4.4418488811205835e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd",
+      "fp32": 6.776154310007626,
+      "fp64": 6.776154303440936,
+      "absolute_difference": 6.566689414455595e-09,
+      "relative_difference": 9.690879389740766e-10
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[0]",
+      "fp32": 4.040823192923955,
+      "fp64": 4.040823186357265,
+      "absolute_difference": 6.566689414455595e-09,
+      "relative_difference": 1.6250870431437794e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[1]",
+      "fp32": 9.511485427091298,
+      "fp64": 9.511485420524608,
+      "absolute_difference": 6.566690302634015e-09,
+      "relative_difference": 6.903958748578108e-10
+    },
+    {
+      "path": ".specificity.panel[1].pKd",
+      "fp32": 7.067834017286745,
+      "fp64": 7.067834003611175,
+      "absolute_difference": 1.3675570009752391e-08,
+      "relative_difference": 1.9349025424626872e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[0]",
+      "fp32": 5.387500353029988,
+      "fp64": 5.387500339354418,
+      "absolute_difference": 1.3675570009752391e-08,
+      "relative_difference": 2.538388698584698e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[1]",
+      "fp32": 8.748167681543503,
+      "fp64": 8.748167667867932,
+      "absolute_difference": 1.3675570897930811e-08,
+      "relative_difference": 1.5632497450618059e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd",
+      "fp32": 6.45531472108967,
+      "fp64": 6.455314708957846,
+      "absolute_difference": 1.2131824433936345e-08,
+      "relative_difference": 1.879354447940606e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[0]",
+      "fp32": 4.4397824191812205,
+      "fp64": 4.439782407049396,
+      "absolute_difference": 1.2131824433936345e-08,
+      "relative_difference": 2.732526797151848e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[1]",
+      "fp32": 8.47084702299812,
+      "fp64": 8.470847010866295,
+      "absolute_difference": 1.2131824433936345e-08,
+      "relative_difference": 1.4321855182839178e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd",
+      "fp32": 7.131804372713932,
+      "fp64": 7.131804349197628,
+      "absolute_difference": 2.3516304459292314e-08,
+      "relative_difference": 3.297384957622363e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[0]",
+      "fp32": 5.65978106375198,
+      "fp64": 5.659781040235676,
+      "absolute_difference": 2.3516304459292314e-08,
+      "relative_difference": 4.1549848296963795e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[1]",
+      "fp32": 8.603827681675885,
+      "fp64": 8.603827658159581,
+      "absolute_difference": 2.3516303571113895e-08,
+      "relative_difference": 2.733237396327457e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd",
+      "fp32": 7.069207518884861,
+      "fp64": 7.069207481856878,
+      "absolute_difference": 3.702798245797112e-08,
+      "relative_difference": 5.237925518391365e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[0]",
+      "fp32": 4.33387640180119,
+      "fp64": 4.333876364773207,
+      "absolute_difference": 3.702798245797112e-08,
+      "relative_difference": 8.54384828385554e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[1]",
+      "fp32": 9.804538635968532,
+      "fp64": 9.80453859894055,
+      "absolute_difference": 3.702798245797112e-08,
+      "relative_difference": 3.776616507189004e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd",
+      "fp32": 6.850524011500546,
+      "fp64": 6.850523988609707,
+      "absolute_difference": 2.289083944617687e-08,
+      "relative_difference": 3.3414727702213885e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[0]",
+      "fp32": 5.170190347243789,
+      "fp64": 5.17019032435295,
+      "absolute_difference": 2.289083944617687e-08,
+      "relative_difference": 4.427465510700181e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[1]",
+      "fp32": 8.530857675757304,
+      "fp64": 8.530857652866464,
+      "absolute_difference": 2.289083944617687e-08,
+      "relative_difference": 2.6832987158169647e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd",
+      "fp32": 6.457279422114041,
+      "fp64": 6.4572794068100725,
+      "absolute_difference": 1.5303968758928477e-08,
+      "relative_difference": 2.3700335324684043e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[0]",
+      "fp32": 4.441747120205592,
+      "fp64": 4.441747104901623,
+      "absolute_difference": 1.5303968758928477e-08,
+      "relative_difference": 3.44548402796513e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[1]",
+      "fp32": 8.472811724022492,
+      "fp64": 8.472811708718522,
+      "absolute_difference": 1.5303969647106896e-08,
+      "relative_difference": 1.806244508386325e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd",
+      "fp32": 7.262776524146339,
+      "fp64": 7.2627765076286135,
+      "absolute_difference": 1.6517725853759657e-08,
+      "relative_difference": 2.274299064392751e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[0]",
+      "fp32": 5.790753215184387,
+      "fp64": 5.790753198666661,
+      "absolute_difference": 1.6517725853759657e-08,
+      "relative_difference": 2.8524313228281317e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[1]",
+      "fp32": 8.73479983310829,
+      "fp64": 8.734799816590566,
+      "absolute_difference": 1.6517724077402818e-08,
+      "relative_difference": 1.8910249110453815e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd",
+      "fp32": 6.936679980026646,
+      "fp64": 6.9366799222593585,
+      "absolute_difference": 5.776728784212537e-08,
+      "relative_difference": 8.327800620535974e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[0]",
+      "fp32": 4.201348862942975,
+      "fp64": 4.201348805175687,
+      "absolute_difference": 5.776728784212537e-08,
+      "relative_difference": 1.374970032877973e-08
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[1]",
+      "fp32": 9.672011097110317,
+      "fp64": 9.67201103934303,
+      "absolute_difference": 5.776728784212537e-08,
+      "relative_difference": 5.97262423110581e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd",
+      "fp32": 6.722586855080509,
+      "fp64": 6.722586815744557,
+      "absolute_difference": 3.933595227323394e-08,
+      "relative_difference": 5.851311871635589e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[0]",
+      "fp32": 5.042253190823752,
+      "fp64": 5.0422531514878,
+      "absolute_difference": 3.933595227323394e-08,
+      "relative_difference": 7.80126478869016e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[1]",
+      "fp32": 8.402920519337266,
+      "fp64": 8.402920480001313,
+      "absolute_difference": 3.933595316141236e-08,
+      "relative_difference": 4.681223994787323e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd",
+      "fp32": 6.525939558657424,
+      "fp64": 6.525939577633608,
+      "absolute_difference": 1.897618417956437e-08,
+      "relative_difference": 2.9078087459776003e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[0]",
+      "fp32": 4.510407256748974,
+      "fp64": 4.510407275725158,
+      "absolute_difference": 1.897618417956437e-08,
+      "relative_difference": 4.207199709368481e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[1]",
+      "fp32": 8.541471860565874,
+      "fp64": 8.541471879542058,
+      "absolute_difference": 1.897618417956437e-08,
+      "relative_difference": 2.221652713628293e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd",
+      "fp32": 6.931441530908196,
+      "fp64": 6.931441584223361,
+      "absolute_difference": 5.3315164727507636e-08,
+      "relative_difference": 7.691785912018383e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[0]",
+      "fp32": 5.459418221946244,
+      "fp64": 5.459418275261409,
+      "absolute_difference": 5.3315164727507636e-08,
+      "relative_difference": 9.765722653839853e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[1]",
+      "fp32": 8.403464839870148,
+      "fp64": 8.403464893185312,
+      "absolute_difference": 5.3315163839329216e-08,
+      "relative_difference": 6.3444263190252036e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd",
+      "fp32": 7.794426772516932,
+      "fp64": 7.794426574244321,
+      "absolute_difference": 1.982726107740973e-07,
+      "relative_difference": 2.5437741165675515e-08
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[0]",
+      "fp32": 5.059095655433261,
+      "fp64": 5.05909545716065,
+      "absolute_difference": 1.982726107740973e-07,
+      "relative_difference": 3.9191314866948734e-08
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[1]",
+      "fp32": 10.529757889600603,
+      "fp64": 10.529757691327992,
+      "absolute_difference": 1.982726107740973e-07,
+      "relative_difference": 1.8829740707515722e-08
+    },
+    {
+      "path": ".specificity.panel[1].pKd",
+      "fp32": 7.135019667367597,
+      "fp64": 7.135019636340303,
+      "absolute_difference": 3.1027294511432046e-08,
+      "relative_difference": 4.348592710029528e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[0]",
+      "fp32": 5.45468600311084,
+      "fp64": 5.454685972083546,
+      "absolute_difference": 3.1027294511432046e-08,
+      "relative_difference": 5.688190758136581e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[1]",
+      "fp32": 8.815353331624355,
+      "fp64": 8.81535330059706,
+      "absolute_difference": 3.1027294511432046e-08,
+      "relative_difference": 3.5196881332168707e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd",
+      "fp32": 6.956906229380413,
+      "fp64": 6.956906132240727,
+      "absolute_difference": 9.713968651681171e-08,
+      "relative_difference": 1.3963058191954821e-08
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[0]",
+      "fp32": 4.941373927471964,
+      "fp64": 4.941373830332277,
+      "absolute_difference": 9.713968651681171e-08,
+      "relative_difference": 1.965843669040221e-08
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[1]",
+      "fp32": 8.972438531288862,
+      "fp64": 8.972438434149176,
+      "absolute_difference": 9.713968651681171e-08,
+      "relative_difference": 1.0826453274443096e-08
+    },
+    {
+      "path": ".specificity.panel[3].pKd",
+      "fp32": 7.4803235294897,
+      "fp64": 7.480323535808697,
+      "absolute_difference": 6.3189968813048836e-09,
+      "relative_difference": 8.447491410037971e-10
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[0]",
+      "fp32": 6.008300220527748,
+      "fp64": 6.008300226846745,
+      "absolute_difference": 6.3189968813048836e-09,
+      "relative_difference": 1.0517112399060652e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[1]",
+      "fp32": 8.952346838451653,
+      "fp64": 8.952346844770648,
+      "absolute_difference": 6.318995104948044e-09,
+      "relative_difference": 7.058478870978028e-10
+    },
+    {
+      "path": ".specificity.panel[0].pKd",
+      "fp32": 6.563805667302583,
+      "fp64": 6.563805568569185,
+      "absolute_difference": 9.873339834598482e-08,
+      "relative_difference": 1.5042096513890185e-08
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[0]",
+      "fp32": 3.828474550218912,
+      "fp64": 3.828474451485514,
+      "absolute_difference": 9.873339834598482e-08,
+      "relative_difference": 2.5789226766660694e-08
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[1]",
+      "fp32": 9.299136784386254,
+      "fp64": 9.299136685652856,
+      "absolute_difference": 9.873339834598482e-08,
+      "relative_difference": 1.0617479948436015e-08
+    },
+    {
+      "path": ".specificity.panel[1].pKd",
+      "fp32": 6.640078980929194,
+      "fp64": 6.6400788915356665,
+      "absolute_difference": 8.939352724723904e-08,
+      "relative_difference": 1.3462720474257003e-08
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[0]",
+      "fp32": 4.959745316672437,
+      "fp64": 4.959745227278909,
+      "absolute_difference": 8.939352724723904e-08,
+      "relative_difference": 1.8023814034712254e-08
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[1]",
+      "fp32": 8.32041264518595,
+      "fp64": 8.320412555792423,
+      "absolute_difference": 8.939352724723904e-08,
+      "relative_difference": 1.0743881470705736e-08
+    },
+    {
+      "path": ".specificity.panel[2].pKd",
+      "fp32": 6.45282967218849,
+      "fp64": 6.45282967309777,
+      "absolute_difference": 9.092797625953608e-10,
+      "relative_difference": 1.4091178733357897e-10
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[0]",
+      "fp32": 4.4372973702800405,
+      "fp64": 4.43729737118932,
+      "absolute_difference": 9.092797625953608e-10,
+      "relative_difference": 2.0491747262628206e-10
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[1]",
+      "fp32": 8.46836197409694,
+      "fp64": 8.46836197500622,
+      "absolute_difference": 9.092797625953608e-10,
+      "relative_difference": 1.073737477541745e-10
+    },
+    {
+      "path": ".specificity.panel[3].pKd",
+      "fp32": 7.004528763868184,
+      "fp64": 7.004528797220283,
+      "absolute_difference": 3.3352098860461865e-08,
+      "relative_difference": 4.761504995696141e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[0]",
+      "fp32": 5.532505454906232,
+      "fp64": 5.532505488258331,
+      "absolute_difference": 3.3352098860461865e-08,
+      "relative_difference": 6.028389656593242e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[1]",
+      "fp32": 8.476552072830136,
+      "fp64": 8.476552106182236,
+      "absolute_difference": 3.3352099748640285e-08,
+      "relative_difference": 3.934630417043678e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd",
+      "fp32": 7.745021971806561,
+      "fp64": 7.7450219568653305,
+      "absolute_difference": 1.4941230475074008e-08,
+      "relative_difference": 1.929139843561851e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[0]",
+      "fp32": 5.00969085472289,
+      "fp64": 5.009690839781659,
+      "absolute_difference": 1.4941230475074008e-08,
+      "relative_difference": 2.9824655669098127e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[1]",
+      "fp32": 10.480353088890233,
+      "fp64": 10.480353073949,
+      "absolute_difference": 1.4941232251430847e-08,
+      "relative_difference": 1.4256420680396158e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd",
+      "fp32": 7.16468715399918,
+      "fp64": 7.164687147361233,
+      "absolute_difference": 6.637947080889717e-09,
+      "relative_difference": 9.264810784075271e-10
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[0]",
+      "fp32": 5.484353489742423,
+      "fp64": 5.484353483104476,
+      "absolute_difference": 6.637947080889717e-09,
+      "relative_difference": 1.2103426763619266e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[1]",
+      "fp32": 8.845020818255938,
+      "fp64": 8.84502081161799,
+      "absolute_difference": 6.637947080889717e-09,
+      "relative_difference": 7.504727481465202e-10
+    },
+    {
+      "path": ".specificity.panel[2].pKd",
+      "fp32": 7.041351025250304,
+      "fp64": 7.041350913345104,
+      "absolute_difference": 1.1190519977333224e-07,
+      "relative_difference": 1.5892575071465674e-08
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[0]",
+      "fp32": 5.025818723341854,
+      "fp64": 5.025818611436654,
+      "absolute_difference": 1.1190519977333224e-07,
+      "relative_difference": 2.2266063687017008e-08
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[1]",
+      "fp32": 9.056883327158754,
+      "fp64": 9.056883215253553,
+      "absolute_difference": 1.1190520154968908e-07,
+      "relative_difference": 1.235581794612728e-08
+    },
+    {
+      "path": ".specificity.panel[3].pKd",
+      "fp32": 7.4614921968699335,
+      "fp64": 7.461492180628246,
+      "absolute_difference": 1.6241687106344216e-08,
+      "relative_difference": 2.1767344490633577e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[0]",
+      "fp32": 5.989468887907981,
+      "fp64": 5.989468871666294,
+      "absolute_difference": 1.6241687106344216e-08,
+      "relative_difference": 2.7117074001560025e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[1]",
+      "fp32": 8.933515505831885,
+      "fp64": 8.9335154895902,
+      "absolute_difference": 1.6241685329987376e-08,
+      "relative_difference": 1.8180620293751825e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd",
+      "fp32": 6.926010089432866,
+      "fp64": 6.926010095667582,
+      "absolute_difference": 6.234715854702699e-09,
+      "relative_difference": 9.001886755265766e-10
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[0]",
+      "fp32": 4.190678972349195,
+      "fp64": 4.190678978583911,
+      "absolute_difference": 6.234715854702699e-09,
+      "relative_difference": 1.487757923373433e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[1]",
+      "fp32": 9.661341206516537,
+      "fp64": 9.661341212751253,
+      "absolute_difference": 6.234715854702699e-09,
+      "relative_difference": 6.453261216438544e-10
+    },
+    {
+      "path": ".specificity.panel[1].pKd",
+      "fp32": 6.719423359778524,
+      "fp64": 6.719423357585126,
+      "absolute_difference": 2.193398351835185e-09,
+      "relative_difference": 3.2642657478088727e-10
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[0]",
+      "fp32": 5.039089695521767,
+      "fp64": 5.039089693328369,
+      "absolute_difference": 2.193398351835185e-09,
+      "relative_difference": 4.352767036047117e-10
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[1]",
+      "fp32": 8.399757024035281,
+      "fp64": 8.399757021841882,
+      "absolute_difference": 2.193399240013605e-09,
+      "relative_difference": 2.611265104142127e-10
+    },
+    {
+      "path": ".specificity.panel[2].pKd",
+      "fp32": 6.629525772965862,
+      "fp64": 6.629525735680309,
+      "absolute_difference": 3.728555331150574e-08,
+      "relative_difference": 5.624165979345041e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[0]",
+      "fp32": 4.613993471057412,
+      "fp64": 4.613993433771859,
+      "absolute_difference": 3.728555331150574e-08,
+      "relative_difference": 8.080972273885949e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[1]",
+      "fp32": 8.645058074874312,
+      "fp64": 8.645058037588758,
+      "absolute_difference": 3.7285554199684157e-08,
+      "relative_difference": 4.312932761903539e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd",
+      "fp32": 5.75464732918683,
+      "fp64": 5.754647333957541,
+      "absolute_difference": 4.77071093740733e-09,
+      "relative_difference": 8.290188191474201e-10
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[0]",
+      "fp32": 4.282624020224878,
+      "fp64": 4.282624024995589,
+      "absolute_difference": 4.77071093740733e-09,
+      "relative_difference": 1.1139691249016995e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[1]",
+      "fp32": 7.226670638148782,
+      "fp64": 7.226670642919493,
+      "absolute_difference": 4.77071093740733e-09,
+      "relative_difference": 6.601533642717688e-10
+    },
+    {
+      "path": ".specificity.panel[0].pKd",
+      "fp32": 7.250045170271973,
+      "fp64": 7.250044960957369,
+      "absolute_difference": 2.0931460387174639e-07,
+      "relative_difference": 2.8870799968256517e-08
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[0]",
+      "fp32": 4.514714053188301,
+      "fp64": 4.514713843873698,
+      "absolute_difference": 2.0931460387174639e-07,
+      "relative_difference": 4.636275994576621e-08
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[1]",
+      "fp32": 9.985376287355644,
+      "fp64": 9.985376078041039,
+      "absolute_difference": 2.093146047599248e-07,
+      "relative_difference": 2.0962114870420784e-08
+    },
+    {
+      "path": ".specificity.panel[1].pKd",
+      "fp32": 6.818128846546463,
+      "fp64": 6.8181288215319045,
+      "absolute_difference": 2.501455842462974e-08,
+      "relative_difference": 3.6688304060578413e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[0]",
+      "fp32": 5.137795182289706,
+      "fp64": 5.137795157275147,
+      "absolute_difference": 2.501455842462974e-08,
+      "relative_difference": 4.868734065315888e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[1]",
+      "fp32": 8.49846251080322,
+      "fp64": 8.49846248578866,
+      "absolute_difference": 2.501455931280816e-08,
+      "relative_difference": 2.9434217402276857e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd",
+      "fp32": 6.668787242717822,
+      "fp64": 6.668787272974032,
+      "absolute_difference": 3.025620998187151e-08,
+      "relative_difference": 4.536988322372796e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[0]",
+      "fp32": 4.653254940809372,
+      "fp64": 4.653254971065582,
+      "absolute_difference": 3.025620998187151e-08,
+      "relative_difference": 6.502160352271202e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[1]",
+      "fp32": 8.684319544626272,
+      "fp64": 8.684319574882482,
+      "absolute_difference": 3.025620998187151e-08,
+      "relative_difference": 3.484004673133064e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd",
+      "fp32": 7.593320380889935,
+      "fp64": 7.59332034967343,
+      "absolute_difference": 3.1216504936537603e-08,
+      "relative_difference": 4.111048048900979e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[0]",
+      "fp32": 6.121297071927983,
+      "fp64": 6.121297040711478,
+      "absolute_difference": 3.1216504936537603e-08,
+      "relative_difference": 5.0996552805279156e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[1]",
+      "fp32": 9.065343689851886,
+      "fp64": 9.065343658635381,
+      "absolute_difference": 3.1216504936537603e-08,
+      "relative_difference": 3.4434993315788596e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd",
+      "fp32": 6.276987744497612,
+      "fp64": 6.276987695296517,
+      "absolute_difference": 4.9201094753925645e-08,
+      "relative_difference": 7.838328949591333e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[0]",
+      "fp32": 3.541656627413941,
+      "fp64": 3.541656578212846,
+      "absolute_difference": 4.9201094753925645e-08,
+      "relative_difference": 1.3892113191631304e-08
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[1]",
+      "fp32": 9.012318861581283,
+      "fp64": 9.012318812380189,
+      "absolute_difference": 4.9201094753925645e-08,
+      "relative_difference": 5.45931579980659e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd",
+      "fp32": 6.508056877666673,
+      "fp64": 6.5080568743968,
+      "absolute_difference": 3.269873261046996e-09,
+      "relative_difference": 5.024346471629701e-10
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[0]",
+      "fp32": 4.827723213409916,
+      "fp64": 4.827723210140043,
+      "absolute_difference": 3.269873261046996e-09,
+      "relative_difference": 6.773116677369372e-10
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[1]",
+      "fp32": 8.18839054192343,
+      "fp64": 8.188390538653557,
+      "absolute_difference": 3.269873261046996e-09,
+      "relative_difference": 3.9933039885013983e-10
+    },
+    {
+      "path": ".specificity.panel[2].pKd",
+      "fp32": 6.150595399025685,
+      "fp64": 6.150595463669892,
+      "absolute_difference": 6.464420643226276e-08,
+      "relative_difference": 1.0510235442096745e-08
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[0]",
+      "fp32": 4.135063097117236,
+      "fp64": 4.135063161761442,
+      "absolute_difference": 6.464420643226276e-08,
+      "relative_difference": 1.563318476729768e-08
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[1]",
+      "fp32": 8.166127700934135,
+      "fp64": 8.166127765578342,
+      "absolute_difference": 6.464420643226276e-08,
+      "relative_difference": 7.916139483483153e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd",
+      "fp32": 6.910156668851322,
+      "fp64": 6.9101566593342065,
+      "absolute_difference": 9.517115096002726e-09,
+      "relative_difference": 1.3772647353862038e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[0]",
+      "fp32": 5.4381333598893695,
+      "fp64": 5.438133350372254,
+      "absolute_difference": 9.517115096002726e-09,
+      "relative_difference": 1.7500701925037634e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[1]",
+      "fp32": 8.382179977813273,
+      "fp64": 8.382179968296159,
+      "absolute_difference": 9.517114207824307e-09,
+      "relative_difference": 1.1353984563699518e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd",
+      "fp32": 6.613104010826632,
+      "fp64": 6.613103953192888,
+      "absolute_difference": 5.763374399947452e-08,
+      "relative_difference": 8.715082040917477e-09
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[0]",
+      "fp32": 3.8777728937429607,
+      "fp64": 3.8777728361092167,
+      "absolute_difference": 5.763374399947452e-08,
+      "relative_difference": 1.4862588805154196e-08
+    },
+    {
+      "path": ".specificity.panel[0].pKd_interval[1]",
+      "fp32": 9.348435127910303,
+      "fp64": 9.348435070276558,
+      "absolute_difference": 5.763374488765294e-08,
+      "relative_difference": 6.165068709262795e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd",
+      "fp32": 6.728501216737431,
+      "fp64": 6.7285012652858125,
+      "absolute_difference": 4.854838131507222e-08,
+      "relative_difference": 7.215333608621977e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[0]",
+      "fp32": 5.048167552480674,
+      "fp64": 5.048167601029055,
+      "absolute_difference": 4.854838131507222e-08,
+      "relative_difference": 9.617030406275688e-09
+    },
+    {
+      "path": ".specificity.panel[1].pKd_interval[1]",
+      "fp32": 8.408834880994188,
+      "fp64": 8.40883492954257,
+      "absolute_difference": 4.854838131507222e-08,
+      "relative_difference": 5.77349677117674e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd",
+      "fp32": 6.333599289616086,
+      "fp64": 6.333599344130167,
+      "absolute_difference": 5.451408036094563e-08,
+      "relative_difference": 8.607124858863707e-09
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[0]",
+      "fp32": 4.3180669877076365,
+      "fp64": 4.318067042221717,
+      "absolute_difference": 5.451408036094563e-08,
+      "relative_difference": 1.262464890607563e-08
+    },
+    {
+      "path": ".specificity.panel[2].pKd_interval[1]",
+      "fp32": 8.349131591524536,
+      "fp64": 8.349131646038616,
+      "absolute_difference": 5.451408036094563e-08,
+      "relative_difference": 6.529311390940965e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd",
+      "fp32": 7.15220357893813,
+      "fp64": 7.152203598359785,
+      "absolute_difference": 1.9421654506857067e-08,
+      "relative_difference": 2.7154784172127084e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[0]",
+      "fp32": 5.680180269976178,
+      "fp64": 5.680180289397833,
+      "absolute_difference": 1.9421654506857067e-08,
+      "relative_difference": 3.419196841886861e-09
+    },
+    {
+      "path": ".specificity.panel[3].pKd_interval[1]",
+      "fp32": 8.624226887900083,
+      "fp64": 8.624226907321738,
+      "absolute_difference": 1.9421655395035486e-08,
+      "relative_difference": 2.2519879872997104e-09
+    }
+  ],
+  "maximum_pKd_absolute_difference": 2.3264346893370202e-07,
+  "all_identity_classification_domain_source_fields_exact": true,
+  "thread64_parity_rel_abs_tolerance": 1e-10
+}

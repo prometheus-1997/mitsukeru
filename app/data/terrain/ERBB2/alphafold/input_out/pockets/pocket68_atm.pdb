@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    68:
+HEADER 0  - Pocket Score                      : -0.0823
+HEADER 1  - Drug Score                        : 0.0045
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 4.0556
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5431
+HEADER 5  - Mean B-factor of pocket residues  : 0.0818
+HEADER 6  - Hydrophobicity Score              : -17.0000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 298.6775
+HEADER 10 - Pocket volume (convex hull)       : 8.6001
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.6522
+ATOM   9066   CG LYS A1177      42.190   3.442  -6.681  0.00  0.00           C 0
+ATOM   9068   CE LYS A1177      42.474   3.902  -4.249  0.00  0.00           C 0
+ATOM   9489    O ALA A1232      41.472  -1.537  -3.303  0.60  7.50           O 0
+ATOM   9496   CD PRO A1233      43.572  -3.138  -3.836  0.00  0.00           C 0
+ATOM   9058   CA GLY A1176      45.574   2.542  -9.430  0.00  0.00           C 0
+ATOM   9054    O PRO A1175      48.157   2.049  -8.713  0.00  0.00           O 0
+ATOM   9052    C PRO A1175      47.704   1.341  -9.611  0.00  0.00           C 0
+ATOM   9053   CB PRO A1175      48.225  -1.091  -9.202  0.00  0.00           C 0
+ATOM   9057    N GLY A1176      46.453   1.541 -10.064  0.57  3.28           N 0
+ATOM   9077  OD1 ASN A1178      38.691   1.954  -8.032  0.53  9.64           O 0
+ATOM   9061    N LYS A1177      43.149   2.326  -9.332  0.41  6.56           N 0
+ATOM   9495   CG PRO A1233      43.720  -3.529  -5.309  0.00  0.00           C 0
+ATOM   9055   CG PRO A1175      49.240  -0.927  -8.056  0.00  0.00           C 0
+ATOM   9488   CB ALA A1232      39.377  -3.836  -4.989  0.00  0.00           C 0
+ATOM   9062   CA LYS A1177      41.794   2.902  -9.138  0.00  0.00           C 0
+ATOM   9070    N ASN A1178      39.804   2.733 -10.485  0.36  6.56           N 0
+ATOM   9493   CB PRO A1233      42.734  -4.707  -5.466  0.00  0.00           C 0
+ATOM   9485    N ALA A1232      38.817  -1.924  -3.765  0.31  4.37           N 0
+TER
+END

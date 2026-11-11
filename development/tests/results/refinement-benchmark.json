@@ -1,0 +1,129 @@
+{
+  "scope": "Retrospective fixed-rule replay on previously scored cohorts. No new blind test or promotion.",
+  "rrf_k": 20,
+  "docking": {
+    "n": 12,
+    "rows": [
+      {
+        "case": "2cdc_1_XYS_5",
+        "vina": false,
+        "vinardo": false,
+        "consensus": false,
+        "any_valid": false
+      },
+      {
+        "case": "4oal_2_245_0",
+        "vina": false,
+        "vinardo": false,
+        "consensus": false,
+        "any_valid": true
+      },
+      {
+        "case": "5hqx_1_EDZ_0",
+        "vina": false,
+        "vinardo": false,
+        "consensus": false,
+        "any_valid": false
+      },
+      {
+        "case": "6yaq_1_OHZ_0",
+        "vina": false,
+        "vinardo": false,
+        "consensus": false,
+        "any_valid": false
+      },
+      {
+        "case": "4xdr_1_ADN_0",
+        "vina": false,
+        "vinardo": false,
+        "consensus": false,
+        "any_valid": true
+      },
+      {
+        "case": "6uqy_2_AT3_0",
+        "vina": true,
+        "vinardo": false,
+        "consensus": false,
+        "any_valid": true
+      },
+      {
+        "case": "2vfu_1_MTL_0",
+        "vina": false,
+        "vinardo": false,
+        "consensus": false,
+        "any_valid": true
+      },
+      {
+        "case": "6fgc_1_D95_1",
+        "vina": false,
+        "vinardo": false,
+        "consensus": false,
+        "any_valid": false,
+        "error": "incomplete scores or empty receptor"
+      },
+      {
+        "case": "3uni_1_SAL_0",
+        "vina": false,
+        "vinardo": false,
+        "consensus": false,
+        "any_valid": true
+      },
+      {
+        "case": "2v7w_1_5FD_0",
+        "vina": false,
+        "vinardo": false,
+        "consensus": false,
+        "any_valid": true
+      },
+      {
+        "case": "6npp_1_KWG_0",
+        "vina": true,
+        "vinardo": true,
+        "consensus": true,
+        "any_valid": true
+      },
+      {
+        "case": "3ju4_1_SLB_2",
+        "vina": false,
+        "vinardo": false,
+        "consensus": false,
+        "any_valid": false,
+        "error": "incomplete scores or empty receptor"
+      }
+    ],
+    "vina": 2,
+    "vinardo": 1,
+    "consensus": 1,
+    "any_valid": 7
+  },
+  "esr1": {
+    "n": 482,
+    "actives": 16,
+    "fit_actives": 34,
+    "classifier": {
+      "average_precision": 0.15244950064280602,
+      "top5_hits": 2,
+      "top25_hits": 4
+    },
+    "nearest_active": {
+      "average_precision": 0.1108606092217568,
+      "top5_hits": 1,
+      "top25_hits": 4
+    },
+    "consensus": {
+      "average_precision": 0.1586477190040991,
+      "top5_hits": 2,
+      "top25_hits": 5
+    }
+  },
+  "affinity": {
+    "n": 10,
+    "positive": 3,
+    "rmse_pkd": 1.0449776132071547,
+    "threshold_accuracy": 0.8,
+    "threshold_balanced_accuracy": 0.7619047619047619,
+    "positive_interval_calls": 0,
+    "negative_interval_calls": 0,
+    "withheld": 10
+  }
+}

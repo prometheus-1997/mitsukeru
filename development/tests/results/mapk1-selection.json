@@ -1,0 +1,24 @@
+{
+  "scope": "MAPK1 functional inhibition, LIT-PCBA PubChem AID 995",
+  "protocol": "mitsukeru-mapk1-scaffold-v1",
+  "selection": "development AP only",
+  "selected": "fingerprint_logistic",
+  "fit_dev_test": {
+    "fit": {
+      "n": 38114,
+      "active": 183,
+      "scaffolds": 18533
+    },
+    "dev": {
+      "n": 12297,
+      "active": 57,
+      "scaffolds": 6220
+    },
+    "test": {
+      "n": 11464,
+      "active": 68,
+      "scaffolds": 6145
+    }
+  },
+  "rule": "Bemis\u2013Murcko scaffold 60/20/20; all acyclic molecules grouped; fingerprint logistic and fixed rank fusion; nearest-active baseline"
+}

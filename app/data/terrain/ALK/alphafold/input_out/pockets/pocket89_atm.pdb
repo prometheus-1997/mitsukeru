@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    89:
+HEADER 0  - Pocket Score                      : -0.1670
+HEADER 1  - Drug Score                        : 0.0082
+HEADER 2  - Number of alpha spheres           :    27
+HEADER 3  - Mean alpha-sphere radius          : 4.2067
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6173
+HEADER 5  - Mean B-factor of pocket residues  : 0.5956
+HEADER 6  - Hydrophobicity Score              : 72.1667
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 5.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 247.2911
+HEADER 10 - Pocket volume (convex hull)       : 5.0298
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 22.0000
+HEADER 13 - Number of apolar alpha sphere     :    23
+HEADER 14 - Proportion of apolar alpha sphere : 0.8519
+ATOM   1288  CD1 TRP A 176     -48.576 -13.224   3.797  0.00  0.00           C 0
+ATOM  12202  CD2 LEU A1593     -52.316 -18.143   7.084  0.00  0.00           C 0
+ATOM   1256  OE2 GLU A 172     -54.286 -14.973   0.833  0.00  0.00           O 0
+ATOM   1251   CB GLU A 172     -52.990 -16.707  -1.037  0.00  0.00           C 0
+ATOM    954  CG1 VAL A 132     -42.882 -19.118   1.161  0.00  0.00           C 0
+ATOM   1263  CD1 LEU A 173     -46.078 -17.287  -1.677  0.00  0.00           C 0
+ATOM    955  CG2 VAL A 132     -44.119 -21.171   0.604  0.00  0.00           C 0
+ATOM    925  CD2 LEU A 127     -48.488 -20.706  -0.999  0.00  0.00           C 0
+ATOM   1287   CG TRP A 176     -48.156 -13.124   2.517  0.00  0.00           C 0
+ATOM   1258   CA LEU A 173     -48.786 -15.659  -2.374  0.00  0.00           C 0
+ATOM    924  CD1 LEU A 127     -50.949 -20.492  -0.964  0.00  0.00           C 0
+ATOM   1291  CE3 TRP A 176     -45.684 -13.291   1.584  0.00  0.00           C 0
+ATOM   1295  CZ3 TRP A 176     -44.346 -13.528   1.944  0.00  0.00           C 0
+ATOM   1293  CH2 TRP A 176     -44.006 -13.827   3.271  0.00  0.00           C 0
+ATOM   1252    O GLU A 172     -50.763 -14.252  -1.013  0.00  0.00           O 0
+ATOM   1250    C GLU A 172     -51.119 -15.185  -1.731  0.00  0.00           C 0
+ATOM   1285   CB TRP A 176     -49.042 -12.964   1.325  0.00  0.00           C 0
+ATOM   1289  CD2 TRP A 176     -46.707 -13.285   2.557  0.00  0.00           C 0
+ATOM   1290  CE2 TRP A 176     -46.320 -13.529   3.909  0.00  0.00           C 0
+ATOM   1294  CZ2 TRP A 176     -44.996 -13.820   4.272  0.00  0.00           C 0
+ATOM   1257    N LEU A 173     -50.231 -15.905  -2.429  0.00  0.00           N 0
+TER
+END

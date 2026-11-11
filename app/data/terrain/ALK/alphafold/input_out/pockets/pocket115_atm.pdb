@@ -1,0 +1,50 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   115:
+HEADER 0  - Pocket Score                      : -0.2549
+HEADER 1  - Drug Score                        : 0.0059
+HEADER 2  - Number of alpha spheres           :    33
+HEADER 3  - Mean alpha-sphere radius          : 3.9727
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5054
+HEADER 5  - Mean B-factor of pocket residues  : 0.5795
+HEADER 6  - Hydrophobicity Score              : 50.3750
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 424.4494
+HEADER 10 - Pocket volume (convex hull)       : 36.6416
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 24.0000
+HEADER 13 - Number of apolar alpha sphere     :    26
+HEADER 14 - Proportion of apolar alpha sphere : 0.7879
+ATOM   8060   NZ LYS A1062     -38.168   2.601  23.635  0.00  0.00           N 0
+ATOM   8059   CE LYS A1062     -39.138   1.804  24.425  0.00  0.00           C 0
+ATOM  12056   NE ARG A1575     -35.750   7.625  29.406  0.36  4.37           N 0
+ATOM  12058  NH2 ARG A1575     -37.945   7.912  29.962  0.21  9.84           N 0
+ATOM  12045    O LEU A1574     -32.357   3.971  27.842  0.54  9.64           O 0
+ATOM  12054   CG ARG A1575     -33.491   6.929  28.585  0.00  0.00           C 0
+ATOM   8022    O TYR A1059     -45.705   3.230  27.947  0.00  0.00           O 0
+ATOM   8061    N HIS A1063     -44.850   0.654  27.470  0.00  0.00           N 0
+ATOM   8025  CD2 TYR A1059     -43.477   5.667  30.359  0.00  0.00           C 0
+ATOM   8027  CE2 TYR A1059     -43.143   5.064  31.587  0.00  0.00           C 0
+ATOM   8055   CB LYS A1062     -42.931   2.124  25.084  0.00  0.00           C 0
+ATOM   8058   CD LYS A1062     -40.483   2.521  24.574  0.00  0.00           C 0
+ATOM   8016  CG1 VAL A1058     -43.211   6.606  23.237  0.00  0.00           C 0
+ATOM   8057   CG LYS A1062     -41.525   1.510  25.066  0.00  0.00           C 0
+ATOM   8019   CA TYR A1059     -45.176   5.483  27.486  0.00  0.00           C 0
+ATOM   8015    O VAL A1058     -44.920   4.443  24.901  0.00  0.00           O 0
+ATOM   7988   CA ILE A1055     -45.137  10.921  25.774  0.00  0.00           C 0
+ATOM   7992  CG1 ILE A1055     -43.194  12.550  25.822  0.00  0.00           C 0
+ATOM   7993  CG2 ILE A1055     -43.626  11.117  27.849  0.00  0.00           C 0
+ATOM   8095  CD1 LEU A1066     -40.479  -0.677  28.704  0.00  0.00           C 0
+ATOM   8064   CB HIS A1063     -45.733   0.813  29.752  0.00  0.00           C 0
+ATOM   8062   CA HIS A1063     -45.056  -0.094  28.714  0.00  0.00           C 0
+ATOM   8067  CD2 HIS A1063     -45.124   0.788  32.234  0.00  0.00           C 0
+ATOM   8028   OH TYR A1059     -43.824   4.025  33.628  0.56  8.57           O 0
+ATOM   7991    O ILE A1055     -45.485   8.811  26.778  0.69  1.07           O 0
+ATOM   8054    C LYS A1062     -44.006   0.290  26.504  0.00  0.00           C 0
+ATOM   8021   CB TYR A1059     -45.178   6.467  28.666  0.00  0.00           C 0
+ATOM   8018    N TYR A1059     -45.452   6.164  26.223  0.00  0.00           N 0
+TER
+END

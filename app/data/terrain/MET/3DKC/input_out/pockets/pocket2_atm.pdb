@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : 0.2993
+HEADER 1  - Drug Score                        : 0.0011
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.8301
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5610
+HEADER 5  - Mean B-factor of pocket residues  : 0.1681
+HEADER 6  - Hydrophobicity Score              : -8.3750
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.1250
+HEADER 9  - Pocket volume (Monte Carlo)       : 210.6594
+HEADER 10 - Pocket volume (convex hull)       : 5.6906
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.1818
+ATOM   1234  ND2 ASN A1209      15.294  25.396  19.602  0.00  0.00           N 0
+ATOM   1233  OD1 ASN A1209      16.418  27.336  19.285  0.00  0.00           O 0
+ATOM   1223   NE ARG A1208      11.380  26.684  17.964  0.00  0.00           N 0
+ATOM   1197  OD2 ASP A1204      13.276  24.365  21.586  0.00  0.00           O 0
+ATOM    274   CA GLY A1087      10.789  31.413  23.190  0.00  0.00           C 0
+ATOM   1222   CD ARG A1208      11.736  27.850  17.176  0.00  0.00           C 0
+ATOM    283  ND1 HIS A1088       9.342  26.662  21.516  0.00  0.00           N 0
+ATOM    285  CE1 HIS A1088       8.420  26.483  20.587  0.00  0.00           C 0
+ATOM   1336  OD2 ASP A1222      17.223  27.753  22.120  0.51  3.21           O 0
+ATOM    296  CE2 PHE A1089      13.726  25.429  24.826  0.00  0.00           C 0
+ATOM    442   NZ LYS A1110      16.160  28.974  24.567  0.00  0.00           N 0
+ATOM    275    C GLY A1087      10.015  30.536  24.140  0.00  0.00           C 0
+ATOM    286  NE2 HIS A1088       7.244  26.381  21.181  0.00  0.00           N 0
+ATOM    277    N HIS A1088      10.144  29.234  23.937  0.39  1.09           N 0
+ATOM    284  CD2 HIS A1088       7.417  26.497  22.540  0.00  0.00           C 0
+ATOM    278   CA HIS A1088       9.337  28.253  24.649  0.00  0.00           C 0
+ATOM    276    O GLY A1087       9.322  31.030  25.048  0.62  6.43           O 0
+TER
+END

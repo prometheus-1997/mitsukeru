@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    91:
+HEADER 0  - Pocket Score                      : -0.3083
+HEADER 1  - Drug Score                        : 0.0015
+HEADER 2  - Number of V. Vertices             :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.2007
+HEADER 4  - Mean alpha-sphere SA              : 0.5497
+HEADER 5  - Mean B-factor                     : 0.8280
+HEADER 6  - Hydrophobicity Score              : 4.4000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Volume Score                      : 4.0000
+HEADER 9  - Real volume (approximation)       : 393.6551
+HEADER 10 - Charge Score                      :     1
+HEADER 11 - Local hydrophobic density Score   : 13.0000
+HEADER 12 - Number of apolar alpha sphere     :    14
+HEADER 13 - Proportion of apolar alpha sphere : 0.7000
+ATOM      1    C STP    91     -32.492   7.441  13.074    0.00     4.04
+ATOM      2    C STP    91     -32.689   8.741  15.676    0.00     4.27
+ATOM      3    C STP    91     -32.654   8.192  14.782    0.00     3.96
+ATOM      4    C STP    91     -32.227   7.288  11.740    0.00     4.58
+ATOM      5    C STP    91     -31.731   6.476  11.435    0.00     4.47
+ATOM      6    C STP    91     -30.261   5.078  10.267    0.00     5.13
+ATOM      7    O STP    91     -34.997   6.518  10.234    0.00     3.81
+ATOM      8    C STP    91     -33.991   6.979  10.174    0.00     4.31
+ATOM      9    C STP    91     -34.262   6.883  10.127    0.00     4.21
+ATOM     10    C STP    91     -34.151   6.945  10.187    0.00     4.24
+ATOM     11    C STP    91     -34.563   7.433  10.389    0.00     3.66
+ATOM     12    C STP    91     -33.853   7.039  10.172    0.00     4.35
+ATOM     13    C STP    91     -33.720   7.035  10.219    0.00     4.39
+ATOM     14    C STP    91     -32.085   7.658  11.642    0.00     4.60
+ATOM     15    O STP    91     -34.238   7.271   9.191    0.00     3.87
+ATOM     16    O STP    91     -35.130   6.580  10.178    0.00     3.73
+ATOM     17    O STP    91     -34.432   6.836  10.064    0.00     4.14
+ATOM     18    O STP    91     -34.534   6.728  10.078    0.00     4.09
+ATOM     19    C STP    91     -34.506   6.755  10.083    0.00     4.11
+ATOM     20    O STP    91     -34.592   6.713  10.099    0.00     4.06
+TER
+END

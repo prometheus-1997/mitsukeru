@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : -0.0577
+HEADER 1  - Drug Score                        : 0.0018
+HEADER 2  - Number of alpha spheres           :    30
+HEADER 3  - Mean alpha-sphere radius          : 4.0381
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5214
+HEADER 5  - Mean B-factor of pocket residues  : 0.4459
+HEADER 6  - Hydrophobicity Score              : 30.6250
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 269.9834
+HEADER 10 - Pocket volume (convex hull)       : 15.8541
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.4000
+ATOM   1390    O LEU A 813      26.192  36.791  43.052  0.68  1.07           O 0
+ATOM   1403    O ARG A 815      30.007  37.831  41.593  0.59  3.21           O 0
+ATOM   1424  CG1 ILE A 817      30.593  40.465  38.311  0.00  0.00           C 0
+ATOM    286   CB ALA A 599      26.415  42.611  43.648  0.00  0.00           C 0
+ATOM   1387    N LEU A 813      25.203  34.691  40.269  0.58  2.19           N 0
+ATOM   1394  CD2 LEU A 813      22.419  37.558  40.577  0.00  0.00           C 0
+ATOM   1386    O GLY A 812      27.364  35.191  39.806  0.29  4.29           O 0
+ATOM   1385    C GLY A 812      26.364  34.490  39.644  0.00  0.00           C 0
+ATOM   1426  CD1 ILE A 817      29.798  40.678  37.034  0.00  0.00           C 0
+ATOM   1388   CA LEU A 813      24.982  35.770  41.238  0.00  0.00           C 0
+ATOM    294  CD2 PHE A 600      22.691  42.036  42.241  0.00  0.00           C 0
+ATOM    296  CE2 PHE A 600      22.690  43.355  41.781  0.00  0.00           C 0
+ATOM   1434   CE LYS A 818      29.827  44.524  39.039  0.00  0.00           C 0
+ATOM   1435   NZ LYS A 818      29.133  45.788  38.650  0.00  0.00           N 0
+ATOM   1433   CD LYS A 818      30.313  44.565  40.485  0.00  0.00           C 0
+ATOM   1419    N ILE A 817      32.256  39.587  40.591  0.69  1.09           N 0
+ATOM    282    N ALA A 599      27.373  40.491  44.408  0.64  2.19           N 0
+ATOM   1417  OD1 ASP A 816      32.361  41.628  44.046  0.63  3.21           O 0
+ATOM    287    N PHE A 600      24.525  40.373  44.777  0.62  1.09           N 0
+TER
+END

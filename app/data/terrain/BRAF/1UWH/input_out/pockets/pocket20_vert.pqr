@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    20:
+HEADER 0  - Pocket Score                      : -0.0384
+HEADER 1  - Drug Score                        : 0.0012
+HEADER 2  - Number of V. Vertices             :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9804
+HEADER 4  - Mean alpha-sphere SA              : 0.6653
+HEADER 5  - Mean B-factor                     : 0.3205
+HEADER 6  - Hydrophobicity Score              : -24.2857
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Volume Score                      : 5.2857
+HEADER 9  - Real volume (approximation)       : 273.8898
+HEADER 10 - Charge Score                      :     2
+HEADER 11 - Local hydrophobic density Score   : 7.0000
+HEADER 12 - Number of apolar alpha sphere     :     8
+HEADER 13 - Proportion of apolar alpha sphere : 0.3810
+ATOM      1    O STP    20     108.826  26.120  41.394    0.00     4.59
+ATOM      2    C STP    20     107.133  20.654  39.719    0.00     3.84
+ATOM      3    O STP    20     108.032  20.831  39.820    0.00     4.35
+ATOM      4    O STP    20     108.441  25.035  41.028    0.00     4.63
+ATOM      5    O STP    20     109.476  25.226  42.569    0.00     3.91
+ATOM      6    O STP    20     108.789  25.477  41.957    0.00     4.44
+ATOM      7    O STP    20     108.807  26.141  41.396    0.00     4.57
+ATOM      8    O STP    20     107.477  24.249  42.807    0.00     3.59
+ATOM      9    O STP    20     108.344  24.943  41.079    0.00     4.55
+ATOM     10    O STP    20     108.118  25.077  40.989    0.00     4.38
+ATOM     11    O STP    20     107.217  23.908  43.091    0.00     3.43
+ATOM     12    C STP    20     107.111  20.694  39.741    0.00     3.81
+ATOM     13    O STP    20     107.627  22.698  40.875    0.00     3.72
+ATOM     14    O STP    20     107.440  23.392  41.433    0.00     3.71
+ATOM     15    O STP    20     107.577  23.543  41.235    0.00     3.84
+ATOM     16    C STP    20     106.343  19.784  39.474    0.00     3.75
+ATOM     17    C STP    20     106.381  20.233  39.757    0.00     3.50
+ATOM     18    C STP    20     106.333  20.235  39.759    0.00     3.46
+ATOM     19    C STP    20     106.705  19.788  39.563    0.00     3.94
+ATOM     20    C STP    20     106.619  19.956  39.579    0.00     3.83
+ATOM     21    C STP    20     106.376  19.785  39.474    0.00     3.77
+TER
+END

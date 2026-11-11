@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    85:
+HEADER 0  - Pocket Score                      : -0.1395
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9985
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6206
+HEADER 5  - Mean B-factor of pocket residues  : 0.7070
+HEADER 6  - Hydrophobicity Score              : 0.7143
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 258.3475
+HEADER 10 - Pocket volume (convex hull)       : 8.3686
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2667
+ATOM   8638   CD PRO A1119     -16.408 -20.059 -18.729  0.00  0.00           C 0
+ATOM   8631  CG2 VAL A1118     -14.605 -23.182 -15.418  0.00  0.00           C 0
+ATOM   8630  CG1 VAL A1118     -15.891 -23.326 -17.486  0.00  0.00           C 0
+ATOM   7609  NH2 ARG A 981     -11.643 -25.150 -16.501  0.19  9.84           N 0
+ATOM   8622    O THR A1117     -14.071 -20.385 -14.373  0.12  2.14           O 0
+ATOM   7608  NH1 ARG A 981     -12.799 -25.876 -18.258  0.21  5.47           N 0
+ATOM   7549   OG SER A 974      -6.725 -20.398 -20.039  0.00  0.00           O 0
+ATOM   7579   CB ARG A 978      -7.731 -25.772 -21.598  0.00  0.00           C 0
+ATOM   7581   CG ARG A 978      -8.760 -26.062 -22.700  0.00  0.00           C 0
+ATOM   7582   CD ARG A 978      -8.615 -25.083 -23.878  0.00  0.00           C 0
+ATOM   7610   CZ ARG A 981     -11.869 -26.094 -17.371  0.00  0.00           C 0
+ATOM   8626   CA VAL A1118     -16.232 -21.267 -16.003  0.00  0.00           C 0
+ATOM   7577   CA ARG A 978      -7.723 -26.819 -20.470  0.00  0.00           C 0
+ATOM   7576    N ARG A 978      -6.783 -26.376 -19.429  0.00  0.00           N 0
+ATOM   7573   CB SER A 977      -6.123 -25.214 -16.472  0.00  0.00           C 0
+ATOM   7548    O SER A 974      -5.768 -23.682 -19.732  0.50  2.14           O 0
+ATOM   7545   CA SER A 974      -4.989 -21.584 -18.859  0.00  0.00           C 0
+TER
+END

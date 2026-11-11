@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : 0.0011
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.6274
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5318
+HEADER 5  - Mean B-factor of pocket residues  : 0.7306
+HEADER 6  - Hydrophobicity Score              : 37.2500
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.2500
+HEADER 9  - Pocket volume (Monte Carlo)       : 167.6088
+HEADER 10 - Pocket volume (convex hull)       : 3.6982
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0667
+ATOM   4004  OE1 GLN A 524     -13.525  -9.802  17.455  0.67  6.43           O 0
+ATOM   3569   CB THR A 470     -11.970 -11.913  11.095  0.00  0.00           C 0
+ATOM   3590   OH TYR A 472     -15.470 -13.494  12.550  0.00  0.00           O 0
+ATOM   3681   CB MET A 484     -13.670  -8.358  14.117  0.00  0.00           C 0
+ATOM   3572  OG1 THR A 470     -10.896 -12.742  11.490  0.00  0.00           O 0
+ATOM   3695   CA ASN A 486      -7.399  -9.976  16.040  0.00  0.00           C 0
+ATOM   3714  CG2 THR A 488     -10.043 -12.302  21.838  0.00  0.00           C 0
+ATOM   3690    O LEU A 485      -9.679  -8.447  16.642  0.55  2.14           O 0
+ATOM   3701  OD1 ASN A 486      -8.224 -11.299  13.548  0.00  0.00           O 0
+ATOM   3684   SD MET A 484     -16.063  -9.700  14.512  0.00  0.00           S 0
+ATOM   3698    O ASN A 486      -5.647 -10.106  17.701  0.00  0.00           O 0
+ATOM   3709    N THR A 488      -8.288  -9.691  21.389  0.00  0.00           N 0
+ATOM   3715  OG1 THR A 488      -8.016 -11.855  22.972  0.39  6.43           O 0
+ATOM   3702    N VAL A 487      -7.475  -8.960  18.298  0.63  1.09           N 0
+ATOM   3696    C ASN A 486      -6.776  -9.705  17.434  0.00  0.00           C 0
+ATOM   3682    O MET A 484     -10.880  -8.025  12.982  0.00  0.00           O 0
+TER
+END

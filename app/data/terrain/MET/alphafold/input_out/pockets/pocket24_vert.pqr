@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    24:
+HEADER 0  - Pocket Score                      : -0.0343
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of V. Vertices             :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9684
+HEADER 4  - Mean alpha-sphere SA              : 0.5700
+HEADER 5  - Mean B-factor                     : 0.8446
+HEADER 6  - Hydrophobicity Score              : -18.3333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Volume Score                      : 3.6667
+HEADER 9  - Real volume (approximation)       : 297.0649
+HEADER 10 - Charge Score                      :     1
+HEADER 11 - Local hydrophobic density Score   : 4.0000
+HEADER 12 - Number of apolar alpha sphere     :     5
+HEADER 13 - Proportion of apolar alpha sphere : 0.3333
+ATOM      1    O STP    24     -50.069 -40.740  28.076    0.00     3.57
+ATOM      2    O STP    24     -49.979 -40.995  28.071    0.00     3.53
+ATOM      3    C STP    24     -50.006 -40.925  28.196    0.00     3.56
+ATOM      4    O STP    24     -54.052 -36.877  29.043    0.00     4.01
+ATOM      5    O STP    24     -51.581 -38.483  27.146    0.00     4.29
+ATOM      6    C STP    24     -49.917 -38.277  27.907    0.00     3.43
+ATOM      7    O STP    24     -55.320 -38.572  27.946    0.00     4.54
+ATOM      8    O STP    24     -53.496 -38.348  28.846    0.00     4.01
+ATOM      9    O STP    24     -53.502 -38.405  28.455    0.00     4.24
+ATOM     10    O STP    24     -53.725 -38.231  28.330    0.00     4.41
+ATOM     11    C STP    24     -50.080 -39.208  27.601    0.00     3.63
+ATOM     12    C STP    24     -50.489 -37.144  25.944    0.00     4.35
+ATOM     13    O STP    24     -50.496 -38.400  27.287    0.00     3.99
+ATOM     14    O STP    24     -50.593 -37.984  26.972    0.00     4.12
+ATOM     15    C STP    24     -50.324 -38.369  27.433    0.00     3.85
+TER
+END

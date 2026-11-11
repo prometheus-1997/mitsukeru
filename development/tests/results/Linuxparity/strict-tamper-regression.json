@@ -1,0 +1,54 @@
+{
+  "baseline_validates": true,
+  "validator_tolerance_unchanged": 1e-10,
+  "tampering_tests": [
+    {
+      "tamper": "specificity_pKd",
+      "rejected": true
+    },
+    {
+      "tamper": "specificity_interval",
+      "rejected": true
+    },
+    {
+      "tamper": "affinity_pKd",
+      "rejected": true
+    },
+    {
+      "tamper": "affinity_Kd",
+      "rejected": true
+    },
+    {
+      "tamper": "source_hash",
+      "rejected": true
+    },
+    {
+      "tamper": "domain",
+      "rejected": true
+    },
+    {
+      "tamper": "training_membership",
+      "rejected": true
+    },
+    {
+      "tamper": "panel_gene",
+      "rejected": true
+    },
+    {
+      "tamper": "selectivity_claim",
+      "rejected": true
+    },
+    {
+      "tamper": "threshold",
+      "rejected": true
+    },
+    {
+      "tamper": "classification",
+      "rejected": true
+    },
+    {
+      "tamper": "nonfinite",
+      "rejected": true
+    }
+  ]
+}

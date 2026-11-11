@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.0102
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.6634
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3663
+HEADER 5  - Mean B-factor of pocket residues  : 0.5539
+HEADER 6  - Hydrophobicity Score              : 12.0000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 183.0264
+HEADER 10 - Pocket volume (convex hull)       : 7.0957
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4118
+ATOM   8827  OE1 GLU A1161     -24.313 -17.709  21.159  0.74  1.07           O 0
+ATOM   8767   CA GLU A1154     -26.585 -12.421  24.933  0.00  0.00           C 0
+ATOM   8763    O PRO A1153     -24.832 -12.015  22.814  0.59  4.29           O 0
+ATOM   8770    O GLU A1154     -28.421 -13.316  23.668  0.00  0.00           O 0
+ATOM   8194   OH TYR A1078     -32.660 -13.872  27.047  0.12  4.29           O 0
+ATOM   8226   CE LYS A1082     -30.505 -16.510  27.803  0.00  0.00           C 0
+ATOM   8193  CE2 TYR A1078     -34.175 -15.160  25.710  0.00  0.00           C 0
+ATOM   8224   CG LYS A1082     -30.969 -18.747  26.766  0.00  0.00           C 0
+ATOM   8253  OG1 THR A1085     -29.402 -20.271  21.671  0.78  9.64           O 0
+ATOM   8218   OG SER A1081     -34.348 -19.291  23.673  0.74  5.36           O 0
+ATOM   8252  CG2 THR A1085     -27.197 -19.658  21.457  0.00  0.00           C 0
+ATOM   9057  CD1 LEU A1190     -26.569 -17.559  27.122  0.00  0.00           C 0
+ATOM   8250   CB THR A1085     -28.118 -20.724  22.023  0.00  0.00           C 0
+ATOM   9058  CD2 LEU A1190     -24.364 -17.236  26.029  0.00  0.00           C 0
+ATOM   9071   CG ARG A1192     -20.975 -17.099  24.393  0.00  0.00           C 0
+ATOM   8758  CD2 LEU A1152     -21.434 -14.548  20.732  0.00  0.00           C 0
+TER
+END

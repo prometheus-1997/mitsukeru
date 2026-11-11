@@ -1,0 +1,49 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    72:
+HEADER 0  - Pocket Score                      : -0.1330
+HEADER 1  - Drug Score                        : 0.0030
+HEADER 2  - Number of alpha spheres           :    31
+HEADER 3  - Mean alpha-sphere radius          : 4.0185
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6692
+HEADER 5  - Mean B-factor of pocket residues  : 0.6118
+HEADER 6  - Hydrophobicity Score              : -23.6000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 320.3752
+HEADER 10 - Pocket volume (convex hull)       : 20.1651
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 24.0000
+HEADER 13 - Number of apolar alpha sphere     :    25
+HEADER 14 - Proportion of apolar alpha sphere : 0.8065
+ATOM   6972   CE LYS A 912      32.106 -13.256 -27.850  0.00  0.00           C 0
+ATOM   6291  OE1 GLU A 813      38.781 -11.823 -27.658  0.00  0.00           O 0
+ATOM   6287   CB GLU A 813      36.234 -11.327 -25.307  0.00  0.00           C 0
+ATOM   6290   CD GLU A 813      38.229 -12.206 -26.600  0.00  0.00           C 0
+ATOM   6971   CD LYS A 912      31.626 -11.825 -28.143  0.00  0.00           C 0
+ATOM   6285   CA GLU A 813      35.611 -10.104 -24.608  0.00  0.00           C 0
+ATOM   6288    O GLU A 813      33.433 -11.075 -25.091  0.79  1.07           O 0
+ATOM   6970   CG LYS A 912      31.007 -11.732 -29.554  0.00  0.00           C 0
+ATOM   6292  OE2 GLU A 813      38.047 -13.402 -26.277  0.65  9.64           O 0
+ATOM   6973   NZ LYS A 912      32.622 -13.426 -26.469  0.00  0.00           N 0
+ATOM   6214  OE1 GLU A 804      33.501 -15.898 -25.848  0.69  8.57           O 0
+ATOM   6940   CD GLN A 908      35.268  -5.260 -26.380  0.00  0.00           C 0
+ATOM   6941  NE2 GLN A 908      36.572  -5.102 -26.431  0.00  0.00           N 0
+ATOM   6289   CG GLU A 813      37.720 -11.126 -25.636  0.00  0.00           C 0
+ATOM   6939   CG GLN A 908      34.425  -4.903 -27.606  0.00  0.00           C 0
+ATOM   6938    O GLN A 908      30.813  -7.055 -29.526  0.55  1.07           O 0
+ATOM   6961   CG LYS A 911      32.500  -6.981 -34.204  0.00  0.00           C 0
+ATOM   6959   CB LYS A 911      31.612  -6.291 -33.156  0.00  0.00           C 0
+ATOM   6962   CD LYS A 911      33.952  -6.507 -34.102  0.00  0.00           C 0
+ATOM   6968   CB LYS A 912      30.622 -10.285 -29.924  0.00  0.00           C 0
+ATOM   6963   CE LYS A 911      34.797  -7.281 -35.119  0.00  0.00           C 0
+ATOM   6937   CB GLN A 908      33.007  -5.499 -27.534  0.00  0.00           C 0
+ATOM   6286    C GLU A 813      34.075 -10.214 -24.476  0.00  0.00           C 0
+ATOM   6965    N LYS A 912      29.927  -8.726 -31.697  0.00  0.00           N 0
+ATOM   6935   CA GLN A 908      32.172  -5.229 -28.795  0.00  0.00           C 0
+ATOM   6966   CA LYS A 912      29.955 -10.152 -31.311  0.00  0.00           C 0
+ATOM   6960    O LYS A 911      30.131  -9.049 -33.916  0.28  6.43           O 0
+TER
+END

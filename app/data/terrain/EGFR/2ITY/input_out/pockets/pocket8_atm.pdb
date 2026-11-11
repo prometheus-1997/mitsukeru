@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     8:
+HEADER 0  - Pocket Score                      : 0.0719
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.9359
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6309
+HEADER 5  - Mean B-factor of pocket residues  : 0.0378
+HEADER 6  - Hydrophobicity Score              : 8.4286
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 220.3562
+HEADER 10 - Pocket volume (convex hull)       : 5.5215
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.4737
+ATOM    965  CG1 VAL A 819     -71.766 -10.766 -20.249  0.00  0.00           C 0
+ATOM    975  NE2 GLN A 820     -68.471  -5.523 -17.702  0.68  9.84           N 0
+ATOM    997   NZ LYS A 823     -73.774  -7.368 -22.204  0.32  9.84           N 0
+ATOM    939  ND2 ASN A 816     -71.012  -7.861 -13.511  0.58  8.75           N 0
+ATOM   2116   CB ALA A 972     -73.355 -13.032 -14.496  0.00  0.00           C 0
+ATOM    938  OD1 ASN A 816     -71.263 -10.149 -13.788  0.77  2.14           O 0
+ATOM   2094   OG SER A 969     -76.453 -12.568 -19.288  0.56  5.36           O 0
+ATOM    966  CG2 VAL A 819     -71.286 -12.404 -18.429  0.00  0.00           C 0
+ATOM    937   CG ASN A 816     -70.597  -9.097 -13.942  0.00  0.00           C 0
+ATOM    936   CB ASN A 816     -69.237  -9.149 -14.620  0.00  0.00           C 0
+ATOM   2090   CA SER A 969     -74.841 -14.073 -18.371  0.00  0.00           C 0
+ATOM    972   CG GLN A 820     -68.216  -7.200 -19.483  0.00  0.00           C 0
+ATOM    600  NE2 HIS A 773     -69.457  -4.745 -22.419  0.63  4.37           N 0
+ATOM    964   CB VAL A 819     -70.731 -11.323 -19.306  0.00  0.00           C 0
+ATOM    935    O ASN A 816     -68.286 -10.056 -17.615  0.00  0.00           O 0
+ATOM    933   CA ASN A 816     -69.063 -10.401 -15.428  0.00  0.00           C 0
+TER
+END

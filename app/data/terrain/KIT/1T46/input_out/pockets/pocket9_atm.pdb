@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : -0.0311
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9065
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6769
+HEADER 5  - Mean B-factor of pocket residues  : 0.3117
+HEADER 6  - Hydrophobicity Score              : -4.7143
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 249.6357
+HEADER 10 - Pocket volume (convex hull)       : 7.9059
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.6000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   1634  OD1 ASN A 843      30.433  40.156  15.574  0.00  0.00           O 0
+ATOM   1621   CB PHE A 842      33.667  40.859  17.863  0.00  0.00           C 0
+ATOM   1635  ND2 ASN A 843      30.713  37.934  15.764  0.65  8.75           N 0
+ATOM   1976   CE LYS A 884      38.135  41.728  13.570  0.00  0.00           C 0
+ATOM   1623  CD1 PHE A 842      35.952  39.818  18.106  0.00  0.00           C 0
+ATOM   1622   CG PHE A 842      35.128  40.934  18.233  0.00  0.00           C 0
+ATOM   1974   CG LYS A 884      39.723  40.181  14.762  0.00  0.00           C 0
+ATOM   1591   CB PRO A 838      36.827  35.852  18.032  0.00  0.00           C 0
+ATOM   1595   CA GLU A 839      32.380  35.849  18.089  0.00  0.00           C 0
+ATOM   1594    N GLU A 839      33.764  35.540  18.449  0.84  1.09           N 0
+ATOM   1598   CB GLU A 839      31.708  34.660  17.384  0.00  0.00           C 0
+ATOM   2178    O ALA A 909      36.281  31.719  14.348  0.76  7.50           O 0
+ATOM   1589    C PRO A 838      34.567  36.493  18.916  0.00  0.00           C 0
+ATOM   1590    O PRO A 838      34.198  37.657  19.086  0.00  0.00           O 0
+ATOM   1601  OE1 GLU A 839      33.722  32.768  17.879  0.00  0.00           O 0
+ATOM   2194   CD PRO A 911      33.491  30.153  13.936  0.00  0.00           C 0
+ATOM   2193   CG PRO A 911      32.487  30.197  15.046  0.00  0.00           C 0
+TER
+END
