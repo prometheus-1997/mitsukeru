@@ -1,48 +1,29 @@
-# Mitsukeru V2
+# Metastability Onco
 
-A structure-guided computational oncology research workbench for target exploration, molecular screening, binding and affinity assessment, docking, and evidence-driven hit discovery.
+A very small proof of concept for computational oncology research. Originally developed as Mitsukeru V2, the next build will be called **Metastability Onco**.
 
-[Web workbench](https://mitsukeru.metastability.tech) · [Product and architecture](PRODUCT-AND-ARCHITECTURE.md) · [Validation and development](DEVELOPMENT-AND-VALIDATION.md) · [Known limitations](CURRENT-GAPS.md)
+### In development
 
-## Capabilities
+**Drug resistance. Selectivity. Tumor-context physics.**
 
-- Explore ten oncology target families, reference structures, variants, residues, pockets and molecular geometry.
-- Import and inspect candidate molecules; review supported binding and affinity estimates and matched experimental evidence.
-- Run supported molecular docking, pose analysis and constrained fragment-based design.
-- Explore assay-specific functional models and experimental screening workflows.
-- Record research decisions and export source-bound study results.
+- **Small-molecule & covalent engine:** oncology drug resistance, mutant versus wild-type selectivity, and acidic tumor microenvironment physics.
+- **Antibody design:** antigen recognition, specificity and developability.
+- **mRNA behaviour:** sequence–structure relationships, stability and translation.
 
-Mitsukeru is a research prototype, not a clinical decision system. Computational rankings are not experimentally confirmed hits, and supported endpoints and validation limits vary by target.
+The existing proof of concept explores molecular structures, assay-specific predictions, docking and constrained molecular design. The new research directions are not yet validated features.
 
-## Repository map
+### Repository
 
-| Path | Purpose |
-| --- | --- |
-| `app/mitsukeru/` | Python scientific engine, API and job execution |
-| `app/web/` | Browser workbench and visualization |
-| `app/scripts/` | Scientific computation scripts |
-| `app/models/` | Model assets |
-| `app/data/` | Reference structures and scientific data |
-| `app/deployment/` | Native runtime assets |
-| `deployment/daytona/` | Reusable Linux container build and startup |
-| `development/` | Tests, research tools, validation evidence and development records |
-| `media/` | Project media |
-| `EXTERNAL-ARTIFACTS.json` | External runtime artifact inventory and checksums |
+| | |
+|---|---|
+| [Methodology](METHODOLOGY.md) | Scientific approach and evaluation |
+| [Current gaps](CURRENT-GAPS.md) | Existing limitations and research priorities |
+| [Architecture](PRODUCT-AND-ARCHITECTURE.md) | Legacy engine and workbench |
+| [Validation](DEVELOPMENT-AND-VALIDATION.md) | Historical measurements and experiments |
+| `app/` | Engine, frontend, models and data |
+| `development/` | Research and tests |
+| `deployment/container/` | Optional Linux container |
 
-## Running and building
+The original Windows distribution uses a bundled runtime. This source checkout omits some native runtime artifacts; see [EXTERNAL-ARTIFACTS.json](EXTERNAL-ARTIFACTS.json). A clean source-only rebuild has not been verified.
 
-The complete Windows distribution includes a bundled runtime. Extract the matching clean-build package and run `Open Mitsukeru.cmd`. This source checkout intentionally excludes portions of that runtime.
-
-The root `Dockerfile` and `deployment/daytona/requirements-linux.lock` describe the hosted Linux environment. Restore omitted native binaries using `EXTERNAL-ARTIFACTS.json` before attempting a container build. A complete source-only rebuild and fresh developer onboarding have not yet been verified.
-
-The release manifest describes the packaged distribution, not the exact contents of this checkout. Full runtime and research handoff archives are distributed separately by the owner.
-
-## Security and collaboration
-
-Keep service credentials, cloud account configuration, private studies and session data outside version control. See [SECURITY.md](SECURITY.md). The deployment directory contains reusable infrastructure, not an invitation to access any existing account or service.
-
-Use branches and pull requests for development. Preserve held-out datasets and qualify scientific changes against matched evaluation protocols.
-
-## Scientific status
-
-See [CURRENT-GAPS.md](CURRENT-GAPS.md) for open work on transfer docking, calibration, selectivity, generation, kinetics and production readiness. A successful software test or retrospective benchmark does not establish prospective efficacy, safety or clinical suitability.
+Research use only; computational hypotheses are not experimentally established drug activity or clinical evidence.

@@ -1,5 +1,7 @@
 # Mitsukeru: product and architecture handoff
 
+> Historical Mitsukeru V2 proof-of-concept record. The next build is Metastability Onco; see the root METHODOLOGY.md and CURRENT-GAPS.md.
+
 **Purpose.** Mitsukeru is an oncology discovery research prototype available on the web and as a Windows package for examining explicit target contexts, structures and candidate molecules. It helps researchers inspect evidence and decide what to investigate next. It is not a clinical decision system, an experimental assay, or a guarantee that a computationally ranked molecule is active, selective, safe or synthesizable.
 
 **Reading this handoff.** This document describes the product, scientific contracts and architecture. The companion `DEVELOPMENT-AND-VALIDATION.md` contains the detailed experiments, metrics, failure history, unresolved work and migration instructions. Results are reported at the endpoint and scope actually measured. A passing software test demonstrates behavior on the tested cases; it does not make an entire scientific phase fully validated.

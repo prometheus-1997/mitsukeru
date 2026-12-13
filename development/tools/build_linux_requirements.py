@@ -5,7 +5,7 @@ from packaging.requirements import Requirement
 from packaging.markers import default_environment
 from packaging.utils import canonicalize_name
 
-OUT=Path(__file__).resolve().parents[1]/'deployment/daytona'
+OUT=Path(__file__).resolve().parents[2]/'deployment/container'
 def main():
     local=json.loads((OUT/'runtime-metadata.json').read_text())
     selected={canonicalize_name(n):r['version'] for n,r in local.items()}

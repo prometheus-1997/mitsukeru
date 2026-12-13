@@ -1,5 +1,7 @@
 # Mitsukeru: development and validation handoff
 
+> Historical Mitsukeru V2 proof-of-concept record. The next build is Metastability Onco; see the root METHODOLOGY.md and CURRENT-GAPS.md.
+
 This is a standalone technical handoff. Its companion `PRODUCT-AND-ARCHITECTURE.md` covers product behavior, system contracts, source inventory, and the current model equations. The clean release excludes routine logs, transient state and exploratory datasets; key experimental design, outcomes, failures and decisions are consolidated below. The historical project remains the source of detailed immutable receipts and is not to be deleted.
 
 A passing software test establishes only the tested behavior. A retrospectively examined set is not an untouched blind study; public pretrained models may have seen published structures even when the local model did not. Docking pose RMSD is not active/inactive assay enrichment. Kd, IC50, single-dose inhibition, functional antagonism, toxicity screening and patient outcomes are different endpoints. Keep all planned cases, errors, abstentions and correlations in the denominator; do not infer broad success from a small favorable point estimate. Historical target percentages are aspirations, not universal release gates.
