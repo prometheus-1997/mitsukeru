@@ -24,7 +24,7 @@ try:
   e=call('/api/targets/EGFR/structures/2ITY/electrostatics');report['electrostatics_status']=e.get('status','available')
  except Exception as exc:report['electrostatics_error']=str(exc)
  study=call('/api/studies',{'name':'Release integration smoke','target':'EGFR','variant':'WT','structure_id':'2ITY','pocket_id':1});sid=study['id'];report['study_id']=sid
- sdf=pathlib.Path(r'E:\Codex-Projects\Mitsukeru-v2-userdata\application\data\docking\2ITY\template-gefitinib.sdf');mol=Chem.SDMolSupplier(str(sdf),removeHs=True)[0];assert mol is not None
+ sdf=pathlib.Path(__file__).resolve().parents[2] / 'app/data/docking/2ITY/template-gefitinib.sdf';mol=Chem.SDMolSupplier(str(sdf),removeHs=True)[0];assert mol is not None
  smi=Chem.MolToSmiles(mol);data=call('/api/studies/'+sid+'/candidates',{'revision':study['revision'],'text':'Reference ligand\t'+smi,'source':'Packaged 2ITY reference ligand'});study=data['study'];candidate=study['candidates'][0];report['candidate_id']=candidate['id']
  e=wait(call('/api/studies/'+sid+'/evaluate',{'revision':study['revision'],'candidate_ids':[candidate['id']]}));report['evaluation']={'status':e['status'],'error':e.get('error')};assert e['status']=='complete',report['evaluation'];assert e['receipt']['result']['result']['candidates'][0]['id']==candidate['id']
  print('Public molecule evaluation complete',flush=True)

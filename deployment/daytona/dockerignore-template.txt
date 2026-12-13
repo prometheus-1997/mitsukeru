@@ -11,3 +11,25 @@ app/temp/
 app/runtime-userdata/
 app/deployment/docking/vina_1.2.7_win.exe
 *.md
+
+# Never send credentials, local state or Git history to the build context
+.git
+**/private/
+**/.daytona/
+**/.env
+**/.env.*
+**/.envrc
+**/runtime-userdata/
+**/state/
+**/studies/
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/service-key.json
+**/engine-connection.json
+**/worker-engine-secrets.json
+**/preview-access.json
+**/validation-workspace.json
+**/account-inspection.json
+development/

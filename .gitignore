@@ -10,3 +10,18 @@ node_modules/
 *.zip
 *.zip.part
 .wrangler/
+
+# Local credentials and deployment state
+runtime-userdata/
+.daytona/
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+service-key.json
+engine-connection.json
+worker-engine-secrets.json
+preview-access.json
+validation-workspace.json
+account-inspection.json
